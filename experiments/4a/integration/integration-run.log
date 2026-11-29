@@ -1,0 +1,29 @@
+{
+  "passed_cases": 44,
+  "failure": null,
+  "not_run": [],
+  "totals": {
+    "per_turn": {
+      "observed_requests": 92,
+      "complete_rows": 92,
+      "reviews": 81,
+      "reuse": 0,
+      "compiles": 32,
+      "authorizations": 155,
+      "engine_calls": 61,
+      "stub_calls": 8,
+      "context_bytes": 994
+    },
+    "relevant_change": {
+      "observed_requests": 92,
+      "complete_rows": 92,
+      "reviews": 50,
+      "reuse": 31,
+      "compiles": 32,
+      "authorizations": 155,
+      "engine_calls": 61,
+      "stub_calls": 8,
+      "context_bytes": 994
+    }
+  }
+}

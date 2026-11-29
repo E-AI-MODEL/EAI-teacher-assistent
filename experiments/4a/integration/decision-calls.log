@@ -1,0 +1,8 @@
+test_actual_review_function_calls (test_review_calls.ReviewCalls.test_actual_review_function_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.026s
+
+OK
+per_turn: actual decision-function calls = 81
+relevant_change: actual decision-function calls = 50
