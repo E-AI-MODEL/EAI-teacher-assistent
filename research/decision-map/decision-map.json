@@ -1,0 +1,402 @@
+{
+  "schema": "decision-map-v1",
+  "as_of": "2026-11-29",
+  "reference": "ddf423832e9f8caa1b9740c4b63e74836fd3c963",
+  "scope": "Technical source-bounded inventory, no new subject content or production architecture",
+  "source_coverage": {
+    "project_documents_and_public_derived_records": "read targeted sections",
+    "historical_public_code_files_reinspected": 5,
+    "private_originals_reopened": false,
+    "tests_rerun": false,
+    "independent_review": false
+  },
+  "sources": {
+    "requirements": {
+      "url": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/ddf423832e9f8caa1b9740c4b63e74836fd3c963/research/FUNCTIONELE-EISEN.md#L20-L48",
+      "blob": "a213fb57648ffddfabc26c22763cdfffff765612",
+      "kind": "project design"
+    },
+    "specification": {
+      "url": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/ddf423832e9f8caa1b9740c4b63e74836fd3c963/research/TECHNISCHE-SPECIFICATIE.md#L46-L89",
+      "blob": "f30158d9d398680be3fa5da9d7b0a87923162f8a",
+      "kind": "project design"
+    },
+    "derived": {
+      "url": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/ddf423832e9f8caa1b9740c4b63e74836fd3c963/research/register/RONDE-09-AFGELEID.md",
+      "blob": "610353ac4d5afd7d96b2ffa64472240c482f7467",
+      "kind": "public derived historical records, private originals not reopened"
+    },
+    "deepening": {
+      "url": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/ddf423832e9f8caa1b9740c4b63e74836fd3c963/research/register/RONDE-10-VERDIEPING.md",
+      "blob": "fe10f13c5141570c50b22222f32fe6405a30fe3f",
+      "kind": "historical records"
+    },
+    "comparison": {
+      "url": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/ddf423832e9f8caa1b9740c4b63e74836fd3c963/research/register/RONDE-11-VERGELIJKING.md",
+      "blob": "4040c250b574bd6e31e6ed3778ec1138be9d476f",
+      "kind": "historical records"
+    },
+    "plan": {
+      "url": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/ddf423832e9f8caa1b9740c4b63e74836fd3c963/docs/PLAN.md#L26-L43",
+      "blob": "79538e6acb54c44d8f920f091ca90482ba475945",
+      "kind": "phase boundary"
+    },
+    "use_case": {
+      "url": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/ddf423832e9f8caa1b9740c4b63e74836fd3c963/curriculum/french-havo2/USE-CASE.md",
+      "blob": "28b64e436998500deee581618688f4e8d3738fac",
+      "kind": "historical unvalidated case sketch"
+    },
+    "rule_cost": {
+      "url": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/ddf423832e9f8caa1b9740c4b63e74836fd3c963/experiments/4a/strategy-cost/TABLE-RESULTS.md",
+      "blob": "2ba6679e9220f5aabec6e6dafbffde50d453ab83",
+      "kind": "synthetic microbenchmark report"
+    },
+    "gamma": {
+      "url": "https://github.com/E-AI-MODEL/eai-gamma-portal/blob/444d1373f83dcd2d5ace6f0ad931c448874b7807/src/lib/ssot-selectors.ts#L35-L145",
+      "blob": "acba56f0d20c456d2ae015353cba565407bc797f",
+      "kind": "reinspected historical code"
+    },
+    "home": {
+      "url": "https://github.com/E-AI-MODEL/EAIhome/blob/52356fc75097da7f6361739f29d49182cc9d0b2a/src/eaihome/search.py#L124-L154",
+      "blob": "0557712fb498b4b1df7a1b499df8aeae605d0970",
+      "kind": "reinspected historical code"
+    },
+    "work_gateway": {
+      "url": "https://github.com/E-AI-MODEL/EAIwork-/blob/8754936ffe594766339e8f8493c963c41a0b4206/packages/gateway/src/gateway.ts#L89-L150",
+      "blob": "df0138fe65af786c7d43ce5527a19069c0c6b09f",
+      "kind": "reinspected historical code"
+    },
+    "eat_cycle": {
+      "url": "https://github.com/E-AI-MODEL/EAT_me/blob/deda94ffb80c4c9b78f40afe23d2db09e65673ea/eatme/cycle.py#L24-L48",
+      "blob": "9b798e1294fe21c45e6a0d784daf5c7beec668cc",
+      "kind": "reinspected historical code"
+    },
+    "work_authz": {
+      "url": "https://github.com/E-AI-MODEL/EAIwork-/blob/69f5793f633ae6be6e22ef6c8eeeab5158fe147e/packages/server/src/authz.ts#L18-L32",
+      "blob": "fd66777f8e90b4c8e0ae95bddc129185eecf06d1",
+      "kind": "reinspected historical code"
+    }
+  },
+  "counts": {
+    "direct": 4,
+    "mixed": 9,
+    "conditional_direct": 2
+  },
+  "functions": [
+    {
+      "id": "F01",
+      "requirement_line": 24,
+      "name": "Lescontext ophalen",
+      "route": "direct",
+      "compiled": "ID's, bronmanifest, versie-index",
+      "runtime": "Geauthenticeerde actor, actuele les-/opdracht-ID, actieve revisie",
+      "direct": "Exacte lookup na actuele autorisatie",
+      "unknown": "Vraag gericht om ID/context; geen fuzzy herstel van een gezaghebbende ID",
+      "records": "DPR11/22/24; R10-03/04",
+      "sources": [
+        "home"
+      ],
+      "counterexample": "Verkeerde versie, ingetrokken recht, ontbrekende of dubbelzinnige ID",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F02",
+      "requirement_line": 25,
+      "name": "Leerdoel en hulpgrens",
+      "route": "direct",
+      "compiled": "Door bevoegde auteur/docent vastgelegde doelen en toegestane hulp",
+      "runtime": "Actuele opdracht, beleidsrevisie en docentbesluit",
+      "direct": "Selecteer geldige regel, bewaak grens bij uitvoering en aflevering",
+      "unknown": "Verduidelijking of menselijke beslissing; model mag beleidswijziging niet vaststellen",
+      "records": "DPR09/35/37; R11-01/09",
+      "sources": [
+        "gamma",
+        "work_authz"
+      ],
+      "counterexample": "Oplossing gevraagd bij hint-only; wijziging tijdens generatie",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F03",
+      "requirement_line": 26,
+      "name": "Hulpvraag begrijpen",
+      "route": "mixed",
+      "compiled": "Expliciete acties, getypeerde invoerslots, bekende intentie-ID's",
+      "runtime": "Werkelijk gekozen knop of betrouwbare waarneming; vrije tekst blijft ongetypeerd",
+      "direct": "Exact bekende expliciete actie; geen trefwoord als bewijs van intentie",
+      "unknown": "Gerichte vraag, gespecialiseerde parser of begrensd modelvoorstel; niet bewezen welke beste is",
+      "records": "DPR06/20/36/37; R11-03/04",
+      "sources": [
+        "work_gateway"
+      ],
+      "counterexample": "Dubbelzinnig, meertalig, meerdere intenties, ontkenning",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F04",
+      "requirement_line": 27,
+      "name": "Gesloten antwoord controleren",
+      "route": "conditional_direct",
+      "compiled": "Geautoriseerde antwoordset, equivalenties, vooraf geteste toetsfunctie",
+      "runtime": "Geobserveerd antwoord en taakversie",
+      "direct": "Deterministische vergelijking binnen formeel domein",
+      "unknown": "UNKNOWN bij niet ondersteunde notatie; gespecialiseerde toets of menselijke beoordeling",
+      "records": "DPR14/18; R11-01",
+      "sources": [],
+      "counterexample": "Geldige equivalentie, typefout, buiten het toetsdomein",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F05",
+      "requirement_line": 28,
+      "name": "Vrij antwoord controleren",
+      "route": "mixed",
+      "compiled": "Afgebakende toetsbare eigenschappen en expliciete criteria",
+      "runtime": "Werkelijk leerlingantwoord, relevante bron, type taak",
+      "direct": "Gespecialiseerde controle voor formeel toetsbare eigenschappen",
+      "unknown": "Open uitleg/redenering vraagt mogelijk model- of menselijke interpretatie; geen automatisch volledig oordeel",
+      "records": "DPR14/20/36; R11-14",
+      "sources": [],
+      "counterexample": "Geldig onverwacht antwoord; woordoverlap zonder betekenis; ontbrekend bewijs",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F06",
+      "requirement_line": 29,
+      "name": "Hint kiezen",
+      "route": "mixed",
+      "compiled": "Geautoriseerde hint-ID's, voorwaarden en prioriteiten",
+      "runtime": "Betrouwbaar vastgesteld foutpatroon, hulpgrens, eerdere poging en revisies",
+      "direct": "Unieke toepasselijke regel kiest vooraf gecontroleerde hint; overlap is expliciet",
+      "unknown": "Verduidelijking, keuzevoorstel of nieuwe begrensde hint; inhoudelijke review later",
+      "records": "DPR09/18/26/33; R11-01/09",
+      "sources": [
+        "gamma"
+      ],
+      "counterexample": "Verkeerde foutdiagnose, overlappende voorwaarden, oplossing prijsgeven",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F07",
+      "requirement_line": 30,
+      "name": "Wedervraag stellen",
+      "route": "mixed",
+      "compiled": "Goedgekeurde vragen en invulslots",
+      "runtime": "Expliciet ontbrekend veld of werkelijk onbekende betekenis",
+      "direct": "Vaste vraag bij exact bekend ontbrekend veld",
+      "unknown": "Betekenisafhankelijke vraag kan door model worden voorgesteld; mens kan ook interpreteren",
+      "records": "DPR12/16/37; R10-18",
+      "sources": [],
+      "counterexample": "Bekend veld opnieuw vragen; onbedoeld antwoord weggeven",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F08",
+      "requirement_line": 31,
+      "name": "Uitleg geven",
+      "route": "mixed",
+      "compiled": "Gecontroleerde bronpassages, uitleg- en voorbeeld-ID's, toegestane vorm",
+      "runtime": "Geldige bron, gekozen vraag en toegestane steun",
+      "direct": "Exacte passage of vooraf gecontroleerde uitleg direct ophalen",
+      "unknown": "Nieuwe contextgebonden uitleg kan modeltaak zijn; geen garantie op betekenisbehoud",
+      "records": "DPR10/22/23/24/27; R10-09/17",
+      "sources": [
+        "work_gateway",
+        "home"
+      ],
+      "counterexample": "Verkeerde bron, teveel uitleg, verlies van voorwaarden",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F09",
+      "requirement_line": 32,
+      "name": "Ondersteuning afbouwen",
+      "route": "mixed",
+      "compiled": "Toegestane overgangen en guardcontract, niet de diagnose van een leerling",
+      "runtime": "Geobserveerde poging, betrouwbare overgangsvoorwaarde en docentbeleid",
+      "direct": "Voer alleen geldige expliciete overgang uit",
+      "unknown": "Onvoldoende of botsende observaties: niet automatisch afbouwen; voorstel of docentbesluit",
+      "records": "DPR04/05/07/13/37; R11-09/13",
+      "sources": [
+        "eat_cycle"
+      ],
+      "counterexample": "Onbekende toestand, ondersteund succes als zelfstandigheid, kritieke interrupt",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F10",
+      "requirement_line": 33,
+      "name": "Bronselectie",
+      "route": "mixed",
+      "compiled": "Exacte ID-index, toegestane metadata, tekstindex en revisiekoppeling",
+      "runtime": "Actuele autorisatie, query, bronversie",
+      "direct": "Exacte identiteit eerst; toegestane kandidaten vóór ranking",
+      "unknown": "Bij inhoudelijke ambiguïteit gericht zoeken, verduidelijken of reranken; geen bewijs van juiste passage uit score",
+      "records": "DPR22/24; R10-09; R11-04",
+      "sources": [
+        "home",
+        "work_gateway"
+      ],
+      "counterexample": "Geen hit, verkeerde versie, intrekking, semantisch onjuiste hoge score",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F11",
+      "requirement_line": 34,
+      "name": "Taalsteun",
+      "route": "mixed",
+      "compiled": "Goedgekeurde woordenlijst, vaste vertaling, toegestane hulpvorm",
+      "runtime": "Bekende term, taakdoel en hulpgrens",
+      "direct": "Exact toegestane lookup of vaste template",
+      "unknown": "Vrije vertaling of uitleg alleen waar passend; geen automatische overname van de geoefende vaardigheid",
+      "records": "DPR12/16/23; R10-18",
+      "sources": [],
+      "counterexample": "Meerduidige term, ongeautoriseerde hulp, betekenisverlies",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F12",
+      "requirement_line": 35,
+      "name": "Docent informeren",
+      "route": "mixed",
+      "compiled": "Definities van tellers, aggregaties en toegestane rapportvelden",
+      "runtime": "Werkelijke events, actuele groep en rechten",
+      "direct": "Beschrijvende telling en selectie van expliciete feiten",
+      "unknown": "Samenvatting van vrije tekst mogelijk; inferenties niet als observatie vastleggen",
+      "records": "DPR28/29/34/38; R10-12",
+      "sources": [
+        "work_authz"
+      ],
+      "counterexample": "Verkeerde klas, dubbel getelde events, onbewezen waardeoordeel",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F13",
+      "requirement_line": 36,
+      "name": "Onderbreken en herstellen",
+      "route": "direct",
+      "compiled": "Statuscontract, geregistreerde foutpaden, budget- en overgangsregels",
+      "runtime": "Werkelijke aanvraagstatus, actuele revisies, transport- en attemptgegevens",
+      "direct": "Idempotentie, afwijzing, stop, foutpad en begrensde retry",
+      "unknown": "Geen model voor bevoegdheid of foutafhandeling; expliciete onbeschikbaarheid",
+      "records": "DPR07/31/32/38; R10-08/11",
+      "sources": [
+        "work_authz"
+      ],
+      "counterexample": "ABA, dubbele request-ID, onzekere dispatch, lopend werk na timeout",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F14",
+      "requirement_line": 37,
+      "name": "Onafhankelijke vervolgtaak",
+      "route": "conditional_direct",
+      "compiled": "Vooraf goedgekeurde nieuwe taak en ingestelde hulpgrens",
+      "runtime": "Actieve taakversie, actuele toestand en toegangsregels",
+      "direct": "Vaste opdrachtselectie en technische blokkade van inhoudelijke hulproutes",
+      "unknown": "Geen inhoudelijke modelsteun tijdens meting; gelijkwaardigheid/leerclaim later beoordelen",
+      "records": "DPR12/26/35/37",
+      "sources": [
+        "gamma"
+      ],
+      "counterexample": "Zelfde antwoord nog beschikbaar, alternatieve hulproute, ongeldige taakversie",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "F15",
+      "requirement_line": 38,
+      "name": "Verbruik registreren",
+      "route": "direct",
+      "compiled": "Meetcontract, definities en route-ID's",
+      "runtime": "Werkelijke dispatch, attempt, usage, factureringsbron",
+      "direct": "Registratie en berekening; onbekende usage blijft onbekend",
+      "unknown": "Geen model nodig; geen verzonnen tokens of inferentie uit tekens",
+      "records": "DPR28/31/38; R11-11/12",
+      "sources": [],
+      "counterexample": "Retries, onzekere verzending, ontbrekende usage, overlappende tellers",
+      "status": "candidate_mapping_not_product_validated"
+    }
+  ],
+  "shared_decisions": [
+    {
+      "id": "T01",
+      "name": "Valideer en compileer versiegebonden manifest",
+      "route": "build",
+      "records": "DPR09/11/16/35; R10-01/03/04; R11-01/02",
+      "boundary": "Geen vrije code; bron/beleid/compilerrevisie en digest; afgeleide gegevens scheiden van bron",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T02",
+      "name": "Actuele rechten, scope, toegestane operatie en revisie",
+      "route": "runtime",
+      "records": "DPR26/36/38; R10-10/11",
+      "boundary": "Geen toestemming uit artifact, model of cache; hercontrole vóór aflevering",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T03",
+      "name": "Selecteer exacte passende regel of kandidaat-ID's",
+      "route": "conditional_direct",
+      "records": "DPR18/26/33/36; R10-17",
+      "boundary": "Unique match alleen bij bewezen toepasselijkheid; expliciete prioriteit/conflict/UNKNOWN",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T04",
+      "name": "Projecteer benodigde context en bewijsreferenties",
+      "route": "build_and_runtime",
+      "records": "DPR10/22/23/24; R10-09; R11-05",
+      "boundary": "Bronversie en toegestane noodzakelijke velden; geen afkappen van betekenis",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T05",
+      "name": "Bouw modeltaak uit geselecteerde getypeerde gegevens",
+      "route": "runtime",
+      "records": "DPR16/27; R10-09/18",
+      "boundary": "Eén afgebakende taak waar nodig; geen verplichte classifier, reviewer of embedding",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T06",
+      "name": "Controleer werkelijk voorstel en afleverbare inhoud",
+      "route": "runtime",
+      "records": "DPR34/38; R11-14",
+      "boundary": "Exacte regeluitkomst bij RULE; modelvorm/referenties controleren zonder semantische garantie",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T07",
+      "name": "Bewaar alleen onderbouwde strategie-afhankelijkheden",
+      "route": "conditional_cache",
+      "records": "DPR01–08; R11-13",
+      "boundary": "Eerst goedkope directe beslissing; meet netto voordeel, ongeldige waarneming reset en actuele autorisatie",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T08",
+      "name": "Observeer feiten en afgeleide hypothesen afzonderlijk",
+      "route": "runtime",
+      "records": "DPR13/19/20; R10-12",
+      "boundary": "Geobserveerde gebeurtenis is niet hetzelfde als modelvermoeden; geen automatische promotie tot bronwaarheid",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T09",
+      "name": "Modelreadiness, retries, budget, herstel en routebereik",
+      "route": "runtime",
+      "records": "DPR15/28/30/31/32/38; R10-06/08",
+      "boundary": "D nooit externe inferentie; stub geen bewijs van productie-egress; alle attempts tellen",
+      "status": "candidate_mapping_not_product_validated"
+    },
+    {
+      "id": "T10",
+      "name": "Representatie en serialisatie",
+      "route": "build_and_runtime",
+      "records": "DPR17/21/23; R11-12",
+      "boundary": "JSON, LIM of TOON alleen na roundtrip en werkelijk tokenizerverbruik; verlies van betekenis blokkeert vergelijking",
+      "status": "candidate_mapping_not_product_validated"
+    }
+  ]
+}
