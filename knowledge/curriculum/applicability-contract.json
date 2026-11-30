@@ -27,7 +27,12 @@
     "validated_snapshot": "2026-11-30",
     "known_rules_start": "2026-08-01",
     "future_projection": "Een toekomstige selectie op grond van nu bekende regels is uitsluitend een scenario; actualiseer de wet en bronnen vóór gebruik.",
-    "historic_query": "Datum vóór begin van de geïmporteerde geldigheidsperiode niet als volledig gereconstrueerd beantwoorden."
+    "historic_query": "Datum vóór begin van de geïmporteerde geldigheidsperiode niet als volledig gereconstrueerd beantwoorden.",
+    "snapshot_query_interval": {
+      "from": "2026-08-01",
+      "through": "2026-11-30",
+      "note": "Selecteert op basis van geïmporteerde bronwijziging; niet integraal historisch geconsolideerd."
+    }
   },
   "area_registry": [
     {
@@ -149,5 +154,27 @@
       "Geen automatische migratie bij een bronupdate; markeer afhankelijke koppelingen voor hercontrole.",
       "Ook dekkingsstatus per doelcontext blijft afzonderlijk."
     ]
+  },
+  "regional_scope": {
+    "jurisdiction": "NL-Europees",
+    "region_field": "Fryslân",
+    "note": "Landelijke doelen kunnen worden geselecteerd voor Fryslân; regionale doelen zijn afzonderlijk en nog niet geïntegreerd."
+  },
+  "school_choice_contract": {
+    "required": [
+      "area",
+      "edition",
+      "valid_from",
+      "source_ref",
+      "status"
+    ],
+    "optional": [
+      "valid_until_exclusive"
+    ],
+    "statuses": [
+      "reported_school_choice",
+      "scenario_choice"
+    ],
+    "note": "Gemelde keuze is niet onafhankelijk geverifieerd; selectie is doelcontext, geen wettelijke beoordeling van schoolbeleid."
   }
 }

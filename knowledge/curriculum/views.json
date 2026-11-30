@@ -34,8 +34,7 @@
     ],
     "jurisdiction": [
       "NL-Europees",
-      "NL-BES",
-      "NL-Fryslân"
+      "NL-BES"
     ],
     "evidence_status": [
       "official_publication_retrieved",
@@ -49,6 +48,11 @@
       "cohort",
       "exam_year",
       "school_choice"
+    ],
+    "region": [
+      "Fryslân",
+      "other",
+      "unknown"
     ]
   },
   "views": {

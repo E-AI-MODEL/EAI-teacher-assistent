@@ -25,3 +25,7 @@ SLO OpenData is geïdentificeerd als primaire importbron voor verdere landelijke
 Bij hercontrole van de oude wettelijke bijlage zijn vervolgparagrafen van 37, 38 en 43 alsnog aan de zoekrecords toegevoegd. De vijf doelen met regionale varianten hebben een afzonderlijke bronuitwerking voor Europees en Caribisch Nederland. Voor BES blijft actuele wettelijke verificatie apart nodig. De oorspronkelijke HTML is ongewijzigd.
 
 Friese doelen volgen een eigen regionale verordening; de bron en ministeriële goedkeuringspublicatie staan nu in het bronregister. Volledige bijlage 2 en oudere Friese doelset volgen afzonderlijk.
+
+## Uitgevoerde selectiecontrole
+
+De platformonafhankelijke selectiefunctie staat in `knowledge/engineering/curriculum/selection.mjs`. De [testuitkomsten](selection-test-results.json) zijn gebaseerd op de werkelijk teruggelezen doelsets en 9 negatieve crosswalkmutaties. Herhaal in een eigen omgeving met `node knowledge/engineering/curriculum/test-selection.mjs`. De selectie is begrensd tot de beschreven bronmomentopname. Een scenario na de peildatum is uitdrukkelijk geen actuele juridische vaststelling. De code is een controle en voorbeeld van gegevensgebruik, geen vereiste voor de databank.

@@ -1,0 +1,185 @@
+{
+  "status": "pass",
+  "tests": [
+    {
+      "name": "as-is has two separate editions",
+      "passed": true
+    },
+    {
+      "name": "old Dutch count",
+      "passed": true
+    },
+    {
+      "name": "new Dutch count",
+      "passed": true
+    },
+    {
+      "name": "to-be no old edition",
+      "passed": true
+    },
+    {
+      "name": "math counts old 9 new 8",
+      "passed": true
+    },
+    {
+      "name": "vmbo no havo-only subgoals",
+      "passed": true
+    },
+    {
+      "name": "havo has three Dutch additions",
+      "passed": true
+    },
+    {
+      "name": "vmbo math has no additional rows",
+      "passed": true
+    },
+    {
+      "name": "vwo math retains ten additional rows",
+      "passed": true
+    },
+    {
+      "name": "no school choice inferred",
+      "passed": true
+    },
+    {
+      "name": "explicit old choice only",
+      "passed": true
+    },
+    {
+      "name": "explicit new choice only",
+      "passed": true
+    },
+    {
+      "name": "choice cannot bleed across learning areas",
+      "passed": true
+    },
+    {
+      "name": "expired choice rejected",
+      "passed": true
+    },
+    {
+      "name": "future choice cannot pass as current",
+      "passed": true
+    },
+    {
+      "name": "scenario choice not current fact",
+      "passed": true
+    },
+    {
+      "name": "last transition day old remains scenario",
+      "passed": true
+    },
+    {
+      "name": "first day after transition excludes old",
+      "passed": true
+    },
+    {
+      "name": "future old selection rejected at cutoff",
+      "passed": true
+    },
+    {
+      "name": "future snapshot rejected",
+      "passed": true
+    },
+    {
+      "name": "past before verified window rejected",
+      "passed": true
+    },
+    {
+      "name": "future remaining area not presumed",
+      "passed": true
+    },
+    {
+      "name": "current remaining area baseline",
+      "passed": true
+    },
+    {
+      "name": "to-be missing content explicit",
+      "passed": true
+    },
+    {
+      "name": "Caribbean selection not guessed",
+      "passed": true
+    },
+    {
+      "name": "Pro selection not guessed",
+      "passed": true
+    },
+    {
+      "name": "upper-secondary selection not guessed",
+      "passed": true
+    },
+    {
+      "name": "invalid calendar date rejected",
+      "passed": true
+    },
+    {
+      "name": "European goal 37 contains 10 time periods and continuation, not BES",
+      "passed": true
+    },
+    {
+      "name": "Fries regional gap visible",
+      "passed": true
+    },
+    {
+      "name": "stored crosswalk references and scope",
+      "passed": true
+    },
+    {
+      "name": "crosswalk missing target",
+      "passed": true
+    },
+    {
+      "name": "crosswalk premature reuse",
+      "passed": true
+    },
+    {
+      "name": "crosswalk unsupported equivalence",
+      "passed": true
+    },
+    {
+      "name": "crosswalk wrong actor",
+      "passed": true
+    },
+    {
+      "name": "crosswalk bad clause",
+      "passed": true
+    },
+    {
+      "name": "crosswalk duplicate pair",
+      "passed": true
+    },
+    {
+      "name": "crosswalk missing old coverage",
+      "passed": true
+    },
+    {
+      "name": "crosswalk missing new coverage",
+      "passed": true
+    },
+    {
+      "name": "crosswalk unsupported school scope",
+      "passed": true
+    }
+  ],
+  "passed": 40,
+  "total": 40,
+  "crosswalk": {
+    "ok": true,
+    "issues": [],
+    "relation_count": 42,
+    "old_goal_count": 19,
+    "new_subgoal_count": 38,
+    "scope": "structure_and_source_clause_reference_only"
+  },
+  "scope": "Uitgevoerde selectietests en negatieve structurele controles; geen onafhankelijke inhoudelijke beoordeling of juridische actualiteitsgarantie.",
+  "date": "2026-11-30",
+  "execution": "Dezelfde JavaScript-functies in de connectoromgeving uitgevoerd tegen de teruggelezen GitHub-data en gewijzigde contractmetadata. De Node CLI is nog niet afzonderlijk uitgevoerd.",
+  "input_blobs": {
+    "goals-baseline-2006.json": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
+    "goals-revised-2026.json": "88a48c28a458a8424c929332166eb3784f32b503",
+    "applicability-contract.json": "221f04d72f669d432c241f95db8de09478916ec7",
+    "crosswalk-2006-2026.json": "292084c7cad086b4ba444051ad9506e4b4f22c89"
+  },
+  "input_contract_note": "Contract bevat na deze proef aanvullende documentatie zonder wijziging van de selectieregels; bijgewerkt contract opnieuw in geheugen getest."
+}
