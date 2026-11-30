@@ -24,3 +24,7 @@ Deze integratie is niet gereed voor productie. De 328 niet-geactiveerde categori
 ## Historische bronregels en relaties
 
 [Bronbeoordeling van 83 locators](historical-source-review-083.json): alle vier oorspronkelijke bronbestanden gelezen en alle 83 verwijzingen opgelost. 56 modelrelaties (waaronder 25 gegenereerde spiegelrelaties), 15 modelregels, waarschuwingen en configuratieclaims, 10 interactieregels en 2 uitvoeringsrichtlijnen blijven volledig bewaard als historische broninhoud. Elk item heeft een onderwerpzoekroute en reden om de bronregel niet rechtstreeks te activeren. Geen algemene geldigheids-, effect- of juridische claim en geen nieuwe masterrelatie. De overige 731 routes wachten nog op inhoudelijke beoordeling per locator.
+
+## Inhoudelijke onderscheidingen per recordtype
+
+De vorige algemene acceptatiezin is voor alle 337 recordcategorieën vervangen door een concrete inhoudelijke toets en een concrete afkeurgrens. Die toetsen zijn terug te vinden bij de individuele type-ID's in [type-profielkandidaten](type-profile-candidates.json). Ze onderscheiden onder meer microkennis van microhandelingen, een antwoord van een procedure, een signaal van een diagnose, een voorbeeld van een taak, ondersteunde uitvoering van zelfstandigheid, en brondoelen van afgeleide doelen. Deze tekst is een auteursvoorstel, geen inhoudelijke goedkeuring van de profielen of van records. Geen generieke invultekst of vaste aantalsquota als kwaliteitscriterium. De 23 mastercontractgroepen en de negen bestaande proefmappings blijven ongemoeid.

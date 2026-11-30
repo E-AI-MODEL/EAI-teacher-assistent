@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-candidate",
+  "version": "0.3.0-candidate",
   "as_of": "2026-11-30",
   "taxonomy_version": "0.2.0-candidate",
   "taxonomy_source_blobs": {
@@ -3400,5 +3400,10 @@
     }
   ],
   "candidate_profile_map_ref": "type-profile-candidates.json",
-  "supplementary_profiles_ref": "supplementary-quality-profiles.json"
+  "supplementary_profiles_ref": "supplementary-quality-profiles.json",
+  "semantic_checks": {
+    "ref": "type-profile-candidates.json",
+    "count": 337,
+    "status": "author_written_not_independently_reviewed"
+  }
 }
