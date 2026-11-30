@@ -393,6 +393,113 @@
     ],
     "issues": [
       {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-03",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-07",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-08",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-16",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-24",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-31",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-32",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-33",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-02",
+        "type": "missing_goal_type_in_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-03",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-07",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-15",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-21",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-28",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-29",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-30",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-03",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-03",
+        "type": "source_statement_wording_preserved_check_original_publication"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-14",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-20",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-27",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-28",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-28",
+        "type": "missing_subdomain_heading_no_automatic_assignment"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-29",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-29",
+        "type": "missing_subdomain_heading_no_automatic_assignment"
+      }
+    ],
+    "review_status": "source_extraction_candidate",
+    "notes": [
+      "Alle genummerde eindtermtabellen geteld; classificatieproblemen afzonderlijk geregistreerd.",
+      "Bronparagrafen en broncelstructuur blijven beschikbaar; geen vakinhoudelijke beoordeling of automatische koppeling aan oude eindtermen."
+    ],
+    "previous_extraction_issues": [
+      {
         "section": "revision-02",
         "n": 3,
         "reason": "classification gaps",
@@ -608,10 +715,11 @@
         "unclassified": []
       }
     ],
-    "review_status": "source_extraction_candidate",
-    "notes": [
-      "Alle genummerde eindtermtabellen geteld; classificatieproblemen afzonderlijk geregistreerd.",
-      "Bronparagrafen en broncelstructuur blijven beschikbaar; geen vakinhoudelijke beoordeling of automatische koppeling aan oude eindtermen."
-    ]
+    "source_recheck": {
+      "status": "all_125_table_locators_resolved",
+      "no_separate_elaboration": 21,
+      "missing_goal_type": 1,
+      "unresolved_subdomain": 2
+    }
   }
 }

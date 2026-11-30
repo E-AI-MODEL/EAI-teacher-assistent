@@ -70,7 +70,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-02",
@@ -134,7 +136,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-03",
@@ -178,7 +182,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-04",
@@ -246,7 +253,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-05",
@@ -312,7 +321,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-06",
@@ -376,7 +387,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-07",
@@ -420,7 +433,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-08",
@@ -464,7 +480,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-09",
@@ -524,7 +543,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-10",
@@ -584,7 +605,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-11",
@@ -644,7 +667,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-12",
@@ -710,7 +735,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-13",
@@ -770,7 +797,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-14",
@@ -832,7 +861,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-15",
@@ -896,7 +927,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-16",
@@ -940,7 +973,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-17",
@@ -1002,7 +1038,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-18",
@@ -1060,7 +1098,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-19",
@@ -1124,7 +1164,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-20",
@@ -1186,7 +1228,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-21",
@@ -1252,7 +1296,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-22",
@@ -1310,7 +1356,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-23",
@@ -1370,7 +1418,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-24",
@@ -1414,7 +1464,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-25",
@@ -1480,7 +1533,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-26",
@@ -1548,7 +1603,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-27",
@@ -1612,7 +1669,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-28",
@@ -1676,7 +1735,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-29",
@@ -1736,7 +1797,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-30",
@@ -1802,7 +1865,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-31",
@@ -1846,7 +1911,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-32",
@@ -1890,7 +1958,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-33",
@@ -1934,7 +2005,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-34",
@@ -2002,7 +2076,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-35",
@@ -2066,7 +2142,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-36",
@@ -2128,7 +2206,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-37",
@@ -2196,7 +2276,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-38",
@@ -2262,7 +2344,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-39",
@@ -2322,7 +2406,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-40",
@@ -2382,7 +2468,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-41",
@@ -2446,7 +2534,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-42",
@@ -2512,7 +2602,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-43",
@@ -2578,7 +2670,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-GLTL-44",
@@ -2642,7 +2736,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-01",
@@ -2711,7 +2807,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-02",
@@ -2774,7 +2872,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-03",
@@ -2817,7 +2917,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-04",
@@ -2884,7 +2987,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-05",
@@ -2947,7 +3052,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-06",
@@ -3010,7 +3117,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-07",
@@ -3053,7 +3162,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-08",
@@ -3112,7 +3224,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-09",
@@ -3171,7 +3285,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-10",
@@ -3230,7 +3346,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-11",
@@ -3295,7 +3413,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-12",
@@ -3352,7 +3472,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-13",
@@ -3411,7 +3533,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-14",
@@ -3472,7 +3596,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-15",
@@ -3515,7 +3641,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-16",
@@ -3576,7 +3705,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-17",
@@ -3639,7 +3770,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-18",
@@ -3700,7 +3833,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-19",
@@ -3765,7 +3900,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-20",
@@ -3824,7 +3961,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-21",
@@ -3867,7 +4006,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-22",
@@ -3932,7 +4074,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-23",
@@ -3993,7 +4137,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-24",
@@ -4056,7 +4202,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-25",
@@ -4119,7 +4267,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-26",
@@ -4178,7 +4328,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-27",
@@ -4239,7 +4391,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-28",
@@ -4282,7 +4436,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-29",
@@ -4325,7 +4482,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-30",
@@ -4368,7 +4528,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-31",
@@ -4435,7 +4598,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-32",
@@ -4498,7 +4663,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-33",
@@ -4559,7 +4726,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-34",
@@ -4626,7 +4795,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-35",
@@ -4691,7 +4862,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-36",
@@ -4750,7 +4923,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-37",
@@ -4809,7 +4984,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-38",
@@ -4872,7 +5049,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-39",
@@ -4937,7 +5116,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-40",
@@ -5002,7 +5183,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-KB-41",
@@ -5065,7 +5248,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-01",
@@ -5132,7 +5317,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-02",
@@ -5193,7 +5380,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-03",
@@ -5236,7 +5425,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-04",
@@ -5303,7 +5495,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-05",
@@ -5366,7 +5560,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-06",
@@ -5429,7 +5625,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-07",
@@ -5488,7 +5686,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-08",
@@ -5547,7 +5747,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-09",
@@ -5606,7 +5808,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-10",
@@ -5671,7 +5875,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-11",
@@ -5728,7 +5934,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-12",
@@ -5787,7 +5995,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-13",
@@ -5848,7 +6058,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-14",
@@ -5891,7 +6103,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-15",
@@ -5952,7 +6167,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-16",
@@ -6013,7 +6230,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-17",
@@ -6074,7 +6293,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-18",
@@ -6135,7 +6356,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-19",
@@ -6194,7 +6417,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-20",
@@ -6237,7 +6462,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-21",
@@ -6298,7 +6526,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-22",
@@ -6359,7 +6589,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-23",
@@ -6422,7 +6654,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-24",
@@ -6485,7 +6719,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-25",
@@ -6544,7 +6780,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-26",
@@ -6603,7 +6841,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-27",
@@ -6646,7 +6886,10 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-28",
@@ -6667,8 +6910,8 @@
       "cohort_applicability": "requires_legal_transition_review",
       "number": 28,
       "domain": "Domein F: Twee- en driedimensionale ruimte",
-      "subdomain": "Subdomein E6: Wiskundig redeneren (SE)",
-      "exam_assignment_source_label": "SE",
+      "subdomain": null,
+      "exam_assignment_source_label": null,
       "original_header": "Eindterm 28: De leerling lost in een concrete situatie een probleem op met hoeken en/of met de omtrek, oppervlakte en/of inhoud van meetkundige figuren. (B)",
       "original_statement": "De leerling lost in een concrete situatie een probleem op met hoeken en/of met de omtrek, oppervlakte en/of inhoud van meetkundige figuren.",
       "goal_type_source_code": "B",
@@ -6689,7 +6932,15 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "source_heading_missing",
+      "candidate_scope": {
+        "subdomain": "F1 Wiskundig probleemoplossen",
+        "basis": "F1 komt voor in de toewijzingstabel; tussenkop ontbreekt bij deze eindtermen, inhoudelijke bronverificatie nodig.",
+        "review_status": "unverified"
+      }
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-29",
@@ -6710,8 +6961,8 @@
       "cohort_applicability": "requires_legal_transition_review",
       "number": 29,
       "domain": "Domein F: Twee- en driedimensionale ruimte",
-      "subdomain": "Subdomein E6: Wiskundig redeneren (SE)",
-      "exam_assignment_source_label": "SE",
+      "subdomain": null,
+      "exam_assignment_source_label": null,
       "original_header": "Eindterm 29: De leerling lost in concrete situaties een probleem op met routes en kijklijnen. (B)",
       "original_statement": "De leerling lost in concrete situaties een probleem op met routes en kijklijnen.",
       "goal_type_source_code": "B",
@@ -6732,7 +6983,15 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "no_separate_elaboration_in_retrieved_source",
+      "elaboration_note": "De betreffende brontabel bevat uitsluitend de doelzin; geen uitwerking aanwezig in de direct aansluitende bronpassage.",
+      "scope_status": "source_heading_missing",
+      "candidate_scope": {
+        "subdomain": "F1 Wiskundig probleemoplossen",
+        "basis": "F1 komt voor in de toewijzingstabel; tussenkop ontbreekt bij deze eindtermen, inhoudelijke bronverificatie nodig.",
+        "review_status": "unverified"
+      }
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-30",
@@ -6799,7 +7058,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-31",
@@ -6858,7 +7119,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-32",
@@ -6919,7 +7182,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-33",
@@ -6984,7 +7249,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-34",
@@ -7047,7 +7314,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-35",
@@ -7104,7 +7373,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-36",
@@ -7163,7 +7434,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-37",
@@ -7226,7 +7499,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-38",
@@ -7291,7 +7566,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-39",
@@ -7356,7 +7633,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     },
     {
       "id": "NLVO-EXAM-2027-WIS-BB-40",
@@ -7419,7 +7698,9 @@
           }
         ]
       ],
-      "review_status": "source_structure_extracted_not_semantically_reviewed"
+      "review_status": "source_structure_extracted_not_semantically_reviewed",
+      "elaboration_status": "statutory_elaboration_extracted",
+      "scope_status": "subdomain_label_from_source"
     }
   ],
   "checks": [
@@ -7456,6 +7737,108 @@
     }
   ],
   "issues": [
+    {
+      "id": "NLVO-EXAM-2027-WIS-GLTL-03",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-GLTL-07",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-GLTL-08",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-GLTL-16",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-GLTL-24",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-GLTL-31",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-GLTL-32",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-GLTL-33",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-KB-02",
+      "type": "missing_goal_type_in_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-KB-03",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-KB-07",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-KB-15",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-KB-21",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-KB-28",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-KB-29",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-KB-30",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-03",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-03",
+      "type": "source_statement_wording_preserved_check_original_publication"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-14",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-20",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-27",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-28",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-28",
+      "type": "missing_subdomain_heading_no_automatic_assignment"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-29",
+      "type": "no_separate_elaboration_in_retrieved_source"
+    },
+    {
+      "id": "NLVO-EXAM-2027-WIS-BB-29",
+      "type": "missing_subdomain_heading_no_automatic_assignment"
+    }
+  ],
+  "previous_extraction_issues": [
     {
       "section": "revision-02",
       "n": 3,
@@ -7671,5 +8054,11 @@
       "elaboration": 0,
       "unclassified": []
     }
-  ]
+  ],
+  "source_recheck": {
+    "status": "all_125_table_locators_resolved",
+    "no_separate_elaboration": 21,
+    "missing_goal_type": 1,
+    "unresolved_subdomain": 2
+  }
 }

@@ -1,0 +1,85 @@
+{
+  "version": "0.1.0-candidate",
+  "as_of": "2026-11-30",
+  "scope": "Europees Nederland, bovenbouw en bronnen vernieuwde onderbouw",
+  "national_denominator": null,
+  "inventory": [
+    {
+      "part": "Geconsolideerde examenregeling BWBR0022061",
+      "view": "as-is",
+      "status": "source_partition_preserved",
+      "counts": {
+        "sections": 117,
+        "havo_vwo_programme_sections": 62,
+        "vmbo_numbered_sections_including_reading_guide": 51,
+        "annex_text_source_character_span": 5386885,
+        "source_image_references": 0,
+        "table_count": 231
+      },
+      "source": "as-is-manifest.json",
+      "remaining": "Normaliseer eindtermen en leerweg-/CE/SE-toewijzingen; controleer overgangsrecht en historische bezemversies. Bronsecties zijn niet hetzelfde als unieke vak-niveaucombinaties."
+    },
+    {
+      "part": "Vernieuwing Stcrt. 2026, 33642",
+      "view": "as-is + to-be",
+      "status": "source_partition_preserved",
+      "counts": {
+        "source_sections": 19,
+        "math_programmes": 3,
+        "profile_programmes": 8,
+        "elective_programmes": 3,
+        "math_endterms": 125
+      },
+      "source": "amendment-manifest.json",
+      "remaining": "Volledige vakinhoudelijke verwerking beroepsgerichte profielen en keuzevakken."
+    },
+    {
+      "part": "Vernieuwde vmbo-wiskunde",
+      "view": "to-be",
+      "status": "numbered_endterm_records_extracted",
+      "counts": {
+        "status": "all_125_table_locators_resolved",
+        "no_separate_elaboration": 21,
+        "missing_goal_type": 1,
+        "unresolved_subdomain": 2
+      },
+      "source": "revised-vmbo-math-endterms.json",
+      "remaining": "Bronafwijkingen verifiëren, juridische cohorttoepasselijkheid en inhoudelijke relaties nog beoordelen."
+    },
+    {
+      "part": "Volledige beroepsgerichte keuzevakken",
+      "view": "as-is + to-be",
+      "status": "separate_statutory_source_identified_not_imported",
+      "url": "https://wetten.overheid.nl/BWBR0038193/",
+      "remaining": "Volledige bijlage 3, versie en wijzigingen inclusief oude cohorten."
+    },
+    {
+      "part": "Syllabi en jaarlijkse examinering",
+      "view": "as-is",
+      "status": "source_identified_not_imported",
+      "url": "https://www.examenblad.nl/2027",
+      "remaining": "Per examenjaar en schoolsoort; SE-only niet uitsluiten."
+    },
+    {
+      "part": "Overige vernieuwde doelen",
+      "view": "to-be",
+      "status": "source_pages_identified_not_imported",
+      "counts": {
+        "lower": 11,
+        "upper": 10
+      },
+      "source": "renewal-source-index.json",
+      "remaining": "Exacte doelsets, versies, bronstatus en rechten per publicatie."
+    },
+    {
+      "part": "Praktijkonderwijs en regionale doelsets",
+      "view": "as-is + to-be",
+      "status": "not_imported_in_this_batch",
+      "remaining": "Eigen curriculumcontext en afzonderlijke broninventaris."
+    }
+  ],
+  "notes": [
+    "Geen landelijke dekkingspercentages afgeleid uit bronsecties of programmaaantallen.",
+    "De overige PR's hoeven niet gemerged te zijn om deze broncollectie te lezen; de technische toelatingsprocedure en onderbouwgegevens worden afzonderlijk bijgehouden."
+  ]
+}
