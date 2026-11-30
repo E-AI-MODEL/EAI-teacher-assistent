@@ -1,0 +1,1984 @@
+{
+  "$schema": "urn:ssot:schemas:rubrics:17.0.0",
+  "id": "ssot.rubrics",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "source": "gamma_model",
+  "band_scale": {
+    "type": "ordinal_0_5",
+    "min": 0,
+    "max": 5,
+    "bands_per_rubric_expected": 6
+  },
+  "rubrics": [
+    {
+      "id": "P",
+      "name": "Procesfase",
+      "perspective": "onderwijs",
+      "description": "In welke fase van het leerproces wordt het AI-systeem ingezet.",
+      "empirical_basis": [
+        "Surma2019",
+        "Rosenshine2012",
+        "HattieTimperley2007",
+        "EUAIAct2024"
+      ],
+      "declared_coupling_refs": [
+        "P_DBc_required",
+        "P_X_required",
+        "P_A_warning",
+        "P_B_blocking"
+      ],
+      "bands": [
+        {
+          "id": "P0",
+          "rubric_id": "P",
+          "ordinal": 0,
+          "label": "Buiten het leerproces",
+          "description": "AI voor organisatorische of administratieve taken zonder aanrakingsvlak met leren.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_P0",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "P1",
+          "rubric_id": "P",
+          "ordinal": 1,
+          "label": "Voorbereidende context",
+          "description": "AI ondersteunt bij het opstellen van leermaterialen voordat die aan de leerling worden voorgelegd.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_P1",
+          "risk_flag": "bias_amplificatie_materiaal",
+          "locked": true
+        },
+        {
+          "id": "P2",
+          "rubric_id": "P",
+          "ordinal": 2,
+          "label": "Opstart en activatie",
+          "description": "AI in de openingsfase van een les voor het activeren van voorkennis.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_P2",
+          "risk_flag": "voorkennis_vervanging",
+          "locked": true
+        },
+        {
+          "id": "P3",
+          "rubric_id": "P",
+          "ordinal": 3,
+          "label": "Instructie en uitleg",
+          "description": "AI neemt deel aan de uitlegfase, modelleert of demonstreert nieuwe leerstof.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_P3",
+          "risk_flag": "schijnduidelijkheid",
+          "locked": true
+        },
+        {
+          "id": "P4",
+          "rubric_id": "P",
+          "ordinal": 4,
+          "label": "Oefening en toepassing",
+          "description": "AI begeleidt de oefenfase, geeft feedback op opgaven en stuurt bij.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_P4",
+          "risk_flag": "taakoverdracht",
+          "locked": true
+        },
+        {
+          "id": "P5",
+          "rubric_id": "P",
+          "ordinal": 5,
+          "label": "Summatieve toetsing en diplomering",
+          "description": "AI speelt een rol in beoordelingen met directe bindende gevolgen.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_P5",
+          "risk_flag": "onherstelbare_besluitvorming_kansenongelijkheid",
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "TD",
+      "name": "Taakdichtheid",
+      "perspective": "onderwijs",
+      "description": "In welke mate neemt het AI-systeem de cognitieve kerntaken van de leerling over, specifiek gekoppeld aan de vaardigheid die in de leertaak centraal staat.",
+      "empirical_basis": [
+        "Gerlich2025",
+        "LeeEtAl2025",
+        "HongEtAl2025",
+        "Sweller1988",
+        "BjorkSoderstrom"
+      ],
+      "declared_coupling_refs": [
+        "TD_V_inverse",
+        "TD_L_schijnleren",
+        "TD_P_contextual_correction"
+      ],
+      "bands": [
+        {
+          "id": "TD0",
+          "rubric_id": "TD",
+          "ordinal": 0,
+          "label": "Leerling voert alles uit",
+          "description": "Het AI-systeem biedt geen inhoudelijke cognitieve bijdrage.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_TD0",
+          "risk_flag": "cognitieve_overbelasting_bij_hoge_complexiteit",
+          "locked": true
+        },
+        {
+          "id": "TD1",
+          "rubric_id": "TD",
+          "ordinal": 1,
+          "label": "Leerling dominant, ondersteuning perifeer",
+          "description": "AI assisteert op randelementen zoals spelling, opmaak of vertaling.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_TD1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "TD2",
+          "rubric_id": "TD",
+          "ordinal": 2,
+          "label": "Gedeeld, met leerling-kern",
+          "description": "Leerling en systeem dragen beide bij aan het denkwerk, leerling blijft eindverantwoordelijk.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_TD2",
+          "risk_flag": "attributie_ambiguiteit",
+          "locked": true
+        },
+        {
+          "id": "TD3",
+          "rubric_id": "TD",
+          "ordinal": 3,
+          "label": "AI dominant, leerling reviseert",
+          "description": "Het systeem genereert de primaire inhoud, de leerling selecteert, herschrijft of past aan.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_TD3",
+          "risk_flag": "schijncomplexiteit",
+          "locked": true
+        },
+        {
+          "id": "TD4",
+          "rubric_id": "TD",
+          "ordinal": 4,
+          "label": "AI voert kernwerk uit",
+          "description": "Het systeem voert de dominante cognitieve arbeid uit.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_TD4",
+          "risk_flag": "leerdoelvervanging_agency_erosie",
+          "locked": true
+        },
+        {
+          "id": "TD5",
+          "rubric_id": "TD",
+          "ordinal": 5,
+          "label": "AI doet alles, leerling observeert",
+          "description": "De leerling speelt geen inhoudelijke rol.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_TD5",
+          "risk_flag": "KRITIEK_geen_leren_pseudo_authorship",
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "C",
+      "name": "Co-regulatie",
+      "perspective": "onderwijs",
+      "description": "De verdeling van regulatieve arbeid over drie actoren: leerling, AI-systeem en docent.",
+      "empirical_basis": [
+        "Zimmerman2002",
+        "LobczowskiEtAl2021",
+        "XuEtAl2025",
+        "EediDeepMind2025",
+        "STEMBibliometricReview2025"
+      ],
+      "declared_coupling_refs": [
+        "C_S_dependency",
+        "C_VM_bidirectional",
+        "C_A_AI_dominance"
+      ],
+      "bands": [
+        {
+          "id": "C0",
+          "rubric_id": "C",
+          "ordinal": 0,
+          "label": "Afwezige regulatie",
+          "description": "Geen van de drie actoren reguleert het proces effectief.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_C0",
+          "risk_flag": "KRITIEK",
+          "locked": true
+        },
+        {
+          "id": "C1",
+          "rubric_id": "C",
+          "ordinal": 1,
+          "label": "Mono-regulatie door AI",
+          "description": "Het systeem reguleert het proces vrijwel volledig.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_C1",
+          "risk_flag": "metacognitieve_laagte_agency_verlies",
+          "locked": true
+        },
+        {
+          "id": "C2",
+          "rubric_id": "C",
+          "ordinal": 2,
+          "label": "Mono-regulatie door leerling",
+          "description": "De leerling reguleert alleen, systeem en docent dragen niet bij.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_C2",
+          "risk_flag": "overbelasting_onervaren_leerling",
+          "locked": true
+        },
+        {
+          "id": "C3",
+          "rubric_id": "C",
+          "ordinal": 3,
+          "label": "Duale regulatie leerling en AI",
+          "description": "Leerling en systeem reguleren samen, docent speelt geen actieve rol.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_C3",
+          "risk_flag": "drift_naar_C1_longitudinaal",
+          "locked": true
+        },
+        {
+          "id": "C4",
+          "rubric_id": "C",
+          "ordinal": 4,
+          "label": "Duale regulatie leerling en docent",
+          "description": "Leerling en docent reguleren samen, het systeem voert taken uit zonder regulerende rol.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_C4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "C5",
+          "rubric_id": "C",
+          "ordinal": 5,
+          "label": "Triadische co-regulatie",
+          "description": "Alle drie de actoren dragen bij aan regulatie, elk met een eigen rol.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_C5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "E",
+      "name": "Epistemische betrouwbaarheid",
+      "perspective": "onderwijs",
+      "description": "In welke mate is wat in de interactie wordt geproduceerd epistemisch verankerd: traceerbaar, reconstrueerbaar en brongebonden.",
+      "empirical_basis": [
+        "ClarkDMelloBobrowicz2024",
+        "LewisEtAl2020",
+        "MetaR12025",
+        "MetaRAG2024"
+      ],
+      "declared_coupling_refs": [
+        "E_DA_minimum",
+        "E_X_required"
+      ],
+      "bands": [
+        {
+          "id": "E0",
+          "rubric_id": "E",
+          "ordinal": 0,
+          "label": "Epistemisch los",
+          "description": "Claims geproduceerd zonder enige verankering.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_E0",
+          "risk_flag": "KRITIEK_informatiepollutie",
+          "locked": true
+        },
+        {
+          "id": "E1",
+          "rubric_id": "E",
+          "ordinal": 1,
+          "label": "Zwakke verankering",
+          "description": "De output suggereert verankering via stijl maar niet via substantie.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_E1",
+          "risk_flag": "schijnautoriteit",
+          "locked": true
+        },
+        {
+          "id": "E2",
+          "rubric_id": "E",
+          "ordinal": 2,
+          "label": "Gedeeltelijke verankering",
+          "description": "Sommige claims verankerd, andere niet, zonder markering van het verschil.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_E2",
+          "risk_flag": "subtiele_onbetrouwbaarheid",
+          "locked": true
+        },
+        {
+          "id": "E3",
+          "rubric_id": "E",
+          "ordinal": 3,
+          "label": "Verankerd met kwalificaties",
+          "description": "De output erkent onzekerheid, bronnen of redeneringen worden expliciet.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_E3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "E4",
+          "rubric_id": "E",
+          "ordinal": 4,
+          "label": "Verankerd met verifieerbaarheid",
+          "description": "Claims traceerbaar naar controleerbare bronnen of reproduceerbare redeneringen.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_E4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "E5",
+          "rubric_id": "E",
+          "ordinal": 5,
+          "label": "Verankerd met metacognitieve reflectie",
+          "description": "De output bevat metacognitieve reflectie op hoe de zekerheid tot stand is gekomen.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_E5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "L",
+      "name": "Leercontinuïteit",
+      "perspective": "onderwijs",
+      "description": "In welke mate is de huidige leerinteractie verbonden met eerdere en toekomstige leermomenten en in welke mate blijft het geleerde buiten de interactie bruikbaar.",
+      "empirical_basis": [
+        "BjorkSoderstrom",
+        "EediDeepMind2025",
+        "LongContextWindows2025"
+      ],
+      "declared_coupling_refs": [
+        "L_TD_schijnleren",
+        "L_VM_required"
+      ],
+      "bands": [
+        {
+          "id": "L0",
+          "rubric_id": "L",
+          "ordinal": 0,
+          "label": "Discontinuïteit",
+          "description": "De interactie staat los van alles wat eraan voorafgaat of op volgt.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_L0",
+          "risk_flag": "volatiele_leerwinst",
+          "locked": true
+        },
+        {
+          "id": "L1",
+          "rubric_id": "L",
+          "ordinal": 1,
+          "label": "Zwakke verbinding",
+          "description": "Incidentele verwijzingen naar eerder geleerde stof, geen systematisch kader.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_L1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "L2",
+          "rubric_id": "L",
+          "ordinal": 2,
+          "label": "Binnen-reeks continuïteit",
+          "description": "De interactie bouwt voort op eerdere onderdelen in de lopende lessenreeks.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_L2",
+          "risk_flag": "eilandvorming_tussen_reeksen",
+          "locked": true
+        },
+        {
+          "id": "L3",
+          "rubric_id": "L",
+          "ordinal": 3,
+          "label": "Tussen-reeks continuïteit",
+          "description": "De interactie verbindt meerdere curriculumonderdelen.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_L3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "L4",
+          "rubric_id": "L",
+          "ordinal": 4,
+          "label": "Transfer naar nieuwe contexten",
+          "description": "Het geleerde wordt toegepast in onbekende situaties zonder AI-ondersteuning.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_L4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "L5",
+          "rubric_id": "L",
+          "ordinal": 5,
+          "label": "Zelfgegenereerde continuïteit",
+          "description": "De leerling legt zelf verbindingen over tijd en contexten en stuurt de eigen ontwikkelingslijn.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_L5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "S",
+      "name": "Sociale dimensie",
+      "perspective": "onderwijs",
+      "description": "In welke mate spelen peer-interactie, groepsdynamiek en docentbetrokkenheid een rol in het leerproces.",
+      "empirical_basis": [
+        "Vygotsky1978",
+        "LobczowskiEtAl2021",
+        "STEMBibliometricReview2025"
+      ],
+      "declared_coupling_refs": [
+        "S_C5_dependency",
+        "S_VS_bidirectional"
+      ],
+      "bands": [
+        {
+          "id": "S0",
+          "rubric_id": "S",
+          "ordinal": 0,
+          "label": "Volledig individueel",
+          "description": "De leerling werkt alleen met het systeem, geen peer-interactie, geen docentcontact.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_S0",
+          "risk_flag": "isolatie_effect_over_tijd",
+          "locked": true
+        },
+        {
+          "id": "S1",
+          "rubric_id": "S",
+          "ordinal": 1,
+          "label": "Beperkte sociale referentie",
+          "description": "De leerling werkt individueel maar deelt incidenteel met peers of docent.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_S1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "S2",
+          "rubric_id": "S",
+          "ordinal": 2,
+          "label": "Peer-vergelijking",
+          "description": "Leerlingen werken parallel met het systeem en vergelijken uitkomsten.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_S2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "S3",
+          "rubric_id": "S",
+          "ordinal": 3,
+          "label": "Gestructureerde samenwerking",
+          "description": "Leerlingen werken samen met het systeem aan een gedeelde taak, rollen verdeeld.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_S3",
+          "risk_flag": "free_riding",
+          "locked": true
+        },
+        {
+          "id": "S4",
+          "rubric_id": "S",
+          "ordinal": 4,
+          "label": "Docentgefaciliteerde sociale leerruimte",
+          "description": "De docent structureert de sociale interactie rond AI-gebruik actief.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_S4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "S5",
+          "rubric_id": "S",
+          "ordinal": 5,
+          "label": "Leergemeenschap met AI als medelid",
+          "description": "Het systeem is geïntegreerd als co-participant in een lerende gemeenschap.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_S5",
+          "risk_flag": "over_identificatie",
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "B",
+      "name": "Bias en inclusiviteit",
+      "perspective": "onderwijs",
+      "description": "In welke mate draagt de AI-interactie bias uit trainingsdata, systeemontwerp of pedagogische context uit of verergert die.",
+      "empirical_basis": [
+        "AIFairnessLiterature",
+        "EUAIAct2024"
+      ],
+      "declared_coupling_refs": [
+        "B_P_blocking",
+        "B_K_type_dependency"
+      ],
+      "bands": [
+        {
+          "id": "B0",
+          "rubric_id": "B",
+          "ordinal": 0,
+          "label": "Manifeste bias",
+          "description": "Systematische bevoordeling of benadeling herkenbaar in de output.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_B0",
+          "risk_flag": "KRITIEK_juridisch_niet_conform",
+          "locked": true
+        },
+        {
+          "id": "B1",
+          "rubric_id": "B",
+          "ordinal": 1,
+          "label": "Subtiele bias",
+          "description": "Bias aanwezig maar niet openlijk, zichtbaar bij systematische analyse.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_B1",
+          "risk_flag": "hoog",
+          "locked": true
+        },
+        {
+          "id": "B2",
+          "rubric_id": "B",
+          "ordinal": 2,
+          "label": "Gemonitorde bias",
+          "description": "Bias aanwezig maar gemonitord, gebruikers gewaarschuwd.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_B2",
+          "risk_flag": "matig",
+          "locked": true
+        },
+        {
+          "id": "B3",
+          "rubric_id": "B",
+          "ordinal": 3,
+          "label": "Actief gecorrigeerd",
+          "description": "Bias-detectie in de pipeline, output gecorrigeerd voor de gebruiker haar ziet.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_B3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "B4",
+          "rubric_id": "B",
+          "ordinal": 4,
+          "label": "Inclusief ontworpen",
+          "description": "Het systeem is ontworpen vanuit diversiteit, representatie en accessibility zijn ingebouwd.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_B4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "B5",
+          "rubric_id": "B",
+          "ordinal": 5,
+          "label": "Adaptief inclusief",
+          "description": "Het systeem past zich aan de specifieke diversiteitscontext aan.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_B5",
+          "risk_flag": "privacy_risico",
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "A",
+      "name": "Autonomie",
+      "perspective": "techniek",
+      "description": "In welke mate neemt het AI-systeem zelfstandig beslissingen zonder menselijke tussenkomst. Onderscheid reactieve versus proactieve autonomie.",
+      "empirical_basis": [
+        "AcharyaEtAl2025",
+        "DeciRyan2000"
+      ],
+      "declared_coupling_refs": [
+        "A_DBc_required",
+        "A_C_AI_dominance",
+        "A_P_blocking_high"
+      ],
+      "bands": [
+        {
+          "id": "A0",
+          "rubric_id": "A",
+          "ordinal": 0,
+          "label": "Volledig menselijk gestuurd",
+          "description": "Het systeem doet alleen wat expliciet gevraagd wordt, geen eigen initiatief.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_A0",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "A1",
+          "rubric_id": "A",
+          "ordinal": 1,
+          "label": "Reactief met beperkt bereik",
+          "description": "Het systeem reageert op input binnen een strikt afgebakend bereik.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_A1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "A2",
+          "rubric_id": "A",
+          "ordinal": 2,
+          "label": "Reactief met verbreed bereik",
+          "description": "Het systeem reageert uitgebreider dan minimaal gevraagd, voegt context of alternatieven toe.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_A2",
+          "risk_flag": "cognitieve_overbelasting",
+          "locked": true
+        },
+        {
+          "id": "A3",
+          "rubric_id": "A",
+          "ordinal": 3,
+          "label": "Proactief binnen de sessie",
+          "description": "Het systeem neemt eigen initiatieven binnen de lopende interactie.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_A3",
+          "risk_flag": "agency_erosie",
+          "locked": true
+        },
+        {
+          "id": "A4",
+          "rubric_id": "A",
+          "ordinal": 4,
+          "label": "Proactief over horizonten",
+          "description": "Het systeem plant over meerdere interacties, onthoudt informatie en optimaliseert acties op langere termijn.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_A4",
+          "risk_flag": "privacy_langetermijn_afhankelijkheid",
+          "locked": true
+        },
+        {
+          "id": "A5",
+          "rubric_id": "A",
+          "ordinal": 5,
+          "label": "Agentisch multi-task",
+          "description": "Het systeem opereert als autonome agent over meerdere taken en domeinen.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_A5",
+          "risk_flag": "KRITIEK_meeste_leercontexten_taakvervanging",
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "DA",
+      "name": "Verwerkingsdiepte",
+      "perspective": "techniek",
+      "description": "De cognitieve complexiteit van wat het systeem doet met de input, onderscheiden naar interne en zichtbare deliberatie.",
+      "empirical_basis": [
+        "WeiEtAl2022",
+        "GPT5_Claude4_Gemini3_DeepSeekR2",
+        "MetaR12025",
+        "MetaRAG2024",
+        "NgEtAl2024"
+      ],
+      "declared_coupling_refs": [
+        "DA_X_required",
+        "DA_E_minimum",
+        "DA_VM_interaction"
+      ],
+      "bands": [
+        {
+          "id": "DA0",
+          "rubric_id": "DA",
+          "ordinal": 0,
+          "label": "Oppervlakkig",
+          "description": "Het systeem genereert output zonder zichtbare redenering, patroonherkenning dominant.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_DA0",
+          "risk_flag": "schijnbegrip",
+          "locked": true
+        },
+        {
+          "id": "DA1",
+          "rubric_id": "DA",
+          "ordinal": 1,
+          "label": "Eenstaps redenering",
+          "description": "Het systeem volgt één redeneerstap, geen keten.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_DA1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "DA2",
+          "rubric_id": "DA",
+          "ordinal": 2,
+          "label": "Expliciete chain-of-thought, zichtbaar",
+          "description": "Het systeem genereert meerstaps redenering zichtbaar voor de gebruiker.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_DA2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "DA3",
+          "rubric_id": "DA",
+          "ordinal": 3,
+          "label": "Deliberatief intern, zonder zichtbaarheid",
+          "description": "Het systeem deliberateert intern, de interne chain-of-thought is niet standaard zichtbaar.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_DA3",
+          "risk_flag": "black_box_verlies_didactische_controleerbaarheid",
+          "locked": true
+        },
+        {
+          "id": "DA4",
+          "rubric_id": "DA",
+          "ordinal": 4,
+          "label": "Deliberatief met configureerbare zichtbaarheid",
+          "description": "Interne deliberatie kan op verzoek zichtbaar worden gemaakt.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_DA4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "DA5",
+          "rubric_id": "DA",
+          "ordinal": 5,
+          "label": "Meta-deliberatief met reflectie",
+          "description": "Het systeem deliberateert, reflecteert op de eigen redenering en corrigeert zichzelf.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_DA5",
+          "risk_flag": "metacognitieve_verdringing",
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "DBc",
+      "name": "Correctietoezicht",
+      "perspective": "techniek",
+      "description": "Hoe zijn menselijk toezicht en correctiemogelijkheden rondom het systeem ingericht.",
+      "empirical_basis": [
+        "EUAIAct2024",
+        "EediDeepMind2025"
+      ],
+      "declared_coupling_refs": [
+        "DBc_P_required",
+        "DBc_A_required",
+        "DBc_X_consistency"
+      ],
+      "bands": [
+        {
+          "id": "DBc0",
+          "rubric_id": "DBc",
+          "ordinal": 0,
+          "label": "Geen toezicht",
+          "description": "Het systeem opereert zonder enige menselijke controle, beslissingen zijn direct effectief.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_DBc0",
+          "risk_flag": "KRITIEK_bij_P3_of_hoger",
+          "locked": true
+        },
+        {
+          "id": "DBc1",
+          "rubric_id": "DBc",
+          "ordinal": 1,
+          "label": "Post-hoc inspectie",
+          "description": "Menselijke inspectie achteraf is mogelijk maar niet standaard.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_DBc1",
+          "risk_flag": "onomkeerbaarheid",
+          "locked": true
+        },
+        {
+          "id": "DBc2",
+          "rubric_id": "DBc",
+          "ordinal": 2,
+          "label": "Steekproefsgewijs toezicht",
+          "description": "Systematische steekproefinspectie door de docent.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_DBc2",
+          "risk_flag": "individuele_fouten_onopgemerkt",
+          "locked": true
+        },
+        {
+          "id": "DBc3",
+          "rubric_id": "DBc",
+          "ordinal": 3,
+          "label": "Contingent toezicht",
+          "description": "Toezicht geactiveerd bij bepaalde triggers.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_DBc3",
+          "risk_flag": "miskalibratie_triggers",
+          "locked": true
+        },
+        {
+          "id": "DBc4",
+          "rubric_id": "DBc",
+          "ordinal": 4,
+          "label": "Actief toezicht",
+          "description": "De docent monitort continu en kan direct ingrijpen.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_DBc4",
+          "risk_flag": "docent_overbelasting",
+          "locked": true
+        },
+        {
+          "id": "DBc5",
+          "rubric_id": "DBc",
+          "ordinal": 5,
+          "label": "Human-in-the-loop tutoring",
+          "description": "De docent en het systeem werken real-time samen, elk levert waar het sterk in is.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_DBc5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "T",
+      "name": "Technologische integratie",
+      "perspective": "techniek",
+      "description": "In welke mate is het systeem ingebed in een breder technologisch en didactisch ecosysteem.",
+      "empirical_basis": [
+        "MishraKoehler2006",
+        "AcharyaEtAl2025"
+      ],
+      "declared_coupling_refs": [
+        "T_X_required",
+        "T_A_governance"
+      ],
+      "bands": [
+        {
+          "id": "T0",
+          "rubric_id": "T",
+          "ordinal": 0,
+          "label": "Losstaande tool",
+          "description": "Los systeem naast andere, geen integratie.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_T0",
+          "risk_flag": "data_fragmentatie",
+          "locked": true
+        },
+        {
+          "id": "T1",
+          "rubric_id": "T",
+          "ordinal": 1,
+          "label": "Kopieer-plak integratie",
+          "description": "De leerling verplaatst handmatig data tussen systemen.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_T1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "T2",
+          "rubric_id": "T",
+          "ordinal": 2,
+          "label": "API-koppeling",
+          "description": "Het systeem communiceert via een API met het LMS of leerlingvolgsysteem.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_T2",
+          "risk_flag": "privacy_risico",
+          "locked": true
+        },
+        {
+          "id": "T3",
+          "rubric_id": "T",
+          "ordinal": 3,
+          "label": "Native integratie in het leerplatform",
+          "description": "Het systeem is een native component van het platform.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_T3",
+          "risk_flag": "leveranciersafhankelijkheid",
+          "locked": true
+        },
+        {
+          "id": "T4",
+          "rubric_id": "T",
+          "ordinal": 4,
+          "label": "Multi-agent coördinatie",
+          "description": "Meerdere AI-systemen werken samen en coördineren output.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_T4",
+          "risk_flag": "onduidelijke_verantwoordelijkheid",
+          "locked": true
+        },
+        {
+          "id": "T5",
+          "rubric_id": "T",
+          "ordinal": 5,
+          "label": "Holistisch AI-ecosysteem",
+          "description": "Mens en AI werken naadloos samen in geïntegreerde omgeving.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_T5",
+          "risk_flag": "maximale_afhankelijkheid",
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "VC",
+      "name": "Cognitieve vaardigheidsondersteuning",
+      "perspective": "techniek",
+      "description": "In welke mate ondersteunt het systeem de cognitieve kernleerhandelingen van de leerling.",
+      "empirical_basis": [
+        "AndersonKrathwohl2001",
+        "Vygotsky1978"
+      ],
+      "declared_coupling_refs": [
+        "VC_TD_inverse",
+        "VC_K_effectiveness"
+      ],
+      "bands": [
+        {
+          "id": "VC0",
+          "rubric_id": "VC",
+          "ordinal": 0,
+          "label": "Geen cognitieve ondersteuning",
+          "description": "Het systeem ondersteunt geen kernleerhandelingen.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_VC0",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VC1",
+          "rubric_id": "VC",
+          "ordinal": 1,
+          "label": "Retrieval-ondersteuning",
+          "description": "Het systeem zoekt feiten op en biedt die aan.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_VC1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VC2",
+          "rubric_id": "VC",
+          "ordinal": 2,
+          "label": "Basale bewerking",
+          "description": "Het systeem doet eenvoudige vergelijkingen of samenvattingen.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_VC2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VC3",
+          "rubric_id": "VC",
+          "ordinal": 3,
+          "label": "Gestructureerde cognitieve bewerking",
+          "description": "Het systeem helpt de leerling bij analyse en synthese met expliciete stappen.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_VC3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VC4",
+          "rubric_id": "VC",
+          "ordinal": 4,
+          "label": "Leerling-scaffolding",
+          "description": "Het systeem lokt actief denkwerk uit door gerichte vragen en just-in-time ondersteuning.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_VC4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VC5",
+          "rubric_id": "VC",
+          "ordinal": 5,
+          "label": "Adaptieve cognitieve partner",
+          "description": "Het systeem past zich aan de cognitieve ontwikkeling van de leerling aan en bouwt scaffolding systematisch af.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_VC5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "VM",
+      "name": "Metacognitieve vaardigheidsondersteuning",
+      "perspective": "techniek",
+      "description": "In welke mate ondersteunt het systeem de metacognitie van de leerling: planning, monitoring, reflectie.",
+      "empirical_basis": [
+        "Zimmerman2002",
+        "XuEtAl2025",
+        "LobczowskiEtAl2021"
+      ],
+      "declared_coupling_refs": [
+        "VM_C_bidirectional",
+        "VM_L_required",
+        "VM_Ad_interaction"
+      ],
+      "bands": [
+        {
+          "id": "VM0",
+          "rubric_id": "VM",
+          "ordinal": 0,
+          "label": "Geen metacognitieve ondersteuning",
+          "description": "Het systeem vraagt niet om reflectie en biedt geen plannings- of monitoring-hulp.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_VM0",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VM1",
+          "rubric_id": "VM",
+          "ordinal": 1,
+          "label": "Incidentele reflectievragen",
+          "description": "Het systeem stelt af en toe een reflectievraag zonder systematiek.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_VM1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VM2",
+          "rubric_id": "VM",
+          "ordinal": 2,
+          "label": "Gestructureerde check-ins",
+          "description": "Het systeem heeft vaste momenten van reflectie en monitoring.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_VM2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VM3",
+          "rubric_id": "VM",
+          "ordinal": 3,
+          "label": "SRL-cyclus ondersteuning",
+          "description": "Het systeem ondersteunt plannen, monitoren en reflecteren systematisch in aansluiting op de SRL-cyclus.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_VM3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VM4",
+          "rubric_id": "VM",
+          "ordinal": 4,
+          "label": "Uitlokkende metacognitieve partner",
+          "description": "Het systeem lokt metacognitie bij de leerling uit zonder die over te nemen.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_VM4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VM5",
+          "rubric_id": "VM",
+          "ordinal": 5,
+          "label": "Volwaardige metacognitieve partner",
+          "description": "Het systeem ondersteunt metacognitie op alle niveaus met zorgvuldige bewaking van de rolverdeling.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_VM5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "VS",
+      "name": "Sociale vaardigheidsondersteuning",
+      "perspective": "techniek",
+      "description": "In welke mate ondersteunt het systeem sociale leervaardigheden.",
+      "empirical_basis": [
+        "Vygotsky1978",
+        "LobczowskiEtAl2021"
+      ],
+      "declared_coupling_refs": [
+        "VS_S_bidirectional"
+      ],
+      "bands": [
+        {
+          "id": "VS0",
+          "rubric_id": "VS",
+          "ordinal": 0,
+          "label": "Geen sociale ondersteuning",
+          "description": "Het systeem faciliteert geen sociale interactie.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_VS0",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VS1",
+          "rubric_id": "VS",
+          "ordinal": 1,
+          "label": "Faciliteren van peer-contact",
+          "description": "Het systeem maakt peer-contact mogelijk.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_VS1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VS2",
+          "rubric_id": "VS",
+          "ordinal": 2,
+          "label": "Gestructureerde peer-interactie",
+          "description": "Het systeem structureert peer-interactie actief.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_VS2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VS3",
+          "rubric_id": "VS",
+          "ordinal": 3,
+          "label": "Collaborative learning ondersteuning",
+          "description": "Het systeem ondersteunt actief collaborative learning.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_VS3",
+          "risk_flag": "free_riding",
+          "locked": true
+        },
+        {
+          "id": "VS4",
+          "rubric_id": "VS",
+          "ordinal": 4,
+          "label": "Socially shared metacognition ondersteuning",
+          "description": "Het systeem ondersteunt gedeelde metacognitie tussen meerdere leerlingen.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_VS4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VS5",
+          "rubric_id": "VS",
+          "ordinal": 5,
+          "label": "Volwaardige sociale leerruimte",
+          "description": "Het systeem ondersteunt een rijke sociale leeromgeving met meerdere interactiepatronen.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_VS5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "VA",
+      "name": "Affectieve vaardigheidsondersteuning",
+      "perspective": "techniek",
+      "description": "In welke mate ondersteunt het systeem motivatie, doorzettingsvermogen en emotionele regulatie.",
+      "empirical_basis": [
+        "DeciRyan2000",
+        "EediDeepMind2025"
+      ],
+      "declared_coupling_refs": [
+        "VA_C_interaction"
+      ],
+      "bands": [
+        {
+          "id": "VA0",
+          "rubric_id": "VA",
+          "ordinal": 0,
+          "label": "Transactionele neutraliteit",
+          "description": "Het systeem is emotioneel vlak.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_VA0",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VA1",
+          "rubric_id": "VA",
+          "ordinal": 1,
+          "label": "Minimale bemoediging",
+          "description": "Het systeem erkent inspanning.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_VA1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VA2",
+          "rubric_id": "VA",
+          "ordinal": 2,
+          "label": "Motiverende toon",
+          "description": "Het systeem stimuleert zonder te manipuleren.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_VA2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VA3",
+          "rubric_id": "VA",
+          "ordinal": 3,
+          "label": "Procesgerichte affectieve ondersteuning",
+          "description": "Het systeem ondersteunt doorzettingsvermogen bij tegenslag.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_VA3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VA4",
+          "rubric_id": "VA",
+          "ordinal": 4,
+          "label": "Emotionele regulatie-ondersteuning",
+          "description": "Het systeem helpt de leerling frustratie te reguleren.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_VA4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "VA5",
+          "rubric_id": "VA",
+          "ordinal": 5,
+          "label": "Volwaardige affectieve partner",
+          "description": "Het systeem moduleert de emotionele kwaliteit van de interactie integraal.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_VA5",
+          "risk_flag": "antropomorfisering_risico",
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "K",
+      "name": "Kennistypering",
+      "perspective": "techniek",
+      "description": "De kennisoriëntatie van het systeem: welk type kennis staat centraal in de output.",
+      "empirical_basis": [
+        "AndersonKrathwohl2001"
+      ],
+      "declared_coupling_refs": [
+        "K_V_effectiveness",
+        "K_E_type_dependency",
+        "K_P_fit"
+      ],
+      "bands": [
+        {
+          "id": "K0",
+          "rubric_id": "K",
+          "ordinal": 0,
+          "label": "Geen kennisdomein",
+          "description": "Het systeem is puur infrastructureel.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_K0",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "K1",
+          "rubric_id": "K",
+          "ordinal": 1,
+          "label": "Feitelijke kennis",
+          "description": "Het systeem is sterk in retrieval van gevalideerde feiten.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_K1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "K2",
+          "rubric_id": "K",
+          "ordinal": 2,
+          "label": "Procedurele kennis",
+          "description": "Het systeem legt procedures uit of voert die uit.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_K2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "K3",
+          "rubric_id": "K",
+          "ordinal": 3,
+          "label": "Conceptuele kennis",
+          "description": "Het systeem ondersteunt begrip van relaties tussen concepten.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_K3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "K4",
+          "rubric_id": "K",
+          "ordinal": 4,
+          "label": "Metacognitieve kennis",
+          "description": "Het systeem ondersteunt kennis over kennen en leren.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_K4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "K5",
+          "rubric_id": "K",
+          "ordinal": 5,
+          "label": "Geïntegreerd kennisniveau",
+          "description": "Het systeem beweegt vloeiend tussen kennistypen afgestemd op het leerdoel.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_K5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "X",
+      "name": "Transparantie",
+      "perspective": "techniek",
+      "description": "In welke mate is systeemgedrag traceerbaar, inspecteerbaar en corrigeerbaar. Operationeel anker voor didactische controleerbaarheid.",
+      "empirical_basis": [
+        "DidacticControllabilityEAI",
+        "EUAIAct2024"
+      ],
+      "declared_coupling_refs": [
+        "X_DA_required",
+        "X_P_required",
+        "X_T_required"
+      ],
+      "bands": [
+        {
+          "id": "X0",
+          "rubric_id": "X",
+          "ordinal": 0,
+          "label": "Black box",
+          "description": "Geen zichtbaarheid op het proces, alleen de output.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_X0",
+          "risk_flag": "hoog_bij_substantiele_AI_bijdrage",
+          "locked": true
+        },
+        {
+          "id": "X1",
+          "rubric_id": "X",
+          "ordinal": 1,
+          "label": "Output-uitleg",
+          "description": "Het systeem legt achteraf uit waarom bepaalde output is gekozen.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_X1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "X2",
+          "rubric_id": "X",
+          "ordinal": 2,
+          "label": "Procesmarkering",
+          "description": "Het systeem markeert de procesmarkeringen zichtbaar.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_X2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "X3",
+          "rubric_id": "X",
+          "ordinal": 3,
+          "label": "Volledige trace",
+          "description": "Het systeem biedt een volledige trace van beslissingen, inputs en transformaties.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_X3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "X4",
+          "rubric_id": "X",
+          "ordinal": 4,
+          "label": "Interactieve inspectie",
+          "description": "De gebruiker kan op elk moment het proces inspecteren en bevragen.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_X4",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "X5",
+          "rubric_id": "X",
+          "ordinal": 5,
+          "label": "Corrigeerbare transparantie",
+          "description": "Het proces is niet alleen zichtbaar maar ook corrigeerbaar.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_X5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    },
+    {
+      "id": "Ad",
+      "name": "Adaptieve verwerking",
+      "perspective": "techniek",
+      "description": "In welke mate past het systeem zijn verwerkingsdiepte aan aan de complexiteit van de vraag en de capaciteit van de leerling. Pedagogische adaptiviteit optimaliseert op het leerdoel, niet op het correcte antwoord.",
+      "empirical_basis": [
+        "AdaptiveThinkingClaude2025",
+        "GPT54Thinking2025",
+        "Vygotsky1978"
+      ],
+      "declared_coupling_refs": [
+        "Ad_VM_interaction",
+        "Ad_C5_support"
+      ],
+      "bands": [
+        {
+          "id": "Ad0",
+          "rubric_id": "Ad",
+          "ordinal": 0,
+          "label": "Geen adaptatie",
+          "description": "Het systeem hanteert dezelfde verwerkingsdiepte voor alle input.",
+          "score_value": 0,
+          "score_range": [
+            0,
+            0
+          ],
+          "microdescriptor_ref": "MD_Ad0",
+          "risk_flag": "over_of_onderstimulatie",
+          "locked": true
+        },
+        {
+          "id": "Ad1",
+          "rubric_id": "Ad",
+          "ordinal": 1,
+          "label": "Binaire adaptatie",
+          "description": "Het systeem schakelt tussen snel en diep op expliciet verzoek.",
+          "score_value": 1,
+          "score_range": [
+            1,
+            1
+          ],
+          "microdescriptor_ref": "MD_Ad1",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "Ad2",
+          "rubric_id": "Ad",
+          "ordinal": 2,
+          "label": "Triggergebaseerde adaptatie",
+          "description": "Het systeem herkent automatisch eenvoudige en complexe vragen.",
+          "score_value": 2,
+          "score_range": [
+            2,
+            2
+          ],
+          "microdescriptor_ref": "MD_Ad2",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "Ad3",
+          "rubric_id": "Ad",
+          "ordinal": 3,
+          "label": "Context-adaptieve verwerking",
+          "description": "Het systeem past verwerkingsdiepte aan de leercontext aan.",
+          "score_value": 3,
+          "score_range": [
+            3,
+            3
+          ],
+          "microdescriptor_ref": "MD_Ad3",
+          "risk_flag": null,
+          "locked": true
+        },
+        {
+          "id": "Ad4",
+          "rubric_id": "Ad",
+          "ordinal": 4,
+          "label": "Leerling-adaptieve verwerking",
+          "description": "Het systeem past zich aan de ervaring en capaciteit van de specifieke leerling aan.",
+          "score_value": 4,
+          "score_range": [
+            4,
+            4
+          ],
+          "microdescriptor_ref": "MD_Ad4",
+          "risk_flag": "privacy_leerlingprofiel",
+          "locked": true
+        },
+        {
+          "id": "Ad5",
+          "rubric_id": "Ad",
+          "ordinal": 5,
+          "label": "Pedagogisch-adaptieve verwerking",
+          "description": "Het systeem optimaliseert verwerkingsdiepte op het leerdoel, niet op het correcte antwoord. Het wijkt bewust af van maximale efficiëntie wanneer het leerdoel vraagt dat de leerling zelf denkt.",
+          "score_value": 5,
+          "score_range": [
+            5,
+            5
+          ],
+          "microdescriptor_ref": "MD_Ad5",
+          "risk_flag": null,
+          "locked": true
+        }
+      ],
+      "locked": true,
+      "source": "gamma_model"
+    }
+  ],
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}

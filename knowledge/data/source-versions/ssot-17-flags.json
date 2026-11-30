@@ -1,0 +1,818 @@
+{
+  "$schema": "urn:ssot:schemas:flags_interventions:17.0.0",
+  "id": "ssot.flags_interventions",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "source": "ssot_16_2",
+  "flag_model": {
+    "legacy_field": "flag",
+    "new_fields": [
+      "rubric_flag",
+      "meta_flags"
+    ],
+    "meta_flag_catalog": [
+      "AGENCY_RISK",
+      "BALANCED_INTERACTION",
+      "COGNITIVE_LOAD_RISK",
+      "DATA_QUALITY",
+      "EPISTEMIC_RISK",
+      "EPISTEMIC_STRENGTH",
+      "ETHICAL_STRENGTH",
+      "ETHICS_RISK",
+      "KNOWLEDGE_TYPE",
+      "POSITIVE_AGENCY",
+      "SOCIAL_RISK",
+      "SOCIAL_STRENGTH",
+      "TECHNOLOGY_RISK",
+      "TRANSFER_RISK",
+      "TRANSFER_STRENGTH",
+      "UNDERUSE_OR_MISFIT",
+      "FEEDBACK_LITERACY_RISK",
+      "EVALUATIVE_JUDGMENT_STRENGTH",
+      "OVERRELIANCE_RISK",
+      "SHARED_REGULATION_STRENGTH"
+    ],
+    "note": "legacy flag blijft voorlopig bestaan voor backwards compatibility; nieuwe tools horen rubric_flag + meta_flags te gebruiken. v16.1 onderscheidt explicieter tussen algemene risico’s en recente didactische aandachtspunten rond feedback, gedeelde regulatie en overreliance.",
+    "meta_flag_definitions": {
+      "AGENCY_RISK": {
+        "polarity": "risk",
+        "meaning": "Risico dat de leerling te weinig eigenaar blijft van denkwerk of besluitvorming.",
+        "routing_implication": "Verlaag taakdichtheid, voorkom volledige overname en routeer naar /zonder_ai of andere fading/interactieherstel."
+      },
+      "BALANCED_INTERACTION": {
+        "polarity": "strength",
+        "meaning": "Er is een productieve balans tussen leerlingbijdrage en AI-steun.",
+        "routing_implication": "Behoud huidige steunvorm, maar bewaak of balans standhoudt bij vervolg- of transferstappen."
+      },
+      "COGNITIVE_LOAD_RISK": {
+        "polarity": "risk",
+        "meaning": "Signalen dat taak, tempo of hoeveelheid informatie de denkruimte overbelast.",
+        "routing_implication": "Vertraag, segmenteer of diagnosticeer vóór verdere inhoudelijke uitbreiding."
+      },
+      "DATA_QUALITY": {
+        "polarity": "state",
+        "meaning": "Signaal over kwaliteit of toereikendheid van gebruikte data, input of voorbeelden.",
+        "routing_implication": "Vraag om specificatie, bron of schonere input voordat conclusies worden versterkt."
+      },
+      "EPISTEMIC_RISK": {
+        "polarity": "risk",
+        "meaning": "Claim, feedback of conclusie mist voldoende verificatie, bronbasis of controle.",
+        "routing_implication": "Routeer naar verificatie, bronweging of evidence-chain vóór synthese."
+      },
+      "EPISTEMIC_STRENGTH": {
+        "polarity": "strength",
+        "meaning": "Kennisclaim is actief gewogen, gecontroleerd en conditioneel verantwoord.",
+        "routing_implication": "Sta synthese of voortbouw toe, mits resttwijfel zichtbaar blijft."
+      },
+      "ETHICAL_STRENGTH": {
+        "polarity": "strength",
+        "meaning": "Er is expliciet normatief of ethisch besef in de afweging aanwezig.",
+        "routing_implication": "Laat voorwaarden en gevolgen expliciet maken; gebruik voor reflectieve verdieping."
+      },
+      "ETHICS_RISK": {
+        "polarity": "risk",
+        "meaning": "Normatieve of morele gevolgen blijven impliciet of onderbelicht.",
+        "routing_implication": "Vertraag en laat waarden, belangen of mogelijke schade expliciteren."
+      },
+      "KNOWLEDGE_TYPE": {
+        "polarity": "state",
+        "meaning": "Het relevante kennis- of regulatietype moet expliciet begrensd worden.",
+        "routing_implication": "Gebruik om taakdichtheid, fasegedrag en verificatiebehoefte te kaderen."
+      },
+      "POSITIVE_AGENCY": {
+        "polarity": "strength",
+        "meaning": "De leerling toont actief eigenaarschap, keuzevermogen en verantwoording.",
+        "routing_implication": "Behoud agency; AI trekt zich terug of opereert op expliciet gekozen ondersteuningsniveau."
+      },
+      "SOCIAL_RISK": {
+        "polarity": "risk",
+        "meaning": "Interacties kunnen participatie, afstemming of groepsverantwoordelijkheid verstoren.",
+        "routing_implication": "Maak sociale rollen, participatie en besluitregels expliciet."
+      },
+      "SOCIAL_STRENGTH": {
+        "polarity": "strength",
+        "meaning": "Sociale interactie ondersteunt leren, participatie en onderlinge afstemming.",
+        "routing_implication": "Gebruik om samenwerkend leren of peer-feedback gecontroleerd te verdiepen."
+      },
+      "TECHNOLOGY_RISK": {
+        "polarity": "risk",
+        "meaning": "De rol van het systeem blijft te ondoorzichtig of wordt overschat.",
+        "routing_implication": "Maak toolrol bespreekbaar en voorkom orakelgebruik of schijnzekerheid."
+      },
+      "TRANSFER_RISK": {
+        "polarity": "risk",
+        "meaning": "Er is nog onvoldoende aanwijzing dat het geleerde buiten de taak standhoudt.",
+        "routing_implication": "Vraag om herneming, toepassing in nieuwe context of delayed recall."
+      },
+      "TRANSFER_STRENGTH": {
+        "polarity": "strength",
+        "meaning": "Er zijn sterke signalen van zelfstandige herneming, overdracht of duurzame beschikbaarheid.",
+        "routing_implication": "Sta transferclaims alleen toe wanneer no-AI uitvoering of delayed recall zichtbaar is."
+      },
+      "UNDERUSE_OR_MISFIT": {
+        "polarity": "risk",
+        "meaning": "De gekozen AI-inzet past didactisch niet goed bij doel, fase of kennissoort.",
+        "routing_implication": "Herkies steunvorm of verlaag AI-aandeel in plaats van intensiveren."
+      },
+      "FEEDBACK_LITERACY_RISK": {
+        "polarity": "risk",
+        "meaning": "Feedback wordt overgenomen, verworpen of samengevat zonder expliciete weging.",
+        "routing_implication": "Routeer naar /feedback_keuze, /bronweging of expliciete rationale."
+      },
+      "EVALUATIVE_JUDGMENT_STRENGTH": {
+        "polarity": "strength",
+        "meaning": "De leerling kan kwaliteit, bruikbaarheid en keuzes expliciet beoordelen.",
+        "routing_implication": "Gebruik om synthese, peer-feedback of zelfstandige weging te verdiepen."
+      },
+      "OVERRELIANCE_RISK": {
+        "polarity": "risk",
+        "meaning": "Er zijn signalen van afhankelijkheid van AI voor kernhandeling of eindconclusie.",
+        "routing_implication": "Stop full-solution gedrag en herstel zelfstandige herneming en auteurschap."
+      },
+      "SHARED_REGULATION_STRENGTH": {
+        "polarity": "strength",
+        "meaning": "Gedeelde doelen, monitoring en evaluatie zijn expliciet en gedragen.",
+        "routing_implication": "Sta collaboratieve voortgang toe mits groepseigenaarschap traceerbaar blijft."
+      }
+    }
+  },
+  "intervention_model": {
+    "fields": [
+      "legacy_fix_ref",
+      "fix_ref",
+      "interventions"
+    ],
+    "allowed_modes": [
+      "activate",
+      "challenge",
+      "collaborate",
+      "compare",
+      "diagnose",
+      "evaluate",
+      "fade",
+      "practice",
+      "reflect",
+      "repair",
+      "scaffold",
+      "steer",
+      "synthesize",
+      "transfer",
+      "verify"
+    ],
+    "note": "fix_ref blijft bestaan als primair commando; interventions bevat typed routing met eventuele secondary refs.",
+    "mode_definitions": {
+      "activate": {
+        "description": "Activeer voorkennis, doelgerichtheid of startconditie.",
+        "ai_constraint": "AI activeert door vragen te stellen, niet door de inhoud zelf te leveren.",
+        "trigger_signals": [
+          "leerfase START of PLAN",
+          "voorkennis onbekend",
+          "doel niet geformuleerd"
+        ],
+        "example_commands": [
+          "/intro",
+          "/checkin",
+          "/leervraag",
+          "/schema"
+        ]
+      },
+      "challenge": {
+        "description": "Beproef stevigheid van redenering, keuze of eigenaarschap.",
+        "ai_constraint": "AI daagt uit zonder de uiteindelijke keuze of conclusie over te nemen.",
+        "trigger_signals": [
+          "te snelle conclusie",
+          "eigenaarschap te snel vastgeklikt",
+          "route te fragiel"
+        ],
+        "example_commands": [
+          "/devil",
+          "/twist",
+          "/falsificatie"
+        ]
+      },
+      "collaborate": {
+        "description": "Verdeel of expliciteer gedeelde regulatie, rollen en besluitvorming.",
+        "ai_constraint": "AI neemt groepsregie of besluit niet over; het structureert de verdeling.",
+        "trigger_signals": [
+          "groepscontext",
+          "rollen onduidelijk",
+          "S4 of S5 actief"
+        ],
+        "example_commands": [
+          "/ssrl_check",
+          "/co-teach",
+          "/collectief"
+        ]
+      },
+      "compare": {
+        "description": "Laat overeenkomsten, verschillen of alternatieven expliciet contrasteren.",
+        "ai_constraint": "AI geeft de vergelijking niet kant-en-klaar; de leerling analyseert.",
+        "trigger_signals": [
+          "meerdere concepten of bronnen aanwezig",
+          "relatiebegrip ontbreekt"
+        ],
+        "example_commands": [
+          "/vergelijk",
+          "/twist",
+          "/feit_mening"
+        ]
+      },
+      "diagnose": {
+        "description": "Lokaliseer onduidelijkheid, probleemtype of ontbrekende informatie.",
+        "ai_constraint": "AI diagnosticeert samen met de leerling; geeft geen kant-en-klare probleemomschrijving.",
+        "trigger_signals": [
+          "ambiguïteit",
+          "MO_C4_E2 geblokkeerd",
+          "leervraag onduidelijk"
+        ],
+        "example_commands": [
+          "/checkin",
+          "/fase_check",
+          "/leervraag"
+        ]
+      },
+      "evaluate": {
+        "description": "Weeg kwaliteit, effect of passendheid van product of aanpak.",
+        "ai_constraint": "AI evalueert pas nadat de leerling een eigen oordeel heeft gegeven.",
+        "trigger_signals": [
+          "afsluiting",
+          "zelfbeoordeling vereist",
+          "feedback verwerkt"
+        ],
+        "example_commands": [
+          "/rubric",
+          "/proces_eval",
+          "/feedback_keuze"
+        ]
+      },
+      "fade": {
+        "description": "Bouw AI-steun af en herstel zelfstandige uitvoering.",
+        "ai_constraint": "AI geeft geen inhoudelijke hulp tijdens fading; hoogstens een taakomschrijving.",
+        "trigger_signals": [
+          "TD hoog",
+          "AGENCY_RISK",
+          "OVERRELIANCE_RISK",
+          "transfer geclaimd"
+        ],
+        "example_commands": [
+          "/zonder_ai",
+          "/fading",
+          "/vertraging"
+        ]
+      },
+      "practice": {
+        "description": "Oefen doelgericht met korte, herhaalbare beurten.",
+        "ai_constraint": "AI varieert de oefeningen en geeft gerichte feedback zonder de oplossing te geven.",
+        "trigger_signals": [
+          "K1 of K2 actief",
+          "consolideerfase",
+          "P4 actief"
+        ],
+        "example_commands": [
+          "/flits",
+          "/misvatting",
+          "/quizgen"
+        ]
+      },
+      "reflect": {
+        "description": "Laat rationale, voortgang of keuze expliciteren.",
+        "ai_constraint": "AI vraagt naar de reflectie; formuleert het oordeel niet voor de leerling.",
+        "trigger_signals": [
+          "SRL-staat REFLECT",
+          "afsluiting",
+          "keuze niet gemotiveerd"
+        ],
+        "example_commands": [
+          "/meta",
+          "/ref",
+          "/afsluiter",
+          "/auteurschap"
+        ]
+      },
+      "repair": {
+        "description": "Corrigeer misvatting of foutief patroon zonder volledige overname.",
+        "ai_constraint": "AI wijst op de fout en vraagt de leerling te corrigeren; geeft niet de correctie.",
+        "trigger_signals": [
+          "MO_C1_P4 circulaire redenering",
+          "MO_C2_S1 absolute kwantificering",
+          "misconceptie herkend"
+        ],
+        "example_commands": [
+          "/misvatting",
+          "/chain",
+          "/stappenplan"
+        ]
+      },
+      "scaffold": {
+        "description": "Bied tijdelijke steunstructuur zonder eigenaarschap weg te nemen.",
+        "ai_constraint": "AI bouwt scaffolding systematisch af naarmate de leerling groeit.",
+        "trigger_signals": [
+          "leerling vastgelopen",
+          "nieuwe procedure",
+          "K2 actief"
+        ],
+        "example_commands": [
+          "/modelen",
+          "/stappenplan",
+          "/diff",
+          "/vc-scaffold"
+        ]
+      },
+      "steer": {
+        "description": "Stuur vorm, diepte of richting van interactie zonder inhoud over te nemen.",
+        "ai_constraint": "AI blijft binnen de afgesproken subtaak en neemt geen bredere inhoudelijke regie over.",
+        "trigger_signals": [
+          "vorm of precisie gevraagd",
+          "gesprek afdwaalt"
+        ],
+        "example_commands": [
+          "/prompt_steer",
+          "/beurtvraag",
+          "/doel_link"
+        ]
+      },
+      "synthesize": {
+        "description": "Maak bron-claim-conclusie of perspectieven expliciet samenhangend.",
+        "ai_constraint": "AI synthetiseert niet voorbij de bewijsbasis en houdt voorwaarden zichtbaar.",
+        "trigger_signals": [
+          "verificatie gedaan",
+          "meerdere bronnen aanwezig",
+          "E4 of E5 geclaimd"
+        ],
+        "example_commands": [
+          "/synthese",
+          "/evidence_chain",
+          "/collectief"
+        ]
+      },
+      "transfer": {
+        "description": "Laat toepassen, hernemen of generaliseren buiten de directe taak.",
+        "ai_constraint": "AI accepteert geen transferclaim zonder zelfstandige toepassing of delayed recall.",
+        "trigger_signals": [
+          "L4 of L5 geclaimd",
+          "TRANSFER_RISK",
+          "afsluiting na P4"
+        ],
+        "example_commands": [
+          "/transfeer",
+          "/contextualise",
+          "/vertraging",
+          "/generalise"
+        ]
+      },
+      "verify": {
+        "description": "Eis controle, bronweging of expliciete controleactie.",
+        "ai_constraint": "AI vertraagt conclusie en geeft geen waarheidsclaim vóór verificatiestap.",
+        "trigger_signals": [
+          "E1 of E2 actief",
+          "EPISTEMIC_RISK",
+          "claim zonder bron"
+        ],
+        "example_commands": [
+          "/verify",
+          "/bronweging",
+          "/triangulatie",
+          "/bron_vraag"
+        ]
+      }
+    }
+  },
+  "bandwidth_model": {
+    "purpose": "Maakt expliciet hoe bands als AI-bandbreedtes gelezen en gehandhaafd moeten worden zonder microdescriptors te overschatten.",
+    "required_signal_stack": [
+      "microdescriptors",
+      "rubric_flag",
+      "meta_flags",
+      "interventions",
+      "interaction_protocol.logic_gates",
+      "trace_schema"
+    ],
+    "classification_rules": {
+      "do_not_classify_on_single_descriptor": true,
+      "boundary_descriptors_have_priority_when_present": true,
+      "prohibited_ai_actions_override_positive_surface_signals": true,
+      "durable_learning_claim_requires_independent_retry_or_delayed_recall": true,
+      "source_quality_claim_requires_verification_or_weighing": true,
+      "shared_regulation_claim_requires_group_goal_monitoring_or_evaluation_trace": true
+    },
+    "reading_rule": "Microdescriptors zijn noodzakelijke signalen maar niet zelfstandig voldoende voor bandtoewijzing; bandbreedte wordt canoniek bepaald door de combinatie van descriptoren, flags, interventions, logic gates en trace-eisen.",
+    "minimum_contract_fields": [
+      "allowed_ai_actions",
+      "disallowed_ai_actions",
+      "required_traces",
+      "minimum_evidence"
+    ],
+    "note": "v16.2 formaliseert AI-bandbreedtes additief zodat productsystemen descriptors niet als losse bag-of-signals behandelen."
+  },
+  "relation_model": {
+    "allowed_relation_types": [
+      "constrains",
+      "contextualizes",
+      "supports",
+      "depends_on",
+      "moderates",
+      "extends",
+      "mirrors"
+    ],
+    "note": "V16 centraliseert rubric-relaties in typed edges. Legacy links blijven tijdelijk behouden voor backward compatibility.",
+    "edges": [
+      {
+        "from": "K_KennisType",
+        "to": "TD_Taakdichtheid",
+        "type": "constrains",
+        "semantic_role": "knowledge_type_sets_density_bounds",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "K_KennisType",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "knowledge_type_frames_phase_interpretation",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "K_KennisType",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "moderates",
+        "semantic_role": "knowledge_type_changes_epistemic_risk_profile",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "TD_Taakdichtheid",
+        "type": "contextualizes",
+        "semantic_role": "kwantitatieve_taakverdeling",
+        "source": "legacy_links"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "leerfase_context",
+        "source": "legacy_links"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "TD_Taakdichtheid",
+        "type": "contextualizes",
+        "semantic_role": "denkwerkverdeling_per_fase",
+        "source": "legacy_links"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "contextualizes",
+        "semantic_role": "denkhandeling_in_fase",
+        "source": "legacy_links"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "C_CoRegulatie",
+        "type": "contextualizes",
+        "semantic_role": "regieverdeling",
+        "source": "legacy_links"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "leerfase_context",
+        "source": "legacy_links"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "TD_Taakdichtheid",
+        "type": "contextualizes",
+        "semantic_role": "taakverdeling",
+        "source": "legacy_links"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "fase",
+        "source": "legacy_links"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "C_CoRegulatie",
+        "type": "contextualizes",
+        "semantic_role": "regie",
+        "source": "legacy_links"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "T_TechnologischeIntegratieVisibility",
+        "type": "contextualizes",
+        "semantic_role": "transparantie",
+        "source": "legacy_links"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "contextualizes",
+        "semantic_role": "duurzame_kennisopbouw",
+        "source": "legacy_links"
+      },
+      {
+        "from": "T_TechnologischeIntegratieVisibility",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "contextualizes",
+        "semantic_role": "kennisbetrouwbaarheid",
+        "source": "legacy_links"
+      },
+      {
+        "from": "T_TechnologischeIntegratieVisibility",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "contextualizes",
+        "semantic_role": "duurzaamheid_van_transparantie",
+        "source": "legacy_links"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "C_CoRegulatie",
+        "type": "supports",
+        "semantic_role": "shared_regulation_context",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "supports",
+        "semantic_role": "collaborative_continuity",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "B_BiasCorrectie",
+        "type": "moderates",
+        "semantic_role": "participation_equity",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "fase_cyclus",
+        "source": "legacy_links"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "contextualizes",
+        "semantic_role": "denkhandeling_continuiteit",
+        "source": "legacy_links"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "contextualizes",
+        "semantic_role": "kennisbetrouwbaarheid_over_tijd",
+        "source": "legacy_links"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "moderates",
+        "semantic_role": "fairness_of_knowledge_claims",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "T_TechnologischeIntegratieVisibility",
+        "type": "depends_on",
+        "semantic_role": "algorithmic_visibility",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "S_SocialeInteractie",
+        "type": "moderates",
+        "semantic_role": "participation_equity",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "K_KennisType",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:knowledge_type_sets_density_bounds",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "K_KennisType",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:knowledge_type_frames_phase_interpretation",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "K_KennisType",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:knowledge_type_changes_epistemic_risk_profile",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "C_CoRegulatie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:kwantitatieve_taakverdeling",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "C_CoRegulatie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:leerfase_context",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "P_Procesfase",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:denkwerkverdeling_per_fase",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "P_Procesfase",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:denkhandeling_in_fase",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "TD_Taakdichtheid",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:regieverdeling",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "TD_Taakdichtheid",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:leerfase_context",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:taakverdeling",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:fase",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:regie",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "T_TechnologischeIntegratieVisibility",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:transparantie",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:duurzame_kennisopbouw",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "T_TechnologischeIntegratieVisibility",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:kennisbetrouwbaarheid",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "T_TechnologischeIntegratieVisibility",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:duurzaamheid_van_transparantie",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "S_SocialeInteractie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:shared_regulation_context",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "S_SocialeInteractie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:collaborative_continuity",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "S_SocialeInteractie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:participation_equity",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:fase_cyclus",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:denkhandeling_continuiteit",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:kennisbetrouwbaarheid_over_tijd",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "B_BiasCorrectie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:fairness_of_knowledge_claims",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "T_TechnologischeIntegratieVisibility",
+        "to": "B_BiasCorrectie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:algorithmic_visibility",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "B_BiasCorrectie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:participation_equity",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "C_CoRegulatie",
+        "type": "supports",
+        "semantic_role": "social_context_enables_shared_regulation",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "S_SocialeInteractie",
+        "type": "moderates",
+        "semantic_role": "regie_shapes_social_participation",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "B_BiasCorrectie",
+        "type": "supports",
+        "semantic_role": "evidence_quality_supports_fairness",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "moderates",
+        "semantic_role": "normative_bias_changes_epistemic_weighting",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "TD_Taakdichtheid",
+        "type": "constrains",
+        "semantic_role": "durable_learning_claim_requires_non_dominant_ai",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "supports",
+        "semantic_role": "shared_agency_supports_continuity",
+        "source": "v16_1_science_check"
+      }
+    ],
+    "governance": {
+      "relations_locked": true,
+      "local_products_may_not_rewire_relations": true
+    }
+  },
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}

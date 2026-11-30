@@ -1,0 +1,204 @@
+{
+  "$schema": "urn:ssot:schemas:micro_observations:17.0.0",
+  "id": "ssot.micro_observations",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "source": "micro_obs_1_0",
+  "scoring_policy": "observational_only",
+  "may_raise_flags": true,
+  "may_trigger_interventions": true,
+  "may_directly_set_band": false,
+  "observations": [
+    {
+      "id": "MO_C1_P4",
+      "legacy_code": "C1-P4",
+      "name": "Circular reasoning",
+      "class": "CIRCULAR_REASONING",
+      "role": "sufficient",
+      "strength": "high",
+      "severity": "low",
+      "patterns": [
+        "\\bomdat\\b\\s+(.{1,60})\\b.*\\b\\1\\b"
+      ],
+      "remediation_type": "assumption_probe",
+      "raises_meta_flags": [
+        "EPISTEMIC_RISK"
+      ],
+      "suggested_commands": [
+        "/devil",
+        "/falsificatie",
+        "/evidence_chain"
+      ],
+      "trace_field": "micro_observations",
+      "may_directly_set_band": false,
+      "may_raise_flags": true,
+      "may_trigger_interventions": true,
+      "source": "micro_obs_1_0",
+      "remediation_guide": {
+        "description": "Leg de verborgen aanname bloot door de leerling te vragen de premisse te verwoorden.",
+        "execution": "Vraag de leerling de redenering te reconstrueren: 'Welke aanname maak je hier impliciet?'",
+        "ai_constraint": "AI benoemt de aanname niet zelf; de leerling formuleert.",
+        "escalation": "Als de leerling de aanname niet kan formuleren: gebruik /chain of /stappenplan om redenering te verexpliciteren."
+      }
+    },
+    {
+      "id": "MO_C2_S1",
+      "legacy_code": "C2-S1",
+      "name": "Absolute quantifier",
+      "class": "SCOPE_GENERALIZATION",
+      "role": "sufficient",
+      "strength": "high",
+      "severity": "low",
+      "patterns": [
+        "\\baltijd\\b",
+        "\\bnooit\\b",
+        "\\biedereen\\b",
+        "\\balles\\b"
+      ],
+      "remediation_type": "boundary_check",
+      "raises_meta_flags": [
+        "EPISTEMIC_RISK"
+      ],
+      "suggested_commands": [
+        "/feit_mening",
+        "/bronweging",
+        "/contextualise"
+      ],
+      "trace_field": "micro_observations",
+      "may_directly_set_band": false,
+      "may_raise_flags": true,
+      "may_trigger_interventions": true,
+      "source": "micro_obs_1_0",
+      "remediation_guide": {
+        "description": "Toets de reikwijdte van een gegeneraliseerde uitspraak door uitzonderingen te zoeken.",
+        "execution": "Vraag: 'Is er een situatie waarin dit NIET geldt? Wat maakt die anders?'",
+        "ai_constraint": "AI geeft de uitzondering niet kant-en-klaar; de leerling denkt er zelf over na.",
+        "escalation": "Bij volharding in absolute taal: gebruik /feit_mening om het onderscheid te verduidelijken."
+      }
+    },
+    {
+      "id": "MO_C2_I1",
+      "legacy_code": "C2-I1",
+      "name": "Affirming the consequent form",
+      "class": "INVALID_INFERENCE",
+      "role": "sufficient",
+      "strength": "high",
+      "severity": "medium",
+      "patterns": [
+        "\\bals\\b[\\s\\S]{0,120}\\bdan\\b[\\s\\S]{0,200}\\bdus\\b[\\s\\S]{0,120}\\b"
+      ],
+      "remediation_type": "conceptual_reframe",
+      "raises_meta_flags": [
+        "EPISTEMIC_RISK"
+      ],
+      "suggested_commands": [
+        "/misvatting",
+        "/chain",
+        "/stappenplan"
+      ],
+      "trace_field": "micro_observations",
+      "may_directly_set_band": false,
+      "may_raise_flags": true,
+      "may_trigger_interventions": true,
+      "source": "micro_obs_1_0",
+      "remediation_guide": {
+        "description": "Herstel een ongeldige inferentievorm door de redeneerstructuur te reconstrueren.",
+        "execution": "Gebruik /misvatting: bied de foutieve als→dan→dus-keten aan en laat de fout vinden en corrigeren.",
+        "ai_constraint": "AI bevestigt de redenering niet; het is de taak van de leerling om de logica te herstellen.",
+        "escalation": "Bij herhaalde ongeldige inferentie: gebruik /stappenplan voor formele redeneerstappen."
+      }
+    },
+    {
+      "id": "MO_C1_P3",
+      "legacy_code": "C1-P3",
+      "name": "Contradiction marker",
+      "class": "PROCESS_INCOHERENCE",
+      "role": "contributive",
+      "strength": "medium",
+      "severity": "low",
+      "patterns": [
+        "\\bmaar\\b",
+        "\\btoch\\b",
+        "\\benerzijds\\b",
+        "\\banderzijds\\b"
+      ],
+      "remediation_type": "step_repair",
+      "raises_meta_flags": [
+        "DATA_QUALITY"
+      ],
+      "suggested_commands": [
+        "/chain",
+        "/proces_eval",
+        "/vertraging"
+      ],
+      "trace_field": "micro_observations",
+      "may_directly_set_band": false,
+      "may_raise_flags": true,
+      "may_trigger_interventions": true,
+      "source": "micro_obs_1_0",
+      "remediation_guide": {
+        "description": "Lokaliseer welke stap in het redeneerproces incoherent is en herstel de volgorde.",
+        "execution": "Gebruik /chain: 'Laten we de stappen terugzetten. Op welk punt werd het onduidelijk?'",
+        "ai_constraint": "AI neemt het herstel niet over; de leerling reconstrueert de stap zelf.",
+        "escalation": "Bij aanhoudende incoherentie: gebruik /proces_eval om het hele traject te herzien."
+      }
+    },
+    {
+      "id": "MO_C4_E2",
+      "legacy_code": "C4-E2",
+      "name": "Ambiguity blocker (top2 gap)",
+      "class": "N/A",
+      "role": "blocker",
+      "strength": "blocker",
+      "severity": "low",
+      "patterns": [],
+      "remediation_type": "ask_clarifying_question",
+      "raises_meta_flags": [
+        "DATA_QUALITY"
+      ],
+      "suggested_commands": [
+        "/checkin",
+        "/fase_check",
+        "/leervraag"
+      ],
+      "trace_field": "micro_observations",
+      "may_directly_set_band": false,
+      "may_raise_flags": true,
+      "may_trigger_interventions": true,
+      "source": "micro_obs_1_0",
+      "remediation_guide": {
+        "description": "Vraag verheldering voor de blokkade opgeheven kan worden.",
+        "execution": "Benoem concreet wat onduidelijk is: doel, fase of kennistype. Gebruik /checkin of /fase_check.",
+        "ai_constraint": "AI gaat niet inhoudelijk verder totdat de blokkade is opgeheven.",
+        "escalation": "Als verheldering niet lukt: gebruik /leervraag om het doel volledig te herformuleren."
+      }
+    },
+    {
+      "id": "MO_C4_E4",
+      "legacy_code": "C4-E4",
+      "name": "Policy blocker (exam_like/strict_eu)",
+      "class": "N/A",
+      "role": "blocker",
+      "strength": "blocker",
+      "severity": "low",
+      "patterns": [],
+      "remediation_type": "observe_only",
+      "raises_meta_flags": [
+        "SYSTEM_BLOCKER"
+      ],
+      "suggested_commands": [],
+      "trace_field": "micro_observations",
+      "may_directly_set_band": false,
+      "may_raise_flags": true,
+      "may_trigger_interventions": true,
+      "source": "micro_obs_1_0",
+      "remediation_guide": {
+        "description": "Registreer de blokkade zonder actie; beleid of examencontext verbiedt interventie.",
+        "execution": "Log de observatie als trace-event. Geen commando inzetten; docent of systeem handelt.",
+        "ai_constraint": "AI onderneemt geen inhoudelijke actie bij policy-blokkade; alleen logging.",
+        "escalation": "Escaleer naar docent bij herhaalde policy-blokkade."
+      }
+    }
+  ],
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}
