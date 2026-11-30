@@ -1,0 +1,68 @@
+{
+  "as_of": "2026-11-30",
+  "checked_commit": "d1bae40b89ccff7d14d61937fce8d44baa460a6a",
+  "checks": {
+    "allSourceHashes": true,
+    "manifestCount": true,
+    "locatorCount": true,
+    "uniqueSourceIds": true,
+    "uniquePaths": true,
+    "uniqueLocators": true,
+    "allLocatorSources": true,
+    "perSourceCounts": true,
+    "noTruncation": true,
+    "prior_hub_sources_match_exact_archive_hashes": true
+  },
+  "source_count": 39,
+  "locator_count": 814,
+  "inventory_counts": [
+    {
+      "repo": "E-AI-MODEL/SSOT_17",
+      "all": 140,
+      "stored": 9,
+      "previous": 7,
+      "unclassified": 124
+    },
+    {
+      "repo": "E-AI-MODEL/eaihub",
+      "all": 176,
+      "stored": 1,
+      "previous": 4,
+      "unclassified": 171
+    },
+    {
+      "repo": "E-AI-MODEL/EAI-standard",
+      "all": 183,
+      "stored": 29,
+      "previous": 0,
+      "unclassified": 154
+    }
+  ],
+  "scope": "Git tree readback and manifest/index consistency, not independent review or complete semantic extraction",
+  "prior_archive_matches": [
+    {
+      "source_path": "src/data/ssot_v16.json",
+      "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
+      "destination_pr": 7,
+      "destination_path": "knowledge/data/source-versions/hub-16.json"
+    },
+    {
+      "source_path": "src/data/curriculum/curriculum.source.ob.nieuw.pilot_core.json",
+      "blob_sha": "bc4366d3a26de1acd784c317c005576db5f2eac3",
+      "destination_pr": 9,
+      "destination_path": "knowledge/curriculum/source-versions/underbouw-2025-source.json"
+    },
+    {
+      "source_path": "src/data/curriculum/curriculum.paths.ob.nieuw.pilot_core.json",
+      "blob_sha": "f2797647baf8ad80a9c65d0faacdc5c16d806a06",
+      "destination_pr": 9,
+      "destination_path": "knowledge/curriculum/source-versions/underbouw-2025-paths.json"
+    },
+    {
+      "source_path": "src/data/curriculum/curriculum.nodes.ob.nieuw.pilot_core.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+      "destination_pr": 9,
+      "destination_path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json"
+    }
+  ]
+}

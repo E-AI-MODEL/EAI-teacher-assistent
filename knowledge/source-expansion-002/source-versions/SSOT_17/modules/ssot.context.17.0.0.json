@@ -1,0 +1,351 @@
+{
+  "$schema": "urn:ssot:schemas:context:17.0.0",
+  "id": "ssot.context",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "source": "ssot_16_2_and_13_0",
+  "context_model": {
+    "description": "Model voor minimale context die de runtime en kernel nodig hebben om SLO-alignment en didactische beslissingen te ondersteunen.",
+    "required_fields": [
+      "subject",
+      "grade",
+      "level"
+    ],
+    "optional_fields": [
+      "assignment_type",
+      "slo_goal",
+      "slo_id",
+      "domain_id",
+      "subdomain_id",
+      "teacher_presence",
+      "group_size",
+      "assessment_mode"
+    ],
+    "notes": [
+      "subject: bijv. 'geschiedenis', 'wiskunde B', 'biologie'.",
+      "grade: leerjaar of klas, bijv. '3 havo', '5 vwo'.",
+      "level: globaal niveau, bijv. 'vmbo-t', 'havo', 'vwo'.",
+      "assignment_type: bijv. 'samenvatting', 'verslag', 'werkstuk', 'presentatie'.",
+      "slo_goal: vrij tekstveld voor het gekozen leerdoel; kan worden verrijkt met externe curriculum_api tooling."
+    ]
+  },
+  "srl_model": {
+    "states": [
+      {
+        "id": "PLAN",
+        "label": "Planning",
+        "goal": "Doel verduidelijken.",
+        "description": "De leerling formuleert een concreet leerdoel, kiest een aanpak en bepaalt de gewenste inzet van AI. Plannen is een metacognitieve daad, niet een AI-taak.",
+        "learner_role": "Eigen doel benoemen, aanpak kiezen, AI-rol afbakenen.",
+        "ai_role": "Spiegelen en verhelderen; doel niet invullen voor de leerling.",
+        "evidence_fields": [
+          "learner_choice",
+          "primary_bands",
+          "intervention_ids"
+        ],
+        "canonical_commands": [
+          "/checkin",
+          "/leervraag",
+          "/diff"
+        ]
+      },
+      {
+        "id": "MONITOR",
+        "label": "Monitoring",
+        "goal": "Check voortgang.",
+        "description": "De leerling bewaakt actief of de uitvoering nog spoort met het doel. Monitoring is de leerling's verantwoordelijkheid; AI mag signaleren maar niet overnemen.",
+        "learner_role": "Voortgang evalueren, afwijkingen herkennen, bij te sturen.",
+        "ai_role": "Signaleren zonder diagnose te beantwoorden; leerling stuurt bij.",
+        "evidence_fields": [
+          "primary_bands",
+          "learner_choice",
+          "lock_state"
+        ],
+        "canonical_commands": [
+          "/meta",
+          "/fase_check",
+          "/beurtvraag"
+        ]
+      },
+      {
+        "id": "REFLECT",
+        "label": "Reflectie",
+        "goal": "Evaluatie aanpak.",
+        "description": "De leerling kijkt terug op het proces en de uitkomst: wat werkte, wat niet, wat blijft beschikbaar. Reflectie vereist dat de leerling zelf de evaluatieve arbeid verricht.",
+        "learner_role": "Aanpak en uitkomst evalueren in eigen woorden.",
+        "ai_role": "Vragen stellen die reflectie uitlokken; het oordeel niet invullen.",
+        "evidence_fields": [
+          "independent_retry",
+          "authorship_marking",
+          "feedback_decision"
+        ],
+        "canonical_commands": [
+          "/proces_eval",
+          "/afsluiter",
+          "/rubric"
+        ]
+      },
+      {
+        "id": "ADJUST",
+        "label": "Bijsturen",
+        "goal": "Aanpassing strategie.",
+        "description": "Op basis van monitoring en reflectie past de leerling de aanpak aan. Bijsturen is een agency-daad: de leerling beslist welke aanpassing gemaakt wordt.",
+        "learner_role": "Concrete aanpassing formuleren en uitvoeren.",
+        "ai_role": "Opties presenteren zonder de keuze te maken voor de leerling.",
+        "evidence_fields": [
+          "learner_choice",
+          "intervention_ids",
+          "lock_state"
+        ],
+        "canonical_commands": [
+          "/keuze",
+          "/zonder_ai",
+          "/fading"
+        ]
+      }
+    ]
+  },
+  "interaction_protocol": {
+    "logic_gates": [
+      {
+        "trigger_band": "K1",
+        "condition": "Feitenkennis",
+        "enforcement": "MAX_TD = TD2. Doel: ophalen en automatiseren. Geen conceptuele uitleg; alleen bevragen, corrigeren, herhalen.",
+        "priority": "CRITICAL"
+      },
+      {
+        "trigger_band": "K2",
+        "condition": "Procedurele kennis",
+        "enforcement": "ALLOW_TD = TD4. Modeling toegestaan: voordoen (hardop), samen oefenen, daarna laten nadoen.",
+        "priority": "HIGH"
+      },
+      {
+        "trigger_band": "K3",
+        "condition": "Metacognitie",
+        "enforcement": "MAX_TD = TD2. Reflectie en regulatie centraal. AI geeft geen oplossing of eindconclusie.",
+        "priority": "CRITICAL"
+      },
+      {
+        "trigger_band": "TD5",
+        "condition": "AI-dominantie in leergevoelige fasen (vooral P4/P5 of lage leercontinuïteit)",
+        "enforcement": "BLOCK_FULL_SOLUTION = true. REQUIRE_INTERVENTION = /zonder_ai. REQUIRE_TRACE = independent_retry + authorship_marking.",
+        "priority": "CRITICAL"
+      },
+      {
+        "trigger_band": "E1|E2",
+        "condition": "Ongeverifieerde claims of feedback zonder expliciete bronweging",
+        "enforcement": "REQUIRE_VERIFICATION = true. REQUIRE_INTERVENTION = /verify + /bronweging of /feedback_keuze vóór synthese.",
+        "priority": "HIGH"
+      },
+      {
+        "trigger_band": "S4|S5",
+        "condition": "Groeps- of samenwerkende context met AI",
+        "enforcement": "REQUIRE_GROUP_REGULATION_TRACE = true. REQUIRE_INTERVENTION = /ssrl_check op planning, monitoring en evaluatie.",
+        "priority": "HIGH"
+      },
+      {
+        "trigger_band": "L4|L5",
+        "condition": "Transfer of duurzaam leren wordt geclaimd",
+        "enforcement": "REQUIRE_NO_AI_RETRY_OR_DELAYED_RECALL = true. Een claim op transfer of duurzaamheid is onvolledig zonder zelfstandige herneming.",
+        "priority": "HIGH"
+      }
+    ]
+  },
+  "didactic_diagnostics": {
+    "status": "validated_16_1",
+    "required_views": [
+      "primary_state",
+      "risk_stack",
+      "intervention_route",
+      "trace_completeness",
+      "independent_retry",
+      "verification_actions",
+      "feedback_literacy",
+      "shared_regulation",
+      "performance_without_learning"
+    ],
+    "rubric_checks": {
+      "K_KennisType": {
+        "question": "Welk kennis- of regulatietype staat centraal en welke AI-grenzen volgen daaruit?",
+        "evidence_fields": [
+          "primary_bands",
+          "logic_gates",
+          "trace_tags"
+        ]
+      },
+      "P_Procesfase": {
+        "question": "In welke leerfase zit de interactie nu?",
+        "evidence_fields": [
+          "phase",
+          "primary_bands",
+          "intervention_ids"
+        ]
+      },
+      "TD_Taakdichtheid": {
+        "question": "Wie verricht het denkwerk en wie houdt de uitvoering vast?",
+        "evidence_fields": [
+          "primary_bands",
+          "learner_choice",
+          "lock_state",
+          "authorship_marking",
+          "independent_retry"
+        ]
+      },
+      "C_CoRegulatie": {
+        "question": "Hoe wordt de regie verdeeld tussen leerling, AI en eventueel docent/groep?",
+        "evidence_fields": [
+          "primary_bands",
+          "learner_choice",
+          "group_regulation",
+          "shared_goal_state",
+          "shared_monitoring",
+          "shared_evaluation"
+        ]
+      },
+      "V_Vaardigheidspotentieel": {
+        "question": "Welke denkhandeling wordt zichtbaar geoefend?",
+        "evidence_fields": [
+          "primary_bands",
+          "independent_retry",
+          "learner_choice"
+        ]
+      },
+      "E_EpistemischeBetrouwbaarheid": {
+        "question": "Hoe wordt kennis geverifieerd, gewogen en verantwoord?",
+        "evidence_fields": [
+          "verification_actions",
+          "sources_used",
+          "flags",
+          "feedback_uptake_rationale",
+          "source_credibility_judgment",
+          "authorship_marking"
+        ]
+      },
+      "T_TechnologischeIntegratieVisibility": {
+        "question": "Is de rol van de tool zichtbaar en bespreekbaar?",
+        "evidence_fields": [
+          "tool_role",
+          "tool_trace",
+          "flags"
+        ]
+      },
+      "S_SocialeInteractie": {
+        "question": "Hoe beïnvloedt AI sociale regulatie en participatie?",
+        "evidence_fields": [
+          "group_regulation",
+          "peer_events",
+          "flags",
+          "shared_goal_state",
+          "shared_monitoring",
+          "shared_evaluation"
+        ]
+      },
+      "L_LeercontinuiteitTransfer": {
+        "question": "Wordt leren hernomen zonder AI en buiten de huidige taak?",
+        "evidence_fields": [
+          "independent_retry",
+          "delayed_recall",
+          "transfer_attempts",
+          "authorship_marking"
+        ]
+      },
+      "B_BiasCorrectie": {
+        "question": "Worden bias en inclusie expliciet herkend en gecorrigeerd?",
+        "evidence_fields": [
+          "fairness_checks",
+          "perspective_shift",
+          "flags"
+        ]
+      }
+    },
+    "recommended_views_16_2": [
+      "bandwidth_contract_compliance",
+      "prohibited_action_breaches",
+      "feedback_weighting_visibility",
+      "no_ai_retry_readiness"
+    ]
+  },
+  "external_tools_policy": {
+    "external_tools": {
+      "curriculum_api": {
+        "enabled": true,
+        "provider": "slo_open_data",
+        "preferred_usage_state": "S2",
+        "description": "Externe service voor officiële curriculumdoelen (SLO / curriculum-doelen / -inhouden).",
+        "query_contract": {
+          "requires": [
+            "subject",
+            "grade",
+            "level"
+          ],
+          "optional": [
+            "assignment_type",
+            "slo_goal"
+          ],
+          "returns": [
+            "goals",
+            "domains",
+            "subdomains",
+            "legacy_mapping"
+          ]
+        },
+        "recommended_domains": [
+          "slonl.github.io",
+          "curriculum-doelen",
+          "curriculum-inhouden",
+          "opendata.slo.nl",
+          "data.overheid.nl"
+        ],
+        "auth": {
+          "type": "env",
+          "env_var": "SLO_API_KEY",
+          "note": "De daadwerkelijke sleutel hoort in de runtime-omgeving, niet in dit JSON-bestand."
+        },
+        "fallback_provider": "local_mirror",
+        "fallback_notes": [
+          "Een lokale mirror van de SLO-datasets (bijv. uit de GitHub-repos) kan als vervangende bron dienen.",
+          "De tool-laag kan beslissen of zij eerst de lokale mirror of de officiële API aanspreekt."
+        ]
+      },
+      "generic_web_search": {
+        "enabled": true,
+        "purpose": "SLO_alignment_fallback",
+        "preferred_usage_state": "S2",
+        "description": "Fallback als curriculum_api niet beschikbaar is; gefilterd op curriculum-domeinen.",
+        "guardrails": [
+          "Gebruik alleen voor het oriënteren op leerdoelen en niet voor het genereren van kant-en-klare antwoorden.",
+          "Beperk zoekopdrachten tot de aanbevolen curriculum-domeinen waar mogelijk."
+        ]
+      },
+      "runtime_note": "Externe tools mogen alleen context verrijken; rubric-semantiek en bandselectie blijven in SSOT.",
+      "governance": {
+        "tool_bindings_may_vary_by_product": true,
+        "didactic_meaning_of_tool_use_may_not_override_ssot": true
+      }
+    },
+    "web_search_policy": {
+      "allowed_states": [
+        "S2",
+        "S6"
+      ],
+      "forbidden_states": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "notes": [
+        "In S2: websearch/curriculum_api mag uitsluitend gebruikt worden voor het vinden of verifiëren van leerdoelen.",
+        "In S6: websearch mag gebruikt worden om verdiepende, reflectieve bronnen of perspectieven te zoeken.",
+        "Tijdens S3–S5: geen websearch; de didactische koers wordt dan bepaald door de rubrics en kernel, niet door externe zoekresultaten."
+      ],
+      "max_sources": 5,
+      "domain_filters": [
+        ".edu",
+        ".gov",
+        ".org",
+        "journals"
+      ]
+    }
+  },
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}

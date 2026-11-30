@@ -1,0 +1,1578 @@
+[
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L16",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L16",
+    "label": "menselijke_regie",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L30",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L30",
+    "label": "menselijk_toezicht",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L42",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L42",
+    "label": "professioneel_oordeel",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L55",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L55",
+    "label": "pedagogisch_oordeel",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L68",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L68",
+    "label": "kernhandeling",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L81",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L81",
+    "label": "zelfstandige_beheersing",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L95",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L95",
+    "label": "bewijs_van_leren",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L108",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L108",
+    "label": "ondersteunen_versus_overnemen",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L122",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L122",
+    "label": "verantwoordelijkheid",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L136",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L136",
+    "label": "eigenaarschap",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L148",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L148",
+    "label": "zorgplicht",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L160",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L160",
+    "label": "ai_geletterdheid",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b:L172",
+    "source_id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+    "source_locator": "L172",
+    "label": "formatief_handelen",
+    "locator_kind": "yaml_id_line_in_terms",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L19",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L19",
+    "label": "act_of_learning",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L39",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L39",
+    "label": "action",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L65",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L65",
+    "label": "adaptive_learning",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L83",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L83",
+    "label": "agency",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L110",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L110",
+    "label": "ai_agent",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L130",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L130",
+    "label": "ai_drift",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L149",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L149",
+    "label": "ai_support",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L168",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L168",
+    "label": "alignment",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L195",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L195",
+    "label": "answer_machine_era",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L214",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L214",
+    "label": "attention",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L240",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L240",
+    "label": "authority",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L266",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L266",
+    "label": "autonomy",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L290",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L290",
+    "label": "capability",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L314",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L314",
+    "label": "closure_bias",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L339",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L339",
+    "label": "cognitive_displacement",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L363",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L363",
+    "label": "cognitive_offloading",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L382",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L382",
+    "label": "confidence",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L407",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L407",
+    "label": "context",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L436",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L436",
+    "label": "context_window",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L454",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L454",
+    "label": "controlled_detachment",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L477",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L477",
+    "label": "core_learning_action",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L502",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L502",
+    "label": "creativity",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L526",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L526",
+    "label": "decision_making",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L550",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L550",
+    "label": "didactic_controllability",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L570",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L570",
+    "label": "didactic_distortion",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L590",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L590",
+    "label": "education_in_the_loop",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L613",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L613",
+    "label": "evaluation",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L640",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L640",
+    "label": "evidence_function_shift",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L663",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L663",
+    "label": "explainability",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L683",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L683",
+    "label": "feedback",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L708",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L708",
+    "label": "generalisation",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L732",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L732",
+    "label": "goal",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L757",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L757",
+    "label": "hallucination",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L776",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L776",
+    "label": "human_in_the_loop",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L797",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L797",
+    "label": "human_ai_collaboration",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L816",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L816",
+    "label": "illusion_of_completeness",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L833",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L833",
+    "label": "independent_evidence",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L855",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L855",
+    "label": "inference",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L880",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L880",
+    "label": "intelligence",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L906",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L906",
+    "label": "judgement",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L932",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L932",
+    "label": "justification_mapping",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L954",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L954",
+    "label": "knowledge",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L978",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L978",
+    "label": "learning",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1004",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1004",
+    "label": "learning_evidence",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1025",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1025",
+    "label": "mastery",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1043",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1043",
+    "label": "meaning_making_vs_addition",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1065",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1065",
+    "label": "memory",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1089",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1089",
+    "label": "metacognition",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1107",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1107",
+    "label": "observation",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1132",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1132",
+    "label": "output_evidence",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1152",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1152",
+    "label": "oversupport",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1174",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1174",
+    "label": "ownership",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1193",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1193",
+    "label": "performance",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1220",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1220",
+    "label": "personalisation",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1239",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1239",
+    "label": "planning",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1264",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1264",
+    "label": "presence_vs_performance",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1282",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1282",
+    "label": "problem_solving",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1309",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1309",
+    "label": "process_evidence",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1331",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1331",
+    "label": "prompt",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1348",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1348",
+    "label": "pseudo_complexity",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1374",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1374",
+    "label": "question_emergence",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1394",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1394",
+    "label": "reasoning",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1421",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1421",
+    "label": "reflection",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1445",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1445",
+    "label": "reflective_re_entry",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1466",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1466",
+    "label": "responsibility",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1487",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1487",
+    "label": "retention",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1514",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1514",
+    "label": "retrieval_augmented_generation",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1533",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1533",
+    "label": "reverse_scaffolding",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1553",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1553",
+    "label": "scaffolding",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1572",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1572",
+    "label": "self_regulation",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1599",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1599",
+    "label": "support_replacement_boundary",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1622",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1622",
+    "label": "sycophantic_completion",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1643",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1643",
+    "label": "task_density",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1671",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1671",
+    "label": "trace_back_prompting",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1692",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1692",
+    "label": "transfer",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1718",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1718",
+    "label": "transparency",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1737",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1737",
+    "label": "truth_apathy",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1762",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1762",
+    "label": "uncertainty",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1788",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1788",
+    "label": "understanding",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1814",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1814",
+    "label": "verification",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa:L1840",
+    "source_id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+    "source_locator": "L1840",
+    "label": "visible_cognitive_work",
+    "locator_kind": "yaml_id_line_in_entries",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/0",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/0",
+    "label": "Aanpassen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/1",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/1",
+    "label": "Afbakenen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/2",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/2",
+    "label": "Afleiden",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/3",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/3",
+    "label": "Afwegen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/4",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/4",
+    "label": "Analyseren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/5",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/5",
+    "label": "Anticiperen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/6",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/6",
+    "label": "Beargumenteren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/7",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/7",
+    "label": "Bekritiseren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/8",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/8",
+    "label": "Benoemen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/9",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/9",
+    "label": "Beoordelen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/10",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/10",
+    "label": "Bepalen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/11",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/11",
+    "label": "Beschrijven",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/12",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/12",
+    "label": "Beslissen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/13",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/13",
+    "label": "Bevragen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/14",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/14",
+    "label": "Bijstellen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/15",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/15",
+    "label": "Brainstormen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/16",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/16",
+    "label": "Categoriseren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/17",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/17",
+    "label": "Classificeren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/18",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/18",
+    "label": "Combineren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/19",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/19",
+    "label": "Communiceren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/20",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/20",
+    "label": "Concluderen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/21",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/21",
+    "label": "Controleren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/22",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/22",
+    "label": "Creëren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/23",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/23",
+    "label": "Definiëren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/24",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/24",
+    "label": "Demonstreren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a:/entries/25",
+    "source_id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+    "source_locator": "/entries/25",
+    "label": "Evalueren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/0",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/0",
+    "label": "Experimenteren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/1",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/1",
+    "label": "Expliciteren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/2",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/2",
+    "label": "Extrapoleren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/3",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/3",
+    "label": "Formuleren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/4",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/4",
+    "label": "Generaliseren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/5",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/5",
+    "label": "Genereren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/6",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/6",
+    "label": "Herformuleren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/7",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/7",
+    "label": "Herkaderen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/8",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/8",
+    "label": "Herkennen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/9",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/9",
+    "label": "Herzien",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/10",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/10",
+    "label": "Identificeren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/11",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/11",
+    "label": "Integreren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/12",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/12",
+    "label": "Interpreteren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/13",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/13",
+    "label": "Itereren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/14",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/14",
+    "label": "Karakteriseren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/15",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/15",
+    "label": "Kiezen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/16",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/16",
+    "label": "Koppelen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/17",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/17",
+    "label": "Lokaliseren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/18",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/18",
+    "label": "Meten",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/19",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/19",
+    "label": "Modelleren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/20",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/20",
+    "label": "Monitoren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/21",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/21",
+    "label": "Nuanceren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/22",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/22",
+    "label": "Oefenen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/23",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/23",
+    "label": "Onderbouwen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/24",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/24",
+    "label": "Onderhandelen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7:/entries/25",
+    "source_id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+    "source_locator": "/entries/25",
+    "label": "Onderscheiden",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/0",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/0",
+    "label": "Onderzoeken",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/1",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/1",
+    "label": "Ontleden",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/2",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/2",
+    "label": "Ontwerpen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/3",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/3",
+    "label": "Ontwikkelen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/4",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/4",
+    "label": "Oordelen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/5",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/5",
+    "label": "Ophalen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/6",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/6",
+    "label": "Oplossen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/7",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/7",
+    "label": "Opmerken",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/8",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/8",
+    "label": "Ordenen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/9",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/9",
+    "label": "Overwegen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/10",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/10",
+    "label": "Plannen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/11",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/11",
+    "label": "Prioriteren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/12",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/12",
+    "label": "Rangschikken",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/13",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/13",
+    "label": "Rechtvaardigen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/14",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/14",
+    "label": "Reconstrueren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/15",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/15",
+    "label": "Redeneren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/16",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/16",
+    "label": "Reflecteren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/17",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/17",
+    "label": "Reguleren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/18",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/18",
+    "label": "Samenvatten",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/19",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/19",
+    "label": "Samenwerken",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/20",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/20",
+    "label": "Schatten",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/21",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/21",
+    "label": "Selecteren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/22",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/22",
+    "label": "Signaleren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/23",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/23",
+    "label": "Structureren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/24",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/24",
+    "label": "Synthetiseren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717:/entries/25",
+    "source_id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+    "source_locator": "/entries/25",
+    "label": "Toepassen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/0",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/0",
+    "label": "Toeschrijven",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/1",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/1",
+    "label": "Toetsen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/2",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/2",
+    "label": "Traceren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/3",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/3",
+    "label": "Twijfelen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/4",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/4",
+    "label": "Uitleggen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/5",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/5",
+    "label": "Uitvoeren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/6",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/6",
+    "label": "Valideren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/7",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/7",
+    "label": "Vaststellen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/8",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/8",
+    "label": "Verbinden",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/9",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/9",
+    "label": "Verdedigen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/10",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/10",
+    "label": "Verfijnen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/11",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/11",
+    "label": "Vergelijken",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/12",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/12",
+    "label": "Verifiëren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/13",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/13",
+    "label": "Verkennen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/14",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/14",
+    "label": "Verklaren",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/15",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/15",
+    "label": "Verwoorden",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/16",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/16",
+    "label": "Verzamelen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/17",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/17",
+    "label": "Volhouden",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/18",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/18",
+    "label": "Voorspellen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/19",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/19",
+    "label": "Voorstellen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/20",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/20",
+    "label": "Waarderen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/21",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/21",
+    "label": "Waarnemen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/22",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/22",
+    "label": "Weerleggen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/23",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/23",
+    "label": "Wegen",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00:/entries/24",
+    "source_id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+    "source_locator": "/entries/24",
+    "label": "Zoeken",
+    "locator_kind": "human_action_json_pointer",
+    "quality_status": "source_index_only"
+  }
+]

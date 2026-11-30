@@ -1,0 +1,300 @@
+{
+  "$schema": "urn:ssot:schemas:family:17.0.0",
+  "family_id": "gamma-ssot",
+  "family_version": "17.0.0",
+  "status": "owner_approved",
+  "created_at": "2026-05-15T21:19:57+00:00",
+  "language": "nl",
+  "canonical_parent": {
+    "id": "ssot.core",
+    "version": "17.0.0",
+    "path": "core/ssot.core.17.0.0.json",
+    "role": "canonical_parent_manifest"
+  },
+  "source_manifest": [
+    {
+      "source_id": "gamma_model",
+      "file_name": "EAI_GAMMA_Model.md",
+      "path": "sources/EAI_GAMMA_Model.md",
+      "included_in_package": true,
+      "sha256": "153f689b485571403df2df77a862017ba214444ea9bed81022b7ada756855dce",
+      "bytes": 163643,
+      "role": "primary_model_source_for_rubrics_bands_formulas_constraints_scientific_references"
+    },
+    {
+      "source_id": "ssot_16_2",
+      "file_name": "ssot_16.2.json",
+      "sha256": "1e4220c0a7532a1702191a5b6ea5d03c3b195284f3149a4bda75b91d1c7dd75e",
+      "bytes": 392203,
+      "role": "governance_trace_flags_interventions_adapter_policy_context_commands"
+    },
+    {
+      "source_id": "rubrics_15_9",
+      "file_name": "EAI_Rubrics_15_9_master_full.json",
+      "sha256": "d093293961cd0d5a982ec4869e9b8dc8a575d8bea2da0c3309f5320a3838b35e",
+      "bytes": 144652,
+      "role": "legacy_scoring_weights_lambdas_filters_validation"
+    },
+    {
+      "source_id": "rubrics_13_0",
+      "file_name": "EAI_Rubrics_13_0_0_master_full.json",
+      "sha256": "0aefe227edc0cc5289ee76102da37c6db7a11b0d0b5ac837a729216b85944477",
+      "bytes": 152640,
+      "role": "legacy_context_srl_trace_protocol_fallback"
+    },
+    {
+      "source_id": "micro_obs_1_0",
+      "file_name": "rubrics_v1_0_0.json",
+      "sha256": "f58f4fb1dbf4e487c91129834026524983462b164a20c3fe3503aeace892df4b",
+      "bytes": 1959,
+      "role": "micro_observation_detection_layer"
+    },
+    {
+      "source_id": "rubrics_12_3",
+      "file_name": "EAI_Rubrics_12_3_0_master_full.json",
+      "sha256": "ebff3ca59f1c1699fb0c102fa6742aa0079ff98436813d1821a23d0b7b8c022d",
+      "bytes": 146439,
+      "role": "archive_and_compatibility_reference"
+    },
+    {
+      "source_id": "rubrics_12_2",
+      "file_name": "EAI_Rubrics_12_2_0_master_full.json",
+      "sha256": "a1c04811d08fb402da4d8cdb9df7fc5dd8ca1eee8070c131a53ef42c224b46c1",
+      "bytes": 142662,
+      "role": "archive_and_compatibility_reference"
+    },
+    {
+      "source_id": "classroom_zip_6",
+      "file_name": "EAI-CLASSROOM-main (6).zip",
+      "sha256": "f429704a6791217cae3125ecf3f013558e791daf89b186301bbf76afd5c22ec0",
+      "bytes": 195490,
+      "role": "legacy_hardcoded_workform_prompt_reference"
+    },
+    {
+      "source_id": "classroom_zip_7",
+      "file_name": "eai-classroom-main (7).zip",
+      "sha256": "933581d91c455116ca495e8bb23b557ff1cd25c8e245209985db0114b5586c89",
+      "bytes": 681443,
+      "role": "runtime_code_and_formative_workform_catalog_reference"
+    }
+  ],
+  "modules": [
+    {
+      "id": "ssot.rubrics",
+      "version": "17.0.0",
+      "path": "modules/ssot.rubrics.17.0.0.json",
+      "role": "canonical_rubrics_and_bands",
+      "required": true
+    },
+    {
+      "id": "ssot.microdescriptors",
+      "version": "17.0.0",
+      "path": "modules/ssot.microdescriptors.17.0.0.json",
+      "role": "band_evidence_descriptors",
+      "required": true
+    },
+    {
+      "id": "ssot.constraints",
+      "version": "17.0.0",
+      "path": "modules/ssot.constraints.17.0.0.json",
+      "role": "hard_soft_constraints_and_synergies",
+      "required": true
+    },
+    {
+      "id": "ssot.scoring",
+      "version": "17.0.0",
+      "path": "modules/ssot.scoring.17.0.0.json",
+      "role": "formula_family_and_legacy_scoring_support",
+      "required": true
+    },
+    {
+      "id": "ssot.micro_observations",
+      "version": "17.0.0",
+      "path": "modules/ssot.micro_observations.17.0.0.json",
+      "role": "detection_signal_layer",
+      "required": false
+    },
+    {
+      "id": "ssot.trace",
+      "version": "17.0.0",
+      "path": "modules/ssot.trace.17.0.0.json",
+      "role": "trace_contract",
+      "required": true
+    },
+    {
+      "id": "ssot.commands",
+      "version": "17.0.0",
+      "path": "modules/ssot.commands.17.0.0.json",
+      "role": "canonical_intervention_commands",
+      "required": true
+    },
+    {
+      "id": "ssot.formative_workforms",
+      "version": "17.0.0",
+      "path": "modules/ssot.formative_workforms.17.0.0.json",
+      "role": "formatieve_werkvormen_as_fix_candidates",
+      "required": false
+    },
+    {
+      "id": "ssot.fix_routing",
+      "version": "17.0.0",
+      "path": "modules/ssot.fix_routing.17.0.0.json",
+      "role": "fix_candidate_selection_and_delivery_policy",
+      "required": true
+    },
+    {
+      "id": "ssot.context",
+      "version": "17.0.0",
+      "path": "modules/ssot.context.17.0.0.json",
+      "role": "context_srl_interaction_policy",
+      "required": true
+    },
+    {
+      "id": "ssot.flags_interventions",
+      "version": "17.0.0",
+      "path": "modules/ssot.flags_interventions.17.0.0.json",
+      "role": "flags_interventions_relations_bandwidth",
+      "required": true
+    },
+    {
+      "id": "ssot.governance",
+      "version": "17.0.0",
+      "path": "modules/ssot.governance.17.0.0.json",
+      "role": "governance_adapter_overlay_policy",
+      "required": true
+    },
+    {
+      "id": "ssot.compatibility_map",
+      "version": "17.0.0",
+      "path": "compatibility/ssot.compatibility_map.17.0.0.json",
+      "role": "legacy_to_gamma_mapping",
+      "required": true
+    }
+  ],
+  "adapter_schema": "schemas/adapter.schema.17.0.0.json",
+  "adapter_template": "adapters/generic.adapter.template.json",
+  "runtime_exports": [
+    {
+      "id": "generic.effective_ssot",
+      "path": "runtime/generic.effective_ssot.json",
+      "generated": true,
+      "runtime_mutation_allowed": false
+    }
+  ],
+  "load_order": [
+    "core/ssot.core.17.0.0.json",
+    "modules/ssot.rubrics.17.0.0.json",
+    "modules/ssot.microdescriptors.17.0.0.json",
+    "modules/ssot.constraints.17.0.0.json",
+    "modules/ssot.scoring.17.0.0.json",
+    "modules/ssot.micro_observations.17.0.0.json",
+    "modules/ssot.trace.17.0.0.json",
+    "modules/ssot.commands.17.0.0.json",
+    "modules/ssot.fix_routing.17.0.0.json",
+    "modules/ssot.formative_workforms.17.0.0.json",
+    "modules/ssot.context.17.0.0.json",
+    "modules/ssot.flags_interventions.17.0.0.json",
+    "modules/ssot.governance.17.0.0.json",
+    "compatibility/ssot.compatibility_map.17.0.0.json"
+  ],
+  "tool_connection_rule": {
+    "summary": "Elke tool sluit aan via een adapter en leest een gegenereerde read-only effective_ssot.",
+    "no_tool_specific_semantic_forks": true,
+    "adapter_may_extend": [
+      "ui_copy",
+      "workflow_steps",
+      "input_schema",
+      "output_schema",
+      "templates",
+      "visibility_rules",
+      "deployment_settings",
+      "source_bindings",
+      "delivery_copy",
+      "workform_visibility",
+      "local_workform_pack"
+    ],
+    "adapter_may_not_override": [
+      "rubrics",
+      "bands",
+      "band_ids",
+      "score_ranges",
+      "flag_semantics",
+      "trace_schema",
+      "scoring_semantics",
+      "command_semantics",
+      "constraints",
+      "fix_semantics",
+      "fix_routing_policy"
+    ]
+  },
+  "review_ready_at": "2026-05-15T21:42:24+00:00",
+  "release_type": "final",
+  "human_approval_required_before_production": true,
+  "human_approval_granted": {
+    "granted": true,
+    "approved_by": "Hans Visser",
+    "role": "PRIMARY_OWNER",
+    "approved_at": "2026-06-23",
+    "note": "De eigenaar heeft de release candidate beoordeeld en goedgekeurd als definitieve canon (17.0.0)."
+  },
+  "owner_approved_at": "2026-06-23T00:00:00+00:00",
+  "review_package_purpose": "Controle door data-analist zonder voorkennis van het model.",
+  "review_artifacts": [
+    {
+      "path": "docs/01_REVIEWER_BRIEF.md",
+      "role": "uitleg voor eerste lezing"
+    },
+    {
+      "path": "docs/02_DATA_DICTIONARY.md",
+      "role": "datadefinities en entiteiten"
+    },
+    {
+      "path": "docs/03_VALIDATION_METHOD.md",
+      "role": "controle-aanpak en testregels"
+    },
+    {
+      "path": "docs/04_REVIEW_CHECKLIST.md",
+      "role": "checklist voor externe controle"
+    },
+    {
+      "path": "docs/05_RELEASE_NOTES.md",
+      "role": "wijzigingen ten opzichte van eerdere candidates"
+    },
+    {
+      "path": "docs/06_MODEL_LIMITS.md",
+      "role": "bekende grenzen en gebruiksregels"
+    },
+    {
+      "path": "docs/adr/ADR-0001-didactic-enrichment-workforms-commands.md",
+      "role": "besluit over didactische verrijkingslaag"
+    },
+    {
+      "path": "docs/10_PROVENANCE.md",
+      "role": "herkomst per module en geverifieerde trouw aan de bron"
+    },
+    {
+      "path": "docs/11_MIGRATION_MAP.md",
+      "role": "leesbare migratiekaart 16.2 → Gamma → 18 rubrics"
+    },
+    {
+      "path": "docs/12_EVIDENCE_BOUNDARY.md",
+      "role": "claimgrens tussen structurele validatie en leerbewijs"
+    },
+    {
+      "path": "reports/didactic_enrichment_review.md",
+      "role": "reviewrapport over semantische aanscherping van werkvormen en commands"
+    },
+    {
+      "path": "analytics_exports/*.csv",
+      "role": "platte tabellen voor analyse"
+    },
+    {
+      "path": "reports/validation_report.json",
+      "role": "machineleesbare validatie-uitkomst"
+    },
+    {
+      "path": "reports/integrity_manifest.json",
+      "role": "checksums per bestand"
+    }
+  ]
+}

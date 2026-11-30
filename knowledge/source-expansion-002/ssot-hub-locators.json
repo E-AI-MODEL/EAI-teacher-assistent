@@ -1,0 +1,2434 @@
+[
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/0",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/0",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/1",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/1",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/2",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/2",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/3",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/3",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/4",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/4",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/5",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/5",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/6",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/6",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/7",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/7",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/8",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/8",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/9",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/9",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/10",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/10",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/11",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/11",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/12",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/12",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/13",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/13",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/14",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/14",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/15",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/15",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/16",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/16",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/17",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/17",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/18",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/18",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/19",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/19",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/20",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/20",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/21",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/21",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/22",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/22",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/23",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/23",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/24",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/24",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/25",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/25",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/26",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/26",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/27",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/27",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/28",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/28",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/29",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/29",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/30",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/30",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/31",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/31",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/32",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/32",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/33",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/33",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/34",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/34",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/35",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/35",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/36",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/36",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/37",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/37",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/38",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/38",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/39",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/39",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/40",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/40",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/41",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/41",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/42",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/42",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/43",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/43",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/44",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/44",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/45",
+    "source_id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417",
+    "source_locator": "/legacy_to_gamma_rubrics/45",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/0",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/0",
+    "label": "P",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/1",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/1",
+    "label": "TD",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/2",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/2",
+    "label": "C",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/3",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/3",
+    "label": "E",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/4",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/4",
+    "label": "L",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/5",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/5",
+    "label": "S",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/6",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/6",
+    "label": "B",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/7",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/7",
+    "label": "A",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/8",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/8",
+    "label": "DA",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/9",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/9",
+    "label": "DBc",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/10",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/10",
+    "label": "T",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/11",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/11",
+    "label": "VC",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/12",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/12",
+    "label": "VM",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/13",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/13",
+    "label": "VS",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/14",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/14",
+    "label": "VA",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/15",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/15",
+    "label": "K",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/16",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/16",
+    "label": "X",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3:/rubric_registry/17",
+    "source_id": "SSOT_17:9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+    "source_locator": "/rubric_registry/17",
+    "label": "Ad",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/0",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/hard_constraints/0",
+    "label": "HC1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/1",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/hard_constraints/1",
+    "label": "HC2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/2",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/hard_constraints/2",
+    "label": "HC3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/3",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/hard_constraints/3",
+    "label": "HC4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/4",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/hard_constraints/4",
+    "label": "HC5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/5",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/hard_constraints/5",
+    "label": "HC6",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/0",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/soft_constraints/0",
+    "label": "SC1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/1",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/soft_constraints/1",
+    "label": "SC2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/2",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/soft_constraints/2",
+    "label": "SC3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/3",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/soft_constraints/3",
+    "label": "SC4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/4",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/soft_constraints/4",
+    "label": "SC5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/0",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/synergies/0",
+    "label": "SY1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/1",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/synergies/1",
+    "label": "SY2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/2",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/synergies/2",
+    "label": "SY3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/3",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/synergies/3",
+    "label": "SY4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/0",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/0",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/1",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/1",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/2",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/2",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/3",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/3",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/4",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/4",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/5",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/5",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/6",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/6",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/7",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/7",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/8",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/8",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/9",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/9",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/10",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/10",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/11",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/11",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/12",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/12",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/13",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/13",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/14",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/14",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/15",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/15",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/16",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/16",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/17",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/17",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/18",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/18",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/19",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/19",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/20",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/20",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/21",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/21",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/22",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/22",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/23",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/23",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/24",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/24",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/25",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/25",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/26",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/26",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/27",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/27",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/28",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/28",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/29",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/29",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/30",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/30",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/31",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/31",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/32",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/32",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/33",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/33",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/34",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/34",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/35",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/35",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/36",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/36",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/37",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/37",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/38",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/38",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/39",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/39",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/40",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/40",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/41",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/41",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/42",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/42",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/43",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/43",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/44",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/44",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/45",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/45",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/46",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/46",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/47",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/47",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/48",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/48",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/49",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/49",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/50",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/50",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/51",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/51",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/52",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/52",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/53",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/53",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/54",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/54",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/55",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/legacy_relation_model_reference/edges/55",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/0",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/0",
+    "label": "A_C_AI_dominance",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/1",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/1",
+    "label": "A_DBc_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/2",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/2",
+    "label": "A_P_blocking_high",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/3",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/3",
+    "label": "Ad_C5_support",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/4",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/4",
+    "label": "Ad_VM_interaction",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/5",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/5",
+    "label": "B_K_type_dependency",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/6",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/6",
+    "label": "B_P_blocking",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/7",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/7",
+    "label": "C_A_AI_dominance",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/8",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/8",
+    "label": "C_S_dependency",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/9",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/9",
+    "label": "C_VM_bidirectional",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/10",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/10",
+    "label": "DA_E_minimum",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/11",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/11",
+    "label": "DA_VM_interaction",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/12",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/12",
+    "label": "DA_X_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/13",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/13",
+    "label": "DBc_A_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/14",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/14",
+    "label": "DBc_P_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/15",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/15",
+    "label": "DBc_X_consistency",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/16",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/16",
+    "label": "E_DA_minimum",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/17",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/17",
+    "label": "E_X_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/18",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/18",
+    "label": "K_E_type_dependency",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/19",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/19",
+    "label": "K_P_fit",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/20",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/20",
+    "label": "K_V_effectiveness",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/21",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/21",
+    "label": "L_TD_schijnleren",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/22",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/22",
+    "label": "L_VM_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/23",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/23",
+    "label": "P_A_warning",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/24",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/24",
+    "label": "P_B_blocking",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/25",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/25",
+    "label": "P_DBc_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/26",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/26",
+    "label": "P_X_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/27",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/27",
+    "label": "S_C5_dependency",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/28",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/28",
+    "label": "S_VS_bidirectional",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/29",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/29",
+    "label": "TD_L_schijnleren",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/30",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/30",
+    "label": "TD_P_contextual_correction",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/31",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/31",
+    "label": "TD_V_inverse",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/32",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/32",
+    "label": "T_A_governance",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/33",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/33",
+    "label": "T_X_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/34",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/34",
+    "label": "VA_C_interaction",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/35",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/35",
+    "label": "VC_K_effectiveness",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/36",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/36",
+    "label": "VC_TD_inverse",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/37",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/37",
+    "label": "VM_Ad_interaction",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/38",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/38",
+    "label": "VM_C_bidirectional",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/39",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/39",
+    "label": "VM_L_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/40",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/40",
+    "label": "VS_S_bidirectional",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/41",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/41",
+    "label": "X_DA_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/42",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/42",
+    "label": "X_P_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/43",
+    "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+    "source_locator": "/declared_relation_catalog/43",
+    "label": "X_T_required",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/srl_model/states/0",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/srl_model/states/0",
+    "label": "PLAN",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/srl_model/states/1",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/srl_model/states/1",
+    "label": "MONITOR",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/srl_model/states/2",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/srl_model/states/2",
+    "label": "REFLECT",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/srl_model/states/3",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/srl_model/states/3",
+    "label": "ADJUST",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/0",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/interaction_protocol/logic_gates/0",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/1",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/interaction_protocol/logic_gates/1",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/2",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/interaction_protocol/logic_gates/2",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/3",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/interaction_protocol/logic_gates/3",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/4",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/interaction_protocol/logic_gates/4",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/5",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/interaction_protocol/logic_gates/5",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/6",
+    "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+    "source_locator": "/interaction_protocol/logic_gates/6",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b:/delivery_guardrails/rules/0",
+    "source_id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+    "source_locator": "/delivery_guardrails/rules/0",
+    "label": "privacy_by_design",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b:/delivery_guardrails/rules/1",
+    "source_id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+    "source_locator": "/delivery_guardrails/rules/1",
+    "label": "non_judgmental_framing",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/0",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/0",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/1",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/1",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/2",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/2",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/3",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/3",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/4",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/4",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/5",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/5",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/6",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/6",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/7",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/7",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/8",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/source_manifest/8",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/0",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/0",
+    "label": "ssot.rubrics",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/1",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/1",
+    "label": "ssot.microdescriptors",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/2",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/2",
+    "label": "ssot.constraints",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/3",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/3",
+    "label": "ssot.scoring",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/4",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/4",
+    "label": "ssot.micro_observations",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/5",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/5",
+    "label": "ssot.trace",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/6",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/6",
+    "label": "ssot.commands",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/7",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/7",
+    "label": "ssot.formative_workforms",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/8",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/8",
+    "label": "ssot.fix_routing",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/9",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/9",
+    "label": "ssot.context",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/10",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/10",
+    "label": "ssot.flags_interventions",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/11",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/11",
+    "label": "ssot.governance",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/modules/12",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/modules/12",
+    "label": "ssot.compatibility_map",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/runtime_exports/0",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/runtime_exports/0",
+    "label": "generic.effective_ssot",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/0",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/0",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/1",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/1",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/2",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/2",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/3",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/3",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/4",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/4",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/5",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/5",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/6",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/6",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/7",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/7",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/8",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/8",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/9",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/9",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/10",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/10",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/11",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/11",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/12",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/12",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/review_artifacts/13",
+    "source_id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+    "source_locator": "/review_artifacts/13",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/interaction_protocol/logic_gates/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/interaction_protocol/logic_gates/0",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/interaction_protocol/logic_gates/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/interaction_protocol/logic_gates/1",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/interaction_protocol/logic_gates/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/interaction_protocol/logic_gates/2",
+    "label": null,
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/srl_model/states/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/srl_model/states/0",
+    "label": "PLAN",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/srl_model/states/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/srl_model/states/1",
+    "label": "MONITOR",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/srl_model/states/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/srl_model/states/2",
+    "label": "REFLECT",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/srl_model/states/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/srl_model/states/3",
+    "label": "ADJUST",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/0",
+    "label": "K_KennisType",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/0/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/0/bands/0",
+    "label": "K0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/0/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/0/bands/1",
+    "label": "K1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/0/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/0/bands/2",
+    "label": "K2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/0/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/0/bands/3",
+    "label": "K3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/1",
+    "label": "C_CoRegulatie",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/1/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/1/bands/0",
+    "label": "C0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/1/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/1/bands/1",
+    "label": "C1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/1/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/1/bands/2",
+    "label": "C2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/1/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/1/bands/3",
+    "label": "C3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/1/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/1/bands/4",
+    "label": "C4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/1/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/1/bands/5",
+    "label": "C5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/2",
+    "label": "P_Procesfase",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/2/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/2/bands/0",
+    "label": "P0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/2/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/2/bands/1",
+    "label": "P1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/2/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/2/bands/2",
+    "label": "P2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/2/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/2/bands/3",
+    "label": "P3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/2/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/2/bands/4",
+    "label": "P4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/2/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/2/bands/5",
+    "label": "P5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/3",
+    "label": "TD_Taakdichtheid",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/3/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/3/bands/0",
+    "label": "TD0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/3/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/3/bands/1",
+    "label": "TD1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/3/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/3/bands/2",
+    "label": "TD2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/3/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/3/bands/3",
+    "label": "TD3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/3/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/3/bands/4",
+    "label": "TD4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/3/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/3/bands/5",
+    "label": "TD5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/4",
+    "label": "V_Vaardigheidspotentieel",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/4/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/4/bands/0",
+    "label": "V0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/4/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/4/bands/1",
+    "label": "V1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/4/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/4/bands/2",
+    "label": "V2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/4/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/4/bands/3",
+    "label": "V3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/4/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/4/bands/4",
+    "label": "V4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/4/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/4/bands/5",
+    "label": "V5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/5",
+    "label": "E_EpistemischeBetrouwbaarheid",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/5/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/5/bands/0",
+    "label": "E0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/5/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/5/bands/1",
+    "label": "E1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/5/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/5/bands/2",
+    "label": "E2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/5/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/5/bands/3",
+    "label": "E3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/5/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/5/bands/4",
+    "label": "E4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/5/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/5/bands/5",
+    "label": "E5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/6",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/6",
+    "label": "T_TechnologischeIntegratieVisibility",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/6/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/6/bands/0",
+    "label": "T0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/6/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/6/bands/1",
+    "label": "T1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/6/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/6/bands/2",
+    "label": "T2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/6/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/6/bands/3",
+    "label": "T3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/6/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/6/bands/4",
+    "label": "T4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/6/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/6/bands/5",
+    "label": "T5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/7",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/7",
+    "label": "S_SocialeInteractie",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/7/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/7/bands/0",
+    "label": "S0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/7/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/7/bands/1",
+    "label": "S1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/7/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/7/bands/2",
+    "label": "S2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/7/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/7/bands/3",
+    "label": "S3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/7/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/7/bands/4",
+    "label": "S4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/7/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/7/bands/5",
+    "label": "S5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/8",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/8",
+    "label": "L_LeercontinuiteitTransfer",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/8/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/8/bands/0",
+    "label": "L0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/8/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/8/bands/1",
+    "label": "L1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/8/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/8/bands/2",
+    "label": "L2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/8/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/8/bands/3",
+    "label": "L3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/8/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/8/bands/4",
+    "label": "L4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/8/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/8/bands/5",
+    "label": "L5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/9",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/9",
+    "label": "B_BiasCorrectie",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/9/bands/0",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/9/bands/0",
+    "label": "B0",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/9/bands/1",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/9/bands/1",
+    "label": "B1",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/9/bands/2",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/9/bands/2",
+    "label": "B2",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/9/bands/3",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/9/bands/3",
+    "label": "B3",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/9/bands/4",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/9/bands/4",
+    "label": "B4",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  },
+  {
+    "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/rubrics/9/bands/5",
+    "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+    "source_locator": "/rubrics/9/bands/5",
+    "label": "B5",
+    "locator_kind": "json_array_object",
+    "quality_status": "source_index_only"
+  }
+]

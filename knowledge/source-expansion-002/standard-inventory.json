@@ -1,0 +1,1104 @@
+{
+  "repository": "E-AI-MODEL/EAI-standard",
+  "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+  "paths": [
+    {
+      "path": ".github/workflows/publish-schemas.yml",
+      "blob_sha": "c4d0b334c3d268084adf1c8a5689ec12825cb105",
+      "size": 3006,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "blob_sha": "4c1f05b84792efd41ecb5caf5f8dbb271062ac8b",
+      "size": 733,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": ".gitignore",
+      "blob_sha": "ccf6f25bba21830996e12ec4dabf25414ccededf",
+      "size": 40,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "blob_sha": "8d8424cba6697b3de4a31486021d69c489ff77c0",
+      "size": 24274,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "blob_sha": "30d9a18497100e49be3f32205a5a4312a16c4bbf",
+      "size": 8698,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "blob_sha": "6881afe5a31325a50d7eb387dcbda4a7b07d2432",
+      "size": 11275,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "LICENSE",
+      "blob_sha": "137069b823873b8bcf42979bcf8e9371052d26a2",
+      "size": 10280,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "LICENSE-SCOPE.md",
+      "blob_sha": "31b2556b3ceab54d1f19020f5a654c6882f160a4",
+      "size": 3103,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "NOTICE",
+      "blob_sha": "fcbe82fcb1f7c04b08f74928f5003833d63382de",
+      "size": 646,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "84dd687c9423bdb84993be8559ccc503478845a8",
+      "size": 21780,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "ROADMAP.md",
+      "blob_sha": "9f97fd78574ac01452b4efe7f0fe90c4c3b290f2",
+      "size": 7537,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/README.md",
+      "blob_sha": "cc784130cff10566f2127f47427b4587a0b7cc48",
+      "size": 2509,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/_template/adapter.yaml",
+      "blob_sha": "757c910b860c98b890e11c06f666233ad2fedce6",
+      "size": 949,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/direct-explicit-instruction-family/README.md",
+      "blob_sha": "68039d2df9a8598c4c6cc347f029aefb2eb5824b",
+      "size": 2866,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/direct-instruction-engelmann/README.md",
+      "blob_sha": "f58c914947420bcb7c6036251ccf6efeb4fbc2f0",
+      "size": 2006,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/direct-instruction-engelmann/adapter.yaml",
+      "blob_sha": "d03e49d8b430e41c18cf17996e20a03f5c99d1e7",
+      "size": 7751,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/direct-instruction-engelmann/evidence-links.yaml",
+      "blob_sha": "7f2f1efccab1f4f0b8b5cc34553c79f7d4651e42",
+      "size": 1768,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/direct-instruction-engelmann/sources.yaml",
+      "blob_sha": "b576390d5264b0aa21f4302be35346fbb7c8683d",
+      "size": 3376,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/edi-2.0/README.md",
+      "blob_sha": "764f511571c4b30b56079c86894dc72318b6277f",
+      "size": 1801,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/edi-2.0/adapter.yaml",
+      "blob_sha": "39c1279f06019e49e196469aee217c5cb843a0ea",
+      "size": 10023,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/edi-2.0/evidence-links.yaml",
+      "blob_sha": "4762f720ffec5269e9b2be26276a3f6358b261dd",
+      "size": 2384,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/edi-2.0/mappings.yaml",
+      "blob_sha": "0ba3d7fa194a204ba98fd2564e61fbfb2351502b",
+      "size": 11884,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/edi-2.0/model.yaml",
+      "blob_sha": "b9e6736e843a2d58e9c84e2ddd7cb77cc284380b",
+      "size": 4710,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/edi-2.0/sources.yaml",
+      "blob_sha": "8b73ad2c6d094c55b244b4df763a168afa1d74ef",
+      "size": 2587,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/explicit-instruction-archer-hughes/README.md",
+      "blob_sha": "7ce618ebc6deeaefa7e025a93389d50cbe00502a",
+      "size": 2467,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/explicit-instruction-archer-hughes/adapter.yaml",
+      "blob_sha": "a7ff96c57399278dc652841e1dec90d93fc87659",
+      "size": 11126,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/explicit-instruction-archer-hughes/evidence-links.yaml",
+      "blob_sha": "d7db15260df164e127685f8b55dfe68b6fd3e91a",
+      "size": 2264,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/explicit-instruction-archer-hughes/mappings.yaml",
+      "blob_sha": "dc303e4371fad5a2018d5fc43aff12ed5ce4d68b",
+      "size": 12115,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/explicit-instruction-archer-hughes/model.yaml",
+      "blob_sha": "9cbb26b535e733744a867342cd24e19eb3244961",
+      "size": 5259,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/explicit-instruction-archer-hughes/sources.yaml",
+      "blob_sha": "a36d8a6a15ecf85a01768343b381767bf362b936",
+      "size": 2363,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/formatieve-toetscyclus-gulikers-baartman/README.md",
+      "blob_sha": "83adf1c5adcfe2f5868e48a29a6507de30d05780",
+      "size": 1289,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/formatieve-toetscyclus-gulikers-baartman/adapter.yaml",
+      "blob_sha": "e5f29ac8ff387db25b00dac0678bae334ea093d5",
+      "size": 5680,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/formatieve-toetscyclus-gulikers-baartman/evidence-links.yaml",
+      "blob_sha": "6f3ccf83df970d527161b4cab92ba3d746570e3b",
+      "size": 1742,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/formatieve-toetscyclus-gulikers-baartman/model.yaml",
+      "blob_sha": "44a682438122c7828d8f6db80f5e9d7d89045c3a",
+      "size": 1604,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/formatieve-toetscyclus-gulikers-baartman/sources.yaml",
+      "blob_sha": "9fc9ddd658bfdacbff3a88324daef04091a9a82a",
+      "size": 1395,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "adapters/index.yaml",
+      "blob_sha": "b32341af750a6b4c35f952359c1dc3f3e8385718",
+      "size": 1761,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "context/README.md",
+      "blob_sha": "e235faadf8a09dacbaf5eb43a5dfc5d313c26b5d",
+      "size": 2031,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "context/eu-regulatory-protection.yaml",
+      "blob_sha": "66882166e9420ecb3065dbc6b3c2bc95bbfa795a",
+      "size": 7528,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "dictionary/README.md",
+      "blob_sha": "aa8f47d3231e93a60a897688285073335a0dbcbe",
+      "size": 6914,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "dictionary/dictionary.schema.json",
+      "blob_sha": "de93fc3ce2aac7a0de1c6a1cf9dab6680e231698",
+      "size": 5616,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "dictionary/en.md",
+      "blob_sha": "40fab8327d1502ad34d014107331cdb11a56c7da",
+      "size": 63127,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "dictionary/nl.md",
+      "blob_sha": "1ea1341db8ad88901de9819bbf1fab8075fdbb13",
+      "size": 66408,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "dictionary/sector-terms.schema.json",
+      "blob_sha": "88a2b4b82dfc8dbb9a77285c3bf2bcc0fdfb1609",
+      "size": 2148,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "dictionary/sector-terms.yaml",
+      "blob_sha": "0c036868cdef70f0f42326295b9f067aa03bce5b",
+      "size": 9923,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "dictionary/terms.yaml",
+      "blob_sha": "36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+      "size": 97709,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "docs/README.md",
+      "blob_sha": "2e2ac37ede56c3859e710113ea43eb873cc975ea",
+      "size": 4980,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/actor-profiles-and-skills.md",
+      "blob_sha": "a4c84e7a166786e66a1ab693be8d98b840e7c166",
+      "size": 3971,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/architecture.md",
+      "blob_sha": "4742c37508d49cef1b7ee1afe63fe0caf20433ec",
+      "size": 5242,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/conformance-suite.md",
+      "blob_sha": "733281f1af088991a3b08fdd39eb594fda6e2c0f",
+      "size": 4928,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/conformance.md",
+      "blob_sha": "f8a3d5d2ec5f72eec4f2a9e80baa9588d7cb844b",
+      "size": 7126,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/core-action-analysis.md",
+      "blob_sha": "5121138406f93afd0ad99812318e384e7b852984",
+      "size": 7027,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/core-concepts.md",
+      "blob_sha": "2c380bebeac8a874de08bb71cc61f0cf306b9ee4",
+      "size": 6225,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/edustandaard-readiness.md",
+      "blob_sha": "9ea408f3dc294623a7293e3932119f22e91e1bf0",
+      "size": 7683,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/evidence-handback-remediation.md",
+      "blob_sha": "56e923750c0a39710c11afb9056676d8597429d4",
+      "size": 4616,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/extensions-and-diagnostics.md",
+      "blob_sha": "45c730d9400ef29d05d904981033652111f52b2c",
+      "size": 3510,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/human-system-boundary.md",
+      "blob_sha": "59f5fe5235ce5d5b449ce77bcd6c08d5c4288b8e",
+      "size": 5635,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/licensing-proposal.md",
+      "blob_sha": "321abbd993fa1f625dc006ce799366f9ab1d05ff",
+      "size": 4258,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/migration-0.3-to-0.4.md",
+      "blob_sha": "56505b9fa323bc0c5ecd257f14487ef61ea77b10",
+      "size": 4998,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/migration-0.4-to-0.5.md",
+      "blob_sha": "8417bb597e82a10e35975e6c5b52802294579aef",
+      "size": 2649,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/overview.md",
+      "blob_sha": "f4f2f23b56b8fa0ac1e8ac150a6ab03f9cbd6f79",
+      "size": 2512,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/protection-assessment.md",
+      "blob_sha": "276b6b6033a02a8c6ea3297d35d3ed78c02c6736",
+      "size": 10823,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/registry-coverage-audit.md",
+      "blob_sha": "6d4cba14bd03159d73c7225e43bae5833fdd528d",
+      "size": 7132,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/scope.md",
+      "blob_sha": "a15119d49551f9d899e17ebbb00a6651de904bb1",
+      "size": 1935,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/self-regulation-and-metacognition.md",
+      "blob_sha": "e415e1ee611250202cfb51a580cec19c844a3e70",
+      "size": 4613,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/semantic-alignment.md",
+      "blob_sha": "c4b68a050888155aaaefd2b8024ff333bd847cfe",
+      "size": 2899,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/standard-publication-model.md",
+      "blob_sha": "1e4033d24b6e49a79cc0b2bff79c04c562679890",
+      "size": 4329,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/use-cases.md",
+      "blob_sha": "dc58d6a217a1c7b912261bf62a0c1bb75dd3f689",
+      "size": 3282,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/validator-core-contract.md",
+      "blob_sha": "bbdf6dc56b77ac51ec184ddf40dbb9d7f5ce0263",
+      "size": 7988,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "docs/versioning-and-identifiers.md",
+      "blob_sha": "140751d0f8d8581c1cf27a6f6345e713c63b31b5",
+      "size": 3936,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "evidence/README.md",
+      "blob_sha": "8a2511927d6b69d088a8cf7297971c096b45b666",
+      "size": 7614,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "evidence/claims.yaml",
+      "blob_sha": "565dd3858454939d237fb7156a630a55d9840529",
+      "size": 9970,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "evidence/construct-map.yaml",
+      "blob_sha": "3407cd48981b46a81c012986784c32334653d14e",
+      "size": 7837,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "evidence/human-action-map.md",
+      "blob_sha": "07530e878016c200dd7e7dfd8c73065fd746a863",
+      "size": 2703,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "evidence/protection-guidance.yaml",
+      "blob_sha": "20fe38ab90c78168b927a69653edbab4298bd2cc",
+      "size": 4521,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "evidence/sources.yaml",
+      "blob_sha": "357394555411a2ccfc741d3dc03ff19b99e8480c",
+      "size": 14665,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/README.md",
+      "blob_sha": "87c290d4297a96fe7291d944de27db7134db89fe",
+      "size": 565,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/argumentation/basic.yaml",
+      "blob_sha": "21cc5065ebbd1dff35a749dd4040d2777075d641",
+      "size": 4856,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/argumentation/explicit-guided-practice.yaml",
+      "blob_sha": "fe5e035a981255d8c889a54c31016c3870207bc4",
+      "size": 7028,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/edi-2.0/guided-practice-valid.yaml",
+      "blob_sha": "e482a4943a6c1e3db5ad85da874af8acab3b5d15",
+      "size": 4409,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/edi-2.0/small-closure-ai-takeover.yaml",
+      "blob_sha": "acbfe126fa2acae118901f9afbdf49e0054a367c",
+      "size": 2634,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/edi-2.0/teacher-routing-unknown.yaml",
+      "blob_sha": "f6d1bd3ab435fcecfa3a972304f15d4b16af5809",
+      "size": 2272,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/pedagogical/ai-mediated-judgement-invalid.yaml",
+      "blob_sha": "8b5041f905c9bd058531a9c41678a8382ab8edfa",
+      "size": 2973,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/pedagogical/incomplete-context-unknown.yaml",
+      "blob_sha": "0211eb985ef25907cd124821703b43c2587fff69",
+      "size": 4798,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/pedagogical/mentor-conversation-valid.yaml",
+      "blob_sha": "a490fe439bb0ae792ff00553d1ae960caa527f4e",
+      "size": 6551,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/protection/ai-product-mastery-invalid.yaml",
+      "blob_sha": "b2d738edabafa2bcf59887b5052528788043140e",
+      "size": 1560,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/protection/high-risk-assessment-oversight.yaml",
+      "blob_sha": "9bc732b28b2ce6d21e05bf0b74dd6a23ca0fd047",
+      "size": 7511,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/protection/science-as-law-invalid.yaml",
+      "blob_sha": "883abf8720a0ff6554aaeedd516fd1d049951f64",
+      "size": 2422,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/self-regulation/ai-routes-learner-invalid.yaml",
+      "blob_sha": "525f122e13d0ec6e1a78528971f0e218c494f3c3",
+      "size": 2880,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/self-regulation/learner-regulates-ai-supported-task.yaml",
+      "blob_sha": "2c0426c893d5d96f9f95c9eea411d83089a9f9db",
+      "size": 4000,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "examples/semantic-alignment/meaning-split-valid.yaml",
+      "blob_sha": "fe92d245c848c09d7d4e3abae7664f7faef2c18e",
+      "size": 1481,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "implementations/README.md",
+      "blob_sha": "70e0037c9eea6499cba2176cfe1195ae2ff3b948",
+      "size": 1300,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "implementations/human-action-map/README.md",
+      "blob_sha": "b759184436bee2b7d41192bd70ebf46c7d19a09c",
+      "size": 1207,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "implementations/human-action-map/index.html",
+      "blob_sha": "8b122cd8621fca7d83e42fb8d0a0105aa0cc1406",
+      "size": 5334,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "implementations/reference-validator/README.md",
+      "blob_sha": "1c5ac1062a4e62c23b6bf27bcb05a60976423055",
+      "size": 7418,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "implementations/reference-validator/eai_validator.py",
+      "blob_sha": "8281fb8b32c8a51ac16cfcdd3663c72d3c7d34f7",
+      "size": 21857,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "implementations/reference-validator/run_fixtures.py",
+      "blob_sha": "894a9ada20695a801259b1c501270f9e8d15bde2",
+      "size": 5652,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "implementations/reference-validator/self_tests.py",
+      "blob_sha": "2c6e3554a11c34af3bd14caa278336d155631cc0",
+      "size": 8465,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "portal/README.md",
+      "blob_sha": "e4e236997b36798c5962bc4f8e203de782fca9e0",
+      "size": 1668,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "portal/index.html",
+      "blob_sha": "e4f437d9e50f0ceddb9202bfbb1013ca47ae41ae",
+      "size": 3124,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "portal/portal.css",
+      "blob_sha": "28bfef8decc2c422eaeb05e5a929c65ea697795b",
+      "size": 21528,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "portal/portal.js",
+      "blob_sha": "d1a91e7a0e99166cfd93080584d1044bf92c0a1f",
+      "size": 53390,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "proposals/0.5-semantic-alignment/README.md",
+      "blob_sha": "61145158c39f9f5390f77a0365179011e45a4b66",
+      "size": 3635,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "proposals/0.5-semantic-alignment/concept-positioning.yaml",
+      "blob_sha": "de825a01ea3ac0be0802c42414fd498135e65b17",
+      "size": 2984,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "proposals/0.5-semantic-alignment/core-semantics.yaml",
+      "blob_sha": "561d98359097d2a7ece0082fae184e2dd50f3f27",
+      "size": 4414,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "proposals/0.6-evaluation-scope/README.md",
+      "blob_sha": "4e404dce635ea9c65fb7587222f8c5faf2212021",
+      "size": 8301,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "registries/README.md",
+      "blob_sha": "d08d856ca493c17a3623230d96dcbc230182427a",
+      "size": 3901,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/coverage/current-status.yaml",
+      "blob_sha": "4eabbcf381656b6b9e7262afb92b1b260bbaf9bd",
+      "size": 3354,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/coverage/resolution-log.yaml",
+      "blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "size": 2838,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/coverage/skill-microstructure-coverage.yaml",
+      "blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "size": 34232,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/human-actions/README.md",
+      "blob_sha": "a1002e2e1e98af341c295413434ccc1c949cc972",
+      "size": 2526,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/human-actions/nl/part-01.json",
+      "blob_sha": "8901fad1aba9e252104a54d85a60525bbfec986a",
+      "size": 11065,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/human-actions/nl/part-02.json",
+      "blob_sha": "97dfc428a8cb988cfcc25031492f01a92286c8b7",
+      "size": 10752,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/human-actions/nl/part-03.json",
+      "blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "size": 10633,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/human-actions/nl/part-04.json",
+      "blob_sha": "e058c45eec08eeb41306d622db7f9677f3c69e00",
+      "size": 10362,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/index.yaml",
+      "blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "size": 3008,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/microstructures/argumentation.yaml",
+      "blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "size": 15559,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/microstructures/learner-retrieval-and-independent-performance.yaml",
+      "blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "size": 8870,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/microstructures/learner-self-regulation-and-metacognition.yaml",
+      "blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "size": 17149,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/microstructures/teacher-diagnostic-judgement.yaml",
+      "blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "size": 10281,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/microstructures/teacher-pedagogical-judgement.yaml",
+      "blob_sha": "f425d7a2e18cbb69e40adf8de39f0707f42d80a2",
+      "size": 11655,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/microstructures/teacher-scaffolding-and-feedback.yaml",
+      "blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "size": 9565,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/remediation/interventions.yaml",
+      "blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "size": 4076,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/skills/ai-interaction.yaml",
+      "blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "size": 8011,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/skills/learner.yaml",
+      "blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "size": 16216,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "registries/skills/teacher.yaml",
+      "blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "size": 17770,
+      "status": "included_this_batch"
+    },
+    {
+      "path": "schema-snapshots.json",
+      "blob_sha": "d26644b2c80b676b60b1c3506148433dce2cbbb3",
+      "size": 133,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/adapter.schema.json",
+      "blob_sha": "81222d4b09f991672ba54c339d0764506430367d",
+      "size": 3351,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/case.schema.json",
+      "blob_sha": "e27d24d2240fca39b62ec7248601f2faf9fc82ca",
+      "size": 9598,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/conformance-result.schema.json",
+      "blob_sha": "18631a7ca045d4909370da76a99606553e73c174",
+      "size": 1244,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/diagnostic.schema.json",
+      "blob_sha": "56a9e4469a7bebda3b5e68a91391b0515c258193",
+      "size": 700,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/evidence-item.schema.json",
+      "blob_sha": "d6442f8d27e88a44badae6eae42b0e42c55eb711",
+      "size": 1307,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/extension.schema.json",
+      "blob_sha": "b027023d29491f75191573c10be35c2a3a417765",
+      "size": 814,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/human-control.schema.json",
+      "blob_sha": "6a27cdef7c822c4e31cde48639ea83a0d99e6379",
+      "size": 1165,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/microstructure.schema.json",
+      "blob_sha": "faaf601bc5dbcb6a335c263c1218b4f018c8b2f6",
+      "size": 1361,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/protection-assessment.schema.json",
+      "blob_sha": "baf116972d4d5be7b02f25c1ac008fa806ad734f",
+      "size": 2417,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/remediation.schema.json",
+      "blob_sha": "a31cba272bedb70d62de076bcdc06010518e4ecf",
+      "size": 1102,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "schemas/skill.schema.json",
+      "blob_sha": "c2bf44531d8585a478e90fbd38e07362236c5ae4",
+      "size": 964,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "scripts/build_portal.py",
+      "blob_sha": "c5f3ff9457778326fb5bd0fdcd97f8a51f169b98",
+      "size": 5643,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "scripts/build_schema_site.py",
+      "blob_sha": "c4e1de41cf707962314b4056eed9fad51d2ee56d",
+      "size": 6692,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "scripts/check_migration_0_5.py",
+      "blob_sha": "27b625cbffa7c2747fa5b0d68a91ffeb021c988e",
+      "size": 2079,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "scripts/publish_releases.py",
+      "blob_sha": "9555999ced71a664025a43d48d5343dd07c4a2b3",
+      "size": 2865,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "scripts/render_dictionary.py",
+      "blob_sha": "0d9a4b2d9cbf0f6f61b119ff9281f217cc4f9589",
+      "size": 9124,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "scripts/requirements.txt",
+      "blob_sha": "1c1b1a8bab053f8c0a746922a673a560f955878f",
+      "size": 33,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "scripts/test_portal.py",
+      "blob_sha": "21ab1339a87407ce9c341e76007540b83ff8211d",
+      "size": 7111,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "scripts/validate.py",
+      "blob_sha": "cb861320c95adbdc2adeb9beb3556a1833e5f903",
+      "size": 19428,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/ai-actions.yaml",
+      "blob_sha": "6d08f1b4790d18e1be895809c03d9d5ee3600ccc",
+      "size": 5987,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/concept-positioning.yaml",
+      "blob_sha": "64d22e6c748dd5166cc6332c37611aec3431ff05",
+      "size": 1387,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/conformance-profiles.yaml",
+      "blob_sha": "a717e0f4baf75917e03ff106b164a09da1b34f8a",
+      "size": 7025,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/definitions.yaml",
+      "blob_sha": "f89d0206350d6188a6920b068172d93984391157",
+      "size": 10070,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/diagnostics.yaml",
+      "blob_sha": "c8d02c9e8f3787c5573bfb64824d482cdf831f7c",
+      "size": 9752,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/evidence-types.yaml",
+      "blob_sha": "5f323eeb0bfd1c543c5d325a703561e40c89cd2d",
+      "size": 5511,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/identifiers.yaml",
+      "blob_sha": "a4d008169b0d89b9d28689890e87bbf1a2a0cabe",
+      "size": 2763,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/normative-language.md",
+      "blob_sha": "ad43089fd38a8a0b009a5118b041213b7be9b321",
+      "size": 1665,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/protection.yaml",
+      "blob_sha": "e479c40b6eefa7105cf0bd781723eb3fdc7fc9a2",
+      "size": 7032,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/public-interface.yaml",
+      "blob_sha": "e79ddd89864603a4321a37fa428a1de3c6adcb73",
+      "size": 4535,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/relations.yaml",
+      "blob_sha": "8e3f6041b8d2692459a2f99a9e54da83a1f2f846",
+      "size": 5702,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/rule-executability.yaml",
+      "blob_sha": "69682de14d53bf79ecaf9d6a8d725bcd1fd665fb",
+      "size": 5395,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "standard/rules.yaml",
+      "blob_sha": "3be3f675b0226fc5e8127f5836145527ad275e3b",
+      "size": 11409,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/README.md",
+      "blob_sha": "16f9529af50b254709fcb95733843a1020fcdd21",
+      "size": 7051,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/action-bridge.yaml",
+      "blob_sha": "7758d6d3c6bda058c9a90490b6c89fc0a21fd1bc",
+      "size": 3469,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/capability-taxonomy.yaml",
+      "blob_sha": "9678328abde880b1ad4cd8d1eb1e5ee7edbc519d",
+      "size": 5541,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/eai-system-profile-extension.schema.json",
+      "blob_sha": "815c9715f39e49624b268e7926b865ea322d9eb9",
+      "size": 1201,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/examples/eai-extension-example.yaml",
+      "blob_sha": "7884738517a541ad62fc26e816fe7f07dc79a635",
+      "size": 3526,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/examples/generic-agentic-llm.yaml",
+      "blob_sha": "6e61b95012c4fa002230a661d4749f72769ad058",
+      "size": 6790,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/feature-state.schema.json",
+      "blob_sha": "e54e58a99dbfb5dccbfa84b9f20c98821d52d795",
+      "size": 1779,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/human-system-boundary.yaml",
+      "blob_sha": "bf071fd60ace3a065dd04431ab3325d1751a34ab",
+      "size": 4558,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/index.yaml",
+      "blob_sha": "724c58e4cb2e5b20c116cac177390a8b8af5bf49",
+      "size": 1334,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/status-evidence-contract.yaml",
+      "blob_sha": "ce941a8c4e2eb629975fac8bc7a06b5568fa96ca",
+      "size": 3799,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/system-profile.schema.json",
+      "blob_sha": "5a6d49300e1b385583f682c92364d2ddb4a05291",
+      "size": 9038,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/transparency-view.yaml",
+      "blob_sha": "086169a0f77ff37bb2caf3128da5720775198f5b",
+      "size": 5404,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/verification-event.schema.json",
+      "blob_sha": "18cf5f12ac4ee25cb3131f99238a9932601b1f55",
+      "size": 1265,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "system-profiles/verification-types.yaml",
+      "blob_sha": "d55f9ed74e3c0a2e48477e60998ac6e76efee437",
+      "size": 3217,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/CASE-ARG-EI-001.md",
+      "blob_sha": "dbea4345e0487f6d94a6826a57f50cb1066265d9",
+      "size": 2209,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/conformant-result.json",
+      "blob_sha": "abd855a1447be9aa0d58d8b96810bee2466f0fe8",
+      "size": 200,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/conformant-with-unknowns-result.json",
+      "blob_sha": "0ecff4df75400a0674e2c515061bd46ecd9be0d2",
+      "size": 673,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/edi-2.0-cases.yaml",
+      "blob_sha": "bf232c509fc0adc80f82acee46dcf8502811823d",
+      "size": 1634,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/machine-rule-fixtures.yaml",
+      "blob_sha": "59108b92803c1d9b23ba96620ebf379274daed77",
+      "size": 10036,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/machine-rule-matrix.yaml",
+      "blob_sha": "23da70551ee078b6d85cd21ef523417eaa0f3991",
+      "size": 2457,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/non-conformant-result.json",
+      "blob_sha": "e83ca04bff7d0d40ae79a9571849112d79a1b5c6",
+      "size": 535,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/pedagogical-cases.yaml",
+      "blob_sha": "f28707c2723fa96ef12b521baa422fa48accd4a1",
+      "size": 1588,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/protection-cases.yaml",
+      "blob_sha": "22cd1f6475908e1d91c4ae0733cb4ece5cf5d416",
+      "size": 1579,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/conformance/self-regulation-cases.yaml",
+      "blob_sha": "276277b0a4ea2ea66629810d697e3813b1fd2e8d",
+      "size": 1219,
+      "status": "registered_not_yet_examined_or_classified"
+    },
+    {
+      "path": "tests/schema-migration-pending.txt",
+      "blob_sha": "80d4571d4a64285d1ab0e26896dfc4a22488dc99",
+      "size": 405,
+      "status": "registered_not_yet_examined_or_classified"
+    }
+  ]
+}

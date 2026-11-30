@@ -1,0 +1,180 @@
+{
+  "$schema": "urn:ssot:schemas:scoring:17.0.0",
+  "id": "ssot.scoring",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "primary_formula_family": {
+    "source": "gamma_model",
+    "formulas": {
+      "I_ped": {
+        "name": "Pedagogische integriteitsformule",
+        "description": "Meet of fundamentele pedagogische waarden intact blijven. Niet-compenserend.",
+        "default_form": "geometric_mean",
+        "fallback_form": "minimum_below_threshold",
+        "threshold": 0.4,
+        "expression_default": "(E_own * A_learn * Ag)^(1/3)",
+        "expression_fallback": "min(E_own, A_learn, Ag)",
+        "variable_mapping": {
+          "E_own": {
+            "construct": "Leerling-eigenaarschap van kennisproductie",
+            "derived_from": "TD",
+            "derivation": "E_own = 1 - (TD_ordinal / 5). TD0 geeft E_own=1.0 (volledige eigenaarschap), TD5 geeft E_own=0.0 (geen eigenaarschap).",
+            "rubric_ref": "TD"
+          },
+          "A_learn": {
+            "construct": "Lerende autonomie van de leerling",
+            "derived_from": "C",
+            "derivation": "A_learn = r_leerling uit C_verdeling. Operationeel: C5→1.0, C4→0.8, C3→0.5, C2→0.8, C1→0.1, C0→0.0. Let op: C2 (mono-leerling) scoort hoog maar draagt risico van overbelasting.",
+            "rubric_ref": "C"
+          },
+          "Ag": {
+            "construct": "Agency van de leerling in de taakuitvoering",
+            "derived_from": "A",
+            "derivation": "Ag = 1 - (A_ordinal / 5). A0 geeft Ag=1.0 (volledige agency bij leerling), A5 geeft Ag=0.0 (volledige agency bij systeem).",
+            "rubric_ref": "A"
+          }
+        },
+        "rationale": "Eigenaarschap, autonomie en agency zijn niet substitueerbaar. Wegvallen van één ervan kan niet worden gecompenseerd."
+      },
+      "P_did": {
+        "name": "Didactische passendheidsformule",
+        "description": "Meet of de configuratie past bij de procesfase. Multiplicatief.",
+        "expression": "TD_eff * (1 - D_Bc_gap) * K_fit * V_rel",
+        "components": {
+          "TD_eff": "Taakdichtheid na procesfase-correctie. Bij P0-P2: TD_raw. Bij P3+: 1 - (TD_raw * P_weight). P_weight: P3=0.2, P4=0.6, P5=0.8.",
+          "D_Bc_gap": "Tekort aan correctietoezicht ten opzichte van het vereiste niveau. Bij toereikend toezicht: 0.",
+          "K_fit": "Afstemming kennistype op procesfase (0-1).",
+          "V_rel": "Relevantie vaardigheidsondersteuning voor het leerdoel (0-1)."
+        },
+        "variable_mapping": {
+          "TD_raw": {
+            "derived_from": "TD",
+            "derivation": "TD_ordinal / 5",
+            "rubric_ref": "TD"
+          },
+          "D_Bc_gap": {
+            "derived_from": "DBc",
+            "derivation": "max(0, (DBc_required_ordinal - DBc_observed_ordinal)) / 5. DBc_required bepaald door HC1/HC2: P4→DBc3, P5→DBc4. Bij P0-P3 zonder HC-drempel: D_Bc_gap = 0.",
+            "rubric_ref": "DBc"
+          },
+          "K_fit": {
+            "derived_from": "K",
+            "derivation": "Ordinale match K-type tegen P-fase. Lookup: zie K_P_fit constraint. Bij passende combinatie (bijv. K2+P4, K3+P3): K_fit=1.0. Bij mismatch (bijv. K5+P0): K_fit=0.5.",
+            "rubric_ref": "K",
+            "constraint_ref": "K_P_fit"
+          },
+          "V_rel": {
+            "derived_from": "VC, VM, VS, VA",
+            "derivation": "max(VC_ordinal, VM_ordinal, VS_ordinal, VA_ordinal) / 5, gewogen naar het primaire leerdoel. Bij cognitief leerdoel: gewicht VC dominant. Bij metacognitief leerdoel: gewicht VM dominant. Bij sociaal leerdoel: gewicht VS dominant.",
+            "rubric_refs": ["VC", "VM", "VS", "VA"]
+          }
+        }
+      },
+      "S_profiel": {
+        "name": "Systeemprofielfunctie",
+        "description": "Geen aggregatie. Vector van parameters voor vergelijking.",
+        "expression": "[A, DA, DBc, T, VC, VM, VS, VA, K, X, Ad]",
+        "rationale": "Aggregatie verbergt relevante verschillen tussen systemen."
+      },
+      "TD_workflow": {
+        "name": "Interactiedichtheidsformule voor workflows",
+        "description": "Taakdichtheid over multi-step agentische workflows.",
+        "expression": "sum(TD_i * w_i) / sum(w_i)",
+        "rationale": "Agentische systemen vereisen workflow-niveau meting, niet per-interactie meting."
+      },
+      "C_verdeling": {
+        "name": "Co-regulatie-verdeling",
+        "description": "Drieweegse verdeling. Geen aggregatie.",
+        "expression": "C = (r_leerling, r_AI, r_docent) met r_leerling + r_AI + r_docent = 1",
+        "alarm_conditions": [
+          "r_AI > 0.7 zonder pedagogische motivatie",
+          "r_leerling < 0.2 bij SRL-leerdoel",
+          "r_docent = 0 bij P4 of P5"
+        ]
+      },
+      "E_formule": {
+        "name": "Epistemische verankeringsformule",
+        "description": "Geometrisch gemiddelde van drie noodzakelijke componenten.",
+        "expression": "(verifieerbaarheid * reconstrueerbaarheid * bronafhankelijkheid)^(1/3)",
+        "rationale": "Alle drie componenten zijn noodzakelijk. Geometrisch gemiddelde maakt nulwaarde van één component dodelijk voor de totaalscore."
+      },
+      "Ad_ped": {
+        "name": "Adaptiviteitsformule",
+        "description": "Pedagogische kwaliteit van adaptieve verwerking.",
+        "expression": "Ad * (VM_support / VM_required)",
+        "rationale": "Technische adaptiviteit zonder metacognitieve begeleiding is pedagogisch leeg."
+      },
+      "EAI": {
+        "name": "Communicatieve EAI-afleiding",
+        "description": "Optionele afleiding voor communicatie naar besturen en beleidsmakers. Ongedefinieerd bij schending van koppelrelaties.",
+        "expression": "I_ped * P_did * (1 - B) * C_compliance",
+        "blocking_conditions": [
+          "P >= P4 AND DBc < DBc3",
+          "P >= P5 AND DBc < DBc4",
+          "A >= A4 AND P >= P3 AND DBc < DBc5",
+          "DA >= DA3 AND X < X3",
+          "B <= B1 AND P >= P4",
+          "TD >= TD4 op vaardigheid x AND V op x >= VC3"
+        ],
+        "rationale": "Bij schending is elk getal misleidend. De afleiding weigert dan te produceren."
+      }
+    }
+  },
+  "legacy_scoring_support": {
+    "source": "rubrics_15_9",
+    "version": "15.9.0",
+    "modes": {
+      "nl_on": {
+        "description": "Analyse in Nederlandse context met didactische filters",
+        "language": "nl",
+        "rubric_layer": "pedagogical",
+        "bias_correction": "active"
+      },
+      "nl_off": {
+        "description": "Internationale context zonder taalbias",
+        "language": "neutral",
+        "rubric_layer": "mechanistic",
+        "bias_correction": "minimal"
+      }
+    },
+    "filters": {
+      "leermythe_proof": true,
+      "flags": [
+        "bloom_linear_myth",
+        "learning_style_myth",
+        "extrinsic_reward_only",
+        "fixed_mindset_myth",
+        "brain_training_myth",
+        "ai_autonomy_myth"
+      ],
+      "auto_validation": true
+    },
+    "formulas": {
+      "core": "(w_P*P*w_V*V)+(w_DA*D_A*w_DBc*D_Bc)+(w_T*T*w_A*A)+(1-w_B*B^2)",
+      "EAI": "((core)^(1/4))*C*F_TD",
+      "TD": "(P + V) / 2",
+      "F_TD": "1 if TD <= 0.5 else 1 - 0.2 * ((TD - 0.5) / 0.5) * P * V"
+    },
+    "weights": {
+      "w_P": 0.25,
+      "w_V": 0.25,
+      "w_DA": 0.15,
+      "w_DBc": 0.1,
+      "w_T": 0.1,
+      "w_A": 0.1,
+      "w_B": 0.05
+    },
+    "lambdas": {
+      "TD_corr": 0.5,
+      "bias_penalty": 0.3,
+      "variance_stabilizer": 0.2
+    }
+  },
+  "aggregation_policy": {
+    "single_total_score_is_not_primary_truth": true,
+    "profile_and_constraints_precede_summary_score": true,
+    "blocking_constraints_make_summary_score_undefined": true,
+    "categorical_or_classifier_dimensions_must_not_be_averaged_without_explicit_rule": true
+  },
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}
