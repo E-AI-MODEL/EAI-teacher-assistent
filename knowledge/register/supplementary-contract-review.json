@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-candidate",
+  "version": "0.3.0-candidate",
   "as_of": "2026-11-30",
   "status": "author_contract_review_not_independent",
   "source_basis": [
@@ -147,7 +147,7 @@
     },
     {
       "profile_id": "representation",
-      "profile_version": "0.1.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "knowledge",
       "master_requirements": [
         "Definitie",
@@ -172,12 +172,73 @@
         "F02.P05.C07",
         "F02.P05.C08"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_specialization",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Definitie",
+            "coverage": "common_field",
+            "fields": [
+              "definition_or_ref"
+            ]
+          },
+          {
+            "master_requirement": "inhoud",
+            "coverage": "direct_field",
+            "fields": [
+              "representation_content",
+              "interpretation"
+            ]
+          },
+          {
+            "master_requirement": "relaties",
+            "coverage": "direct_field",
+            "fields": [
+              "represented_content"
+            ]
+          },
+          {
+            "master_requirement": "geldigheid",
+            "coverage": "direct_field",
+            "fields": [
+              "scope",
+              "limitations"
+            ]
+          },
+          {
+            "master_requirement": "aannames",
+            "coverage": "conditional_field",
+            "fields": [
+              "assumptions"
+            ]
+          },
+          {
+            "master_requirement": "voorbeelden",
+            "coverage": "conditional_field",
+            "fields": [
+              "examples"
+            ]
+          },
+          {
+            "master_requirement": "tegenvoorbeelden",
+            "coverage": "conditional_field",
+            "fields": [
+              "counterexamples"
+            ]
+          }
+        ],
+        "decision": "Vakinhoud en interpretatie expliciet; geen afbeelding als vervanging voor betekenis.",
+        "positive_case": "Afstand-tijdgrafiek met punten (0 s,0 m),(1 s,2 m),(2 s,4 m); helling 2 m/s, uitsluitend het getoonde interval.",
+        "rejection_case": "Tijdas hernoemen naar minuten zonder waarden of helling aan te passen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "validity_condition",
-      "profile_version": "0.1.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "knowledge",
       "master_requirements": [
         "Definitie",
@@ -199,8 +260,70 @@
         "F02.P06.C04",
         "F02.P06.C05"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_specialization",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Definitie",
+            "coverage": "common_field",
+            "fields": [
+              "definition_or_ref"
+            ]
+          },
+          {
+            "master_requirement": "inhoud",
+            "coverage": "direct_field",
+            "fields": [
+              "condition_or_case",
+              "logical_role",
+              "rationale"
+            ]
+          },
+          {
+            "master_requirement": "relaties",
+            "coverage": "direct_field",
+            "fields": [
+              "statement_ref"
+            ]
+          },
+          {
+            "master_requirement": "geldigheid",
+            "coverage": "direct_field",
+            "fields": [
+              "scope",
+              "implication_limits"
+            ]
+          },
+          {
+            "master_requirement": "aannames",
+            "coverage": "conditional_field",
+            "fields": [
+              "assumptions"
+            ]
+          },
+          {
+            "master_requirement": "voorbeelden",
+            "coverage": "conditional_field",
+            "fields": [
+              "examples"
+            ]
+          },
+          {
+            "master_requirement": "tegenvoorbeelden",
+            "coverage": "conditional_field",
+            "fields": [
+              "counterexamples"
+            ]
+          }
+        ],
+        "decision": "Exacte uitspraak en logische geldigheidsgrens behouden.",
+        "positive_case": "a/b × b/a=1 voor a en b ongelijk aan nul; bij a=0 is b/a ongedefinieerd.",
+        "rejection_case": "De regel ook voor a=0 toepassen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "human_action",
@@ -271,7 +394,7 @@
     },
     {
       "profile_id": "performance_descriptor",
-      "profile_version": "0.2.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "assessment",
       "master_requirements": [
         "Taak",
@@ -293,8 +416,61 @@
         "F04.P04.C05",
         "F11.P02.C06"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Taak",
+            "coverage": "required_local_parent",
+            "fields": [
+              "assessment_ref"
+            ]
+          },
+          {
+            "master_requirement": "beoordelingscriteria",
+            "coverage": "direct_field",
+            "fields": [
+              "criterion_refs",
+              "criterion_results"
+            ]
+          },
+          {
+            "master_requirement": "geldige antwoorden",
+            "coverage": "required_local_parent",
+            "fields": [
+              "assessment_ref"
+            ]
+          },
+          {
+            "master_requirement": "scorevoorwaarden",
+            "coverage": "required_local_parent",
+            "fields": [
+              "assessment_ref"
+            ]
+          },
+          {
+            "master_requirement": "hulpmiddelen",
+            "coverage": "direct_field",
+            "fields": [
+              "support_conditions"
+            ]
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "direct_field",
+            "fields": [
+              "interpretation_limits"
+            ]
+          }
+        ],
+        "decision": "Descriptor is ontwerpvariant onder een lokaal beschikbaar beoordelingscontract, geen leerlingresultaat.",
+        "positive_case": "Bij 3x+5=20 voldoet de ontworpen uitleg 'trek aan beide kanten 5 af; deel door 3' aan beide balanscriteria; geen fictief tekort nodig.",
+        "rejection_case": "Niveau 4 zonder taak, criteria of hulpvoorwaarden als volledige beheersing opvoeren.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "learning_process",
@@ -327,7 +503,7 @@
     },
     {
       "profile_id": "model_component",
-      "profile_version": "0.1.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "didactic_model",
       "master_requirements": [
         "Bron",
@@ -350,8 +526,75 @@
         "F06.P02.C05",
         "F06.P02.C06"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Bron",
+            "coverage": "required_local_parent",
+            "fields": [
+              "model_ref"
+            ]
+          },
+          {
+            "master_requirement": "definitie",
+            "coverage": "direct_field",
+            "fields": [
+              "component_description"
+            ]
+          },
+          {
+            "master_requirement": "fasen",
+            "coverage": "required_local_parent",
+            "fields": [
+              "model_ref"
+            ]
+          },
+          {
+            "master_requirement": "functies",
+            "coverage": "direct_field",
+            "fields": [
+              "component_role"
+            ]
+          },
+          {
+            "master_requirement": "relaties",
+            "coverage": "direct_field",
+            "fields": [
+              "connections"
+            ]
+          },
+          {
+            "master_requirement": "rollen",
+            "coverage": "required_local_parent",
+            "fields": [
+              "model_ref"
+            ]
+          },
+          {
+            "master_requirement": "beslismomenten",
+            "coverage": "required_local_parent",
+            "fields": [
+              "model_ref"
+            ]
+          },
+          {
+            "master_requirement": "voorwaarden",
+            "coverage": "direct_field",
+            "fields": [
+              "conditions",
+              "limits"
+            ]
+          }
+        ],
+        "decision": "Bronmodel moet lokaal oplosbaar zijn; geen verplichte fasering buiten de bron.",
+        "positive_case": "In een synthetisch formatief model volgt op het verzamelen van antwoorden een beslissing: herinstructie bij gedeeld inhoudelijk probleem of een verdiepingsvraag bij passende responsen.",
+        "rejection_case": "Een verplichte fase toevoegen die niet in het bronmodel staat.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "didactic_principle",
@@ -506,7 +749,7 @@
     },
     {
       "profile_id": "task_component",
-      "profile_version": "0.1.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "task",
       "master_requirements": [
         "Exacte vraag",
@@ -527,8 +770,68 @@
         "F08.P06.C05",
         "F08.P06.C06"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Exacte vraag",
+            "coverage": "required_local_parent",
+            "fields": [
+              "task_ref"
+            ]
+          },
+          {
+            "master_requirement": "bronmateriaal",
+            "coverage": "direct_field",
+            "fields": [
+              "component_content"
+            ]
+          },
+          {
+            "master_requirement": "gevraagde respons",
+            "coverage": "required_local_parent",
+            "fields": [
+              "task_ref"
+            ]
+          },
+          {
+            "master_requirement": "referentieantwoord",
+            "coverage": "required_local_parent",
+            "fields": [
+              "task_ref"
+            ]
+          },
+          {
+            "master_requirement": "oplossingsvarianten",
+            "coverage": "required_local_parent",
+            "fields": [
+              "task_ref"
+            ]
+          },
+          {
+            "master_requirement": "hulpvoorwaarden",
+            "coverage": "direct_field",
+            "fields": [
+              "conditions"
+            ]
+          },
+          {
+            "master_requirement": "functie",
+            "coverage": "direct_field",
+            "fields": [
+              "component_kind",
+              "relation_to_performance"
+            ]
+          }
+        ],
+        "decision": "Volledige taak blijft afzonderlijk; component kan aan meerdere taken gekoppeld zijn.",
+        "positive_case": "Tabel met massa 60 g en volume 20 cm³ als bronmateriaal bij 'Bereken de dichtheid'; tabel is geen antwoordmodel.",
+        "rejection_case": "Referentieantwoord 3 g/cm³ ongemerkt als leerlingbron geven.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "diagnostic_hypothesis",
@@ -577,7 +880,7 @@
     },
     {
       "profile_id": "support_transition",
-      "profile_version": "0.1.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "support",
       "master_requirements": [
         "Beoogde menselijke handeling",
@@ -594,12 +897,66 @@
       "affected_type_ids": [
         "F10.P06.C03"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_specialization",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Beoogde menselijke handeling",
+            "coverage": "direct_field",
+            "fields": [
+              "target_action"
+            ]
+          },
+          {
+            "master_requirement": "aard en omvang hulp",
+            "coverage": "direct_field",
+            "fields": [
+              "current_support"
+            ]
+          },
+          {
+            "master_requirement": "resterende handeling",
+            "coverage": "direct_field",
+            "fields": [
+              "remaining_action"
+            ]
+          },
+          {
+            "master_requirement": "aanpassing",
+            "coverage": "direct_field",
+            "fields": [
+              "proposed_change"
+            ]
+          },
+          {
+            "master_requirement": "afbouwvoorwaarde",
+            "coverage": "direct_field",
+            "fields": [
+              "transition_information",
+              "decision_conditions"
+            ]
+          },
+          {
+            "master_requirement": "vervolgtaak",
+            "coverage": "direct_field",
+            "fields": [
+              "followup_task",
+              "followup_check"
+            ]
+          }
+        ],
+        "decision": "Gehele support-contract blijft herkenbaar; concrete vervolgtaak vereist.",
+        "positive_case": "Na ondersteunde oplossing van 2x+4=10 vervalt de voorgedrukte eerste bewerking. Leerling lost 3x+6=15 op en noteert zelf beide balansbewerkingen.",
+        "rejection_case": "Na precies drie opgaven altijd hulp verwijderen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "assessment_instrument",
-      "profile_version": "0.1.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "assessment",
       "master_requirements": [
         "Taak",
@@ -620,12 +977,67 @@
         "F11.P01.C04",
         "F11.P01.C05"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_specialization",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Taak",
+            "coverage": "direct_field",
+            "fields": [
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "beoordelingscriteria",
+            "coverage": "direct_field",
+            "fields": [
+              "assessment_basis",
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "geldige antwoorden",
+            "coverage": "direct_field",
+            "fields": [
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "scorevoorwaarden",
+            "coverage": "direct_field",
+            "fields": [
+              "assessment_basis",
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "hulpmiddelen",
+            "coverage": "direct_field",
+            "fields": [
+              "administration_conditions",
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "direct_field",
+            "fields": [
+              "interpretation_limits"
+            ]
+          }
+        ],
+        "decision": "Alle assessment-eisen per taakonderdeel behouden; aggregatie alleen met grond.",
+        "positive_case": "Twee opdrachten: maatcilinder aflezen en volume berekenen uit massa en dichtheid; per taak aparte criteria, antwoordruimte en hulpvoorwaarden.",
+        "rejection_case": "Taken zonder beoordelingsgrond optellen tot universele vaardigheidsscore.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "assessment_structure",
-      "profile_version": "0.1.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "assessment",
       "master_requirements": [
         "Taak",
@@ -646,8 +1058,60 @@
         "F11.P02.C04",
         "F11.P02.C05"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Taak",
+            "coverage": "required_local_parent",
+            "fields": [
+              "assessment_ref"
+            ]
+          },
+          {
+            "master_requirement": "beoordelingscriteria",
+            "coverage": "direct_field",
+            "fields": [
+              "criteria_or_rules"
+            ]
+          },
+          {
+            "master_requirement": "geldige antwoorden",
+            "coverage": "direct_field",
+            "fields": [
+              "valid_variants"
+            ]
+          },
+          {
+            "master_requirement": "scorevoorwaarden",
+            "coverage": "direct_field",
+            "fields": [
+              "criteria_or_rules"
+            ]
+          },
+          {
+            "master_requirement": "hulpmiddelen",
+            "coverage": "direct_field",
+            "fields": [
+              "conditions"
+            ]
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "direct_field",
+            "fields": [
+              "interpretation_limits"
+            ]
+          }
+        ],
+        "decision": "Lokaal taak- of beoordelingscontract vereist; scores uitsluitend waar van toepassing.",
+        "positive_case": "Bij 3x+5=20 accepteert het antwoordmodel x=5 met balans- of terugrekenroute, tenzij expliciet balansbewerkingen worden onderzocht.",
+        "rejection_case": "Een geldig alternatief afkeuren omdat het niet exact op het voorbeeld lijkt.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "evidence_interpretation",
@@ -733,7 +1197,7 @@
     },
     {
       "profile_id": "action_allocation",
-      "profile_version": "0.1.0-candidate",
+      "profile_version": "0.3.0-candidate",
       "master_contract_id": "configuration",
       "master_requirements": [
         "Doel",
@@ -757,8 +1221,68 @@
         "F13.P04.C01",
         "F13.P04.C04"
       ],
-      "approval_status": "requires_explicit_contract_review",
-      "production_admitted": false
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "direct_field",
+            "fields": [
+              "goal_ref"
+            ]
+          },
+          {
+            "master_requirement": "procespositie",
+            "coverage": "required_local_parent",
+            "fields": [
+              "configuration_ref"
+            ]
+          },
+          {
+            "master_requirement": "actoren",
+            "coverage": "required_local_parent",
+            "fields": [
+              "configuration_ref"
+            ]
+          },
+          {
+            "master_requirement": "beoogde menselijke handeling",
+            "coverage": "direct_field",
+            "fields": [
+              "target_action"
+            ]
+          },
+          {
+            "master_requirement": "bijdragen",
+            "coverage": "direct_field",
+            "fields": [
+              "actor_contribution"
+            ]
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "direct_field",
+            "fields": [
+              "ownership_boundary",
+              "support_conditions"
+            ]
+          },
+          {
+            "master_requirement": "bewijsvoorwaarden",
+            "coverage": "required_local_parent",
+            "fields": [
+              "configuration_ref"
+            ]
+          }
+        ],
+        "decision": "Uitsluitend als contextgebonden component. Zelfstandige algemene handelingskennis blijft een contractvraag.",
+        "positive_case": "Docent houdt maatcilinder stabiel, leerling leest zelf schaal en noemt eenheid; gekoppeld aan concrete meetconfiguratie.",
+        "rejection_case": "Stabiliseren van instrument zonder doelanalyse als volledige overname van meten registreren.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
     },
     {
       "profile_id": "source_identity",
@@ -943,5 +1467,10 @@
     "De 29 voorstellen zijn niet vrijgegeven; alle 328 niet-geactiveerde typen blijven geblokkeerd.",
     "Geen nieuwe records gegenereerd. Geen onafhankelijke didactische of juridische beoordeling."
   ],
-  "contract_decisions_ref": "contract-decisions.json"
+  "contract_decisions_ref": "contract-decisions.json",
+  "fit_review_progress": {
+    "reviewed": 9,
+    "total": 29,
+    "complete": false
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0-candidate",
+  "version": "0.6.0-candidate",
   "as_of": "2026-11-30",
   "taxonomy_version": "0.2.0-candidate",
   "taxonomy_source_blobs": {
@@ -326,7 +326,8 @@
       "candidate_profile_id": "representation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P05.C02",
@@ -336,7 +337,8 @@
       "candidate_profile_id": "representation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P05.C03",
@@ -346,7 +348,8 @@
       "candidate_profile_id": "representation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P05.C04",
@@ -356,7 +359,8 @@
       "candidate_profile_id": "representation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P05.C05",
@@ -366,7 +370,8 @@
       "candidate_profile_id": "representation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P05.C06",
@@ -376,7 +381,8 @@
       "candidate_profile_id": "representation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P05.C07",
@@ -386,7 +392,8 @@
       "candidate_profile_id": "representation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P05.C08",
@@ -396,7 +403,8 @@
       "candidate_profile_id": "representation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P06.C01",
@@ -406,7 +414,8 @@
       "candidate_profile_id": "validity_condition",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P06.C02",
@@ -416,7 +425,8 @@
       "candidate_profile_id": "validity_condition",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P06.C03",
@@ -426,7 +436,8 @@
       "candidate_profile_id": "validity_condition",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P06.C04",
@@ -436,7 +447,8 @@
       "candidate_profile_id": "validity_condition",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F02.P06.C05",
@@ -446,7 +458,8 @@
       "candidate_profile_id": "validity_condition",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "knowledge"
+      "candidate_contract_anchor": "knowledge",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F03.P01.C01",
@@ -986,7 +999,8 @@
       "candidate_profile_id": "performance_descriptor",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F04.P04.C02",
@@ -996,7 +1010,8 @@
       "candidate_profile_id": "performance_descriptor",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F04.P04.C03",
@@ -1006,7 +1021,8 @@
       "candidate_profile_id": "performance_descriptor",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F04.P04.C04",
@@ -1016,7 +1032,8 @@
       "candidate_profile_id": "performance_descriptor",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F04.P04.C05",
@@ -1026,7 +1043,8 @@
       "candidate_profile_id": "performance_descriptor",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F05.P03.C01",
@@ -1196,7 +1214,8 @@
       "candidate_profile_id": "model_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "didactic_model"
+      "candidate_contract_anchor": "didactic_model",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F06.P02.C03",
@@ -1206,7 +1225,8 @@
       "candidate_profile_id": "model_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "didactic_model"
+      "candidate_contract_anchor": "didactic_model",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F06.P02.C04",
@@ -1216,7 +1236,8 @@
       "candidate_profile_id": "model_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "didactic_model"
+      "candidate_contract_anchor": "didactic_model",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F06.P02.C05",
@@ -1226,7 +1247,8 @@
       "candidate_profile_id": "model_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "didactic_model"
+      "candidate_contract_anchor": "didactic_model",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F06.P02.C06",
@@ -1236,7 +1258,8 @@
       "candidate_profile_id": "model_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "didactic_model"
+      "candidate_contract_anchor": "didactic_model",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F06.P03.C01",
@@ -1996,7 +2019,8 @@
       "candidate_profile_id": "task_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "task"
+      "candidate_contract_anchor": "task",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F08.P06.C04",
@@ -2006,7 +2030,8 @@
       "candidate_profile_id": "task_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "task"
+      "candidate_contract_anchor": "task",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F08.P06.C05",
@@ -2016,7 +2041,8 @@
       "candidate_profile_id": "task_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "task"
+      "candidate_contract_anchor": "task",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F08.P06.C06",
@@ -2026,7 +2052,8 @@
       "candidate_profile_id": "task_component",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "task"
+      "candidate_contract_anchor": "task",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F09.P01.C01",
@@ -2616,7 +2643,8 @@
       "candidate_profile_id": "support_transition",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "support"
+      "candidate_contract_anchor": "support",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F10.P06.C04",
@@ -2646,7 +2674,8 @@
       "candidate_profile_id": "assessment_instrument",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F11.P01.C02",
@@ -2656,7 +2685,8 @@
       "candidate_profile_id": "assessment_instrument",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F11.P01.C03",
@@ -2666,7 +2696,8 @@
       "candidate_profile_id": "assessment_instrument",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F11.P01.C04",
@@ -2676,7 +2707,8 @@
       "candidate_profile_id": "assessment_instrument",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F11.P01.C05",
@@ -2686,7 +2718,8 @@
       "candidate_profile_id": "assessment_instrument",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_specialization"
     },
     {
       "type_id": "F11.P02.C01",
@@ -2696,7 +2729,8 @@
       "candidate_profile_id": "assessment_structure",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F11.P02.C02",
@@ -2706,7 +2740,8 @@
       "candidate_profile_id": "assessment_structure",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F11.P02.C03",
@@ -2716,7 +2751,8 @@
       "candidate_profile_id": "assessment_structure",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F11.P02.C04",
@@ -2726,7 +2762,8 @@
       "candidate_profile_id": "assessment_structure",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F11.P02.C05",
@@ -2736,7 +2773,8 @@
       "candidate_profile_id": "assessment_structure",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F11.P02.C06",
@@ -2746,7 +2784,8 @@
       "candidate_profile_id": "performance_descriptor",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "assessment"
+      "candidate_contract_anchor": "assessment",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F11.P03.C01",
@@ -3106,7 +3145,8 @@
       "candidate_profile_id": "action_allocation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "configuration"
+      "candidate_contract_anchor": "configuration",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F13.P02.C02",
@@ -3116,7 +3156,8 @@
       "candidate_profile_id": "action_allocation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "configuration"
+      "candidate_contract_anchor": "configuration",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F13.P02.C03",
@@ -3126,7 +3167,8 @@
       "candidate_profile_id": "action_allocation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "configuration"
+      "candidate_contract_anchor": "configuration",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F13.P02.C04",
@@ -3136,7 +3178,8 @@
       "candidate_profile_id": "action_allocation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "configuration"
+      "candidate_contract_anchor": "configuration",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F13.P02.C05",
@@ -3146,7 +3189,8 @@
       "candidate_profile_id": "action_allocation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "configuration"
+      "candidate_contract_anchor": "configuration",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F13.P04.C01",
@@ -3156,7 +3200,8 @@
       "candidate_profile_id": "action_allocation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "configuration"
+      "candidate_contract_anchor": "configuration",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F13.P04.C04",
@@ -3166,7 +3211,8 @@
       "candidate_profile_id": "action_allocation",
       "candidate_profile_origin": "supplementary_candidate_profile",
       "candidate_contract_group": null,
-      "candidate_contract_anchor": "configuration"
+      "candidate_contract_anchor": "configuration",
+      "contract_fit_disposition": "fit_linked_component"
     },
     {
       "type_id": "F13.P06.C01",

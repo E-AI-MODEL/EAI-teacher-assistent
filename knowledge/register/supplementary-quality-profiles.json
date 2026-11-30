@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-candidate",
+  "version": "0.3.0-candidate",
   "status": "author_candidates_not_approved_contracts",
   "master_taxonomy_version": "0.2.0-candidate",
   "existing_quality_profiles": "quality-profiles.json",
@@ -222,7 +222,7 @@
     {
       "id": "representation",
       "label": "Vakinhoudelijke representatie",
-      "version": "0.1.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "knowledge",
@@ -230,11 +230,11 @@
       "required": [
         {
           "key": "represented_content",
-          "definition": "Welke inhoud of relatie wordt weergegeven"
+          "definition": "Concrete inhoudelijke uitspraak, relatie of lokaal oplosbaar kennisrecord dat wordt weergegeven."
         },
         {
           "key": "representation_content",
-          "definition": "De concrete voorstelling of lokaal toegankelijke bron"
+          "definition": "Feitelijke representatie of lokaal oplosbare verwijzing naar het volledige materiaal; geen titel of onbereikbare link."
         },
         {
           "key": "conventions",
@@ -265,6 +265,18 @@
         {
           "key": "parameters",
           "definition": "Instelbare parameters indien relevant"
+        },
+        {
+          "key": "assumptions",
+          "definition": "Expliciete aannames die de voorgestelde inhoud of geldigheidsvoorwaarde begrenzen, indien relevant."
+        },
+        {
+          "key": "counterexamples",
+          "definition": "Concrete tegenvoorbeelden of misleidende toepassingen die de grens verduidelijken, indien relevant."
+        },
+        {
+          "key": "examples",
+          "definition": "Concrete correcte interpretatie of toepassing indien nodig."
         }
       ],
       "semantic_acceptance": "De weergave wordt niet gelijkgesteld aan het voorgestelde verschijnsel; conventies en vertekeningen expliciet."
@@ -272,7 +284,7 @@
     {
       "id": "validity_condition",
       "label": "Geldigheidsvoorwaarde of tegenvoorbeeld",
-      "version": "0.1.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "knowledge",
@@ -280,7 +292,7 @@
       "required": [
         {
           "key": "statement_ref",
-          "definition": "Uitspraak, regel of model waarop het record betrekking heeft"
+          "definition": "Exacte bewering, regel of lokaal oplosbaar kennisrecord waarop de geldigheidsvoorwaarde betrekking heeft."
         },
         {
           "key": "condition_or_case",
@@ -311,6 +323,14 @@
         {
           "key": "examples",
           "definition": "Concrete voorbeelden indien nodig"
+        },
+        {
+          "key": "assumptions",
+          "definition": "Expliciete aannames die de voorgestelde inhoud of geldigheidsvoorwaarde begrenzen, indien relevant."
+        },
+        {
+          "key": "counterexamples",
+          "definition": "Concrete tegenvoorbeelden of misleidende toepassingen die de grens verduidelijken, indien relevant."
         }
       ],
       "semantic_acceptance": "Niet iedere uitzondering weerlegt de regel buiten haar bedoelde domein; geen oorzaak uit samenhang afleiden."
@@ -372,7 +392,7 @@
     {
       "id": "performance_descriptor",
       "label": "Beschrijving van prestatiekwaliteit",
-      "version": "0.2.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "assessment",
@@ -397,6 +417,10 @@
         {
           "key": "criterion_results",
           "definition": "Per relevant criterium: criteriumverwijzing, status met, not_met of unknown en grond voor de beschreven ontwerpvariant. Leg een volwaardige prestatie zonder verzonnen tekortkoming vast; unknown vereist een concrete informatiegrens."
+        },
+        {
+          "key": "assessment_ref",
+          "definition": "Lokale taak- en beoordelingsreferentie met criteria, geldige responsen, scorevoorwaarden indien relevant en hulpgrenzen."
         }
       ],
       "conditional": [
@@ -460,7 +484,7 @@
     {
       "id": "model_component",
       "label": "Onderdeel van didactisch model",
-      "version": "0.1.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "didactic_model",
@@ -468,7 +492,7 @@
       "required": [
         {
           "key": "model_ref",
-          "definition": "Brongebonden model en versie"
+          "definition": "Lokaal oplosbaar versiegebonden bronmodelrecord met bron, functies, relaties, relevante rollen, beslissingen en voorwaarden."
         },
         {
           "key": "component_description",
@@ -764,7 +788,7 @@
     {
       "id": "task_component",
       "label": "Taakonderdeel of referentie-uitwerking",
-      "version": "0.1.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "task",
@@ -772,7 +796,7 @@
       "required": [
         {
           "key": "task_ref",
-          "definition": "Taak of expliciet herbruikbaar taakonderdeel"
+          "definition": "Een of meer lokaal oplosbare taakidentiteiten die de functie van het onderdeel vastleggen; hergebruik toegestaan. Nog ongekoppeld materiaal blijft bewaard zonder toelating via dit profiel."
         },
         {
           "key": "component_kind",
@@ -906,7 +930,7 @@
     {
       "id": "support_transition",
       "label": "Ondersteuningsovergang of overgangscriterium",
-      "version": "0.1.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "support",
@@ -935,6 +959,14 @@
         {
           "key": "followup_check",
           "definition": "Controle na wijziging"
+        },
+        {
+          "key": "remaining_action",
+          "definition": "Afgebakende operatie die de lerende vóór en na wijziging zelf uitvoert; onderscheid wat nog ondersteund wordt."
+        },
+        {
+          "key": "followup_task",
+          "definition": "Concrete nieuwe taakstelling of lokale taakverwijzing onder gewijzigde hulpvoorwaarden."
         }
       ],
       "conditional": [
@@ -952,7 +984,7 @@
     {
       "id": "assessment_instrument",
       "label": "Toets- of beoordelingsinstrument",
-      "version": "0.1.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "assessment",
@@ -968,11 +1000,11 @@
         },
         {
           "key": "instrument_components",
-          "definition": "Taken of onderdelen met verwijzingen"
+          "definition": "Per lokaal oplosbaar taakonderdeel: taakidentiteit, criteriumverwijzingen, geldige respons of beoordelingsbasis, hulpvoorwaarden en beoordelingsregels inclusief eventuele punten."
         },
         {
           "key": "assessment_basis",
-          "definition": "Beoordelingswijze per relevant onderdeel"
+          "definition": "Beoordelingsgrond per taakonderdeel en verband tussen criteria en beoogde uitspraak; aggregatie alleen indien passend."
         },
         {
           "key": "administration_conditions",
@@ -1002,7 +1034,7 @@
     {
       "id": "assessment_structure",
       "label": "Beoordelingsstructuur of scorecriterium",
-      "version": "0.1.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "assessment",
@@ -1027,6 +1059,10 @@
         {
           "key": "interpretation_limits",
           "definition": "Wat beoordeling niet aantoont"
+        },
+        {
+          "key": "assessment_ref",
+          "definition": "Lokale taak- of beoordelingsreferentie; bronversie bij officieel correctievoorschrift."
         }
       ],
       "conditional": [
@@ -1190,7 +1226,7 @@
     {
       "id": "action_allocation",
       "label": "Afgebakende handelingsverdeling",
-      "version": "0.1.0-candidate",
+      "version": "0.3.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "configuration",
@@ -1219,6 +1255,10 @@
         {
           "key": "interpretation_limits",
           "definition": "Wat uit de verdeling wel en niet volgt"
+        },
+        {
+          "key": "configuration_ref",
+          "definition": "Lokaal oplosbare contextspecifieke configuratie met doel, procespositie, actoren, bijdragen, grenzen en beoordelingsvoorwaarden. Alleen voor gekoppeld component; geen verplichte volledige configuratie voor algemene handelingskennis."
         }
       ],
       "conditional": [
@@ -1430,5 +1470,5 @@
       "semantic_acceptance": "Onzekerheid niet stilzwijgend als onjuistheid of goedkeuring behandelen."
     }
   ],
-  "revision_note": "Gerichte reparaties na zelfreview: criteriumuitkomsten zonder verzonnen tekortkoming of succes; aanvullende bewijsbehoefte alleen indien werkelijk nodig; geen stilzwijgende verplichte instaproute. Geen bestaande actieve records gebruiken deze kandidaatprofielen."
+  "revision_note": "Gerichte reparaties na zelfreview: criteriumuitkomsten zonder verzonnen tekortkoming of succes; aanvullende bewijsbehoefte alleen indien werkelijk nodig; geen stilzwijgende verplichte instaproute. Geen bestaande actieve records gebruiken deze kandidaatprofielen. Negen profielen aangescherpt op volledige aansluiting of lokaal gekoppeld component; geen activatie."
 }
