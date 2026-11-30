@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-candidate",
+  "version": "0.2.0-candidate",
   "as_of": "2026-11-30",
   "status": "author_contract_review_not_independent",
   "source_basis": [
@@ -877,54 +877,71 @@
       "id": "C01",
       "scope": "Alle recordprofielen",
       "observation": "Master common gebruikt definition_ref_or_definition en review_status; kwaliteitsprofielen gebruiken definition_or_ref en quality_status.",
-      "required_resolution": "Expliciete betekenis- en veldmapping in releasecontract; niet beide teksten of statussen stilzwijgend gelijkstellen. Behoud dimensies en bron van beoordeling."
+      "required_resolution": "Expliciete betekenis- en veldmapping in releasecontract; niet beide teksten of statussen stilzwijgend gelijkstellen. Behoud dimensies en bron van beoordeling.",
+      "decision_ref": "contract-decisions.json#C01",
+      "review_status": "author_resolution_proposed_approval_pending"
     },
     {
       "id": "C02",
       "scope": "F04.P01.C03/C04/C05/C06 en andere lokaal ontworpen doelen",
       "observation": "Bestaand goal-profiel verplicht source_goal_ref en original_statement. Een eigen lesdoel kan een oorspronkelijke handmatige ontwerpbron hebben, maar hoeft geen officieel brondoel te zijn.",
-      "required_resolution": "Leg de werkelijke bron of ontwerpversie en herkomststatus vast; geen verzonnen officiële doelreferentie. Beoordeel of het profiel hiervoor een expliciete varianteis nodig heeft."
+      "required_resolution": "Leg de werkelijke bron of ontwerpversie en herkomststatus vast; geen verzonnen officiële doelreferentie. Beoordeel of het profiel hiervoor een expliciete varianteis nodig heeft.",
+      "decision_ref": "contract-decisions.json#C02",
+      "review_status": "author_resolution_proposed_approval_pending"
     },
     {
       "id": "C03",
       "scope": "F05.P01, F05.P02 en prerequisite-contract",
       "observation": "Voorkennis is in master een conditionele relatie, niet automatisch een childrecord. Er is geen kandidaatrecordtype aan prerequisite gekoppeld.",
-      "required_resolution": "Behoud het contract voor getypeerde, contextgebonden relaties en werk relatiecontrole uit. Geen nieuw childtype toevoegen om alle profielen kunstmatig te gebruiken."
+      "required_resolution": "Behoud het contract voor getypeerde, contextgebonden relaties en werk relatiecontrole uit. Geen nieuw childtype toevoegen om alle profielen kunstmatig te gebruiken.",
+      "decision_ref": "contract-decisions.json#C03",
+      "review_status": "author_resolution_proposed_approval_pending"
     },
     {
       "id": "C04",
       "scope": "F08.P01.C01/C06 en reflectievragen",
       "observation": "Task vereist reference_response; open reflectie of startvraag kan geen uniek inhoudelijk juist antwoord hebben.",
-      "required_resolution": "Beoordelingsbasis kan bestaan uit relevante antwoordruimte en interpretatiegrenzen; geen fictief correct antwoord. Nog expliciet opnemen in het profielcontract."
+      "required_resolution": "Beoordelingsbasis kan bestaan uit relevante antwoordruimte en interpretatiegrenzen; geen fictief correct antwoord. Nog expliciet opnemen in het profielcontract.",
+      "decision_ref": "contract-decisions.json#C04",
+      "review_status": "author_resolution_proposed_approval_pending"
     },
     {
       "id": "C05",
       "scope": "F01.P03.C02 en wettelijke bronrecords",
       "observation": "Bron kan CE/SE, toepasselijkheid of code niet geven. Een bronarchief mag dat onbekend bewaren; verplichte onbekende inhoud kan niet als gereed worden toegelaten.",
-      "required_resolution": "Scheid brongetrouwheid van zelfstandige toelating en beoordeel per type welke juridische informatie vereist is voor het beoogde gebruik."
+      "required_resolution": "Scheid brongetrouwheid van zelfstandige toelating en beoordeel per type welke juridische informatie vereist is voor het beoogde gebruik.",
+      "decision_ref": "contract-decisions.json#C05",
+      "review_status": "author_resolution_proposed_approval_pending"
     },
     {
       "id": "C06",
       "scope": "F14.P03.C02 en onderzoeksonderbouwing",
       "observation": "Een bronverwijzing alleen is geen passende methode of bewijs voor een specifieke bevinding.",
-      "required_resolution": "Controleer werkelijke methode, uitkomst en reikwijdte. Onbekende methode blijft open, geen empirische claim op basis van synthetische voorbeelden."
+      "required_resolution": "Controleer werkelijke methode, uitkomst en reikwijdte. Onbekende methode blijft open, geen empirische claim op basis van synthetische voorbeelden.",
+      "decision_ref": "contract-decisions.json#C06",
+      "review_status": "author_resolution_proposed_approval_pending"
     },
     {
       "id": "C07",
       "scope": "F03.P07.C05 en F08.P05",
       "observation": "Alternatieve routes en taakvarianten mogen niet automatisch als gelijkwaardige prestaties worden beschouwd.",
-      "required_resolution": "Onderbouw dezelfde beoogde handeling en relevant veranderde voorwaarden; bewaak oorspronkelijke identiteit en relatiecontext."
+      "required_resolution": "Onderbouw dezelfde beoogde handeling en relevant veranderde voorwaarden; bewaak oorspronkelijke identiteit en relatiecontext.",
+      "decision_ref": "contract-decisions.json#C07",
+      "review_status": "author_resolution_proposed_approval_pending"
     },
     {
       "id": "C08",
       "scope": "F06.P01 en didactisch model",
       "observation": "Bestaand profiel verplicht roles en decisions voor elk model; bronmodellen kunnen verschillen in formele rollen of beslismomenten.",
-      "required_resolution": "Bronstructuur behouden, ontbreken expliciet brongebonden vaststellen; geen fase of besluit verzinnen om een veld te vullen. Profielwijziging alleen via expliciete versiebeoordeling."
+      "required_resolution": "Bronstructuur behouden, ontbreken expliciet brongebonden vaststellen; geen fase of besluit verzinnen om een veld te vullen. Profielwijziging alleen via expliciete versiebeoordeling.",
+      "decision_ref": "contract-decisions.json#C08",
+      "review_status": "author_resolution_proposed_approval_pending"
     }
   ],
   "limitations": [
     "Niet alle inhoudelijke eisen van de 23 mastercontracten zijn al machineleesbaar op veldniveau verbonden.",
     "De 29 voorstellen zijn niet vrijgegeven; alle 328 niet-geactiveerde typen blijven geblokkeerd.",
     "Geen nieuwe records gegenereerd. Geen onafhankelijke didactische of juridische beoordeling."
-  ]
+  ],
+  "contract_decisions_ref": "contract-decisions.json"
 }

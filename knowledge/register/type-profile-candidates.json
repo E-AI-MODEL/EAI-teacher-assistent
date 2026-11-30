@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0-candidate",
+  "version": "0.4.0-candidate",
   "taxonomy_version": "0.2.0-candidate",
   "base_quality_profile_version": "0.3.0-candidate",
   "supplementary_profile_version": "0.2.0-candidate",
@@ -69,15 +69,16 @@
           "definition": "Examenprogramma en versie"
         },
         {
-          "key": "exam_assignment",
-          "definition": "CE/SE-label of expliciet onbekend volgens bron"
-        },
-        {
           "key": "legal_applicability",
           "definition": "Rechtsgebied, status en cohortvoorwaarden"
         }
       ],
-      "additional_conditional": [],
+      "additional_conditional": [
+        {
+          "key": "exam_assignment",
+          "definition": "CE/SE-toewijzing volgens identificeerbare bron en relevante context. Waarde nodig wanneer het doel juridisch wordt toegepast voor CE/SE; ontbrekende broninformatie krijgt status unknown en blokkeert die toelating. Niet van toepassing uitsluitend met inhoudelijke reden bij gebruik waarvoor deze toewijzing niet relevant is."
+        }
+      ],
       "type_acceptance": "Eindtermnummer en tekst horen bij het vermelde examenprogramma; CE/SE en toepasselijkheid volgen de bron of blijven expliciet onbekend.",
       "review_status": "author_candidate_not_independently_reviewed",
       "production_admitted": false,
@@ -1986,7 +1987,12 @@
       "nearest_existing_contract_group": "microstructure",
       "profile_version": "0.3.0-candidate",
       "mapping_rationale": "Kleine operatie of route binnen grotere handeling; relatie en volgorde alleen waar onderbouwd.",
-      "additional_required": [],
+      "additional_required": [
+        {
+          "key": "comparison_scope",
+          "definition": "De relevante handeling die bij beide routes beoogd wordt, de afwijkende uitvoeringsvoorwaarden en de grens van vergelijkbaarheid. Gelijkwaardigheid alleen met afzonderlijke inhoudelijke onderbouwing."
+        }
+      ],
       "additional_conditional": [],
       "type_acceptance": "De alternatieve uitvoeringsroute toont een andere geldige manier om dezelfde relevante handeling uit te voeren.",
       "review_status": "author_candidate_not_independently_reviewed",
@@ -2034,7 +2040,12 @@
       "nearest_existing_contract_group": "goal",
       "profile_version": "0.3.0-candidate",
       "mapping_rationale": "Doelstructuur, brondoel en afgeleide doelen worden niet vermengd.",
-      "additional_required": [],
+      "additional_required": [
+        {
+          "key": "goal_origin",
+          "definition": "Werkelijke doelherkomst: officieel brongebonden, afgeleid of lokaal ontworpen. Identiteit en versie van de oorspronkelijke bron of het eigen bewaarde ontwerp; geen verzonnen officiële bron."
+        }
+      ],
       "additional_conditional": [],
       "type_acceptance": "Het afgeleide leerdoel heeft een herleidbare bronrelatie en verklaart wat is afgeleid en wat gelijk blijft.",
       "review_status": "author_candidate_not_independently_reviewed",
@@ -2061,7 +2072,12 @@
       "nearest_existing_contract_group": "goal",
       "profile_version": "0.3.0-candidate",
       "mapping_rationale": "Doelstructuur, brondoel en afgeleide doelen worden niet vermengd.",
-      "additional_required": [],
+      "additional_required": [
+        {
+          "key": "goal_origin",
+          "definition": "Werkelijke doelherkomst: officieel brongebonden, afgeleid of lokaal ontworpen. Identiteit en versie van de oorspronkelijke bron of het eigen bewaarde ontwerp; geen verzonnen officiële bron."
+        }
+      ],
       "additional_conditional": [],
       "type_acceptance": "Het lesdoel maakt voor een afgebakende activiteit duidelijk wat de leerling of andere bedoelde actor moet kunnen of leren.",
       "review_status": "author_candidate_not_independently_reviewed",
@@ -2082,7 +2098,12 @@
       "nearest_existing_contract_group": "goal",
       "profile_version": "0.3.0-candidate",
       "mapping_rationale": "Doelstructuur, brondoel en afgeleide doelen worden niet vermengd.",
-      "additional_required": [],
+      "additional_required": [
+        {
+          "key": "goal_origin",
+          "definition": "Werkelijke doelherkomst: officieel brongebonden, afgeleid of lokaal ontworpen. Identiteit en versie van de oorspronkelijke bron of het eigen bewaarde ontwerp; geen verzonnen officiële bron."
+        }
+      ],
       "additional_conditional": [],
       "type_acceptance": "Het deelleerdoel toont welke afgebakende bijdrage het levert aan een groter doel.",
       "review_status": "author_candidate_not_independently_reviewed",
@@ -2103,7 +2124,12 @@
       "nearest_existing_contract_group": "goal",
       "profile_version": "0.3.0-candidate",
       "mapping_rationale": "Doelstructuur, brondoel en afgeleide doelen worden niet vermengd.",
-      "additional_required": [],
+      "additional_required": [
+        {
+          "key": "goal_origin",
+          "definition": "Werkelijke doelherkomst: officieel brongebonden, afgeleid of lokaal ontworpen. Identiteit en versie van de oorspronkelijke bron of het eigen bewaarde ontwerp; geen verzonnen officiële bron."
+        }
+      ],
       "additional_conditional": [],
       "type_acceptance": "Het vaardigheidsdoel benoemt de beoogde menselijke handeling en de voorwaarden van uitvoering.",
       "review_status": "author_candidate_not_independently_reviewed",
@@ -2124,7 +2150,12 @@
       "nearest_existing_contract_group": "goal",
       "profile_version": "0.3.0-candidate",
       "mapping_rationale": "Doelstructuur, brondoel en afgeleide doelen worden niet vermengd.",
-      "additional_required": [],
+      "additional_required": [
+        {
+          "key": "goal_origin",
+          "definition": "Werkelijke doelherkomst: officieel brongebonden, afgeleid of lokaal ontworpen. Identiteit en versie van de oorspronkelijke bron of het eigen bewaarde ontwerp; geen verzonnen officiële bron."
+        }
+      ],
       "additional_conditional": [],
       "type_acceptance": "Het procesdoel benoemt welke wijze van handelen of leren beoogd wordt en hoe die zichtbaar kan worden.",
       "review_status": "author_candidate_not_independently_reviewed",
@@ -7549,8 +7580,18 @@
       "nearest_existing_contract_group": "source",
       "profile_version": "0.3.0-candidate",
       "mapping_rationale": "Brongebonden bevinding, bewering, onderbouwing, tegenbewijs of beperking.",
-      "additional_required": [],
-      "additional_conditional": [],
+      "additional_required": [
+        {
+          "key": "observed_outcome",
+          "definition": "Daadwerkelijk in de bron gerapporteerde uitkomst, met gemeten grootheid of beschreven kwalitatieve bevinding, onderzochte deelnemers/context en relevante meetomstandigheden. Geen effectclaim uit alleen bronvermelding."
+        }
+      ],
+      "additional_conditional": [
+        {
+          "key": "comparison_basis",
+          "definition": "Feitelijke vergelijkingsconditie, tijdstip en grond voor de afgebakende vergelijking indien een verschil of effect wordt geclaimd; geen fictieve controlegroep."
+        }
+      ],
       "type_acceptance": "De onderzoeksbevinding benoemt de feitelijke uitkomst, onderzochte context, relevante methode en grenzen van de uitspraak.",
       "review_status": "author_candidate_not_independently_reviewed",
       "production_admitted": false,
@@ -7760,5 +7801,6 @@
   ],
   "semantic_checks_status": "author_written_not_independently_reviewed",
   "semantic_checks_policy": "Per recordcategorie een concrete inhoudelijke toetsvraag met afkeurgrens. Dit zijn instructies voor inhoudelijke beoordeling, geen automatisch bewezen semantische kwaliteit. Relevantie en betekenis zijn leidend; geen minimumlengte, aantal voorbeelden of modelgebonden eis. Niet-toepasselijke inhoud niet afdwingen; bij botsing met bestaande contracten geen toelating totdat expliciet beoordeeld.",
-  "field_applicability_policy": "required_conditional_values specificeert uitsluitend waar een bestaand voorwaardelijk veld door de definitie van het betreffende recordtype noodzakelijk is. Het veld houdt zijn statusstructuur maar moet daar status value met concrete inhoud hebben. Voor andere typen blijft toepasselijkheid individueel te beoordelen. Geen wijziging van actieve pilotprofielen of automatische toelating."
+  "field_applicability_policy": "required_conditional_values specificeert uitsluitend waar een bestaand voorwaardelijk veld door de definitie van het betreffende recordtype noodzakelijk is. Het veld houdt zijn statusstructuur maar moet daar status value met concrete inhoud hebben. Voor andere typen blijft toepasselijkheid individueel te beoordelen. Geen wijziging van actieve pilotprofielen of automatische toelating. Voorgestelde aanvullingen voor doelherkomst, juridische CE/SE-toepassing, onderzoeksbevinding en alternatieve route zijn beschreven in contract-decisions.json; zij veranderen de actieve proef niet.",
+  "contract_decisions_ref": "contract-decisions.json"
 }
