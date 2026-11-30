@@ -1,0 +1,182 @@
+{
+  "batch": "source-expansion-002-dictionary-actions",
+  "as_of": "2026-11-30",
+  "source_count": 14,
+  "locator_count": 197,
+  "sources": [
+    {
+      "id": "EAI-standard:137069b823873b8bcf42979bcf8e9371052d26a2",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "LICENSE",
+      "blob_sha": "137069b823873b8bcf42979bcf8e9371052d26a2",
+      "local_path": "source-versions/EAI-standard/LICENSE",
+      "byte_size": 10280,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 0
+    },
+    {
+      "id": "EAI-standard:fcbe82fcb1f7c04b08f74928f5003833d63382de",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "NOTICE",
+      "blob_sha": "fcbe82fcb1f7c04b08f74928f5003833d63382de",
+      "local_path": "source-versions/EAI-standard/NOTICE",
+      "byte_size": 646,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 0
+    },
+    {
+      "id": "EAI-standard:aa8f47d3231e93a60a897688285073335a0dbcbe",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "dictionary/README.md",
+      "blob_sha": "aa8f47d3231e93a60a897688285073335a0dbcbe",
+      "local_path": "source-versions/EAI-standard/dictionary/README.md",
+      "byte_size": 6914,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 0
+    },
+    {
+      "id": "EAI-standard:de93fc3ce2aac7a0de1c6a1cf9dab6680e231698",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "dictionary/dictionary.schema.json",
+      "blob_sha": "de93fc3ce2aac7a0de1c6a1cf9dab6680e231698",
+      "local_path": "source-versions/EAI-standard/dictionary/dictionary.schema.json",
+      "byte_size": 5616,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 0
+    },
+    {
+      "id": "EAI-standard:40fab8327d1502ad34d014107331cdb11a56c7da",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "dictionary/en.md",
+      "blob_sha": "40fab8327d1502ad34d014107331cdb11a56c7da",
+      "local_path": "source-versions/EAI-standard/dictionary/en.md",
+      "byte_size": 63127,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 0
+    },
+    {
+      "id": "EAI-standard:1ea1341db8ad88901de9819bbf1fab8075fdbb13",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "dictionary/nl.md",
+      "blob_sha": "1ea1341db8ad88901de9819bbf1fab8075fdbb13",
+      "local_path": "source-versions/EAI-standard/dictionary/nl.md",
+      "byte_size": 66408,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 0
+    },
+    {
+      "id": "EAI-standard:88a2b4b82dfc8dbb9a77285c3bf2bcc0fdfb1609",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "dictionary/sector-terms.schema.json",
+      "blob_sha": "88a2b4b82dfc8dbb9a77285c3bf2bcc0fdfb1609",
+      "local_path": "source-versions/EAI-standard/dictionary/sector-terms.schema.json",
+      "byte_size": 2148,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 0
+    },
+    {
+      "id": "EAI-standard:0c036868cdef70f0f42326295b9f067aa03bce5b",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "dictionary/sector-terms.yaml",
+      "blob_sha": "0c036868cdef70f0f42326295b9f067aa03bce5b",
+      "local_path": "source-versions/EAI-standard/dictionary/sector-terms.yaml",
+      "byte_size": 9923,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 13
+    },
+    {
+      "id": "EAI-standard:36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "dictionary/terms.yaml",
+      "blob_sha": "36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+      "local_path": "source-versions/EAI-standard/dictionary/terms.yaml",
+      "byte_size": 97709,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 81
+    },
+    {
+      "id": "EAI-standard:a1002e2e1e98af341c295413434ccc1c949cc972",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "registries/human-actions/README.md",
+      "blob_sha": "a1002e2e1e98af341c295413434ccc1c949cc972",
+      "local_path": "source-versions/EAI-standard/registries/human-actions/README.md",
+      "byte_size": 2526,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 0
+    },
+    {
+      "id": "EAI-standard:8901fad1aba9e252104a54d85a60525bbfec986a",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "registries/human-actions/nl/part-01.json",
+      "blob_sha": "8901fad1aba9e252104a54d85a60525bbfec986a",
+      "local_path": "source-versions/EAI-standard/registries/human-actions/nl/part-01.json",
+      "byte_size": 11065,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 26
+    },
+    {
+      "id": "EAI-standard:97dfc428a8cb988cfcc25031492f01a92286c8b7",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "registries/human-actions/nl/part-02.json",
+      "blob_sha": "97dfc428a8cb988cfcc25031492f01a92286c8b7",
+      "local_path": "source-versions/EAI-standard/registries/human-actions/nl/part-02.json",
+      "byte_size": 10752,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 26
+    },
+    {
+      "id": "EAI-standard:8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "registries/human-actions/nl/part-03.json",
+      "blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "local_path": "source-versions/EAI-standard/registries/human-actions/nl/part-03.json",
+      "byte_size": 10633,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 26
+    },
+    {
+      "id": "EAI-standard:e058c45eec08eeb41306d622db7f9677f3c69e00",
+      "repository": "E-AI-MODEL/EAI-standard",
+      "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7",
+      "source_path": "registries/human-actions/nl/part-04.json",
+      "blob_sha": "e058c45eec08eeb41306d622db7f9677f3c69e00",
+      "local_path": "source-versions/EAI-standard/registries/human-actions/nl/part-04.json",
+      "byte_size": 10362,
+      "rights": "Apache-2.0; LICENSE and NOTICE preserved",
+      "status": "preserved_unmodified_not_semantically_reviewed",
+      "locator_count": 25
+    }
+  ],
+  "limitations": [
+    "Source preservation; dictionary renderings and canonical YAML may repeat the same content",
+    "YAML locators are line indexes, not a fully parsed semantic collection",
+    "No mandatory EAI classification in the independent VO knowledgebank",
+    "No independent semantic review"
+  ]
+}
