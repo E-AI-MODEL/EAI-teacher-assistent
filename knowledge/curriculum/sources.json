@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-candidate",
+  "version": "0.2.0-candidate",
   "sources": [
     {
       "id": "stb-2021-521-bijlage-1",
@@ -111,6 +111,243 @@
       "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-20008",
       "status": "publication_metadata_verified_full_decision_pending",
       "note": "Besluit van 27 mei, gepubliceerd 5 juni 2026; volledige besluittekst nog niet geïmporteerd."
+    },
+    {
+      "id": "BWBR0022061-2026-10-01",
+      "role": "statutory_consolidated_exam_programmes",
+      "url": "https://wetten.overheid.nl/BWBR0022061/2026-10-01",
+      "version": "2026-10-01",
+      "status": "consolidated_publication_snapshot",
+      "manifest_path": "upper-secondary/as-is-manifest.json",
+      "rights": "Wettelijke regeling; bronvermelding en oorspronkelijke betekenis behouden."
+    },
+    {
+      "id": "stcrt-2026-33642",
+      "role": "statutory_exam_programme_amendment",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html",
+      "publication_date": "2026-09-30",
+      "status": "source_sections_preserved",
+      "manifest_path": "upper-secondary/amendment-manifest.json",
+      "rights": "Wettelijke publicatie"
+    },
+    {
+      "id": "BWBR0038193:2026-10-01",
+      "role": "statutory_vocational_electives",
+      "url": "https://wetten.overheid.nl/BWBR0038193/2026-10-01",
+      "version": "2026-10-01",
+      "status": "source_sections_preserved",
+      "manifest_path": "vocational-electives/manifest.json",
+      "rights": "Wettelijke publicatie"
+    },
+    {
+      "id": "KD-SLO-01",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-nederlands/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen Nederlands",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-02",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-rekenen/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen rekenen en wiskunde",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-03",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen burgerschap",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-04",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-digitale/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen digitale geletterdheid",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-05",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-bewegen/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen bewegen en sport",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-06",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-kunst/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen kunst en cultuur",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-07",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-mens/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen mens en maatschappij",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-08",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-mens-0/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen mens en natuur",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-09",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-moderne/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen moderne vreemde talen",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-10",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/def-conceptkerndoelen-ned-gebarentaal/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "kerndoelen Nederlandse Gebarentaal (definitief concept)",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "KD-SLO-11",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-friese/",
+      "status": "source_page_identified_not_imported",
+      "phase": "onderbouw",
+      "label": "definitieve conceptkerndoelen Friese taal en cultuur",
+      "legal_status": "verify_per_edition_and_jurisdiction",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-01",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-friese-taal-cultuur/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Definitieve concept-examenprogramma's Friese taal en cultuur",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-02",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-klassieke-talen/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Definitieve concept-examenprogramma's klassieke talen",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-03",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-maatschappijleer/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Definitieve concept-examenprogramma's maatschappijleer",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-04",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-moderne-vreemde-talen/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Definitieve en conceptexamenpr. moderne vreemde talen",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-05",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-natuurwetenschappelijke/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Definitieve en conceptexamenpr. natuurwetenschappelijke vakken",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-06",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-nederlands/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Definitieve concept-examenprogramma's Nederlands",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-07",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-wiskunde/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Definitieve en conceptexamenprogramma's wiskunde",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-08",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-bewegen-sport/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Concept-examenprogramma's bewegen en sport",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-09",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-kunst-cultuur/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Concept-examenprogramma's kunst en cultuur",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
+    },
+    {
+      "id": "EX-SLO-10",
+      "role": "renewal_source_page",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-mens-maatschappij/",
+      "status": "source_page_identified_not_imported",
+      "phase": "bovenbouw",
+      "label": "Concept-examenprogramma's mens en maatschappij",
+      "legal_status": "verify_per_programme_and_cohort",
+      "source_index_path": "upper-secondary/renewal-source-index.json"
     }
   ]
 }

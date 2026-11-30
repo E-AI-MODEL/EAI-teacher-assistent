@@ -1,0 +1,139 @@
+{
+  "version": "0.2.0-candidate",
+  "as_of": "2026-11-30",
+  "base_commit": "f30c2c2c13d388fd8bbfffc1fd873ea41d8e5d0f",
+  "path_base": "knowledge/",
+  "master_register": "register/MASTER.md",
+  "master_source_blobs": {
+    "register/MASTER.md": "d50a0263fd698870cd262209c912c97015facfba",
+    "register/classifications-and-indexes.json": "f375fff275e567d8eafada1237c1e8126061fb27",
+    "register/families-01-07.json": "4f5eb3346cb30379356ad750c8be5877c0c3127f",
+    "register/families-08-14.json": "65c0abfbc2126dd13e996dcc4727a647d94b736c",
+    "register/record-contracts.json": "8eb963300821f2e41f66d7c4de8702c8f7b82f95",
+    "register/relations.json": "62a532e9ddc1bf42f61ff3a803fca3e5c62ad9d4"
+  },
+  "source_index": "register/source-index.json",
+  "type_profile_status": "register/record-type-profile-status.json",
+  "curriculum_versions": "curriculum/views.json",
+  "coverage": [
+    "curriculum/coverage.json",
+    "curriculum/upper-secondary/coverage.json"
+  ],
+  "collections": [
+    {
+      "id": "first-source-collections",
+      "pr": 7,
+      "status": "source_archive",
+      "manifests": [
+        "data/manifest.json"
+      ],
+      "indexes": [
+        "data/catalog.json"
+      ],
+      "counts": {
+        "catalog_records": 881
+      },
+      "taxonomy_ref": "data/catalog.json"
+    },
+    {
+      "id": "pilot-general-001",
+      "pr": 8,
+      "status": "candidate_not_released",
+      "manifests": [
+        "candidates/pilot-general-001.manifest.json"
+      ],
+      "indexes": [
+        "candidates/pilot-general-001.json",
+        "register/active-type-profiles.json"
+      ],
+      "counts": {
+        "records": 10,
+        "relations": 8
+      },
+      "taxonomy_ref": "register/record-type-profile-status.json"
+    },
+    {
+      "id": "curriculum-underbouw",
+      "pr": 9,
+      "status": "statutory_and_historical_source_candidates",
+      "manifests": [
+        "curriculum/sources.json",
+        "curriculum/crosswalk-version-lock.json"
+      ],
+      "indexes": [
+        "curriculum/goals-baseline-2006.json",
+        "curriculum/goals-revised-2026.json",
+        "curriculum/crosswalk-2006-2026.json"
+      ],
+      "counts": {
+        "baseline_goals": 58,
+        "revised_goals": 17,
+        "revised_subgoals": 38,
+        "candidate_relations": 42,
+        "historical_source_items": 174,
+        "historical_nodes": 170
+      },
+      "taxonomy_ref": "register/curriculum-taxonomy-links.json"
+    },
+    {
+      "id": "curriculum-bovenbouw",
+      "pr": 10,
+      "status": "source_archive_and_extracted_candidates",
+      "manifests": [
+        "curriculum/upper-secondary/as-is-manifest.json",
+        "curriculum/upper-secondary/amendment-manifest.json"
+      ],
+      "indexes": [
+        "curriculum/upper-secondary/revised-vmbo-math-endterms.json",
+        "curriculum/upper-secondary/renewal-source-index.json",
+        "curriculum/upper-secondary/transition-register.json"
+      ],
+      "counts": {
+        "consolidated_sections": 117,
+        "amendment_sections": 19,
+        "math_endterms": 125
+      },
+      "taxonomy_ref": "register/curriculum-taxonomy-links.json"
+    },
+    {
+      "id": "curriculum-keuzevakken",
+      "pr": 11,
+      "status": "source_archive_normalization_pending",
+      "manifests": [
+        "curriculum/vocational-electives/manifest.json"
+      ],
+      "indexes": [],
+      "counts": {
+        "source_sections": 228,
+        "table_bearing_programme_candidates": 198
+      },
+      "taxonomy_ref": null,
+      "remaining": "Doelrecords en specifieke taxonomie na normalisatie; geen stilzwijgende bronclassificatie."
+    },
+    {
+      "id": "source-expansion-002",
+      "pr": 12,
+      "status": "source_archive",
+      "manifests": [
+        "source-expansion-002/ssot-hub-manifest.json",
+        "source-expansion-002/standard-dictionary-actions-manifest.json",
+        "source-expansion-002/standard-registry-manifest.json"
+      ],
+      "indexes": [
+        "source-expansion-002/ssot-hub-locators.json",
+        "source-expansion-002/standard-dictionary-actions-locators.json",
+        "source-expansion-002/standard-registry-locators.json",
+        "source-expansion-002/ssot-hub-inventory.json",
+        "source-expansion-002/standard-inventory.json"
+      ],
+      "counts": {
+        "source_files": 39,
+        "locators": 814
+      },
+      "taxonomy_ref": "register/source-locator-taxonomy-index.json"
+    }
+  ],
+  "policy": "Alle zes bron- en kandidaatcollecties zijn vindbaar. Aantallen verschillende teleenheden niet optellen als kennisomvang of landelijke dekking. Geen productie- of effectclaim. Geen nieuwe import totdat integratie en toelatingscontroles beoordeeld zijn.",
+  "record_contract_addendum": "register/record-contracts-addendum.json",
+  "type_profile_contract_map": "register/type-profile-candidates.json"
+}

@@ -33,3 +33,7 @@ De platformonafhankelijke selectiefunctie staat in `knowledge/engineering/curric
 ## Veroudering van relaties voorkomen
 
 [Vergelijkingsmomentopname](crosswalk-version-lock.json) bewaart de precieze betekenisdragende invoer en vier bronblobhashes. De [uitgevoerde regressies](version-lock-test-results.json) toetsen wijzigingen van tekst (ook onder hetzelfde nummer), actor, niveau, aanvullende rijen, toepassingsregels en koppelingen. Herhaal met `node knowledge/engineering/curriculum/test-version-lock.mjs`. Een wijziging vraagt herbeoordeling. Een ongewijzigde kandidaatrelatie is nog altijd geen goedgekeurde kennisoverdracht. Dit is een controlehulpmiddel, niet een afhankelijkheid voor gebruik van de gegevens.
+
+## Samengevoegde broncollecties
+
+De bovenbouwregeling (117 bronsecties), wettelijke wijziging (19 bronsecties, 125 wiskunde-eindtermen) en beroepsgerichte keuzevakken (228 bronsecties) zijn nu gekoppeld via de [gezamenlijke bronindex](../register/source-index.json). De [curriculumtaxonomiekoppelingen](../register/curriculum-taxonomy-links.json) omvatten de geëxtraheerde doelen en kandidaatvergelijkingen. De editie `revised_2027` is geregistreerd, zonder automatische cohortselectie. De oorspronkelijke onderbouwselectie verandert niet. Normalisatie van overige doelen en landelijke dekking blijven open.

@@ -1,0 +1,2582 @@
+{
+  "version": "0.5.0-candidate",
+  "as_of": "2026-11-30",
+  "status": "historical_fit_review_superseded_by_contract_addendum",
+  "source_basis": [
+    {
+      "path": "knowledge/VISION.md",
+      "blob_sha": "2eb6fd5d6d669c957516df465b3564e630145ce8"
+    },
+    {
+      "path": "knowledge/PLAN-VAN-AANPAK.md",
+      "blob_sha": "5ff5d296f684de3755ad3320797514e8a11d890a",
+      "sections": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "path": "knowledge/register/MASTER.md",
+      "blob_sha": "d50a0263fd698870cd262209c912c97015facfba"
+    },
+    {
+      "path": "knowledge/register/record-contracts.json",
+      "blob_sha": "8eb963300821f2e41f66d7c4de8702c8f7b82f95"
+    },
+    {
+      "path": "knowledge/register/quality-profiles.json",
+      "blob_sha": "9a348d1aa38b39f1b3a19f75d89913e78014d0d8"
+    }
+  ],
+  "policy": "Dit is een inhoudelijke zelfreview van de 29 aanvullende voorstellen tegen de bevroren 23 contractgroepen. Een specialisatievoorstel is geen bewezen contractconformiteit of goedgekeurde uitbreiding. Scope-uitbreiding vraagt een expliciet besluit; geen stilzwijgende vrijstelling of wijziging van de master. Niet-toepasselijke inhoud niet verzinnen. Geen EAI-classificaties of scores als algemene eis.",
+  "counts": {
+    "reviewed_profiles": 29,
+    "affected_types": 176,
+    "specialization_candidates": 11,
+    "scope_extension_candidates": 18,
+    "required_conditional_type_field_pairs": 21,
+    "approved": 0,
+    "fit_reviewed_profiles": 29,
+    "fit_reviewed_master_requirements": 198
+  },
+  "review_rows": [
+    {
+      "profile_id": "curriculum_reference",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "goal",
+      "master_requirements": [
+        "Doelbron",
+        "oorspronkelijke formulering",
+        "verhelderde formulering",
+        "context",
+        "beoogde kennis",
+        "beoogde handeling",
+        "afbakening"
+      ],
+      "master_constraint": "Bewaar bronformulering; afgeleide doelen wijzigen de bron niet.",
+      "material_difference": "Niveauomschrijving is niet één doel; source_goal_ref, beoogde handeling en doelafleiding zouden zonder afzonderlijk doel geforceerd zijn.",
+      "proposed_resolution": "Bewaar niveau-identiteit, descriptoren, bronversie en toepassingsgrond; aparte doelverwijzing alleen indien inhoudelijk aanwezig.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F01.P03.C04"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doelbron",
+            "coverage": "related_direct_field",
+            "fields": [
+              "source_id",
+              "source_version"
+            ]
+          },
+          {
+            "master_requirement": "oorspronkelijke formulering",
+            "coverage": "related_direct_field",
+            "fields": [
+              "original_description"
+            ]
+          },
+          {
+            "master_requirement": "verhelderde formulering",
+            "coverage": "scope_gap",
+            "reason": "Een niveauomschrijving is geen verhelderd individueel doel."
+          },
+          {
+            "master_requirement": "context",
+            "coverage": "related_direct_field",
+            "fields": [
+              "domain_scope",
+              "applicability_basis"
+            ]
+          },
+          {
+            "master_requirement": "beoogde kennis",
+            "coverage": "scope_gap",
+            "reason": "Descriptoren kunnen meerdere kenniselementen bevatten; geen enkel beoogd kennisobject verplicht."
+          },
+          {
+            "master_requirement": "beoogde handeling",
+            "coverage": "scope_gap",
+            "reason": "Een niveau kan meerdere verschillende handelingen beschrijven."
+          },
+          {
+            "master_requirement": "afbakening",
+            "coverage": "related_direct_field",
+            "fields": [
+              "interpretation_limits"
+            ]
+          }
+        ],
+        "decision": "Bewaar het kader als bronobject; koppel afzonderlijke doelrecords. Source kan een ondersteunde uitspraak vastleggen maar niet het gehele kader zonder claim. Geen geforceerd goal-contract.",
+        "positive_case": "Een ontworpen referentiekader voor meten onderscheidt lengtes aflezen in cm en omrekenen naar m; beide descriptoren behouden hun kaderversie.",
+        "rejection_case": "Schoolsoort 3 havo wordt zonder bron of prestatie omgezet in een vastgesteld referentieniveau.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "curriculum_programme",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "goal",
+      "master_requirements": [
+        "Doelbron",
+        "oorspronkelijke formulering",
+        "verhelderde formulering",
+        "context",
+        "beoogde kennis",
+        "beoogde handeling",
+        "afbakening"
+      ],
+      "master_constraint": "Bewaar bronformulering; afgeleide doelen wijzigen de bron niet.",
+      "material_difference": "Een programma of syllabus heeft samenstellende doelen en documentstructuur, niet één oorspronkelijke doelzin.",
+      "proposed_resolution": "Bronstructuur en componenten blijven onderscheiden van afgeleide doelen; CE/SE en overgangsrecht alleen brongebonden.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F01.P03.C05",
+        "F01.P03.C07",
+        "F01.P03.C08"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doelbron",
+            "coverage": "related_direct_field",
+            "fields": [
+              "source_id",
+              "source_version"
+            ]
+          },
+          {
+            "master_requirement": "oorspronkelijke formulering",
+            "coverage": "related_direct_field",
+            "fields": [
+              "original_structure"
+            ]
+          },
+          {
+            "master_requirement": "verhelderde formulering",
+            "coverage": "scope_gap",
+            "reason": "Een documentstructuur is geen verhelderde doelzin."
+          },
+          {
+            "master_requirement": "context",
+            "coverage": "related_direct_field",
+            "fields": [
+              "programme_scope",
+              "applicability_basis"
+            ]
+          },
+          {
+            "master_requirement": "beoogde kennis",
+            "coverage": "scope_gap",
+            "reason": "Kennis behoort bij afzonderlijke doelrecords."
+          },
+          {
+            "master_requirement": "beoogde handeling",
+            "coverage": "scope_gap",
+            "reason": "Handelingen behoren bij afzonderlijke doelrecords."
+          },
+          {
+            "master_requirement": "afbakening",
+            "coverage": "related_direct_field",
+            "fields": [
+              "legal_status",
+              "applicability_basis"
+            ]
+          }
+        ],
+        "decision": "Behoud programma, syllabus en domein als bron- of samenstellingsobjecten. De doelen volgen goal. Source registreert een claim, niet de volledige programmatische structuur.",
+        "positive_case": "Een ontworpen oefenprogramma wiskunde v1 bevat domeinen meten en verhoudingen; ieder domein heeft eigen doelidentiteiten. Geen wettelijke status.",
+        "rejection_case": "Een programmatitel wordt als leerdoel opgeslagen en een examencohort wordt zonder bron aangewezen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "learning_route",
+      "profile_version": "0.2.0-candidate",
+      "master_contract_id": "goal",
+      "master_requirements": [
+        "Doelbron",
+        "oorspronkelijke formulering",
+        "verhelderde formulering",
+        "context",
+        "beoogde kennis",
+        "beoogde handeling",
+        "afbakening"
+      ],
+      "master_constraint": "Bewaar bronformulering; afgeleide doelen wijzigen de bron niet.",
+      "material_difference": "Een route is een netwerk van doelen en handelingen; de verplichte formulering van één leerdoel dekt dat niet.",
+      "proposed_resolution": "Verbinding en volgorde motiveren; oorspronkelijke doelen blijven apart. Instapvoorwaarden mogen geen ononderbouwde voorkennisketen worden.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F01.P03.C06",
+        "F05.P03.C01",
+        "F05.P03.C02",
+        "F05.P03.C03",
+        "F05.P03.C04"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doelbron",
+            "coverage": "scope_gap",
+            "reason": "Een route heeft meerdere doelbronnen; die staan bij componenten."
+          },
+          {
+            "master_requirement": "oorspronkelijke formulering",
+            "coverage": "scope_gap",
+            "reason": "Er is geen enkele oorspronkelijke doelzin voor de route."
+          },
+          {
+            "master_requirement": "verhelderde formulering",
+            "coverage": "scope_gap",
+            "reason": "Routefunctie is geen verhelderde formulering van één doel."
+          },
+          {
+            "master_requirement": "context",
+            "coverage": "related_direct_field",
+            "fields": [
+              "scope",
+              "entry_conditions"
+            ]
+          },
+          {
+            "master_requirement": "beoogde kennis",
+            "coverage": "scope_gap",
+            "reason": "Kenniselementen kunnen afzonderlijke componenten zijn."
+          },
+          {
+            "master_requirement": "beoogde handeling",
+            "coverage": "scope_gap",
+            "reason": "Een route bevat meerdere mogelijke handelingen."
+          },
+          {
+            "master_requirement": "afbakening",
+            "coverage": "related_direct_field",
+            "fields": [
+              "limitations",
+              "exit_conditions"
+            ]
+          }
+        ],
+        "decision": "Bewaar routeverbindingen met de bestaande relatietypen; een route als zelfstandig object valt niet volledig onder goal of prerequisite, dat laatste beschrijft één gekwalificeerde afhankelijkheid.",
+        "positive_case": "Voor breuken: vergelijk 1/2 en 1/3 via gelijke gehelen en vervolgens met gemeenschappelijke noemer. Een andere route gebruikt een getallenlijn.",
+        "rejection_case": "Een vaste volgorde van lesparagrafen wordt als noodzakelijke voorkennisketen opgeslagen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "education_context",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "configuration",
+      "master_requirements": [
+        "Doel",
+        "procespositie",
+        "actoren",
+        "beoogde menselijke handeling",
+        "bijdragen",
+        "grenzen",
+        "bewijsvoorwaarden"
+      ],
+      "master_constraint": "Met of zonder AI; beoogde en feitelijke bijdrage apart.",
+      "material_difference": "Een klascontext of materiële voorwaarde heeft niet noodzakelijk een doel, actorverdeling en beoogde menselijke handeling.",
+      "proposed_resolution": "Context beschrijven zonder verplicht een onderwijsconfiguratie of individuele leerlinggegevens te construeren.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F01.P05.C01",
+        "F01.P05.C02",
+        "F01.P05.C03",
+        "F01.P05.C04",
+        "F01.P05.C05",
+        "F01.P05.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "scope_gap",
+            "reason": "Een omgeving kan voor verschillende doelen gelden."
+          },
+          {
+            "master_requirement": "procespositie",
+            "coverage": "scope_gap",
+            "reason": "Een materiaaleis heeft geen verplichte lesfase."
+          },
+          {
+            "master_requirement": "actoren",
+            "coverage": "scope_gap",
+            "reason": "Context hoeft geen actorverdeling te bevatten."
+          },
+          {
+            "master_requirement": "beoogde menselijke handeling",
+            "coverage": "scope_gap",
+            "reason": "Context is niet noodzakelijk één handelingsconfiguratie."
+          },
+          {
+            "master_requirement": "bijdragen",
+            "coverage": "scope_gap",
+            "reason": "Bijdragen zijn pas bij de concrete toepassing bekend."
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "conditions",
+              "limitations"
+            ]
+          },
+          {
+            "master_requirement": "bewijsvoorwaarden",
+            "coverage": "scope_gap",
+            "reason": "Bewijsvoorwaarden horen bij taak of configuratie."
+          }
+        ],
+        "decision": "Bewaar algemene context en verbind haar met taken. Configuration en workform vragen concrete actoren en uitvoering; maak die niet verplicht voor ieder contextobject.",
+        "positive_case": "Bij aflezen van een maatcilinder is een vlakke ondergrond nodig; aflezen op ooghoogte beperkt parallax.",
+        "rejection_case": "Beschikbaarheid van een maatcilinder wordt als bewijs van uitgevoerde meetvaardigheid geregistreerd.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "representation",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "knowledge",
+      "master_requirements": [
+        "Definitie",
+        "inhoud",
+        "relaties",
+        "geldigheid",
+        "aannames",
+        "voorbeelden",
+        "tegenvoorbeelden"
+      ],
+      "master_constraint": "Geen ongecontroleerde formule of feit.",
+      "material_difference": "Vakinhoudelijke uitspraak, geldigheid en aannames zijn relevant, maar een beeld, tabel of grafiek vereist ook concrete representatie en leesconventies.",
+      "proposed_resolution": "Waarborg inhoudelijke juistheid, representatie en geldigheid; relateer aan het voorgestelde object, niet aan een fictieve bewering.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F02.P05.C01",
+        "F02.P05.C02",
+        "F02.P05.C03",
+        "F02.P05.C04",
+        "F02.P05.C05",
+        "F02.P05.C06",
+        "F02.P05.C07",
+        "F02.P05.C08"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_specialization",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Definitie",
+            "coverage": "common_field",
+            "fields": [
+              "definition_or_ref"
+            ]
+          },
+          {
+            "master_requirement": "inhoud",
+            "coverage": "direct_field",
+            "fields": [
+              "representation_content",
+              "interpretation"
+            ]
+          },
+          {
+            "master_requirement": "relaties",
+            "coverage": "direct_field",
+            "fields": [
+              "represented_content"
+            ]
+          },
+          {
+            "master_requirement": "geldigheid",
+            "coverage": "direct_field",
+            "fields": [
+              "scope",
+              "limitations"
+            ]
+          },
+          {
+            "master_requirement": "aannames",
+            "coverage": "conditional_field",
+            "fields": [
+              "assumptions"
+            ]
+          },
+          {
+            "master_requirement": "voorbeelden",
+            "coverage": "conditional_field",
+            "fields": [
+              "examples"
+            ]
+          },
+          {
+            "master_requirement": "tegenvoorbeelden",
+            "coverage": "conditional_field",
+            "fields": [
+              "counterexamples"
+            ]
+          }
+        ],
+        "decision": "Vakinhoud en interpretatie expliciet; geen afbeelding als vervanging voor betekenis.",
+        "positive_case": "Afstand-tijdgrafiek met punten (0 s,0 m),(1 s,2 m),(2 s,4 m); helling 2 m/s, uitsluitend het getoonde interval.",
+        "rejection_case": "Tijdas hernoemen naar minuten zonder waarden of helling aan te passen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "validity_condition",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "knowledge",
+      "master_requirements": [
+        "Definitie",
+        "inhoud",
+        "relaties",
+        "geldigheid",
+        "aannames",
+        "voorbeelden",
+        "tegenvoorbeelden"
+      ],
+      "master_constraint": "Geen ongecontroleerde formule of feit.",
+      "material_difference": "Geldigheid en tegenvoorbeelden staan al in het mastercontract, maar een zelfstandig voorwaarderecord heeft een specifieke bewering als referent.",
+      "proposed_resolution": "Relatie met de uitspraak, geldigheidsgrens en logische functie expliciet maken; geen eigen fictief doel of voorbeeld verplicht.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F02.P06.C01",
+        "F02.P06.C02",
+        "F02.P06.C03",
+        "F02.P06.C04",
+        "F02.P06.C05"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_specialization",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Definitie",
+            "coverage": "common_field",
+            "fields": [
+              "definition_or_ref"
+            ]
+          },
+          {
+            "master_requirement": "inhoud",
+            "coverage": "direct_field",
+            "fields": [
+              "condition_or_case",
+              "logical_role",
+              "rationale"
+            ]
+          },
+          {
+            "master_requirement": "relaties",
+            "coverage": "direct_field",
+            "fields": [
+              "statement_ref"
+            ]
+          },
+          {
+            "master_requirement": "geldigheid",
+            "coverage": "direct_field",
+            "fields": [
+              "scope",
+              "implication_limits"
+            ]
+          },
+          {
+            "master_requirement": "aannames",
+            "coverage": "conditional_field",
+            "fields": [
+              "assumptions"
+            ]
+          },
+          {
+            "master_requirement": "voorbeelden",
+            "coverage": "conditional_field",
+            "fields": [
+              "examples"
+            ]
+          },
+          {
+            "master_requirement": "tegenvoorbeelden",
+            "coverage": "conditional_field",
+            "fields": [
+              "counterexamples"
+            ]
+          }
+        ],
+        "decision": "Exacte uitspraak en logische geldigheidsgrens behouden.",
+        "positive_case": "a/b × b/a=1 voor a en b ongelijk aan nul; bij a=0 is b/a ongedefinieerd.",
+        "rejection_case": "De regel ook voor a=0 toepassen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "microstructure",
+      "master_requirements": [
+        "Beoogde menselijke operatie",
+        "actor",
+        "positie",
+        "benodigde kennis",
+        "beslismomenten",
+        "waarneembare uitvoering"
+      ],
+      "master_constraint": "Geen verplichte volgorde of één-op-één voorkenniskoppeling.",
+      "material_difference": "Het mastercontract beschrijft een menselijke operatie, actor, kennis, beslismomenten en uitvoering. Het bestaande kwaliteitsprofiel vereist een grotere ouderhandeling, wat voor een zelfstandige vaardigheid onjuist kan zijn.",
+      "proposed_resolution": "Behoud operationele betekenis en waarneembare uitvoering; ouderhandeling alleen indien aangetoond, kennis en beslissingen wanneer toepasselijk.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F03.P01.C01",
+        "F03.P01.C02",
+        "F03.P01.C03",
+        "F03.P01.C04",
+        "F03.P01.C05",
+        "F03.P01.C06",
+        "F03.P01.C07",
+        "F03.P02.C01",
+        "F03.P02.C02",
+        "F03.P02.C03",
+        "F03.P02.C04",
+        "F03.P02.C05",
+        "F03.P02.C06",
+        "F03.P03.C01",
+        "F03.P03.C02",
+        "F03.P03.C03",
+        "F03.P03.C04",
+        "F03.P03.C05",
+        "F03.P03.C06",
+        "F03.P04.C01",
+        "F03.P04.C02",
+        "F03.P04.C03",
+        "F03.P04.C04",
+        "F03.P04.C05",
+        "F03.P05.C01",
+        "F03.P05.C02",
+        "F03.P05.C03",
+        "F03.P05.C04",
+        "F03.P05.C05",
+        "F03.P06.C01",
+        "F03.P06.C02",
+        "F03.P06.C03",
+        "F03.P06.C04",
+        "F03.P06.C05",
+        "F03.P06.C06",
+        "F10.P01.C06",
+        "F12.P01.C01",
+        "F12.P01.C02",
+        "F12.P01.C03",
+        "F12.P01.C04",
+        "F12.P01.C05",
+        "F12.P01.C06",
+        "F12.P03.C01",
+        "F12.P03.C02",
+        "F12.P03.C03",
+        "F12.P03.C04"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Beoogde menselijke operatie",
+            "coverage": "related_direct_field",
+            "fields": [
+              "operation"
+            ]
+          },
+          {
+            "master_requirement": "actor",
+            "coverage": "related_direct_field",
+            "fields": [
+              "actor"
+            ]
+          },
+          {
+            "master_requirement": "positie",
+            "coverage": "scope_gap",
+            "reason": "Een zelfstandige vaardigheid heeft geen noodzakelijke ouderhandeling of positie binnen een microstructuur."
+          },
+          {
+            "master_requirement": "benodigde kennis",
+            "coverage": "related_conditional_field",
+            "fields": [
+              "required_knowledge"
+            ]
+          },
+          {
+            "master_requirement": "beslismomenten",
+            "coverage": "related_conditional_field",
+            "fields": [
+              "decision_points"
+            ]
+          },
+          {
+            "master_requirement": "waarneembare uitvoering",
+            "coverage": "related_direct_field",
+            "fields": [
+              "observable_execution"
+            ]
+          }
+        ],
+        "decision": "Microstructure blijft voor echte onderdelen. Goal beschrijft wat iemand moet leren, command een instructie; geen van beide vervangt de algemene handelingsdefinitie.",
+        "positive_case": "Een leerling brengt bij een debat een standpunt, relevante redenen en weerlegging naar voren. Argumenteren kan het zelfstandige leerdoel zijn.",
+        "rejection_case": "Het volledige argumenteren wordt zonder grotere ouderhandeling als microhandeling gelabeld.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "performance_descriptor",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "assessment",
+      "master_requirements": [
+        "Taak",
+        "beoordelingscriteria",
+        "geldige antwoorden",
+        "scorevoorwaarden",
+        "hulpmiddelen",
+        "grenzen"
+      ],
+      "master_constraint": "Geen universele beheersingsscore.",
+      "material_difference": "Het beoordelingscontract vraagt taak, beoordelingscriteria, geldige antwoorden, hulpmiddelen en grenzen. Een descriptor is een onderdeel van die beoordeling, niet een volledig instrument.",
+      "proposed_resolution": "Verbind criteria en hulpvoorwaarden met beschreven prestaties; geen score of fictieve tekortkoming afdwingen. Nieuwe criteriumuitkomsten moeten expliciet naar de beoordelingsgrond verwijzen.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F04.P04.C01",
+        "F04.P04.C02",
+        "F04.P04.C03",
+        "F04.P04.C04",
+        "F04.P04.C05",
+        "F11.P02.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Taak",
+            "coverage": "required_local_parent",
+            "fields": [
+              "assessment_ref"
+            ]
+          },
+          {
+            "master_requirement": "beoordelingscriteria",
+            "coverage": "direct_field",
+            "fields": [
+              "criterion_refs",
+              "criterion_results"
+            ]
+          },
+          {
+            "master_requirement": "geldige antwoorden",
+            "coverage": "required_local_parent",
+            "fields": [
+              "assessment_ref"
+            ]
+          },
+          {
+            "master_requirement": "scorevoorwaarden",
+            "coverage": "required_local_parent",
+            "fields": [
+              "assessment_ref"
+            ]
+          },
+          {
+            "master_requirement": "hulpmiddelen",
+            "coverage": "direct_field",
+            "fields": [
+              "support_conditions"
+            ]
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "direct_field",
+            "fields": [
+              "interpretation_limits"
+            ]
+          }
+        ],
+        "decision": "Descriptor is ontwerpvariant onder een lokaal beschikbaar beoordelingscontract, geen leerlingresultaat.",
+        "positive_case": "Bij 3x+5=20 voldoet de ontworpen uitleg 'trek aan beide kanten 5 af; deel door 3' aan beide balanscriteria; geen fictief tekort nodig.",
+        "rejection_case": "Niveau 4 zonder taak, criteria of hulpvoorwaarden als volledige beheersing opvoeren.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "learning_process",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "didactic_model",
+      "master_requirements": [
+        "Bron",
+        "definitie",
+        "fasen",
+        "functies",
+        "relaties",
+        "rollen",
+        "beslismomenten",
+        "voorwaarden"
+      ],
+      "master_constraint": "Geen generieke lesfasering opleggen.",
+      "material_difference": "Kennisontwikkeling is niet noodzakelijk een bronmodel met eigen fasen en rollen. Ontwikkelingsverandering vraagt een afgebakende beginsituatie en mogelijke indicatoren.",
+      "proposed_resolution": "Onderscheid mogelijke ontwikkeling van feitelijk gemeten leren; geen universele fase of effectclaim.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F05.P04.C01",
+        "F05.P04.C02",
+        "F05.P04.C03",
+        "F05.P04.C04",
+        "F05.P04.C05",
+        "F05.P04.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Bron",
+            "coverage": "scope_gap",
+            "reason": "Een mogelijk ontwikkelingsproces is geen bronmodel."
+          },
+          {
+            "master_requirement": "definitie",
+            "coverage": "related_direct_field",
+            "fields": [
+              "process_description",
+              "target_change"
+            ]
+          },
+          {
+            "master_requirement": "fasen",
+            "coverage": "scope_gap",
+            "reason": "Ontwikkeling hoeft geen formele fasen te hebben."
+          },
+          {
+            "master_requirement": "functies",
+            "coverage": "related_direct_field",
+            "fields": [
+              "target_change"
+            ]
+          },
+          {
+            "master_requirement": "relaties",
+            "coverage": "scope_gap",
+            "reason": "Een verandering is niet automatisch een modelrelatie."
+          },
+          {
+            "master_requirement": "rollen",
+            "coverage": "scope_gap",
+            "reason": "Geen voorgeschreven docent- en leerlingrollen."
+          },
+          {
+            "master_requirement": "beslismomenten",
+            "coverage": "scope_gap",
+            "reason": "Geen verplicht modelbeslismoment."
+          },
+          {
+            "master_requirement": "voorwaarden",
+            "coverage": "related_direct_field",
+            "fields": [
+              "conditions",
+              "alternative_explanations"
+            ]
+          }
+        ],
+        "decision": "Bewaar mogelijke ontwikkeling en passende informatie. Een evidence_design kan die ontwikkeling onderzoeken maar is niet de ontwikkelingsbeschrijving zelf.",
+        "positive_case": "Een leerling kan breuken eerst omschrijven als delen van een geheel en later vergelijken met gelijke noemers. Mogelijke ontwikkeling, geen universeel pad.",
+        "rejection_case": "Na één correct antwoord wordt vastgesteld dat begripsvorming is voltooid.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "model_component",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "didactic_model",
+      "master_requirements": [
+        "Bron",
+        "definitie",
+        "fasen",
+        "functies",
+        "relaties",
+        "rollen",
+        "beslismomenten",
+        "voorwaarden"
+      ],
+      "master_constraint": "Geen generieke lesfasering opleggen.",
+      "material_difference": "Fasen, functies, relaties, rollen en beslismomenten horen bij het bestaande contract; per onderdeel is niet elk ander onderdeel verplicht.",
+      "proposed_resolution": "Behoud bronmodel, functie, positie en relevante relaties; maak keuze- en actorvelden verplicht voor het betreffende type, niet voor iedere fase.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F06.P02.C01",
+        "F06.P02.C03",
+        "F06.P02.C04",
+        "F06.P02.C05",
+        "F06.P02.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Bron",
+            "coverage": "required_local_parent",
+            "fields": [
+              "model_ref"
+            ]
+          },
+          {
+            "master_requirement": "definitie",
+            "coverage": "direct_field",
+            "fields": [
+              "component_description"
+            ]
+          },
+          {
+            "master_requirement": "fasen",
+            "coverage": "required_local_parent",
+            "fields": [
+              "model_ref"
+            ]
+          },
+          {
+            "master_requirement": "functies",
+            "coverage": "direct_field",
+            "fields": [
+              "component_role"
+            ]
+          },
+          {
+            "master_requirement": "relaties",
+            "coverage": "direct_field",
+            "fields": [
+              "connections"
+            ]
+          },
+          {
+            "master_requirement": "rollen",
+            "coverage": "required_local_parent",
+            "fields": [
+              "model_ref"
+            ]
+          },
+          {
+            "master_requirement": "beslismomenten",
+            "coverage": "required_local_parent",
+            "fields": [
+              "model_ref"
+            ]
+          },
+          {
+            "master_requirement": "voorwaarden",
+            "coverage": "direct_field",
+            "fields": [
+              "conditions",
+              "limits"
+            ]
+          }
+        ],
+        "decision": "Bronmodel moet lokaal oplosbaar zijn; geen verplichte fasering buiten de bron.",
+        "positive_case": "In een synthetisch formatief model volgt op het verzamelen van antwoorden een beslissing: herinstructie bij gedeeld inhoudelijk probleem of een verdiepingsvraag bij passende responsen.",
+        "rejection_case": "Een verplichte fase toevoegen die niet in het bronmodel staat.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "didactic_principle",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "didactic_model",
+      "master_requirements": [
+        "Bron",
+        "definitie",
+        "fasen",
+        "functies",
+        "relaties",
+        "rollen",
+        "beslismomenten",
+        "voorwaarden"
+      ],
+      "master_constraint": "Geen generieke lesfasering opleggen.",
+      "material_difference": "Een principe of mechanisme is geen volledig model; verplichte fasering, rollen en beslismomenten zouden onjuiste inhoud uitlokken.",
+      "proposed_resolution": "Verbind de precieze uitspraak met toepassingsvoorwaarden, mechanisme en passende bewijsgrens; bronmodel alleen wanneer werkelijk verbonden.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F06.P03.C01",
+        "F06.P03.C02",
+        "F06.P03.C03",
+        "F06.P03.C04",
+        "F06.P03.C05",
+        "F06.P03.C06",
+        "F06.P03.C07",
+        "F06.P03.C08",
+        "F06.P04.C01",
+        "F06.P04.C02",
+        "F06.P04.C03",
+        "F06.P04.C04",
+        "F06.P04.C05",
+        "F06.P04.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Bron",
+            "coverage": "related_direct_field",
+            "fields": [
+              "evidence_scope"
+            ]
+          },
+          {
+            "master_requirement": "definitie",
+            "coverage": "related_direct_field",
+            "fields": [
+              "principle_statement"
+            ]
+          },
+          {
+            "master_requirement": "fasen",
+            "coverage": "scope_gap",
+            "reason": "Een principe heeft geen verplichte fasering."
+          },
+          {
+            "master_requirement": "functies",
+            "coverage": "related_direct_field",
+            "fields": [
+              "target_process",
+              "mechanism_rationale"
+            ]
+          },
+          {
+            "master_requirement": "relaties",
+            "coverage": "scope_gap",
+            "reason": "Een los principe heeft geen noodzakelijk modelrelatienetwerk."
+          },
+          {
+            "master_requirement": "rollen",
+            "coverage": "scope_gap",
+            "reason": "Actorbijdrage hangt af van toepassing."
+          },
+          {
+            "master_requirement": "beslismomenten",
+            "coverage": "scope_gap",
+            "reason": "Geen verplicht modelbeslismoment."
+          },
+          {
+            "master_requirement": "voorwaarden",
+            "coverage": "related_direct_field",
+            "fields": [
+              "application_conditions",
+              "limitations"
+            ]
+          }
+        ],
+        "decision": "Brongebonden onderbouwing kan onder source, toepassing onder workform of intervention. Het algemene principe blijft een apart inhoudstype.",
+        "positive_case": "Bij actief ophalen formuleert de leerling eerst uit het geheugen de definitie van dichtheid; de referentie komt daarna. Dit beschrijft een operatie, geen gemeten effect.",
+        "rejection_case": "De aanwezigheid van een ophaalvraag wordt bewijs van duurzaam leren.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "instruction_material",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "workform",
+      "master_requirements": [
+        "Doel",
+        "deelnemers",
+        "procespositie",
+        "benodigdheden",
+        "uitvoering",
+        "zichtbare respons",
+        "docentbesluit",
+        "beperkingen"
+      ],
+      "master_constraint": "Bronmodel en eigen fasering behouden.",
+      "material_difference": "Uitleg of demonstratie is niet noodzakelijk een werkvorm met deelnemers, respons en docentbesluit.",
+      "proposed_resolution": "Concrete vakinhoud, uitvoering en begrenzing vastleggen; een gelegenheid voor eigen controle is geen al uitgevoerde controle.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F07.P01.C01",
+        "F07.P01.C02",
+        "F07.P01.C03",
+        "F07.P01.C04",
+        "F07.P01.C05",
+        "F07.P01.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "related_direct_field",
+            "fields": [
+              "target_ref"
+            ]
+          },
+          {
+            "master_requirement": "deelnemers",
+            "coverage": "scope_gap",
+            "reason": "Uitleg kan als materiaal bestaan zonder vastgestelde deelnemers."
+          },
+          {
+            "master_requirement": "procespositie",
+            "coverage": "scope_gap",
+            "reason": "Ordening van uitleg is niet noodzakelijk procespositie."
+          },
+          {
+            "master_requirement": "benodigdheden",
+            "coverage": "scope_gap",
+            "reason": "Benodigde middelen hangen af van toepassing."
+          },
+          {
+            "master_requirement": "uitvoering",
+            "coverage": "related_direct_field",
+            "fields": [
+              "explanation"
+            ]
+          },
+          {
+            "master_requirement": "zichtbare respons",
+            "coverage": "scope_gap",
+            "reason": "Een controlegelegenheid is niet hetzelfde als een beschreven respons."
+          },
+          {
+            "master_requirement": "docentbesluit",
+            "coverage": "scope_gap",
+            "reason": "Uitleg bevat niet noodzakelijk docentbesluit na respons."
+          },
+          {
+            "master_requirement": "beperkingen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "meaning_boundaries",
+              "conditions"
+            ]
+          }
+        ],
+        "decision": "Vakinhoud kan onder knowledge; een instructiemateriaalrecord bevat daarnaast de didactische presentatie. Koppel aan een werkvorm bij gebruik, zonder fictieve deelnemers of besluiten.",
+        "positive_case": "Dichtheid is massa gedeeld door volume, bijvoorbeeld 60 g/20 cm³ = 3 g/cm³. De uitleg noemt de eenheid en onderscheidt massa en volume.",
+        "rejection_case": "'Dichtheid is hoe zwaar iets is' zonder onderscheid massa/volume wordt als volledige uitleg opgeslagen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "worked_example",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "task",
+      "master_requirements": [
+        "Exacte vraag",
+        "bronmateriaal",
+        "gevraagde respons",
+        "referentieantwoord",
+        "oplossingsvarianten",
+        "hulpvoorwaarden",
+        "functie"
+      ],
+      "master_constraint": "Een taak kan meerdere functies hebben; beoordeling en interpretatie blijven apart.",
+      "material_difference": "Een getoonde uitwerking is geen gevraagde leerlingprestatie. Het task-contract vraagt referentieantwoord en hulpvoorwaarden, maar het onderscheid tussen getoonde en eigen uitvoering is doorslaggevend.",
+      "proposed_resolution": "Bewaar correcte uitwerking, voorbeeldcasus en grens van getoonde informatie; contrast en annotatie concreet wanneer type dat vraagt.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F07.P02.C01",
+        "F07.P02.C02",
+        "F07.P02.C03",
+        "F07.P02.C04",
+        "F07.P02.C05"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Exacte vraag",
+            "coverage": "scope_gap",
+            "reason": "Een getoond voorbeeld is niet noodzakelijk een vraag aan een leerling."
+          },
+          {
+            "master_requirement": "bronmateriaal",
+            "coverage": "related_direct_field",
+            "fields": [
+              "example_case"
+            ]
+          },
+          {
+            "master_requirement": "gevraagde respons",
+            "coverage": "scope_gap",
+            "reason": "Weergegeven uitvoering is geen gevraagde eigen prestatie."
+          },
+          {
+            "master_requirement": "referentieantwoord",
+            "coverage": "related_direct_field",
+            "fields": [
+              "worked_content"
+            ]
+          },
+          {
+            "master_requirement": "oplossingsvarianten",
+            "coverage": "related_conditional_field",
+            "fields": [
+              "alternative_solution"
+            ]
+          },
+          {
+            "master_requirement": "hulpvoorwaarden",
+            "coverage": "related_direct_field",
+            "fields": [
+              "learner_task_boundary",
+              "scope"
+            ]
+          },
+          {
+            "master_requirement": "functie",
+            "coverage": "related_direct_field",
+            "fields": [
+              "target_ref",
+              "rationale"
+            ]
+          }
+        ],
+        "decision": "Een voorbeeld dat bij een taak hoort kan task_component gebruiken. Een zelfstandig voorbeeld mag niet verplicht een taak of leerlingrespons krijgen.",
+        "positive_case": "3x+5=20: trek 5 af aan beide zijden, deel door 3, x=5; controle 3×5+5=20. Getoonde uitwerking.",
+        "rejection_case": "Een getoond correct voorbeeld wordt als zelfstandige prestatie van een leerling opgeslagen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "differentiation",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "workform",
+      "master_requirements": [
+        "Doel",
+        "deelnemers",
+        "procespositie",
+        "benodigdheden",
+        "uitvoering",
+        "zichtbare respons",
+        "docentbesluit",
+        "beperkingen"
+      ],
+      "master_constraint": "Bronmodel en eigen fasering behouden.",
+      "material_difference": "Het werkvormcontract bewaart doel, uitvoering en beperkingen, maar een variant kan ook alleen tijd, taal of hulp aanpassen.",
+      "proposed_resolution": "Verwijs naar het oorspronkelijke doel of activiteit, benoem verandering en gelijkblijvende aspecten, beoordeel invloed op doel en vergelijkbaarheid.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F07.P05.C01",
+        "F07.P05.C02",
+        "F07.P05.C03",
+        "F07.P05.C04",
+        "F07.P05.C05",
+        "F07.P05.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "related_direct_field",
+            "fields": [
+              "reference_ref",
+              "goal_impact"
+            ]
+          },
+          {
+            "master_requirement": "deelnemers",
+            "coverage": "scope_gap",
+            "reason": "Een variant kan algemeen worden beschreven zonder vaste deelnemers."
+          },
+          {
+            "master_requirement": "procespositie",
+            "coverage": "scope_gap",
+            "reason": "Procespositie volgt uit de concrete toepassing."
+          },
+          {
+            "master_requirement": "benodigdheden",
+            "coverage": "scope_gap",
+            "reason": "Benodigdheden kunnen bij de oorspronkelijke taak staan."
+          },
+          {
+            "master_requirement": "uitvoering",
+            "coverage": "related_direct_field",
+            "fields": [
+              "changed_features",
+              "unchanged_features"
+            ]
+          },
+          {
+            "master_requirement": "zichtbare respons",
+            "coverage": "scope_gap",
+            "reason": "Het ontwerp beschrijft niet automatisch een zichtbare respons."
+          },
+          {
+            "master_requirement": "docentbesluit",
+            "coverage": "scope_gap",
+            "reason": "Docentbesluit vraagt concrete toepassing en informatie."
+          },
+          {
+            "master_requirement": "beperkingen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "conditions",
+              "goal_impact"
+            ]
+          }
+        ],
+        "decision": "Task of workform kan de uitgewerkte variant bevatten. De zelfstandige wijzigingsrelatie is niet hetzelfde als de volledige activiteit.",
+        "positive_case": "Een geschiedenisvraag krijgt eenvoudiger zinsbouw, maar behoudt de opdracht twee bronnen te vergelijken op standpunt en onderbouwing.",
+        "rejection_case": "De tweede bron wordt verwijderd en de taak wordt zonder melding nog steeds als dezelfde bronvergelijking beoordeeld.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "learning_resource",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "workform",
+      "master_requirements": [
+        "Doel",
+        "deelnemers",
+        "procespositie",
+        "benodigdheden",
+        "uitvoering",
+        "zichtbare respons",
+        "docentbesluit",
+        "beperkingen"
+      ],
+      "master_constraint": "Bronmodel en eigen fasering behouden.",
+      "material_difference": "Een middel is niet noodzakelijk een werkvorm; een docentbesluit en observeerbare respons mogen niet als eigenschap van elk materiaal worden verzonnen.",
+      "proposed_resolution": "Concrete inhoud, toegang, rechten en gebruik vastleggen. Modelaannames bij simulatie en responsregels bij interactieve oefening zijn typevereisten.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F07.P06.C01",
+        "F07.P06.C02",
+        "F07.P06.C03",
+        "F07.P06.C04",
+        "F07.P06.C06",
+        "F07.P06.C07"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "related_direct_field",
+            "fields": [
+              "intended_use"
+            ]
+          },
+          {
+            "master_requirement": "deelnemers",
+            "coverage": "scope_gap",
+            "reason": "Algemeen materiaal heeft geen verplichte deelnemers."
+          },
+          {
+            "master_requirement": "procespositie",
+            "coverage": "scope_gap",
+            "reason": "Een middel heeft geen vaste procespositie."
+          },
+          {
+            "master_requirement": "benodigdheden",
+            "coverage": "related_direct_field",
+            "fields": [
+              "resource_description",
+              "use_conditions"
+            ]
+          },
+          {
+            "master_requirement": "uitvoering",
+            "coverage": "scope_gap",
+            "reason": "Materiaalbeschrijving is geen volledige activiteit."
+          },
+          {
+            "master_requirement": "zichtbare respons",
+            "coverage": "scope_gap",
+            "reason": "Gebruik van een middel is geen respons."
+          },
+          {
+            "master_requirement": "docentbesluit",
+            "coverage": "scope_gap",
+            "reason": "Een middel bevat niet noodzakelijk een docentbesluit."
+          },
+          {
+            "master_requirement": "beperkingen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "content_scope",
+              "rights_and_access"
+            ]
+          }
+        ],
+        "decision": "Koppel materiaal aan taken of werkvormen; task_component kan gekoppeld bronmateriaal bevatten. Een herbruikbaar los middel valt niet automatisch onder die contracten.",
+        "positive_case": "Een transparante maatcilinder met verdeling per 1 mL; materiaalrecord beschrijft schaal, inhoud en toegang.",
+        "rejection_case": "'Gebruik geschikt materiaal' wordt als volledig leermiddelrecord opgeslagen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "task_component",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "task",
+      "master_requirements": [
+        "Exacte vraag",
+        "bronmateriaal",
+        "gevraagde respons",
+        "referentieantwoord",
+        "oplossingsvarianten",
+        "hulpvoorwaarden",
+        "functie"
+      ],
+      "master_constraint": "Een taak kan meerdere functies hebben; beoordeling en interpretatie blijven apart.",
+      "material_difference": "Een taakonderdeel heeft eigen functie; het hele taakcontract herhalen zou bronmateriaal, verwachte respons en antwoordmodel vermengen.",
+      "proposed_resolution": "Behou taakrelatie, componentinhoud en grenzen; complete taak blijft afzonderlijk onder task.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F08.P06.C02",
+        "F08.P06.C04",
+        "F08.P06.C05",
+        "F08.P06.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Exacte vraag",
+            "coverage": "required_local_parent",
+            "fields": [
+              "task_ref"
+            ]
+          },
+          {
+            "master_requirement": "bronmateriaal",
+            "coverage": "direct_field",
+            "fields": [
+              "component_content"
+            ]
+          },
+          {
+            "master_requirement": "gevraagde respons",
+            "coverage": "required_local_parent",
+            "fields": [
+              "task_ref"
+            ]
+          },
+          {
+            "master_requirement": "referentieantwoord",
+            "coverage": "required_local_parent",
+            "fields": [
+              "task_ref"
+            ]
+          },
+          {
+            "master_requirement": "oplossingsvarianten",
+            "coverage": "required_local_parent",
+            "fields": [
+              "task_ref"
+            ]
+          },
+          {
+            "master_requirement": "hulpvoorwaarden",
+            "coverage": "direct_field",
+            "fields": [
+              "conditions"
+            ]
+          },
+          {
+            "master_requirement": "functie",
+            "coverage": "direct_field",
+            "fields": [
+              "component_kind",
+              "relation_to_performance"
+            ]
+          }
+        ],
+        "decision": "Volledige taak blijft afzonderlijk; component kan aan meerdere taken gekoppeld zijn.",
+        "positive_case": "Tabel met massa 60 g en volume 20 cm³ als bronmateriaal bij 'Bereken de dichtheid'; tabel is geen antwoordmodel.",
+        "rejection_case": "Referentieantwoord 3 g/cm³ ongemerkt als leerlingbron geven.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "diagnostic_hypothesis",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "observation_pattern",
+      "master_requirements": [
+        "Waarneembaar kenmerk",
+        "actor",
+        "omstandigheden",
+        "mogelijke interpretaties",
+        "tegenindicaties"
+      ],
+      "master_constraint": "Geen individuele waarnemingen fabriceren.",
+      "material_difference": "Een hypothese is geen observatie. Het bestaande observatiecontract vraagt feitelijk waarneembaar kenmerk en actor.",
+      "proposed_resolution": "Bewaar observatiereferenties, mogelijke verklaring, concurrerende verklaringen en onderscheidend onderzoek zonder fictieve observatie.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F09.P06.C01",
+        "F09.P06.C02",
+        "F09.P06.C03"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Waarneembaar kenmerk",
+            "coverage": "scope_gap",
+            "reason": "Hypothese is geen waarneembaar kenmerk."
+          },
+          {
+            "master_requirement": "actor",
+            "coverage": "scope_gap",
+            "reason": "Actor staat bij het waargenomen of ontworpen patroon."
+          },
+          {
+            "master_requirement": "omstandigheden",
+            "coverage": "related_direct_field",
+            "fields": [
+              "observation_refs"
+            ]
+          },
+          {
+            "master_requirement": "mogelijke interpretaties",
+            "coverage": "related_direct_field",
+            "fields": [
+              "interpretation",
+              "alternative_explanations"
+            ]
+          },
+          {
+            "master_requirement": "tegenindicaties",
+            "coverage": "related_direct_field",
+            "fields": [
+              "counterindications"
+            ]
+          }
+        ],
+        "decision": "Misconception kan een specifieke onjuiste opvatting beschrijven, response_pattern een antwoord. Bewaar alternatieve hypothesen afzonderlijk; maak er geen waarneming van.",
+        "positive_case": "Bij 1/2+1/3=2/5 is teller-en-noemer optellen één mogelijke verklaring; een incidentele fout is ook mogelijk. Een vervolgvraag kan onderscheid helpen maken.",
+        "rejection_case": "Eén fout antwoord wordt als bewezen misconceptie geregistreerd.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "feedback_guidance",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "feedback",
+      "master_requirements": [
+        "Doel",
+        "informatie over uitvoering",
+        "concrete vervolghandeling",
+        "verwerking",
+        "hernieuwde poging"
+      ],
+      "master_constraint": "Feedbackontvangst is niet feedbackverwerking.",
+      "material_difference": "Het bestaande feedbackprofiel vereist prestatie-informatie en nieuwe poging. Feedup kan vóór de prestatie plaatsvinden.",
+      "proposed_resolution": "Doelcriteria en bruikbare vervolghandeling bewaren. Actuele prestatie-informatie alleen waar die werkelijk bestaat; geen fictieve prestatie.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F10.P01.C01",
+        "F10.P01.C03"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "related_direct_field",
+            "fields": [
+              "goal_ref"
+            ]
+          },
+          {
+            "master_requirement": "informatie over uitvoering",
+            "coverage": "scope_gap",
+            "reason": "Feedup kan vóór de eerste uitvoering plaatsvinden; prestatie-informatie bestaat dan niet."
+          },
+          {
+            "master_requirement": "concrete vervolghandeling",
+            "coverage": "related_direct_field",
+            "fields": [
+              "guidance_content"
+            ]
+          },
+          {
+            "master_requirement": "verwerking",
+            "coverage": "related_direct_field",
+            "fields": [
+              "processing"
+            ]
+          },
+          {
+            "master_requirement": "hernieuwde poging",
+            "coverage": "related_direct_field",
+            "fields": [
+              "followup_opportunity"
+            ]
+          }
+        ],
+        "decision": "Feedforward kan onder feedback vallen wanneer werkelijke prestatie-informatie beschikbaar is. Feedup als doelinformatie niet. Geen brede vrijgave; behoud beide bestaande typen.",
+        "positive_case": "Vóór een betoog: iedere hoofdreden moet het standpunt ondersteunen. Laat de leerling bij een voorbeeld de reden aanwijzen.",
+        "rejection_case": "Verzin een eerder slecht betoog om het verplichte prestatieveld te vullen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "support_transition",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "support",
+      "master_requirements": [
+        "Beoogde menselijke handeling",
+        "aard en omvang hulp",
+        "resterende handeling",
+        "aanpassing",
+        "afbouwvoorwaarde",
+        "vervolgtaak"
+      ],
+      "master_constraint": "Geen automatische lineaire afbouw.",
+      "material_difference": "Het support-contract beschrijft hulp, resterende handeling, aanpassing en vervolgtaak. Een overgangscriterium is een deel daarvan.",
+      "proposed_resolution": "Beschrijf huidige hulp, beslissende informatie, mogelijke wijziging en hercontrole; geen automatische afbouwladder.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F10.P06.C03"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_specialization",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Beoogde menselijke handeling",
+            "coverage": "direct_field",
+            "fields": [
+              "target_action"
+            ]
+          },
+          {
+            "master_requirement": "aard en omvang hulp",
+            "coverage": "direct_field",
+            "fields": [
+              "current_support"
+            ]
+          },
+          {
+            "master_requirement": "resterende handeling",
+            "coverage": "direct_field",
+            "fields": [
+              "remaining_action"
+            ]
+          },
+          {
+            "master_requirement": "aanpassing",
+            "coverage": "direct_field",
+            "fields": [
+              "proposed_change"
+            ]
+          },
+          {
+            "master_requirement": "afbouwvoorwaarde",
+            "coverage": "direct_field",
+            "fields": [
+              "transition_information",
+              "decision_conditions"
+            ]
+          },
+          {
+            "master_requirement": "vervolgtaak",
+            "coverage": "direct_field",
+            "fields": [
+              "followup_task",
+              "followup_check"
+            ]
+          }
+        ],
+        "decision": "Gehele support-contract blijft herkenbaar; concrete vervolgtaak vereist.",
+        "positive_case": "Na ondersteunde oplossing van 2x+4=10 vervalt de voorgedrukte eerste bewerking. Leerling lost 3x+6=15 op en noteert zelf beide balansbewerkingen.",
+        "rejection_case": "Na precies drie opgaven altijd hulp verwijderen.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "assessment_instrument",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "assessment",
+      "master_requirements": [
+        "Taak",
+        "beoordelingscriteria",
+        "geldige antwoorden",
+        "scorevoorwaarden",
+        "hulpmiddelen",
+        "grenzen"
+      ],
+      "master_constraint": "Geen universele beheersingsscore.",
+      "material_difference": "Het bestaande assessment-profiel verwijst naar één taak. Een instrument kan meerdere taken en afzonderlijke beoordelingswijzen omvatten.",
+      "proposed_resolution": "Behoud per taak relevante criteria, geldige responsen, afnamevoorwaarden en begrenzing; aggregatie alleen indien van toepassing.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F11.P01.C01",
+        "F11.P01.C02",
+        "F11.P01.C03",
+        "F11.P01.C04",
+        "F11.P01.C05"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_specialization",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Taak",
+            "coverage": "direct_field",
+            "fields": [
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "beoordelingscriteria",
+            "coverage": "direct_field",
+            "fields": [
+              "assessment_basis",
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "geldige antwoorden",
+            "coverage": "direct_field",
+            "fields": [
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "scorevoorwaarden",
+            "coverage": "direct_field",
+            "fields": [
+              "assessment_basis",
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "hulpmiddelen",
+            "coverage": "direct_field",
+            "fields": [
+              "administration_conditions",
+              "instrument_components"
+            ]
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "direct_field",
+            "fields": [
+              "interpretation_limits"
+            ]
+          }
+        ],
+        "decision": "Alle assessment-eisen per taakonderdeel behouden; aggregatie alleen met grond.",
+        "positive_case": "Twee opdrachten: maatcilinder aflezen en volume berekenen uit massa en dichtheid; per taak aparte criteria, antwoordruimte en hulpvoorwaarden.",
+        "rejection_case": "Taken zonder beoordelingsgrond optellen tot universele vaardigheidsscore.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "assessment_structure",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "assessment",
+      "master_requirements": [
+        "Taak",
+        "beoordelingscriteria",
+        "geldige antwoorden",
+        "scorevoorwaarden",
+        "hulpmiddelen",
+        "grenzen"
+      ],
+      "master_constraint": "Geen universele beheersingsscore.",
+      "material_difference": "Een antwoordmodel, correctievoorschrift, rubric of scorecriterium is een onderdeel van beoordelingsgrond, geen volledig instrument.",
+      "proposed_resolution": "Verbind concrete beoordelingsregels met taak/criterium. Bronversie bij voorschrift, descriptoren bij rubric, toekenningsschaal bij scorecriterium.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F11.P02.C01",
+        "F11.P02.C02",
+        "F11.P02.C03",
+        "F11.P02.C04",
+        "F11.P02.C05"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Taak",
+            "coverage": "required_local_parent",
+            "fields": [
+              "assessment_ref"
+            ]
+          },
+          {
+            "master_requirement": "beoordelingscriteria",
+            "coverage": "direct_field",
+            "fields": [
+              "criteria_or_rules"
+            ]
+          },
+          {
+            "master_requirement": "geldige antwoorden",
+            "coverage": "direct_field",
+            "fields": [
+              "valid_variants"
+            ]
+          },
+          {
+            "master_requirement": "scorevoorwaarden",
+            "coverage": "direct_field",
+            "fields": [
+              "criteria_or_rules"
+            ]
+          },
+          {
+            "master_requirement": "hulpmiddelen",
+            "coverage": "direct_field",
+            "fields": [
+              "conditions"
+            ]
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "direct_field",
+            "fields": [
+              "interpretation_limits"
+            ]
+          }
+        ],
+        "decision": "Lokaal taak- of beoordelingscontract vereist; scores uitsluitend waar van toepassing.",
+        "positive_case": "Bij 3x+5=20 accepteert het antwoordmodel x=5 met balans- of terugrekenroute, tenzij expliciet balansbewerkingen worden onderzocht.",
+        "rejection_case": "Een geldig alternatief afkeuren omdat het niet exact op het voorbeeld lijkt.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "evidence_interpretation",
+      "profile_version": "0.2.0-candidate",
+      "master_contract_id": "evidence_design",
+      "master_requirements": [
+        "Beoogde claim",
+        "benodigde informatie",
+        "taak",
+        "hulpvoorwaarden",
+        "interval of contextwijziging",
+        "interpretatiegrenzen"
+      ],
+      "master_constraint": "Geen daadwerkelijk bewijs of leerlinggegevens opslaan in dit ontwerp.",
+      "material_difference": "Het mastercontract beschrijft een ontwerp voor informatie die een claim kan onderzoeken; interpretatie of beperking is niet noodzakelijk een nieuwe taak.",
+      "proposed_resolution": "Claim, informatie, voorwaarden en onzekerheid begrenzen. Aanvullende informatie alleen wanneer nodig; geen ontbrekend bewijs als negatief resultaat.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F11.P06.C01",
+        "F11.P06.C02",
+        "F11.P06.C03",
+        "F11.P06.C04",
+        "F11.P06.C05"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Beoogde claim",
+            "coverage": "related_direct_field",
+            "fields": [
+              "claim_ref"
+            ]
+          },
+          {
+            "master_requirement": "benodigde informatie",
+            "coverage": "related_direct_field",
+            "fields": [
+              "information_scope"
+            ]
+          },
+          {
+            "master_requirement": "taak",
+            "coverage": "scope_gap",
+            "reason": "Interpretatie kan over bestaande informatie gaan zonder nieuw taakontwerp."
+          },
+          {
+            "master_requirement": "hulpvoorwaarden",
+            "coverage": "related_direct_field",
+            "fields": [
+              "conditions"
+            ]
+          },
+          {
+            "master_requirement": "interval of contextwijziging",
+            "coverage": "scope_gap",
+            "reason": "Interval of contextverandering alleen relevant voor bepaalde claims."
+          },
+          {
+            "master_requirement": "interpretatiegrenzen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "interpretation",
+              "uncertainty"
+            ]
+          }
+        ],
+        "decision": "Evidence_design beschrijft hoe informatie wordt verkregen; source kan een onderbouwde claim dragen. Een open interpretatie of beperking is niet automatisch een van beide.",
+        "positive_case": "Een directe nieuwe uitvoering zonder inhoudelijke hint kan informatie geven over eigen uitvoering op dat moment; zonder latere taak blijft behoud onbekend.",
+        "rejection_case": "Een direct correct antwoord wordt als bewezen retentie geregistreerd.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "pedagogical_condition",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "intervention",
+      "master_requirements": [
+        "Doel",
+        "aanleiding",
+        "actor",
+        "handeling",
+        "voorwaarden",
+        "redenen",
+        "vervolgcontrole",
+        "alternatieven"
+      ],
+      "master_constraint": "Geen interventie-effect als feit zonder passende waarneming.",
+      "material_difference": "Pedagogische voorwaarde is niet altijd een gerichte reactie op een trigger en hoeft geen individuele interventie of diagnose te zijn.",
+      "proposed_resolution": "Concrete omstandigheden, professionele handelingsmogelijkheden en interpretatiegrenzen; geen algemene effectclaim.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F12.P04.C01",
+        "F12.P04.C02",
+        "F12.P04.C03",
+        "F12.P04.C04",
+        "F12.P04.C05",
+        "F12.P04.C06"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "related_direct_field",
+            "fields": [
+              "purpose"
+            ]
+          },
+          {
+            "master_requirement": "aanleiding",
+            "coverage": "scope_gap",
+            "reason": "Algemene voorwaarde heeft geen specifieke interventietrigger."
+          },
+          {
+            "master_requirement": "actor",
+            "coverage": "related_direct_field",
+            "fields": [
+              "context",
+              "professional_options"
+            ]
+          },
+          {
+            "master_requirement": "handeling",
+            "coverage": "related_direct_field",
+            "fields": [
+              "professional_options"
+            ]
+          },
+          {
+            "master_requirement": "voorwaarden",
+            "coverage": "related_direct_field",
+            "fields": [
+              "context"
+            ]
+          },
+          {
+            "master_requirement": "redenen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "purpose",
+              "condition_description"
+            ]
+          },
+          {
+            "master_requirement": "vervolgcontrole",
+            "coverage": "related_conditional_field",
+            "fields": [
+              "followup"
+            ]
+          },
+          {
+            "master_requirement": "alternatieven",
+            "coverage": "scope_gap",
+            "reason": "Een pedagogische voorwaarde is niet noodzakelijk een interventiealternatief."
+          }
+        ],
+        "decision": "Intervention kan een concrete reactie vastleggen; algemene pedagogische voorwaarden blijven apart, zonder verplichte trigger of gegarandeerd effect.",
+        "positive_case": "Bij discussie krijgen leerlingen voorbereidingstijd en mogen ze een vergissing toelichten zonder uitgelachen te worden.",
+        "rejection_case": "Stille deelname wordt zonder informatie als gebrek aan motivatie of onveiligheid geregistreerd.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "professional_judgment",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "intervention",
+      "master_requirements": [
+        "Doel",
+        "aanleiding",
+        "actor",
+        "handeling",
+        "voorwaarden",
+        "redenen",
+        "vervolgcontrole",
+        "alternatieven"
+      ],
+      "master_constraint": "Geen interventie-effect als feit zonder passende waarneming.",
+      "material_difference": "Een afweging kan leiden tot actie, aanvullend onderzoek of bewust niet handelen. Een concrete interventie mag niet vooraf als uitkomst worden geëist.",
+      "proposed_resolution": "Afweging, context, opties, onzekerheid en vervolginfo behouden; menselijke beslissing niet automatisch vervangen.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F12.P05.C01",
+        "F12.P05.C02",
+        "F12.P05.C03",
+        "F12.P05.C04"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "related_direct_field",
+            "fields": [
+              "decision_question"
+            ]
+          },
+          {
+            "master_requirement": "aanleiding",
+            "coverage": "related_direct_field",
+            "fields": [
+              "context_information"
+            ]
+          },
+          {
+            "master_requirement": "actor",
+            "coverage": "scope_gap",
+            "reason": "Afweging hoeft niet al een uitvoerende actor of keuze vast te leggen."
+          },
+          {
+            "master_requirement": "handeling",
+            "coverage": "scope_gap",
+            "reason": "Een besluit kan bewust niet handelen zijn."
+          },
+          {
+            "master_requirement": "voorwaarden",
+            "coverage": "related_direct_field",
+            "fields": [
+              "considerations"
+            ]
+          },
+          {
+            "master_requirement": "redenen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "considerations"
+            ]
+          },
+          {
+            "master_requirement": "vervolgcontrole",
+            "coverage": "related_direct_field",
+            "fields": [
+              "followup_information"
+            ]
+          },
+          {
+            "master_requirement": "alternatieven",
+            "coverage": "related_direct_field",
+            "fields": [
+              "options"
+            ]
+          }
+        ],
+        "decision": "Intervention past bij een gekozen concrete actie, niet noodzakelijk bij voorafgaande afweging. Bewaar de afweging zonder fictieve uitkomst.",
+        "positive_case": "Meerdere leerlingen laten een tekstvraag leeg; de docent weegt extra leestijd, vraagverheldering en inhoudelijke herinstructie af.",
+        "rejection_case": "Zonder vervolgonderzoek wordt uit het lege antwoord een individuele ondersteuningsdiagnose afgeleid.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "action_allocation",
+      "profile_version": "0.3.0-candidate",
+      "master_contract_id": "configuration",
+      "master_requirements": [
+        "Doel",
+        "procespositie",
+        "actoren",
+        "beoogde menselijke handeling",
+        "bijdragen",
+        "grenzen",
+        "bewijsvoorwaarden"
+      ],
+      "master_constraint": "Met of zonder AI; beoogde en feitelijke bijdrage apart.",
+      "material_difference": "Actorbijdrage en beschermde handeling zijn componenten van configuratie; niet ieder component vraagt een volledige les- of toolbeschrijving.",
+      "proposed_resolution": "Beoogde handeling, doel, actorbijdrage, hulpgrens en interpretatie bewaren. AI uitsluitend als relevante bijdrage, niet als standaard.",
+      "disposition": "specialization_candidate",
+      "affected_type_ids": [
+        "F13.P02.C01",
+        "F13.P02.C02",
+        "F13.P02.C03",
+        "F13.P02.C04",
+        "F13.P02.C05",
+        "F13.P04.C01",
+        "F13.P04.C04"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "fit_linked_component",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Doel",
+            "coverage": "direct_field",
+            "fields": [
+              "goal_ref"
+            ]
+          },
+          {
+            "master_requirement": "procespositie",
+            "coverage": "required_local_parent",
+            "fields": [
+              "configuration_ref"
+            ]
+          },
+          {
+            "master_requirement": "actoren",
+            "coverage": "required_local_parent",
+            "fields": [
+              "configuration_ref"
+            ]
+          },
+          {
+            "master_requirement": "beoogde menselijke handeling",
+            "coverage": "direct_field",
+            "fields": [
+              "target_action"
+            ]
+          },
+          {
+            "master_requirement": "bijdragen",
+            "coverage": "direct_field",
+            "fields": [
+              "actor_contribution"
+            ]
+          },
+          {
+            "master_requirement": "grenzen",
+            "coverage": "direct_field",
+            "fields": [
+              "ownership_boundary",
+              "support_conditions"
+            ]
+          },
+          {
+            "master_requirement": "bewijsvoorwaarden",
+            "coverage": "required_local_parent",
+            "fields": [
+              "configuration_ref"
+            ]
+          }
+        ],
+        "decision": "Uitsluitend als contextgebonden component. Zelfstandige algemene handelingskennis blijft een contractvraag.",
+        "positive_case": "Docent houdt maatcilinder stabiel, leerling leest zelf schaal en noemt eenheid; gekoppeld aan concrete meetconfiguratie.",
+        "rejection_case": "Stabiliseren van instrument zonder doelanalyse als volledige overname van meten registreren.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "source_identity",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "source",
+      "master_requirements": [
+        "Bronidentiteit",
+        "versie",
+        "passage",
+        "rechten",
+        "ondersteunde bewering",
+        "reikwijdte",
+        "beperkingen"
+      ],
+      "master_constraint": "Geen bronvermelding als vervanging van daadwerkelijke onderbouwing.",
+      "material_difference": "Het source-contract vraagt een ondersteunde bewering. Een bronidentiteit kan al geregistreerd worden voordat een concrete claim wordt gekoppeld.",
+      "proposed_resolution": "Bron, versie, vindplaats, rechten en scope bewaren. Claimrelatie pas na passende bronbeoordeling; geen schijnonderbouwing.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F14.P03.C01"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Bronidentiteit",
+            "coverage": "related_direct_field",
+            "fields": [
+              "source_identity"
+            ]
+          },
+          {
+            "master_requirement": "versie",
+            "coverage": "related_direct_field",
+            "fields": [
+              "version"
+            ]
+          },
+          {
+            "master_requirement": "passage",
+            "coverage": "related_direct_field",
+            "fields": [
+              "locator"
+            ]
+          },
+          {
+            "master_requirement": "rechten",
+            "coverage": "related_direct_field",
+            "fields": [
+              "rights"
+            ]
+          },
+          {
+            "master_requirement": "ondersteunde bewering",
+            "coverage": "scope_gap",
+            "reason": "Bronidentiteit hoeft nog geen ondersteunde bewering te hebben."
+          },
+          {
+            "master_requirement": "reikwijdte",
+            "coverage": "related_direct_field",
+            "fields": [
+              "source_scope"
+            ]
+          },
+          {
+            "master_requirement": "beperkingen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "limitations"
+            ]
+          }
+        ],
+        "decision": "Gebruik het bestaande bronregister voor bronidentiteit. Source-claimrecord vereist daadwerkelijke onderbouwing; geen fictieve bewering toevoegen.",
+        "positive_case": "Een eigen ontwerptekst v1 heeft bestandspad, versie, auteur en rechtenstatus; er is nog geen claim gekoppeld.",
+        "rejection_case": "De aanwezigheid van een bronbestand wordt bewijs voor iedere eraan gerelateerde bewering.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "quality_criterion",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "criterion",
+      "master_requirements": [
+        "Waarneembare prestatie",
+        "inhoudelijke kwaliteit",
+        "acceptabele varianten",
+        "hulpvoorwaarden"
+      ],
+      "master_constraint": "Geen automatische conclusie over beheersing uit een criterium.",
+      "material_difference": "Het criterion-contract ziet op een leerlingprestatie met waarneembare uitvoering en hulpvoorwaarden. Een validatiecriterium ziet op kennis, bron of controle.",
+      "proposed_resolution": "Beoordelingsobject, concrete eis, verificatiemethode en acceptatiegrens vastleggen zonder fictieve leerlingprestatie.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F14.P05.C01",
+        "F14.P05.C02",
+        "F14.P05.C03"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Waarneembare prestatie",
+            "coverage": "scope_gap",
+            "reason": "Object kan een kennisrecord of validator zijn, geen leerlingprestatie."
+          },
+          {
+            "master_requirement": "inhoudelijke kwaliteit",
+            "coverage": "related_direct_field",
+            "fields": [
+              "requirement",
+              "acceptance_boundary"
+            ]
+          },
+          {
+            "master_requirement": "acceptabele varianten",
+            "coverage": "scope_gap",
+            "reason": "Geldige leerlingvarianten zijn niet noodzakelijk relevant voor bestandsvalidatie."
+          },
+          {
+            "master_requirement": "hulpvoorwaarden",
+            "coverage": "scope_gap",
+            "reason": "Hulpvoorwaarden zijn niet relevant voor elk kwaliteitscriterium."
+          }
+        ],
+        "decision": "Criterion blijft voor doelgebonden prestaties. Databank- en validatiecriteria horen bij de kwaliteitscontrole; geen fictieve leerlingprestatie.",
+        "positive_case": "Een formulecontrole eist bij F=ma correcte eenheden N, kg en m/s² en geldige aannames.",
+        "rejection_case": "'Inhoudelijk goed' zonder toetsbare vakinhoudelijke eis geldt als criterium.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "review_finding",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "source",
+      "master_requirements": [
+        "Bronidentiteit",
+        "versie",
+        "passage",
+        "rechten",
+        "ondersteunde bewering",
+        "reikwijdte",
+        "beperkingen"
+      ],
+      "master_constraint": "Geen bronvermelding als vervanging van daadwerkelijke onderbouwing.",
+      "material_difference": "Een reviewbevinding vraagt exact beoordeeld object, werkelijk uitgevoerde controle en afbakening; bronverwijzing plus claim alleen is onvoldoende.",
+      "proposed_resolution": "Bewaar versie, methode, resultaat, bewijs en herstelstatus. Zelfreview niet als onafhankelijke review presenteren.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F14.P05.C04"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Bronidentiteit",
+            "coverage": "related_direct_field",
+            "fields": [
+              "review_object_ref"
+            ]
+          },
+          {
+            "master_requirement": "versie",
+            "coverage": "related_direct_field",
+            "fields": [
+              "review_object_ref"
+            ]
+          },
+          {
+            "master_requirement": "passage",
+            "coverage": "related_direct_field",
+            "fields": [
+              "evidence_refs"
+            ]
+          },
+          {
+            "master_requirement": "rechten",
+            "coverage": "scope_gap",
+            "reason": "Rechten van beoordeelde bron zijn niet automatisch onderdeel van de bevinding."
+          },
+          {
+            "master_requirement": "ondersteunde bewering",
+            "coverage": "related_direct_field",
+            "fields": [
+              "finding"
+            ]
+          },
+          {
+            "master_requirement": "reikwijdte",
+            "coverage": "related_direct_field",
+            "fields": [
+              "review_criterion",
+              "review_method"
+            ]
+          },
+          {
+            "master_requirement": "beperkingen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "scope_limits"
+            ]
+          }
+        ],
+        "decision": "Bewaar feitelijke reviewhandeling, versie en uitkomst apart. Source ondersteunt claims; reviewmetadata heeft een eigen functie.",
+        "positive_case": "In een ontworpen reviewcasus blijkt bij een formule a/b de voorwaarde b≠0 te ontbreken. Dit is geen werkelijk uitgevoerde review.",
+        "rejection_case": "Een gepland testscript wordt als onafhankelijk uitgevoerde beoordeling geregistreerd.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    },
+    {
+      "profile_id": "open_uncertainty",
+      "profile_version": "0.1.0-candidate",
+      "master_contract_id": "source",
+      "master_requirements": [
+        "Bronidentiteit",
+        "versie",
+        "passage",
+        "rechten",
+        "ondersteunde bewering",
+        "reikwijdte",
+        "beperkingen"
+      ],
+      "master_constraint": "Geen bronvermelding als vervanging van daadwerkelijke onderbouwing.",
+      "material_difference": "Een open onzekerheid is geen reeds ondersteunde claim. Verplichte claimonderbouwing kan onbekende inhoud als feit laten invullen.",
+      "proposed_resolution": "Leg vraag, getroffen objecten, ontbrekende informatie en sluitingscriteria vast; geen stilzwijgende negatieve of positieve beoordeling.",
+      "disposition": "scope_extension",
+      "affected_type_ids": [
+        "F14.P05.C05"
+      ],
+      "approval_status": "author_assessment_completed_not_independently_approved",
+      "production_admitted": false,
+      "contract_fit": {
+        "disposition": "blocked_scope_gap",
+        "master_requirement_crosswalk": [
+          {
+            "master_requirement": "Bronidentiteit",
+            "coverage": "scope_gap",
+            "reason": "Vraag kan nog niet geïdentificeerde bronnen betreffen."
+          },
+          {
+            "master_requirement": "versie",
+            "coverage": "scope_gap",
+            "reason": "Open vraag heeft niet noodzakelijk bronversie."
+          },
+          {
+            "master_requirement": "passage",
+            "coverage": "scope_gap",
+            "reason": "Er kan juist nog geen passage gevonden zijn."
+          },
+          {
+            "master_requirement": "rechten",
+            "coverage": "scope_gap",
+            "reason": "Rechten kunnen onderdeel van de onbekende informatie zijn."
+          },
+          {
+            "master_requirement": "ondersteunde bewering",
+            "coverage": "scope_gap",
+            "reason": "Onbeantwoorde vraag is geen ondersteunde claim."
+          },
+          {
+            "master_requirement": "reikwijdte",
+            "coverage": "related_direct_field",
+            "fields": [
+              "affected_refs",
+              "impact"
+            ]
+          },
+          {
+            "master_requirement": "beperkingen",
+            "coverage": "related_direct_field",
+            "fields": [
+              "missing_information",
+              "resolution_criteria"
+            ]
+          }
+        ],
+        "decision": "Behoud onzekerheden en onderzoeksvragen als werkvoorraad; geen ondersteunde bewering afdwingen.",
+        "positive_case": "Bij een opgave ontbreekt informatie of een rekenmachine toegestaan is. De vraag raakt de interpretatie van hoofdrekenvaardigheid; afname-instructie kan haar oplossen.",
+        "rejection_case": "Ontbrekende informatie wordt zonder grond ingevuld als 'geen rekenmachine gebruikt'.",
+        "case_kind": "synthetic_content_example_not_empirical",
+        "activation": "blocked_pending_owner_decision_and_validation"
+      }
+    }
+  ],
+  "concrete_repairs": [
+    {
+      "profile": "performance_descriptor",
+      "before": "Twee verplichte velden met_conditions en unmet_or_uncertain konden tot verzonnen tekortkomingen of successen leiden.",
+      "after": "Eén criteriumgebonden lijst met status en grond per relevant criterium. Geen fictieve prestatie.",
+      "source": "PLAN-VAN-AANPAK.md §4, §7; VISION.md"
+    },
+    {
+      "profile": "evidence_interpretation",
+      "before": "Aanvullende informatie was altijd verplicht, ook wanneer informatie voor de begrensde claim volstaat.",
+      "after": "needed_information is voorwaardelijk; bij aanvullende bewijsbehoefte is een concrete waarde noodzakelijk.",
+      "source": "PLAN-VAN-AANPAK.md §4, §7"
+    },
+    {
+      "profile": "learning_route",
+      "before": "Instap- en eindvoorwaarden konden ten onrechte als vaste volgorde of verplichte voorkennis worden gelezen.",
+      "after": "Voorwaarden en eindinformatie blijven afgebakend, met onderscheid noodzakelijke, ondersteunende en onbevestigde voorkennis.",
+      "source": "MASTER.md; VISION.md"
+    }
+  ],
+  "open_contract_issues": [
+    {
+      "id": "C01",
+      "scope": "Alle recordprofielen",
+      "observation": "Master common gebruikt definition_ref_or_definition en review_status; kwaliteitsprofielen gebruiken definition_or_ref en quality_status.",
+      "required_resolution": "Expliciete betekenis- en veldmapping in releasecontract; niet beide teksten of statussen stilzwijgend gelijkstellen. Behoud dimensies en bron van beoordeling.",
+      "decision_ref": "contract-decisions.json#C01",
+      "review_status": "author_resolution_proposed_approval_pending"
+    },
+    {
+      "id": "C02",
+      "scope": "F04.P01.C03/C04/C05/C06 en andere lokaal ontworpen doelen",
+      "observation": "Bestaand goal-profiel verplicht source_goal_ref en original_statement. Een eigen lesdoel kan een oorspronkelijke handmatige ontwerpbron hebben, maar hoeft geen officieel brondoel te zijn.",
+      "required_resolution": "Leg de werkelijke bron of ontwerpversie en herkomststatus vast; geen verzonnen officiële doelreferentie. Beoordeel of het profiel hiervoor een expliciete varianteis nodig heeft.",
+      "decision_ref": "contract-decisions.json#C02",
+      "review_status": "author_resolution_proposed_approval_pending"
+    },
+    {
+      "id": "C03",
+      "scope": "F05.P01, F05.P02 en prerequisite-contract",
+      "observation": "Voorkennis is in master een conditionele relatie, niet automatisch een childrecord. Er is geen kandidaatrecordtype aan prerequisite gekoppeld.",
+      "required_resolution": "Behoud het contract voor getypeerde, contextgebonden relaties en werk relatiecontrole uit. Geen nieuw childtype toevoegen om alle profielen kunstmatig te gebruiken.",
+      "decision_ref": "contract-decisions.json#C03",
+      "review_status": "author_resolution_proposed_approval_pending"
+    },
+    {
+      "id": "C04",
+      "scope": "F08.P01.C01/C06 en reflectievragen",
+      "observation": "Task vereist reference_response; open reflectie of startvraag kan geen uniek inhoudelijk juist antwoord hebben.",
+      "required_resolution": "Beoordelingsbasis kan bestaan uit relevante antwoordruimte en interpretatiegrenzen; geen fictief correct antwoord. Nog expliciet opnemen in het profielcontract.",
+      "decision_ref": "contract-decisions.json#C04",
+      "review_status": "author_resolution_proposed_approval_pending"
+    },
+    {
+      "id": "C05",
+      "scope": "F01.P03.C02 en wettelijke bronrecords",
+      "observation": "Bron kan CE/SE, toepasselijkheid of code niet geven. Een bronarchief mag dat onbekend bewaren; verplichte onbekende inhoud kan niet als gereed worden toegelaten.",
+      "required_resolution": "Scheid brongetrouwheid van zelfstandige toelating en beoordeel per type welke juridische informatie vereist is voor het beoogde gebruik.",
+      "decision_ref": "contract-decisions.json#C05",
+      "review_status": "author_resolution_proposed_approval_pending"
+    },
+    {
+      "id": "C06",
+      "scope": "F14.P03.C02 en onderzoeksonderbouwing",
+      "observation": "Een bronverwijzing alleen is geen passende methode of bewijs voor een specifieke bevinding.",
+      "required_resolution": "Controleer werkelijke methode, uitkomst en reikwijdte. Onbekende methode blijft open, geen empirische claim op basis van synthetische voorbeelden.",
+      "decision_ref": "contract-decisions.json#C06",
+      "review_status": "author_resolution_proposed_approval_pending"
+    },
+    {
+      "id": "C07",
+      "scope": "F03.P07.C05 en F08.P05",
+      "observation": "Alternatieve routes en taakvarianten mogen niet automatisch als gelijkwaardige prestaties worden beschouwd.",
+      "required_resolution": "Onderbouw dezelfde beoogde handeling en relevant veranderde voorwaarden; bewaak oorspronkelijke identiteit en relatiecontext.",
+      "decision_ref": "contract-decisions.json#C07",
+      "review_status": "author_resolution_proposed_approval_pending"
+    },
+    {
+      "id": "C08",
+      "scope": "F06.P01 en didactisch model",
+      "observation": "Bestaand profiel verplicht roles en decisions voor elk model; bronmodellen kunnen verschillen in formele rollen of beslismomenten.",
+      "required_resolution": "Bronstructuur behouden, ontbreken expliciet brongebonden vaststellen; geen fase of besluit verzinnen om een veld te vullen. Profielwijziging alleen via expliciete versiebeoordeling.",
+      "decision_ref": "contract-decisions.json#C08",
+      "review_status": "author_resolution_proposed_approval_pending"
+    }
+  ],
+  "limitations": [
+    "Niet alle inhoudelijke eisen van de 23 mastercontracten zijn al machineleesbaar op veldniveau verbonden.",
+    "De 29 voorstellen zijn niet vrijgegeven; alle 328 niet-geactiveerde typen blijven geblokkeerd.",
+    "Geen nieuwe records gegenereerd. Geen onafhankelijke didactische of juridische beoordeling."
+  ],
+  "contract_decisions_ref": "contract-decisions.json",
+  "fit_review_progress": {
+    "reviewed": 29,
+    "total": 29,
+    "complete": true
+  },
+  "contract_fit_counts": {
+    "fit_specialization": {
+      "profiles": 4,
+      "record_categories": 19
+    },
+    "fit_linked_component": {
+      "profiles": 5,
+      "record_categories": 27
+    },
+    "blocked_scope_gap": {
+      "profiles": 20,
+      "record_categories": 130
+    }
+  },
+  "fit_assessed_against_commit": "bc527545a13e1b6de8f86c736dfd9281bc6258bc",
+  "contract_fit_policy": "Per masterinhoudseis is de ontwerpdekking of het bereikgat expliciet gemaakt. Een gerelateerd veld in een geblokkeerd profiel is geen bewijs dat de oorspronkelijke eis is vervuld. De 9 passende ontwerpvarianten zijn geen goedgekeurde contracten. Gekoppelde componenten vereisen een lokaal oplosbaar volledig oudercontract. Een bereikgat is geen reden om bron of categorie te verwijderen of nieuwe contractgroepen stilzwijgend toe te voegen. Voorbeelden zijn ontworpen, geen empirische gegevens of uitgevoerde onafhankelijke review.",
+  "fit_changes": {
+    "candidate_profiles_revised": [
+      "representation",
+      "validity_condition",
+      "performance_descriptor",
+      "model_component",
+      "task_component",
+      "support_transition",
+      "assessment_instrument",
+      "assessment_structure",
+      "action_allocation"
+    ],
+    "reclassified_from_specialization_to_gap": [
+      "human_action",
+      "feedback_guidance"
+    ],
+    "notes": "action_allocation past alleen als gekoppelde component. Voor algemene zelfstandige handelingskennis blijft de contractvraag open."
+  },
+  "current_resolution_ref": "record-contracts-addendum.json",
+  "current_resolution": "De 20 eerder gerapporteerde bereikgaten betroffen de beperking tot de eerste 23 groepen, niet ontbrekende taxonomie. De eigenaar heeft verdere contractuitwerking geautoriseerd; de aanvullende contracten zijn nu vastgelegd. De eerdere veldreview en voorbeelden blijven historisch bewijs; geen onafhankelijke inhoudelijke goedkeuring of vrijgave."
+}

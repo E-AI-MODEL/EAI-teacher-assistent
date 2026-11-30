@@ -1,0 +1,1504 @@
+{
+  "version": "0.4.0-candidate",
+  "status": "defined_candidate_contract_profiles",
+  "master_taxonomy_version": "0.2.0-candidate",
+  "existing_quality_profiles": "quality-profiles.json",
+  "master_contracts": "record-contracts.json",
+  "common_fields_ref": "quality-profiles.json#/common",
+  "policy": "Dit bestand bevat de concrete velddefinities van de aanvullende contracten in record-contracts-addendum.json. De oorspronkelijke 23 contractgroepen en hun profielen blijven ongewijzigd. Een vergelijkingsanker is geen verplicht overgeërfd profiel. Geen productieactivatie. Vereiste inhoud wordt niet vervangen door niet-toepasselijke velden, score, EAI-code of applicatieafhankelijkheid.",
+  "profiles": [
+    {
+      "id": "curriculum_reference",
+      "label": "Brongebonden niveauomschrijving",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "goal",
+      "required": [
+        {
+          "key": "source_id",
+          "definition": "Identificeerbare niveau- of referentiebron"
+        },
+        {
+          "key": "source_version",
+          "definition": "Exacte versie en geldigheid"
+        },
+        {
+          "key": "original_description",
+          "definition": "Ongewijzigde niveauomschrijving"
+        },
+        {
+          "key": "level_identity",
+          "definition": "Brongebonden niveauaanduiding"
+        },
+        {
+          "key": "domain_scope",
+          "definition": "Vakken, domeinen en doelgroepen waarop het niveau ziet"
+        },
+        {
+          "key": "applicability_basis",
+          "definition": "Wettelijke of andere toepassingsgrond"
+        },
+        {
+          "key": "interpretation_limits",
+          "definition": "Wat niet uit het niveau volgt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "descriptors",
+          "definition": "Afzonderlijke brondescriptoren indien aanwezig"
+        },
+        {
+          "key": "progression_refs",
+          "definition": "Onderbouwde samenhang met andere niveaus"
+        },
+        {
+          "key": "transition_rules",
+          "definition": "Overgangsrecht indien van toepassing"
+        }
+      ],
+      "semantic_acceptance": "Een referentieniveau wordt niet afgeleid uit schoolsoort of individueel resultaat. Geen automatische equivalentie tussen referentiekaders.",
+      "contract_id": "curriculum_reference",
+      "contract_gap_history": "Niveauomschrijving is niet één leerdoel; afzonderlijke niveaueisen en bronstatus nodig.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "curriculum_programme",
+      "label": "Curriculumprogramma of brondocument",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "goal",
+      "required": [
+        {
+          "key": "source_id",
+          "definition": "Identificeerbare bron"
+        },
+        {
+          "key": "source_version",
+          "definition": "Versie en publicatie-identiteit"
+        },
+        {
+          "key": "original_structure",
+          "definition": "Brongebonden inhoudsstructuur en vindplaatsen"
+        },
+        {
+          "key": "programme_scope",
+          "definition": "Vak, schoolsoort, leerweg en rechtsgebied voor zover gespecificeerd"
+        },
+        {
+          "key": "legal_status",
+          "definition": "Bronstatus en peildatum"
+        },
+        {
+          "key": "applicability_basis",
+          "definition": "Regels en grenzen voor geldigheid"
+        },
+        {
+          "key": "component_refs",
+          "definition": "Verwijzingen naar opgenomen onderdelen"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "validity_dates",
+          "definition": "Geldigheidsgrenzen indien vastgesteld"
+        },
+        {
+          "key": "exam_assignment",
+          "definition": "CE/SE-toewijzing waar bron dit vermeldt"
+        },
+        {
+          "key": "transition_rules",
+          "definition": "Overgangs- of cohortregels indien aanwezig"
+        },
+        {
+          "key": "related_programmes",
+          "definition": "Andere versies met expliciet type relatie"
+        }
+      ],
+      "semantic_acceptance": "Geen stilzwijgende omzetting van programma naar doelen, geen automatische cohortkeuze of gelijkstelling op naam.",
+      "contract_id": "curriculum_programme",
+      "contract_gap_history": "Programma, syllabus en domein zijn samengestelde bronobjecten; een individueel doelcontract is onvoldoende.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "learning_route",
+      "label": "Leerroute of leerlijn",
+      "version": "0.2.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "goal",
+      "required": [
+        {
+          "key": "route_purpose",
+          "definition": "Welk leerdoel of ontwikkelgebied de route dient"
+        },
+        {
+          "key": "scope",
+          "definition": "Doelgroep en toepassingscontext"
+        },
+        {
+          "key": "component_refs",
+          "definition": "Afgebakende doelen, ervaringen of kenniscomponenten"
+        },
+        {
+          "key": "connection_rationale",
+          "definition": "Reden voor verbindingen en eventuele volgorde"
+        },
+        {
+          "key": "entry_conditions",
+          "definition": "Afgebakende voorwaarden voor instappen; onderscheid noodzakelijke, ondersteunende en nog onbevestigde voorkennis. Geen universele verplichte voorkennis of volgorde."
+        },
+        {
+          "key": "exit_conditions",
+          "definition": "Doelgebonden informatie die afronding of vervolg kan rechtvaardigen; geen verplichte vaste eindtoets of universele route."
+        },
+        {
+          "key": "limitations",
+          "definition": "Reikwijdte en beperkingen"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "alternative_routes",
+          "definition": "Andere geldige routes"
+        },
+        {
+          "key": "dependency_refs",
+          "definition": "Expliciet onderbouwde afhankelijkheden"
+        },
+        {
+          "key": "diagnostic_checks",
+          "definition": "Manieren om positie of vervolg te onderzoeken"
+        }
+      ],
+      "semantic_acceptance": "Volgorde is geen bewijs van noodzakelijke voorkennis; geen universeel lineair pad of veronderstelde leerlingbeheersing.",
+      "contract_id": "learning_route",
+      "contract_gap_history": "Een route verbindt meerdere doelen en stappen; doelvelden alleen leggen afhankelijkheden en alternatieven niet vast.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "education_context",
+      "label": "Onderwijscontext en voorwaarden",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "configuration",
+      "required": [
+        {
+          "key": "context_description",
+          "definition": "Concrete beschrijving van relevante omstandigheden"
+        },
+        {
+          "key": "scope",
+          "definition": "Waarvoor de context geldt"
+        },
+        {
+          "key": "conditions",
+          "definition": "Relevante voorwaarden en hun betekenis"
+        },
+        {
+          "key": "applicability",
+          "definition": "Hoe de context bij onderwijsgebruik wordt betrokken"
+        },
+        {
+          "key": "limitations",
+          "definition": "Wat niet uit de context volgt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "resources",
+          "definition": "Beschikbare middelen indien relevant"
+        },
+        {
+          "key": "time_window",
+          "definition": "Tijdsperiode indien relevant"
+        },
+        {
+          "key": "access_requirements",
+          "definition": "Voorwaarden voor toegankelijkheid indien relevant"
+        }
+      ],
+      "semantic_acceptance": "Geen individuele leerlinggegevens, geen afgeleide leerprestatie of universeel voorgeschreven inrichting.",
+      "contract_id": "education_context",
+      "contract_gap_history": "Contextinformatie beschrijft omstandigheden, niet noodzakelijk een verdeling van handelingen.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "representation",
+      "label": "Vakinhoudelijke representatie",
+      "version": "0.3.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "knowledge",
+      "required": [
+        {
+          "key": "represented_content",
+          "definition": "Concrete inhoudelijke uitspraak, relatie of lokaal oplosbaar kennisrecord dat wordt weergegeven."
+        },
+        {
+          "key": "representation_content",
+          "definition": "Feitelijke representatie of lokaal oplosbare verwijzing naar het volledige materiaal; geen titel of onbereikbare link."
+        },
+        {
+          "key": "conventions",
+          "definition": "Leesregels, tekens, schalen of andere conventies"
+        },
+        {
+          "key": "interpretation",
+          "definition": "Hoe de weergave inhoudelijk gelezen wordt"
+        },
+        {
+          "key": "scope",
+          "definition": "Waarvoor de voorstelling geldig is"
+        },
+        {
+          "key": "limitations",
+          "definition": "Welke aspecten niet worden weergegeven"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "alternative_representations",
+          "definition": "Andere geldige weergaven"
+        },
+        {
+          "key": "accessibility",
+          "definition": "Alternatieve toegankelijke vorm"
+        },
+        {
+          "key": "parameters",
+          "definition": "Instelbare parameters indien relevant"
+        },
+        {
+          "key": "assumptions",
+          "definition": "Expliciete aannames die de voorgestelde inhoud of geldigheidsvoorwaarde begrenzen, indien relevant."
+        },
+        {
+          "key": "counterexamples",
+          "definition": "Concrete tegenvoorbeelden of misleidende toepassingen die de grens verduidelijken, indien relevant."
+        },
+        {
+          "key": "examples",
+          "definition": "Concrete correcte interpretatie of toepassing indien nodig."
+        }
+      ],
+      "semantic_acceptance": "De weergave wordt niet gelijkgesteld aan het voorgestelde verschijnsel; conventies en vertekeningen expliciet.",
+      "contract_id": "representation",
+      "contract_gap_history": "Representatie heeft een eigen vorm, referent en beperkingen; een uitspraak alleen is onvoldoende.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "validity_condition",
+      "label": "Geldigheidsvoorwaarde of tegenvoorbeeld",
+      "version": "0.3.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "knowledge",
+      "required": [
+        {
+          "key": "statement_ref",
+          "definition": "Exacte bewering, regel of lokaal oplosbaar kennisrecord waarop de geldigheidsvoorwaarde betrekking heeft."
+        },
+        {
+          "key": "condition_or_case",
+          "definition": "Concrete aanname, voorwaarde, grens of geval"
+        },
+        {
+          "key": "logical_role",
+          "definition": "Functie als aanname, voorwaarde, uitzondering, grens of tegenvoorbeeld"
+        },
+        {
+          "key": "rationale",
+          "definition": "Waarom deze relatie geldt"
+        },
+        {
+          "key": "scope",
+          "definition": "Afgebakende geldigheid"
+        },
+        {
+          "key": "implication_limits",
+          "definition": "Wat hieruit wel en niet volgt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "demonstration",
+          "definition": "Afleiding of controle indien beschikbaar"
+        },
+        {
+          "key": "examples",
+          "definition": "Concrete voorbeelden indien nodig"
+        },
+        {
+          "key": "assumptions",
+          "definition": "Expliciete aannames die de voorgestelde inhoud of geldigheidsvoorwaarde begrenzen, indien relevant."
+        },
+        {
+          "key": "counterexamples",
+          "definition": "Concrete tegenvoorbeelden of misleidende toepassingen die de grens verduidelijken, indien relevant."
+        }
+      ],
+      "semantic_acceptance": "Niet iedere uitzondering weerlegt de regel buiten haar bedoelde domein; geen oorzaak uit samenhang afleiden.",
+      "contract_id": "validity_condition",
+      "contract_gap_history": "Een aanname, grens of tegenvoorbeeld heeft een specifieke bewering als referent en vraagt logische afbakening.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "human_action",
+      "label": "Menselijke handeling of vaardigheid",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "microstructure",
+      "required": [
+        {
+          "key": "operation",
+          "definition": "Concrete menselijke operatie"
+        },
+        {
+          "key": "actor",
+          "definition": "Beoogde uitvoerder"
+        },
+        {
+          "key": "purpose",
+          "definition": "Betekenis en functie van de handeling"
+        },
+        {
+          "key": "conditions",
+          "definition": "Omstandigheden en vereiste informatie of middelen"
+        },
+        {
+          "key": "observable_execution",
+          "definition": "Hoe relevante eigen uitvoering zichtbaar kan worden"
+        },
+        {
+          "key": "quality_boundaries",
+          "definition": "Criteria en grenzen van geldige uitvoering"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "required_knowledge",
+          "definition": "Relevante kennis of vaardigheden"
+        },
+        {
+          "key": "decision_points",
+          "definition": "Keuzes indien van toepassing"
+        },
+        {
+          "key": "variants",
+          "definition": "Andere geldige uitvoeringen"
+        },
+        {
+          "key": "parent_action_ref",
+          "definition": "Grotere handeling uitsluitend wanneer onderbouwd"
+        }
+      ],
+      "semantic_acceptance": "Een vaardigheid is geen opdracht, effect of bewijs; actor en uitvoering onderscheiden, geen universele verplichte deelstappen.",
+      "contract_id": "human_action",
+      "contract_gap_history": "Het bestaande microstructuurprofiel vereist een grotere ouderhandeling; die is niet verplicht voor een zelfstandige vaardigheid.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "performance_descriptor",
+      "label": "Beschrijving van prestatiekwaliteit",
+      "version": "0.4.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "assessment",
+      "required": [
+        {
+          "key": "criterion_refs",
+          "definition": "Doelgebonden criteria waarop de beschrijving rust"
+        },
+        {
+          "key": "descriptor",
+          "definition": "Concrete beschreven uitvoering"
+        },
+        {
+          "key": "support_conditions",
+          "definition": "Hulp en uitvoeringsvoorwaarden"
+        },
+        {
+          "key": "interpretation_limits",
+          "definition": "Reikwijdte van beoordeling"
+        },
+        {
+          "key": "criterion_results",
+          "definition": "Per relevant criterium: criteriumverwijzing, status met, not_met of unknown en grond voor de beschreven ontwerpvariant. Leg een volwaardige prestatie zonder verzonnen tekortkoming vast; unknown vereist een concrete informatiegrens."
+        }
+      ],
+      "conditional": [
+        {
+          "key": "boundary_examples",
+          "definition": "Grensgevallen"
+        },
+        {
+          "key": "valid_alternatives",
+          "definition": "Andere geldige uitvoeringen"
+        },
+        {
+          "key": "assessment_ref",
+          "definition": "Lokaal oplosbare taak- of beoordelingsreferentie indien de descriptor aan een specifiek instrument of taak is gebonden. Algemene descriptor verwijst naar de relevante criteria, benoemt uitvoeringscontext en hulpvoorwaarden zonder fictief instrument."
+        }
+      ],
+      "semantic_acceptance": "Een ontwerpdescriptor beschrijft kwaliteit per relevant criterium; volledig behaalde criteria vragen geen fictief tekort en beginnende uitvoering vraagt geen verzonnen succes. Geen universele schaal of werkelijk leerlingresultaat uit een ontwerpdescriptor.",
+      "contract_id": "performance_descriptor",
+      "contract_gap_history": "Een kwaliteitsdescriptor is geen volledig beoordelingsinstrument of waargenomen individuele prestatie.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "learning_process",
+      "label": "Kennis- en vaardigheidsontwikkeling",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "didactic_model",
+      "required": [
+        {
+          "key": "initial_state",
+          "definition": "Beschreven beginsituatie zonder individuele diagnose"
+        },
+        {
+          "key": "target_change",
+          "definition": "Welke inhoudelijke verandering wordt bedoeld"
+        },
+        {
+          "key": "process_description",
+          "definition": "Beschrijving van de verandering en mogelijke mechanismen"
+        },
+        {
+          "key": "conditions",
+          "definition": "Passende omstandigheden en grenzen"
+        },
+        {
+          "key": "observable_indicators",
+          "definition": "Welke informatie verandering zou kunnen ondersteunen"
+        },
+        {
+          "key": "alternative_explanations",
+          "definition": "Andere verklaringen voor indicatoren"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "support_options",
+          "definition": "Mogelijke ondersteuning"
+        },
+        {
+          "key": "followup_checks",
+          "definition": "Vervolgonderzoek indien uitgewerkt"
+        }
+      ],
+      "semantic_acceptance": "Geen gegarandeerd leerproces of ontwikkelingsvolgorde; vlotheid, begrip en zelfstandigheid afzonderlijk.",
+      "contract_id": "learning_process",
+      "contract_gap_history": "Een ontwikkelingsproces is geen volledig didactisch model; procesvoorwaarden en mogelijke verandering staan centraal.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "model_component",
+      "label": "Onderdeel van didactisch model",
+      "version": "0.3.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "didactic_model",
+      "required": [
+        {
+          "key": "model_ref",
+          "definition": "Lokaal oplosbaar versiegebonden bronmodelrecord met bron, functies, relaties, relevante rollen, beslissingen en voorwaarden."
+        },
+        {
+          "key": "component_description",
+          "definition": "Concrete oorspronkelijke functie en betekenis"
+        },
+        {
+          "key": "component_role",
+          "definition": "Type bijdrage of onderdeel binnen model"
+        },
+        {
+          "key": "connections",
+          "definition": "Samenhang met andere relevante onderdelen"
+        },
+        {
+          "key": "conditions",
+          "definition": "Wanneer het onderdeel geldt"
+        },
+        {
+          "key": "limits",
+          "definition": "Wat niet uit dit onderdeel volgt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "entry_exit",
+          "definition": "Start- en eindvoorwaarden indien bron die kent"
+        },
+        {
+          "key": "decision_options",
+          "definition": "Keuzemogelijkheden indien relevant"
+        },
+        {
+          "key": "actor_role",
+          "definition": "Actorbijdrage indien relevant"
+        }
+      ],
+      "semantic_acceptance": "Geen fasering, overgang of rol aan een model toevoegen zonder bron of gelabelde afleiding.",
+      "contract_id": "model_component",
+      "contract_gap_history": "Een afzonderlijk onderdeel hoeft geen volledig model te herhalen; bronmodel en positie zijn vereist.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "didactic_principle",
+      "label": "Didactisch principe of mechanisme",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "didactic_model",
+      "required": [
+        {
+          "key": "principle_statement",
+          "definition": "Precieze formulering van het principe of mechanisme"
+        },
+        {
+          "key": "target_process",
+          "definition": "Beoogde leerhandeling of onderwijsfunctie"
+        },
+        {
+          "key": "application_conditions",
+          "definition": "Wanneer de inzet passend kan zijn"
+        },
+        {
+          "key": "mechanism_rationale",
+          "definition": "Waarom de aanpak mogelijk bijdraagt"
+        },
+        {
+          "key": "evidence_scope",
+          "definition": "Brongebonden onderbouwing of expliciete ontwerpstatus"
+        },
+        {
+          "key": "limitations",
+          "definition": "Beperkingen en alternatieve verklaringen"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "application_examples",
+          "definition": "Concrete toepassingsvoorbeelden"
+        },
+        {
+          "key": "counterindications",
+          "definition": "Situaties waarin inzet niet passend is"
+        },
+        {
+          "key": "followup_checks",
+          "definition": "Passende controle indien uitgewerkt"
+        }
+      ],
+      "semantic_acceptance": "Maak geen effectclaim zonder passende onderbouwing; geen verplichting om één model of techniek te gebruiken.",
+      "contract_id": "didactic_principle",
+      "contract_gap_history": "Een principe of mechanisme is geen model met verplichte onderdelen en rollen; het vraagt afgebakende onderbouwing.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "instruction_material",
+      "label": "Instructie of uitleg",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "workform",
+      "required": [
+        {
+          "key": "target_ref",
+          "definition": "Inhoud of handeling waarop uitleg betrekking heeft"
+        },
+        {
+          "key": "explanation",
+          "definition": "Concrete inhoudelijk juiste uitleg of demonstratie"
+        },
+        {
+          "key": "sequence_or_structure",
+          "definition": "Reden voor gekozen ordening"
+        },
+        {
+          "key": "conditions",
+          "definition": "Vereiste voorkennis, middelen en context"
+        },
+        {
+          "key": "meaning_boundaries",
+          "definition": "Relevante beperkingen of verschillen"
+        },
+        {
+          "key": "check_opportunity",
+          "definition": "Manier om eigen begrip of uitvoering te onderzoeken"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "representation_refs",
+          "definition": "Gebruikte representaties"
+        },
+        {
+          "key": "decision_points",
+          "definition": "Zichtbaar gemaakte beslissingen"
+        },
+        {
+          "key": "example_refs",
+          "definition": "Uitgewerkte voorbeelden"
+        }
+      ],
+      "semantic_acceptance": "Geen aanname van geleerd begrip uit aanwezigheid van uitleg; analogieën en metaforen niet letterlijk gelijkstellen.",
+      "contract_id": "instruction_material",
+      "contract_gap_history": "Uitleg kan een zelfstandig inhoudelijk object zijn zonder werkvorm, docentbesluit of leerlingrespons.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "worked_example",
+      "label": "Voorbeeld of uitwerking",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "task",
+      "required": [
+        {
+          "key": "example_case",
+          "definition": "Concrete casus, vraag of situatie"
+        },
+        {
+          "key": "worked_content",
+          "definition": "Volledige of afgebakende inhoudelijke uitwerking"
+        },
+        {
+          "key": "target_ref",
+          "definition": "Inhoud of operatie die wordt geïllustreerd"
+        },
+        {
+          "key": "rationale",
+          "definition": "Waarom dit voorbeeld geldig of juist contrasterend is"
+        },
+        {
+          "key": "scope",
+          "definition": "Voorwaarden en geldigheidsgrenzen"
+        },
+        {
+          "key": "learner_task_boundary",
+          "definition": "Welke inhoud getoond wordt en wat nog zelf uitgevoerd kan worden"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "decision_annotations",
+          "definition": "Toelichting bij keuzes"
+        },
+        {
+          "key": "comparison_ref",
+          "definition": "Vergelijkingsvoorbeeld indien relevant"
+        },
+        {
+          "key": "alternative_solution",
+          "definition": "Andere geldige uitwerking"
+        }
+      ],
+      "semantic_acceptance": "Een getoonde oplossing is geen bewijs van zelfstandige uitvoering; deelvoorbeelden als zodanig markeren.",
+      "contract_id": "worked_example",
+      "contract_gap_history": "Een voorbeeld is getoonde informatie, niet noodzakelijk een taak die zelfstandig wordt uitgevoerd.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "differentiation",
+      "label": "Differentiatievariant",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "workform",
+      "required": [
+        {
+          "key": "reference_ref",
+          "definition": "Uitgangstaak, werkvorm of onderwijsdoel"
+        },
+        {
+          "key": "variation_dimension",
+          "definition": "Welke dimensie wordt aangepast"
+        },
+        {
+          "key": "changed_features",
+          "definition": "Concrete wijziging"
+        },
+        {
+          "key": "unchanged_features",
+          "definition": "Wat gelijk blijft"
+        },
+        {
+          "key": "rationale",
+          "definition": "Waarom wijziging passend kan zijn"
+        },
+        {
+          "key": "goal_impact",
+          "definition": "Effect op beoogde handeling en beoordelingsvergelijkbaarheid"
+        },
+        {
+          "key": "conditions",
+          "definition": "Toepassingsgrenzen"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "support_change",
+          "definition": "Andere hulpvoorwaarden indien relevant"
+        },
+        {
+          "key": "accessibility_check",
+          "definition": "Controle op toegankelijkheid of betekenisbehoud"
+        }
+      ],
+      "semantic_acceptance": "Een eenvoudigere of ondersteunde taak bewijst niet automatisch dezelfde beheersing; wijziging en reden expliciet.",
+      "contract_id": "differentiation",
+      "contract_gap_history": "Een differentiatievariant verandert een bestaande taak, context of ondersteuning; oorspronkelijke en gewijzigde eisen moeten onderscheiden blijven.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "learning_resource",
+      "label": "Leermiddel",
+      "version": "0.2.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "workform",
+      "required": [
+        {
+          "key": "resource_description",
+          "definition": "Wat het middel concreet bevat"
+        },
+        {
+          "key": "resource_ref",
+          "definition": "Concrete, lokaal toegankelijke inhoud of materiaalidentiteit met versie waar relevant; bij fysiek materiaal een zelfstandige beschrijving die hergebruik mogelijk maakt. Een ontoegankelijke applicatielink vervangt de inhoud niet."
+        },
+        {
+          "key": "intended_use",
+          "definition": "Welke onderwijsinhoud of operatie het kan ondersteunen"
+        },
+        {
+          "key": "use_conditions",
+          "definition": "Benodigde middelen, bediening en toegang"
+        },
+        {
+          "key": "content_scope",
+          "definition": "Wat het middel wel en niet weergeeft"
+        },
+        {
+          "key": "rights_and_access",
+          "definition": "Rechten en toegankelijkheid van het materiaal"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "model_assumptions",
+          "definition": "Aannames en parameters bij simulatie of model"
+        },
+        {
+          "key": "interaction_rules",
+          "definition": "Reacties op invoer bij interactief middel"
+        },
+        {
+          "key": "safety_conditions",
+          "definition": "Veiligheidsvoorwaarden indien relevant"
+        },
+        {
+          "key": "alternative",
+          "definition": "Vervangend middel indien beschikbaar"
+        }
+      ],
+      "semantic_acceptance": "Geen afhankelijkheid van een specifieke applicatie voor de betekenis van het record; middelgebruik is geen leerbewijs.",
+      "contract_id": "learning_resource",
+      "contract_gap_history": "Een leermiddel is geen volledige activiteit; inhoud, gebruik en rechten moeten lokaal begrijpelijk zijn.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "task_component",
+      "label": "Taakonderdeel of referentie-uitwerking",
+      "version": "0.3.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "task",
+      "required": [
+        {
+          "key": "task_ref",
+          "definition": "Een of meer lokaal oplosbare taakidentiteiten die de functie van het onderdeel vastleggen; hergebruik toegestaan. Nog ongekoppeld materiaal blijft bewaard zonder toelating via dit profiel."
+        },
+        {
+          "key": "component_kind",
+          "definition": "Functie binnen de taak"
+        },
+        {
+          "key": "component_content",
+          "definition": "Concrete inhoud, respons of oplossingsroute"
+        },
+        {
+          "key": "conditions",
+          "definition": "Omstandigheden waarin onderdeel geldig is"
+        },
+        {
+          "key": "relation_to_performance",
+          "definition": "Hoe het onderdeel bij gevraagde prestatie hoort"
+        },
+        {
+          "key": "limits",
+          "definition": "Wat het onderdeel niet bewijst"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "alternative_components",
+          "definition": "Andere geldige onderdelen"
+        },
+        {
+          "key": "decision_points",
+          "definition": "Relevante beslissingen in oplossingsroute"
+        },
+        {
+          "key": "criterion_refs",
+          "definition": "Beoordelingscriteria indien relevant"
+        }
+      ],
+      "semantic_acceptance": "Bronmateriaal, verwachte respons en correct antwoord niet verwisselen; referentie-uitwerking blijft apart van leerlingproduct.",
+      "contract_id": "task_component",
+      "contract_gap_history": "Een taakonderdeel heeft een oudertaak en eigen functie; volledige taakvelden horen niet verplicht herhaald te worden.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "diagnostic_hypothesis",
+      "label": "Diagnostische interpretatie of onderscheidend kenmerk",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "observation_pattern",
+      "required": [
+        {
+          "key": "observation_refs",
+          "definition": "Waarnemingen of mogelijke patroonbeschrijvingen waarop het record ziet"
+        },
+        {
+          "key": "interpretation",
+          "definition": "Afgebakende mogelijke verklaring of onderscheidend kenmerk"
+        },
+        {
+          "key": "rationale",
+          "definition": "Waarom interpretatie of kenmerk relevant is"
+        },
+        {
+          "key": "alternative_explanations",
+          "definition": "Andere redelijke verklaringen"
+        },
+        {
+          "key": "counterindications",
+          "definition": "Informatie die tegen de hypothese spreekt"
+        },
+        {
+          "key": "discriminating_information",
+          "definition": "Welke informatie onderscheid kan maken"
+        },
+        {
+          "key": "uncertainty",
+          "definition": "Wat nog niet vastgesteld is"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "probe_refs",
+          "definition": "Passende vervolgvragen of taken"
+        }
+      ],
+      "semantic_acceptance": "Geen diagnose uit één ambigu signaal; geen verzonnen waarneming of prevalentie.",
+      "contract_id": "diagnostic_hypothesis",
+      "contract_gap_history": "Hypothese is een interpretatie van observatie; niet zelf het waarneembare patroon.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "feedback_guidance",
+      "label": "Doel- of vervolggerichte feedbackinformatie",
+      "version": "0.2.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "feedback",
+      "required": [
+        {
+          "key": "goal_ref",
+          "definition": "Doel en relevante criteria"
+        },
+        {
+          "key": "guidance_content",
+          "definition": "Concrete doelinformatie of uitvoerbare vervolghandeling, afhankelijk van type. Feedup bevat doel en criteria; feedforward benoemt een volgende handeling en waarom die bij het doel past. Geen fictieve eerdere prestatie."
+        },
+        {
+          "key": "intended_recipient",
+          "definition": "Ontvanger en diens beoogde handeling"
+        },
+        {
+          "key": "timing",
+          "definition": "Wanneer informatie passend is"
+        },
+        {
+          "key": "processing",
+          "definition": "Hoe ontvanger betekenis en bruikbaarheid onderzoekt"
+        },
+        {
+          "key": "followup_opportunity",
+          "definition": "Mogelijkheid om uitvoering te onderzoeken"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "performance_information",
+          "definition": "Actuele uitvoeringsinformatie uitsluitend indien aanwezig"
+        },
+        {
+          "key": "alternative_guidance",
+          "definition": "Andere passende formulering"
+        }
+      ],
+      "semantic_acceptance": "Geen fictieve prestatie als basis voor feedup; feedback geven is geen bewijs van verwerking.",
+      "contract_id": "feedback_guidance",
+      "contract_gap_history": "Feedup kan vóór een prestatie plaatsvinden; actueel prestatiegegeven is niet altijd toepasselijk.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "support_transition",
+      "label": "Ondersteuningsovergang of overgangscriterium",
+      "version": "0.3.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "support",
+      "required": [
+        {
+          "key": "target_action",
+          "definition": "Handeling waarvoor ondersteuning verandert"
+        },
+        {
+          "key": "current_support",
+          "definition": "Vastgelegde huidige hulp"
+        },
+        {
+          "key": "proposed_change",
+          "definition": "Welke hulp kan veranderen"
+        },
+        {
+          "key": "transition_information",
+          "definition": "Informatie of criterium dat wijziging onderbouwt"
+        },
+        {
+          "key": "decision_conditions",
+          "definition": "Voorwaarden en uitzonderingen"
+        },
+        {
+          "key": "followup_check",
+          "definition": "Controle na wijziging"
+        },
+        {
+          "key": "remaining_action",
+          "definition": "Afgebakende operatie die de lerende vóór en na wijziging zelf uitvoert; onderscheid wat nog ondersteund wordt."
+        },
+        {
+          "key": "followup_task",
+          "definition": "Concrete nieuwe taakstelling of lokale taakverwijzing onder gewijzigde hulpvoorwaarden."
+        }
+      ],
+      "conditional": [
+        {
+          "key": "rollback",
+          "definition": "Reden om ondersteuning terug te geven"
+        },
+        {
+          "key": "alternatives",
+          "definition": "Andere passende overgang"
+        }
+      ],
+      "semantic_acceptance": "Geen vaste universele ladder; criterium is geen bewezen zelfstandigheid.",
+      "contract_id": "support_transition",
+      "contract_gap_history": "Een criterium of beslismoment is niet zelf een volledige ondersteuningsactiviteit.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "assessment_instrument",
+      "label": "Toets- of beoordelingsinstrument",
+      "version": "0.3.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "assessment",
+      "required": [
+        {
+          "key": "purpose",
+          "definition": "Doel en functie van instrument"
+        },
+        {
+          "key": "target_refs",
+          "definition": "Doelen of criteria"
+        },
+        {
+          "key": "instrument_components",
+          "definition": "Per lokaal oplosbaar taakonderdeel: taakidentiteit, criteriumverwijzingen, geldige respons of beoordelingsbasis, hulpvoorwaarden en beoordelingsregels inclusief eventuele punten."
+        },
+        {
+          "key": "assessment_basis",
+          "definition": "Beoordelingsgrond per taakonderdeel en verband tussen criteria en beoogde uitspraak; aggregatie alleen indien passend."
+        },
+        {
+          "key": "administration_conditions",
+          "definition": "Afnamesituatie, middelen en toegestane hulp"
+        },
+        {
+          "key": "interpretation_limits",
+          "definition": "Reikwijdte van uitkomsten"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "scoring_aggregation",
+          "definition": "Afgebakende samenvoeging van beoordelingen indien van toepassing"
+        },
+        {
+          "key": "validity_evidence",
+          "definition": "Onderbouwing van interpretatie indien aanwezig"
+        },
+        {
+          "key": "accommodations",
+          "definition": "Toegankelijkheidsafspraken"
+        }
+      ],
+      "semantic_acceptance": "Geen automatische leerdiagnose uit score; formatief en summatief gebruik alleen in beschreven context.",
+      "contract_id": "assessment_instrument",
+      "contract_gap_history": "Instrument kan meerdere taken en beoordelingswijzen bevatten; taken en interpretatie moeten afzonderlijk identificeerbaar zijn.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "assessment_structure",
+      "label": "Beoordelingsstructuur of scorecriterium",
+      "version": "0.4.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "assessment",
+      "required": [
+        {
+          "key": "assessment_scope",
+          "definition": "Taak, prestatie of criterium waarop structuur ziet"
+        },
+        {
+          "key": "criteria_or_rules",
+          "definition": "Concrete criteria of toekenningsregels"
+        },
+        {
+          "key": "valid_variants",
+          "definition": "Andere geldige antwoorden of prestaties"
+        },
+        {
+          "key": "conditions",
+          "definition": "Hulp en contextvoorwaarden"
+        },
+        {
+          "key": "interpretation_limits",
+          "definition": "Wat beoordeling niet aantoont"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "score_scale",
+          "definition": "Brongebonden of expliciet ontworpen puntentoekenning"
+        },
+        {
+          "key": "quality_levels",
+          "definition": "Descriptoren indien rubric"
+        },
+        {
+          "key": "source_marking_scheme",
+          "definition": "Bronversie bij officieel correctievoorschrift"
+        },
+        {
+          "key": "assessment_ref",
+          "definition": "Lokaal oplosbare taak- of beoordelingsreferentie wanneer de structuur specifiek aan een bestaand instrument is gebonden. Een herbruikbare rubric benoemt haar beoordelingsobject, criteria en voorwaarden zelfstandig. Een officieel correctievoorschrift vermeldt de identificeerbare bron en toepasselijke examen- of taakcontext."
+        }
+      ],
+      "semantic_acceptance": "Geen eigen universele score verplichten; brongebonden scorevoorwaarden intact, alternatieve geldige routes toegestaan.",
+      "contract_id": "assessment_structure",
+      "contract_gap_history": "Rubric, antwoordmodel en scorevoorwaarde zijn beoordelingsobjecten die aan een of meer prestaties kunnen worden gekoppeld.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "evidence_interpretation",
+      "label": "Interpretatie van mogelijke leerinformatie",
+      "version": "0.2.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "evidence_design",
+      "required": [
+        {
+          "key": "claim_ref",
+          "definition": "Afgebakende uitspraak die onderzocht wordt"
+        },
+        {
+          "key": "information_scope",
+          "definition": "Welke informatie beschikbaar of benodigd is"
+        },
+        {
+          "key": "interpretation",
+          "definition": "Concrete reden voor mogelijke uitspraak of beperking"
+        },
+        {
+          "key": "conditions",
+          "definition": "Context, hulpmiddelen en actorvoorwaarden"
+        },
+        {
+          "key": "alternatives",
+          "definition": "Andere mogelijke verklaringen"
+        },
+        {
+          "key": "uncertainty",
+          "definition": "Openstaande onzekerheid"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "evidence_refs",
+          "definition": "Herleidbare bronnen of bewijsontwerpen indien aanwezig"
+        },
+        {
+          "key": "decision_boundary",
+          "definition": "Grens voor oordeel indien uitgewerkt"
+        },
+        {
+          "key": "needed_information",
+          "definition": "Concrete aanvullende informatie die nodig is voor de afgebakende claim; niet van toepassing uitsluitend met reden wanneer de informatie voor die claim volstaat."
+        }
+      ],
+      "semantic_acceptance": "Geen daadwerkelijk leerlingbewijs verzinnen; niet concluderen op basis van alleen product, score of perceptie.",
+      "contract_id": "evidence_interpretation",
+      "contract_gap_history": "Interpretatie, beperking of informatiebehoefte is niet zelf een toetsontwerp.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "pedagogical_condition",
+      "label": "Pedagogische ondersteuning of voorwaarde",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "intervention",
+      "required": [
+        {
+          "key": "condition_description",
+          "definition": "Concrete pedagogische voorwaarde of vorm van ondersteuning"
+        },
+        {
+          "key": "purpose",
+          "definition": "Welke onderwijssituatie of deelname ermee wordt ondersteund"
+        },
+        {
+          "key": "context",
+          "definition": "Omstandigheden en betrokken rollen"
+        },
+        {
+          "key": "professional_options",
+          "definition": "Passende manieren om ermee om te gaan"
+        },
+        {
+          "key": "observable_information",
+          "definition": "Welke informatie professioneel relevant kan zijn"
+        },
+        {
+          "key": "limits",
+          "definition": "Wat niet uit gedrag of context afgeleid mag worden"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "counterindications",
+          "definition": "Situaties waarin aanpak niet past"
+        },
+        {
+          "key": "followup",
+          "definition": "Afweging of controle indien nodig"
+        }
+      ],
+      "semantic_acceptance": "Geen persoonlijkheidsdiagnose, individuele leerlinggegevens of gegarandeerd motivatie-effect.",
+      "contract_id": "pedagogical_condition",
+      "contract_gap_history": "Pedagogische omstandigheden zijn niet altijd een gerichte interventie met trigger; de concrete relatie tot deelname en context moet vaststaan.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "professional_judgment",
+      "label": "Professionele pedagogische afweging",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "intervention",
+      "required": [
+        {
+          "key": "decision_question",
+          "definition": "Concrete vraag die professionele afweging vraagt"
+        },
+        {
+          "key": "context_information",
+          "definition": "Relevante beschikbare omstandigheden"
+        },
+        {
+          "key": "options",
+          "definition": "Redelijke handelingsopties"
+        },
+        {
+          "key": "considerations",
+          "definition": "Gronden, belangen en voorwaarden per optie"
+        },
+        {
+          "key": "uncertainty",
+          "definition": "Wat nog onvoldoende bekend is"
+        },
+        {
+          "key": "followup_information",
+          "definition": "Welke informatie heroverweging kan voeden"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "human_contact",
+          "definition": "Wanneer direct contact passend is"
+        },
+        {
+          "key": "escalation",
+          "definition": "Wanneer andere professionele ondersteuning nodig is"
+        }
+      ],
+      "semantic_acceptance": "Geen geautomatiseerd oordeel over individuele personen; pedagogische keuze blijft contextgebonden.",
+      "contract_id": "professional_judgment",
+      "contract_gap_history": "Professionele afweging gaat vooraf aan of naast een interventie; een keuze hoeft niet altijd tot actie te leiden.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "action_allocation",
+      "label": "Afgebakende handelingsverdeling",
+      "version": "0.4.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "configuration",
+      "required": [
+        {
+          "key": "target_action",
+          "definition": "Precieze handeling waarop verdeling betrekking heeft"
+        },
+        {
+          "key": "goal_ref",
+          "definition": "Doel waarvoor handeling relevant is"
+        },
+        {
+          "key": "actor_contribution",
+          "definition": "Wie welk onderdeel beoogd uitvoert"
+        },
+        {
+          "key": "support_conditions",
+          "definition": "Toegestane hulp of middelen"
+        },
+        {
+          "key": "ownership_boundary",
+          "definition": "Welke uitvoering niet mag worden verward met eigen prestatie"
+        },
+        {
+          "key": "interpretation_limits",
+          "definition": "Wat uit de verdeling wel en niet volgt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "handover",
+          "definition": "Teruggave indien relevant"
+        },
+        {
+          "key": "observed_contribution",
+          "definition": "Verwijzing naar algemeen bewijsontwerp, geen fictieve waarneming"
+        },
+        {
+          "key": "alternative_allocations",
+          "definition": "Andere geldige verdelingen"
+        },
+        {
+          "key": "configuration_ref",
+          "definition": "Lokaal oplosbare onderwijsconfiguratie indien de actorbijdrage in een concrete volledige configuratie is beschreven. Algemene handelingsverdeling is zelfstandig bruikbaar met doel, handeling, bijdrage en hulpgrenzen; geen fictieve configuratie verplicht."
+        }
+      ],
+      "semantic_acceptance": "Geen verplichte AI-bijdrage; beoogde verdeling en daadwerkelijke uitvoering apart, geen afleiding van beheersing.",
+      "contract_id": "action_allocation",
+      "contract_gap_history": "Een afzonderlijke actorbijdrage of beschermde handeling is niet noodzakelijk een volledige onderwijsconfiguratie.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "source_identity",
+      "label": "Bronidentiteit",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "source",
+      "required": [
+        {
+          "key": "source_identity",
+          "definition": "Identificeerbare publicatie, dataset of document"
+        },
+        {
+          "key": "version",
+          "definition": "Versie of datum"
+        },
+        {
+          "key": "locator",
+          "definition": "Toegankelijke locatie of archiefverwijzing"
+        },
+        {
+          "key": "rights",
+          "definition": "Vastgelegde rechtenstatus"
+        },
+        {
+          "key": "source_scope",
+          "definition": "Onderwerp en afbakening van de bron"
+        },
+        {
+          "key": "limitations",
+          "definition": "Beperkingen van volledigheid, toegankelijkheid of betrouwbaarheid"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "authors",
+          "definition": "Bronvermelde auteurs indien beschikbaar"
+        },
+        {
+          "key": "method",
+          "definition": "Onderzoeksmethode indien van toepassing"
+        },
+        {
+          "key": "claim_refs",
+          "definition": "Afzonderlijk vastgelegde beweringskoppelingen indien aanwezig"
+        }
+      ],
+      "semantic_acceptance": "Bronidentiteit of beschikbaarheid is geen inhoudelijke bevestiging; bronrechten blijven expliciet.",
+      "contract_id": "source_identity",
+      "contract_gap_history": "Een bron als zelfstandig registerobject hoeft niet reeds aan één specifieke bewering gekoppeld te zijn.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "quality_criterion",
+      "label": "Kwaliteits- of validatiecriterium",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "criterion",
+      "required": [
+        {
+          "key": "object_scope",
+          "definition": "Welk object of proces wordt beoordeeld"
+        },
+        {
+          "key": "requirement",
+          "definition": "Concrete kwaliteitseis"
+        },
+        {
+          "key": "verification_method",
+          "definition": "Hoe naleving controleerbaar is"
+        },
+        {
+          "key": "acceptance_boundary",
+          "definition": "Welke uitkomst voldoet of niet voldoet"
+        },
+        {
+          "key": "applicability",
+          "definition": "Wanneer criterium relevant is"
+        },
+        {
+          "key": "limitations",
+          "definition": "Wat een geslaagde controle niet bewijst"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "negative_examples",
+          "definition": "Tegenvoorbeelden of mutaties"
+        },
+        {
+          "key": "review_refs",
+          "definition": "Verwante bevindingen"
+        }
+      ],
+      "semantic_acceptance": "Structurele, inhoudelijke en semantische kwaliteit niet verwisselen; geen ongefundeerde totaalscore.",
+      "contract_id": "quality_criterion",
+      "contract_gap_history": "Kwaliteitscriterium kan een bron, kennisrecord of controle betreffen in plaats van een leerlingprestatie.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "review_finding",
+      "label": "Reviewbevinding",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "source",
+      "required": [
+        {
+          "key": "review_object_ref",
+          "definition": "Beoordeeld object en exacte versie"
+        },
+        {
+          "key": "review_criterion",
+          "definition": "Toegepast criterium"
+        },
+        {
+          "key": "review_method",
+          "definition": "Wat feitelijk gecontroleerd is"
+        },
+        {
+          "key": "finding",
+          "definition": "Afgebakende bevinding"
+        },
+        {
+          "key": "evidence_refs",
+          "definition": "Herleidbare onderbouwing of testresultaat"
+        },
+        {
+          "key": "scope_limits",
+          "definition": "Wat niet is onderzocht"
+        },
+        {
+          "key": "resolution_status",
+          "definition": "Open, opgelost of herbeoordeling nodig"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "repair_ref",
+          "definition": "Herstel met versie indien uitgevoerd"
+        },
+        {
+          "key": "retest_ref",
+          "definition": "Uitgevoerde hercontrole indien aanwezig"
+        }
+      ],
+      "semantic_acceptance": "Geen onafhankelijke review claimen wanneer alleen auteurscontrole is uitgevoerd; geen test verzinnen.",
+      "contract_id": "review_finding",
+      "contract_gap_history": "Reviewbevinding vereist object, methode en uitkomst; een algemene bronclaim is onvoldoende.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    },
+    {
+      "id": "open_uncertainty",
+      "label": "Openstaande inhoudelijke onzekerheid",
+      "version": "0.1.0-candidate",
+      "status": "defined_candidate_contract_not_release_approved",
+      "nearest_existing_contract_group": "source",
+      "required": [
+        {
+          "key": "question",
+          "definition": "Concrete onbeantwoorde vraag"
+        },
+        {
+          "key": "affected_refs",
+          "definition": "Welke records, relaties of claims geraakt worden"
+        },
+        {
+          "key": "current_information",
+          "definition": "Wat wel bekend is"
+        },
+        {
+          "key": "missing_information",
+          "definition": "Welke informatie ontbreekt"
+        },
+        {
+          "key": "impact",
+          "definition": "Gevolg voor gebruik of toelating"
+        },
+        {
+          "key": "resolution_criteria",
+          "definition": "Wat nodig is om vraag te sluiten"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "possible_sources",
+          "definition": "Bronnen of onderzoeksmogelijkheden"
+        },
+        {
+          "key": "review_history",
+          "definition": "Eerdere pogingen indien relevant"
+        }
+      ],
+      "semantic_acceptance": "Onzekerheid niet stilzwijgend als onjuistheid of goedkeuring behandelen.",
+      "contract_id": "open_uncertainty",
+      "contract_gap_history": "Een onzekerheidsrecord heeft een open vraag en geen reeds ondersteunde bewering nodig.",
+      "contract_semantics": "Dit is een inhoudelijk contract voor de al bestaande recordtypen. De eerdere contractgroep is een herkomst- of vergelijkingsverwijzing, geen automatische overerving van niet-toepasselijke velden."
+    }
+  ],
+  "revision_note": "Gerichte reparaties na zelfreview: criteriumuitkomsten zonder verzonnen tekortkoming of succes; aanvullende bewijsbehoefte alleen indien werkelijk nodig; geen stilzwijgende verplichte instaproute. Geen bestaande actieve records gebruiken deze kandidaatprofielen. Negen profielen aangescherpt op volledige aansluiting of lokaal gekoppeld component; geen activatie. Op basis van de eigenaarbeslissing zijn de 29 profielvoorstellen als aanvullende kandidaatcontracten vastgelegd. Algemene handelingsverdeling, prestatiebeschrijving en herbruikbare beoordelingsstructuur krijgen geen fictief ouderobject.",
+  "addendum_ref": "record-contracts-addendum.json"
+}

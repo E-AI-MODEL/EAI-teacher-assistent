@@ -36,6 +36,29 @@ class ValidationTests(unittest.TestCase):
         for x in ('TODO', 'n.v.t.', 'diverse voorbeelden', ' ', [], {}, None):
             self.assertFalse(meaningful(x), repr(x))
 
+    def test_placeholder_variants(self):
+        for value in ('Controleer begrip!', '  diverse   voorbeelden  ',
+                      '**passende interventie**', 'NADER IN TE VULLEN:',
+                      'ＴＯＤＯ', 'n.v.t.', 'Onbekend?', '“controleer begrip”'):
+            with self.subTest(value=value):
+                args = fixture()
+                args[0]['records'][0]['content']['meaning'] = value
+                self.assertFalse(check(*args)['ok'])
+        for value in ('Controleer begrip door 1/2 en 1/3 te vergelijken.',
+                      '0', '+', 0, False):
+            with self.subTest(value=value):
+                self.assertTrue(meaningful(value))
+
+    def test_unjustified_not_applicable(self):
+        for reason in ('niet nodig', 'Geen reden.', 'Geen toelichting!', 'nvt want nvt'):
+            with self.subTest(reason=reason):
+                args = fixture()
+                args[0]['records'][1]['content']['historical_alias']['reason'] = reason
+                self.assertFalse(check(*args)['ok'])
+        args = fixture()
+        args[0]['records'][1]['content']['historical_alias']['reason'] = 'Nieuw ontworpen herstelpatroon zonder historische commandcode.'
+        self.assertTrue(check(*args)['ok'])
+
     def test_mutations(self):
         mutations = {
             'missing_required': lambda b: b['records'][0]['content'].pop('meaning'),

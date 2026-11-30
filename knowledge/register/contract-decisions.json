@@ -1,0 +1,152 @@
+{
+  "version": "0.1.0-candidate",
+  "base_commit": "69abceadffa967955f14ec0adfa931e7665e5c73",
+  "status": "author_proposals_not_approved",
+  "policy": "Deze uitwerking sluit aan op de bestaande visie en mastertaxonomie. De acht kwesties worden inhoudelijk uitgewerkt, niet als opgelost of goedgekeurd afgetekend. Geen nieuwe contractgroep, geen wijziging van actieve profielen, geen automatische toelating. Voorstellen voor revisie of serializer worden pas na expliciete besluitvorming toegepast. Voorbeelden zijn ontworpen toetsgevallen, geen bestaande kennisrecords of empirische waarnemingen.",
+  "source_basis": [
+    {
+      "path": "knowledge/register/record-contracts.json",
+      "blob_sha": "8eb963300821f2e41f66d7c4de8702c8f7b82f95"
+    },
+    {
+      "path": "knowledge/register/relations.json",
+      "blob_sha": "62a532e9ddc1bf42f61ff3a803fca3e5c62ad9d4"
+    },
+    {
+      "path": "knowledge/register/quality-profiles.json",
+      "blob_sha": "9a348d1aa38b39f1b3a19f75d89913e78014d0d8"
+    },
+    {
+      "path": "knowledge/register/active-type-profiles.json",
+      "blob_sha": "d29666a06fd83da367df92b263719bc004f369ce"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "C01",
+      "disposition": "serialization_proposal_review_required",
+      "basis": "MASTER.md; record-contracts.json common; quality-profiles.json common; PLAN-VAN-AANPAK.md §4, §7",
+      "rule": "Bewaar de oorspronkelijke velden. Een uitleveradapter mag definition_or_ref uitsluitend als definitie of als expliciet lokaal oplosbare definitieverwijzing aanbieden onder definition_ref_or_definition. Een review_status wordt niet afgeleid uit aanwezigheid van quality_status; bewaar alle acht afzonderlijke kwaliteitsdimensies met bron van beoordeling. Geen automatisch label gereed.",
+      "positive_example": "Een record heeft een zelfstandige definitie en acht dimensies not_checked. De definitie blijft leesbaar; de kandidaat blijft niet beoordeeld.",
+      "negative_example": "De acht dimensies bestaan, daarom is review_status automatisch approved.",
+      "required_followup": "Veldmapping en statusrepresentatie in het daadwerkelijke uitlevercontract vastleggen; geen releaseadapter in deze commit."
+    },
+    {
+      "id": "C02",
+      "disposition": "existing_goal_contract_interpretation",
+      "basis": "goal-contract; VISION.md; PLAN-VAN-AANPAK.md §1, §4, §5, §9",
+      "rule": "source_goal_ref en original_statement verwijzen naar de werkelijke oorspronkelijke doelidentiteit en formulering. Een lokaal ontworpen doel mag naar zijn eigen bewaarde ontwerpidentiteit en versie verwijzen; dat is geen officieel brondoel. Een afgeleid doel vereist daarnaast de oorspronkelijke bron en concrete afleiding; een officieel doel behoudt zijn bronidentiteit. Doelkind en herkomst blijven apart.",
+      "positive_example": "Lokaal lesdoel: na deze les kan de leerling de verandering in oppervlakte verklaren bij verdubbeling van beide zijden. Herkomst: eigen lesontwerp, versie 1. Geen wettelijke status geclaimd.",
+      "negative_example": "Het lokaal ontworpen lesdoel krijgt zonder bron een officieel kerndoelnummer of een verzonnen bronverwijzing.",
+      "required_followup": "Concrete doelrecord en bronreferentie beoordelen vóór activatie."
+    },
+    {
+      "id": "C03",
+      "disposition": "existing_relation_contract_interpretation",
+      "basis": "F05.P01, F05.P02; prerequisite-contract; relations.json; MASTER.md",
+      "rule": "Voorkennis en afhankelijkheid blijven contextgebonden verbindingen, geen nieuwe recordcategorie. De taxonomische betekenis van een relatiekind blijft naast het masterpredicaat beschikbaar. Gebruik requires voor aangetoonde noodzakelijke afhankelijkheid, supported_by voor ondersteunende relatie, precedes alleen voor een gemotiveerde volgorde. Conditionele noodzakelijkheid geldt uitsluitend binnen de beschreven voorwaarde. Veronderstelde voorkennis wordt bewaard als onbevestigde hypothese, niet als geaccepteerde requires-relatie of leerlingdiagnose. Geen transitieve gevolgtrekking uit een keten of onderdeelstructuur.",
+      "relation_mappings": [
+        {
+          "type_id": "F05.P01.C01",
+          "predicate": "requires",
+          "condition": "Noodzakelijkheid inhoudelijk onderbouwd binnen doelcontext."
+        },
+        {
+          "type_id": "F05.P01.C02",
+          "predicate": "supported_by",
+          "condition": "Ondersteunt zonder noodzakelijkheid te beweren."
+        },
+        {
+          "type_id": "F05.P01.C03",
+          "predicate": "requires",
+          "condition": "Alleen indien noodzakelijkheid geldt onder de expliciete voorwaarde; anders supported_by indien slechts ondersteunend."
+        },
+        {
+          "type_id": "F05.P01.C04",
+          "predicate": null,
+          "condition": "Hypothese bewaren zonder toegelaten masterrelatie."
+        },
+        {
+          "type_id": "F05.P02.C01",
+          "predicate": null,
+          "condition": "Kies requires of supported_by op basis van aangetoonde aard van afhankelijkheid; builds_on alleen bij beschreven ontwikkeling."
+        },
+        {
+          "type_id": "F05.P02.C02",
+          "predicate": null,
+          "condition": "Kies requires of supported_by op basis van noodzakelijkheid van procedure, niet op basis van volgorde alleen."
+        },
+        {
+          "type_id": "F05.P02.C03",
+          "predicate": "supported_by",
+          "condition": "Vaardigheid ondersteunt de handeling; noodzakelijkheid apart onderbouwen."
+        },
+        {
+          "type_id": "F05.P02.C04",
+          "predicate": "precedes",
+          "condition": "Volgorde heeft een gemotiveerde afbakening; geen universele rangorde."
+        }
+      ],
+      "positive_example": "Bij het handmatig oplossen van 3x+5=20 is de bewerking aan beide zijden relevant voor de procedure; met een andere geldige oplossingsroute kunnen de voorkenniseisen verschillen.",
+      "negative_example": "Omdat delen voorafgaat aan een som in een methode, is iedere delingsvaardigheid automatisch noodzakelijke voorkennis voor alle latere doelen.",
+      "required_followup": "Relatievalidator moet referenten, context, rationale en hypothesestatus afzonderlijk controleren; geen nieuwe child-ID."
+    },
+    {
+      "id": "C04",
+      "disposition": "existing_task_contract_interpretation",
+      "basis": "task-profiel reference_response; record-contracts.json task; PLAN-VAN-AANPAK.md §4, §7",
+      "rule": "Bij een open start- of reflectievraag is reference_response een concrete beoordelingsbasis of relevante antwoordruimte, niet een verzonnen uniek correct antwoord. Voor een begripscheck met inhoudelijk juiste respons blijft die vakinhoudelijke basis vereist. Beschrijf welke respons het doel zichtbaar kan maken, wat nog niet vaststaat en welk vervolg passend is.",
+      "positive_example": "Vraag: welke stap bij het oplossen van deze vergelijking vond je lastig, en waarom? Beoordelingsbasis: verwijzing naar een herkenbare stap en eigen reden; de genoemde ervaring is niet juist of onjuist op zichzelf en bewijst geen rekenbeheersing.",
+      "negative_example": "Verplicht antwoord op de reflectievraag: ik beheers de balansmethode; iedere andere ervaring is fout.",
+      "required_followup": "Positieve en negatieve taakreferenties per toepasselijke functie beoordelen."
+    },
+    {
+      "id": "C05",
+      "disposition": "candidate_field_refinement_review_required",
+      "basis": "F01.P03.C02; goal-contract; PLAN-VAN-AANPAK.md §4, §5; curriculum/applicability-contract.json",
+      "rule": "Het bronrecord behoudt de oorspronkelijke examendoeltekst, programma-identiteit en bronstatus. CE/SE en juridische toepasselijkheid worden niet ingevuld uit aannames. Een onbekende CE/SE-toewijzing blijft onbekend, geen niet-van-toepassing en geen wettelijke conclusie. Voor gebruik als juridisch toepasselijk examendoel moet de noodzakelijke cohort- en programma-informatie vastgesteld zijn; een bronarchief blijft ook bij ontbrekende informatie beschikbaar.",
+      "positive_example": "Een officiële bron noemt een eindterm maar geeft in de betreffende passage geen CE/SE-toewijzing. De passage wordt bewaard; toewijzing staat onbekend en de juridische toepassing is niet vrijgegeven.",
+      "negative_example": "De eindterm ontbreekt in een bekeken syllabus, dus wordt hij zonder verdere broncontrole definitief als SE aangemerkt.",
+      "required_followup": "Beoordeel daadwerkelijke bron, overgangsrecht en gebruiksscope; geen automatische wettelijke validatie."
+    },
+    {
+      "id": "C06",
+      "disposition": "candidate_type_requirement_refinement",
+      "basis": "F14.P03.C02; source-contract; quality-profiles.json source; PLAN-VAN-AANPAK.md §7",
+      "rule": "Een onderzoeksbevinding vermeldt de daadwerkelijk onderzochte uitkomst, methode, bronpopulatie en omstandigheden voor zover relevant voor de uitspraak. Houd de gemeten uitkomst apart van de interpretatie. Bij een effectclaim zijn vergelijking en effectgrond nodig; zonder passende informatie geen effectclaim. Een synthetisch voorbeeld is geen empirische uitkomst.",
+      "positive_example": "Een beschreven onderzoek meet onmiddellijke toetsprestaties na instructie; de bevinding betreft die toets en onderzochte deelnemers. Retentie is niet onderzocht.",
+      "negative_example": "De auteurs noemen formatief handelen; zonder methode of meting wordt het record bewijs dat leerlingen duurzaam meer leren.",
+      "required_followup": "Bronpassage, methode en werkelijke uitkomst inhoudelijk vergelijken. Geen empirische bevinding op basis van een verzonnen onderzoeksvoorbeeld."
+    },
+    {
+      "id": "C07",
+      "disposition": "existing_relation_contract_interpretation",
+      "basis": "F03.P07.C05, F08.P05; alternative_to, equivalent_to; MASTER.md",
+      "rule": "Een alternatieve route of taakvariant beschrijft de beoogde handeling, de relevante verandering, gelijkblijvende aspecten en vergelijkingsgrens. alternative_to is een andere geldige aanpak onder voorwaarden; equivalent_to vereist apart aangetoonde gelijkwaardigheid binnen expliciete scope. Geen gelijkwaardigheid uit vergelijkbare uitkomst, label of cosmetische variatie.",
+      "positive_example": "3x+5=20 oplossen via balansbewerkingen en via terugrekenen kunnen beide geldig zijn voor het vinden van x. Als de beoogde handeling expliciet balansbewerkingen is, zijn die uitvoeringen niet zonder meer gelijkwaardig als bewijs voor dat doel.",
+      "negative_example": "Twee opdrachten hebben hetzelfde numerieke antwoord; alle gevraagde handelingen en moeilijkheidsvoorwaarden worden automatisch gelijkgesteld.",
+      "required_followup": "Controleer de inhoud en de doelvoorwaarden bij iedere voorgestelde equivalentierelatie."
+    },
+    {
+      "id": "C08",
+      "disposition": "profile_revision_proposal_review_required",
+      "basis": "didactic_model-contract; F06.P01; VISION.md; PLAN-VAN-AANPAK.md §4",
+      "rule": "Een bronmodel behoudt zijn eigen onderdelen, rollen, beslissingen en eventueel fasering. Voor een model dat aantoonbaar geen formele rolverdeling of beslismomenten declareert, mag geen docentrol, leerlingrol of besluit worden bedacht. Voorstel voor een latere profielversie: onderscheid een beschreven onderdeel, brongebonden afwezigheid met vindplaats, en onbekend. Onbekend is geen bewijs van afwezigheid. Geen wijziging van de bestaande profielversie in deze commit.",
+      "positive_example": "Een bron beschrijft drie principes zonder opeenvolgende fasen. Na broninspectie blijft de fasering niet gedeclareerd; de principes worden niet tot stappenplan herschreven.",
+      "negative_example": "Ieder model krijgt verplicht de lesfasen introductie, instructie, oefening en toetsing, ook als die in de bron ontbreken.",
+      "required_followup": "Versiegebonden profielvariant en regressie op bronmodellen met en zonder formele fasering/rolverdeling."
+    }
+  ],
+  "counts": {
+    "issues_addressed": 8,
+    "approved": 0,
+    "interpretations": 4,
+    "revision_or_field_proposals": 4
+  },
+  "profile_review_decision": {
+    "specialization_candidates": 11,
+    "scope_extension_candidates": 18,
+    "status": "approval_pending",
+    "rule": "Behoud de 23 mastercontractgroepen en 337 type-ID's. Specialisaties zijn geen automatisch geaccepteerde contracten. Een voorstel dat het bereik van een mastercontract verbreedt, vereist expliciete revisiebeslissing; nooit goedkeuring uit een nearest-anchor afleiden."
+  }
+}
