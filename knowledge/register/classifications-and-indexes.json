@@ -1,0 +1,2028 @@
+{
+  "version": "0.2.0-candidate",
+  "language": "nl",
+  "status": "proposed",
+  "principles": [
+    "Indexvelden classificeren records; de inhoud van een record blijft afzonderlijk beschikbaar.",
+    "Facetwaarden zijn uitbreidbaar. Geen onbekende waarden stilzwijgend invullen. Onbekend, niet van toepassing en ontbrekend zijn verschillend.",
+    "Een waarde kan brongebonden zijn en moet dan de bron en versie bewaren.",
+    "Vraagvorm en vraagfunctie zijn verschillende indexen. Kennistype en handelingsvereiste zijn eveneens verschillend.",
+    "De historische K0-K3 indeling is een brongebonden classificatie, geen verplichte kennisstandaard; mapping is niet automatisch gelijkwaardigheid.",
+    "De 20 signaalcodes zijn historische referenties met nieuw geformuleerde uitleg. Geen overname van scoregrenzen of automatische beslisregels; rechten en betekenis bij verdere extractie controleren."
+  ],
+  "facets": [
+    {
+      "id": "IX001",
+      "group": "education_context",
+      "label": "Schoolsoort",
+      "definition": "Type onderwijsprogramma.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Praktijkonderwijs"
+        },
+        {
+          "label": "Vmbo"
+        },
+        {
+          "label": "Havo"
+        },
+        {
+          "label": "Vwo"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX002",
+      "group": "education_context",
+      "label": "Leerweg",
+      "definition": "Route binnen vmbo, niet afleiden uit schoolsoort alleen.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "BB"
+        },
+        {
+          "label": "KB"
+        },
+        {
+          "label": "GL"
+        },
+        {
+          "label": "TL"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX003",
+      "group": "education_context",
+      "label": "Bouw",
+      "definition": "Plaats in schoolloopbaan volgens programma.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Onderbouw"
+        },
+        {
+          "label": "Bovenbouw"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX004",
+      "group": "education_context",
+      "label": "Leerjaar",
+      "definition": "Leerjaar zoals in de doelcontext vastgelegd.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX005",
+      "group": "education_context",
+      "label": "Profiel",
+      "definition": "Profiel volgens het toepasselijke curriculum.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX006",
+      "group": "education_context",
+      "label": "Programmatype",
+      "definition": "Plaats van vak of activiteit in programma.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Gemeenschappelijk"
+        },
+        {
+          "label": "Profielgebonden"
+        },
+        {
+          "label": "Keuze"
+        },
+        {
+          "label": "Beroepsgericht"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX007",
+      "group": "education_context",
+      "label": "Vakgebied",
+      "definition": "Overkoepelende inhoudelijke indeling.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX008",
+      "group": "education_context",
+      "label": "Vak",
+      "definition": "Schoolvak of onderwijsprogramma met stabiele bronidentiteit.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX009",
+      "group": "education_context",
+      "label": "Domein",
+      "definition": "Hoofdgroep binnen een vak of programma.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX010",
+      "group": "education_context",
+      "label": "Subdomein",
+      "definition": "Onderverdeling van domein.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX011",
+      "group": "education_context",
+      "label": "Onderwerp",
+      "definition": "Inhoudelijk thema, niet noodzakelijk officieel curriculumlabel.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX012",
+      "group": "education_context",
+      "label": "Deelonderwerp",
+      "definition": "Specifiekere thematische uitwerking.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX013",
+      "group": "education_context",
+      "label": "Curriculumversie",
+      "definition": "Versie en geldigheidsperiode van doelbron.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX014",
+      "group": "education_context",
+      "label": "Curriculumstatus",
+      "definition": "Formele status van doel of programma.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Wettelijk"
+        },
+        {
+          "label": "Concept"
+        },
+        {
+          "label": "Voorbeeldmatig"
+        },
+        {
+          "label": "Schooleigen"
+        },
+        {
+          "label": "Historisch"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX015",
+      "group": "education_context",
+      "label": "Curriculumlaag",
+      "definition": "Plaats in bron of afgeleide doelenstructuur.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Kerndoel"
+        },
+        {
+          "label": "Eindterm"
+        },
+        {
+          "label": "Subdoel"
+        },
+        {
+          "label": "Leerlijn"
+        },
+        {
+          "label": "Afgeleid leerdoel"
+        },
+        {
+          "label": "Lesdoel"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX016",
+      "group": "education_context",
+      "label": "Curriculumreferentie",
+      "definition": "Verwijzing naar brondoel met versie en exacte passage.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX017",
+      "group": "education_context",
+      "label": "Examendomein",
+      "definition": "Toepasselijkheid binnen examenprogramma en beoordeling.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "SE"
+        },
+        {
+          "label": "CE"
+        },
+        {
+          "label": "Beide"
+        },
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX018",
+      "group": "education_context",
+      "label": "Referentieniveau",
+      "definition": "Brongebonden niveauomschrijving voor toepasselijk programma.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX019",
+      "group": "education_context",
+      "label": "Onderwijsomgeving",
+      "definition": "Omgeving waarin een taak of activiteit plaatsvindt.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Klas"
+        },
+        {
+          "label": "Praktijk"
+        },
+        {
+          "label": "Digitaal"
+        },
+        {
+          "label": "Hybride"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX020",
+      "group": "content",
+      "label": "Kennistype",
+      "definition": "Aard van kennis, niet automatisch de soort gevraagde handeling.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Feitelijk",
+          "definition": "Kennis van feiten, termen en eigenschappen"
+        },
+        {
+          "label": "Conceptueel",
+          "definition": "Kennis van begrippen en samenhang"
+        },
+        {
+          "label": "Procedureel",
+          "definition": "Kennis van uitvoering en beslismomenten"
+        },
+        {
+          "label": "Conditioneel",
+          "definition": "Kennis van wanneer en onder welke voorwaarden een aanpak geldig is"
+        },
+        {
+          "label": "Strategisch",
+          "definition": "Kennis van mogelijke aanpakken en hun keuze"
+        },
+        {
+          "label": "Metacognitief",
+          "definition": "Kennis over eigen leren, taken en strategieën"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX021",
+      "group": "content",
+      "label": "Kennisobjecttype",
+      "definition": "Aard van het inhoudelijke object.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Feit"
+        },
+        {
+          "label": "Begrip"
+        },
+        {
+          "label": "Definitie"
+        },
+        {
+          "label": "Principe"
+        },
+        {
+          "label": "Wet"
+        },
+        {
+          "label": "Theorie"
+        },
+        {
+          "label": "Model"
+        },
+        {
+          "label": "Formule"
+        },
+        {
+          "label": "Classificatie"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX022",
+      "group": "content",
+      "label": "Kennisstructuur",
+      "definition": "Wijze waarop kenniselementen samenhangen.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Hiërarchisch"
+        },
+        {
+          "label": "Relationeel"
+        },
+        {
+          "label": "Causaal"
+        },
+        {
+          "label": "Logisch"
+        },
+        {
+          "label": "Procedureel"
+        },
+        {
+          "label": "Conditioneel"
+        },
+        {
+          "label": "Parallel"
+        },
+        {
+          "label": "Recursief"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX023",
+      "group": "content",
+      "label": "Granulariteit",
+      "definition": "Betekenisvol detailniveau van een object.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Domein"
+        },
+        {
+          "label": "Concept"
+        },
+        {
+          "label": "Deelconcept"
+        },
+        {
+          "label": "Kenniselement"
+        },
+        {
+          "label": "Microconcept"
+        },
+        {
+          "label": "Handeling"
+        },
+        {
+          "label": "Microhandeling"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX024",
+      "group": "content",
+      "label": "Abstractieniveau",
+      "definition": "Wijze waarop inhoud geabstraheerd wordt; geen universele rangorde.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Concreet"
+        },
+        {
+          "label": "Schematisch"
+        },
+        {
+          "label": "Abstract"
+        },
+        {
+          "label": "Gegeneraliseerd"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX025",
+      "group": "content",
+      "label": "Representatievorm",
+      "definition": "Vorm waarin informatie of uitvoering wordt weergegeven.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Talig"
+        },
+        {
+          "label": "Symbolisch"
+        },
+        {
+          "label": "Visueel"
+        },
+        {
+          "label": "Numeriek"
+        },
+        {
+          "label": "Grafisch"
+        },
+        {
+          "label": "Tabulair"
+        },
+        {
+          "label": "Auditief"
+        },
+        {
+          "label": "Fysiek"
+        },
+        {
+          "label": "Digitaal"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX026",
+      "group": "content",
+      "label": "Representatiewisseling",
+      "definition": "Expliciet beschreven omzetting tussen representaties.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX027",
+      "group": "content",
+      "label": "Kennisafhankelijkheid",
+      "definition": "Aard van een voorkennisrelatie binnen context.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Noodzakelijk"
+        },
+        {
+          "label": "Ondersteunend"
+        },
+        {
+          "label": "Conditioneel"
+        },
+        {
+          "label": "Verondersteld"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX028",
+      "group": "content",
+      "label": "Complexiteit",
+      "definition": "Beschreven vereisten, geen universele score.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Aantal elementen"
+        },
+        {
+          "label": "Samenhang"
+        },
+        {
+          "label": "Afhankelijkheid"
+        },
+        {
+          "label": "Beslismomenten"
+        },
+        {
+          "label": "Representatiewisseling"
+        },
+        {
+          "label": "Mate van nieuwheid"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX029",
+      "group": "content",
+      "label": "Geldigheidsgebied",
+      "definition": "Voorwaarden en grenzen van een kennisuitspraak.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX030",
+      "group": "content",
+      "label": "Toepassingsgebied",
+      "definition": "Contexten waarin kennis gebruikt kan worden.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX031",
+      "group": "content",
+      "label": "Vakoverstijgende relevantie",
+      "definition": "Aantoonbare of te onderzoeken koppeling tussen vakken.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX032",
+      "group": "content",
+      "label": "Taalcomponent",
+      "definition": "Talige vereisten van inhoud of taak.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Vaktaal"
+        },
+        {
+          "label": "Algemene taal"
+        },
+        {
+          "label": "Terminologie"
+        },
+        {
+          "label": "Symbolen"
+        },
+        {
+          "label": "Meertaligheid"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX033",
+      "group": "actions",
+      "label": "Handelingstype",
+      "definition": "Aard van de beoogde menselijke activiteit.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Cognitief"
+        },
+        {
+          "label": "Praktisch"
+        },
+        {
+          "label": "Talig"
+        },
+        {
+          "label": "Sociaal"
+        },
+        {
+          "label": "Metacognitief"
+        },
+        {
+          "label": "Professioneel"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX034",
+      "group": "actions",
+      "label": "Handelingswerkwoord",
+      "definition": "Afgebakende activiteit met definitie en waarnemingsmogelijkheden.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX035",
+      "group": "actions",
+      "label": "Doeltype",
+      "definition": "Functie van onderwijsdoel volgens bron.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Aanbod"
+        },
+        {
+          "label": "Ervaring"
+        },
+        {
+          "label": "Beheersing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX036",
+      "group": "actions",
+      "label": "Actor",
+      "definition": "Rol die een handeling uitvoert of organiseert.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Leerling"
+        },
+        {
+          "label": "Docent"
+        },
+        {
+          "label": "Medeleerling"
+        },
+        {
+          "label": "Groep"
+        },
+        {
+          "label": "School"
+        },
+        {
+          "label": "AI"
+        },
+        {
+          "label": "Ander hulpmiddel"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX037",
+      "group": "actions",
+      "label": "Handelingsverdeling",
+      "definition": "Beoogde of waargenomen bijdrage per actor, apart vastgelegd.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Zelfstandig"
+        },
+        {
+          "label": "Docentondersteund"
+        },
+        {
+          "label": "Gedeeld"
+        },
+        {
+          "label": "AI-ondersteund"
+        },
+        {
+          "label": "Overname"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX038",
+      "group": "actions",
+      "label": "Regulatievorm",
+      "definition": "Wie relevante keuzes over aanpak maakt.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Zelfregulatie"
+        },
+        {
+          "label": "Docentregulatie"
+        },
+        {
+          "label": "Gedeelde regulatie"
+        },
+        {
+          "label": "Systeemregulatie"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX039",
+      "group": "actions",
+      "label": "Taakdichtheid",
+      "definition": "Mate waarin AI in een bepaalde context de beoogde menselijke leerhandeling uitvoert; niet outputlengte of generieke schaal.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Contextgebonden beschrijving"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX040",
+      "group": "actions",
+      "label": "Handelingsbescherming",
+      "definition": "Afbakening van menselijke handelingen die behouden moeten blijven.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX041",
+      "group": "actions",
+      "label": "Teruggave",
+      "definition": "Voorwaarde of taak voor opnieuw zelf uitvoeren van een eerder ondersteunde of overgenomen handeling.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX042",
+      "group": "didactics",
+      "label": "Procespositie",
+      "definition": "Plaats in een leer-, les-, docent- of beoordelingsproces; bronmodel blijft intact.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Oriëntatie"
+        },
+        {
+          "label": "Voorkennis"
+        },
+        {
+          "label": "Instructie"
+        },
+        {
+          "label": "Oefening"
+        },
+        {
+          "label": "Toepassing"
+        },
+        {
+          "label": "Evaluatie"
+        },
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX043",
+      "group": "didactics",
+      "label": "Lesfase",
+      "definition": "Positie binnen een lesmodel of lesactiviteit.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Brongebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX044",
+      "group": "didactics",
+      "label": "Didactisch model",
+      "definition": "Brongebonden onderwijsbenadering met eigen fasen.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX045",
+      "group": "didactics",
+      "label": "Didactisch principe",
+      "definition": "Onderwijsinhoudelijk uitgangspunt.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX046",
+      "group": "didactics",
+      "label": "Didactisch mechanisme",
+      "definition": "Beoogde werking met afzonderlijke onderbouwing.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX047",
+      "group": "didactics",
+      "label": "Didactische functie",
+      "definition": "Doel waarvoor een taak, werkvorm of instructie gebruikt wordt.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Activeren"
+        },
+        {
+          "label": "Instrueren"
+        },
+        {
+          "label": "Oefenen"
+        },
+        {
+          "label": "Diagnosticeren"
+        },
+        {
+          "label": "Herstellen"
+        },
+        {
+          "label": "Verdiepen"
+        },
+        {
+          "label": "Afsluiten"
+        },
+        {
+          "label": "Beoordelen"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX048",
+      "group": "didactics",
+      "label": "Werkvormtype",
+      "definition": "Organisatie van onderwijsactiviteit.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Individueel"
+        },
+        {
+          "label": "Interactief"
+        },
+        {
+          "label": "Samenwerkend"
+        },
+        {
+          "label": "Formatief"
+        },
+        {
+          "label": "Praktisch"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX049",
+      "group": "didactics",
+      "label": "Instructietype",
+      "definition": "Wijze van kennisaanbieding.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Uitleg"
+        },
+        {
+          "label": "Demonstratie"
+        },
+        {
+          "label": "Modeling"
+        },
+        {
+          "label": "Voorbeeld"
+        },
+        {
+          "label": "Contrasterend voorbeeld"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX050",
+      "group": "didactics",
+      "label": "Ondersteuningsvorm",
+      "definition": "Aard van hulp, los van de omvang.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Vraag"
+        },
+        {
+          "label": "Hint"
+        },
+        {
+          "label": "Voorbeeld"
+        },
+        {
+          "label": "Model"
+        },
+        {
+          "label": "Tussenstap"
+        },
+        {
+          "label": "Gedeeltelijke uitwerking"
+        },
+        {
+          "label": "Visualisatie"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX051",
+      "group": "didactics",
+      "label": "Ondersteuningsniveau",
+      "definition": "Expliciete omvang en aard van beschikbare hulp.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Contextgebonden beschrijving"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX052",
+      "group": "didactics",
+      "label": "Differentiatietype",
+      "definition": "Aspect waarop een variant verschilt.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Inhoud"
+        },
+        {
+          "label": "Tempo"
+        },
+        {
+          "label": "Ondersteuning"
+        },
+        {
+          "label": "Complexiteit"
+        },
+        {
+          "label": "Taal"
+        },
+        {
+          "label": "Verdieping"
+        },
+        {
+          "label": "Verrijking"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX053",
+      "group": "didactics",
+      "label": "Feedbacktype",
+      "definition": "Waarop feedback gericht is.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Taak"
+        },
+        {
+          "label": "Proces"
+        },
+        {
+          "label": "Strategie"
+        },
+        {
+          "label": "Zelfregulatie"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX054",
+      "group": "didactics",
+      "label": "Interventietype",
+      "definition": "Doel van een gerichte didactische reactie.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Diagnostiek"
+        },
+        {
+          "label": "Herstel"
+        },
+        {
+          "label": "Ondersteuning"
+        },
+        {
+          "label": "Verdieping"
+        },
+        {
+          "label": "Afbouw"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX055",
+      "group": "didactics",
+      "label": "Interventiemodus",
+      "definition": "Historische bronindeling voor mogelijke didactische handelingen; geen automatische routering.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Activeren"
+        },
+        {
+          "label": "Uitdagen"
+        },
+        {
+          "label": "Samenwerken"
+        },
+        {
+          "label": "Vergelijken"
+        },
+        {
+          "label": "Diagnosticeren"
+        },
+        {
+          "label": "Evalueren"
+        },
+        {
+          "label": "Afbouwen"
+        },
+        {
+          "label": "Oefenen"
+        },
+        {
+          "label": "Reflecteren"
+        },
+        {
+          "label": "Herstellen"
+        },
+        {
+          "label": "Ondersteunen"
+        },
+        {
+          "label": "Sturen"
+        },
+        {
+          "label": "Synthetiseren"
+        },
+        {
+          "label": "Transfer"
+        },
+        {
+          "label": "Verifiëren"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX056",
+      "group": "didactics",
+      "label": "Interactievorm",
+      "definition": "Vorm van deelname of interactie.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Individueel"
+        },
+        {
+          "label": "Duo"
+        },
+        {
+          "label": "Groep"
+        },
+        {
+          "label": "Klassikaal"
+        },
+        {
+          "label": "Docentgestuurd"
+        },
+        {
+          "label": "Zelfstandig"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX057",
+      "group": "diagnostics",
+      "label": "Diagnostisch doel",
+      "definition": "Informatie die onderzocht moet worden.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX058",
+      "group": "diagnostics",
+      "label": "Misconceptietype",
+      "definition": "Aard van een mogelijke onjuiste opvatting.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Conceptueel"
+        },
+        {
+          "label": "Relationeel"
+        },
+        {
+          "label": "Causaal"
+        },
+        {
+          "label": "Regelgebonden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX059",
+      "group": "diagnostics",
+      "label": "Fouttype",
+      "definition": "Aard van onjuiste uitvoering zonder oorzaak te veronderstellen.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Conceptueel"
+        },
+        {
+          "label": "Procedureel"
+        },
+        {
+          "label": "Logisch"
+        },
+        {
+          "label": "Causaal"
+        },
+        {
+          "label": "Strategisch"
+        },
+        {
+          "label": "Representatief"
+        },
+        {
+          "label": "Overgeneralisatie"
+        },
+        {
+          "label": "Domeinverwarring"
+        },
+        {
+          "label": "Cirkelredenering"
+        },
+        {
+          "label": "Procesincoherentie"
+        },
+        {
+          "label": "Incidenteel"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX060",
+      "group": "diagnostics",
+      "label": "Observatietype",
+      "definition": "Aard van waarneembare informatie.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Leerling"
+        },
+        {
+          "label": "Docent"
+        },
+        {
+          "label": "Proces"
+        },
+        {
+          "label": "AI-bijdrage"
+        },
+        {
+          "label": "Bewijskenmerk"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX061",
+      "group": "diagnostics",
+      "label": "Signaaltype",
+      "definition": "Betekenis van een signaal, niet de feitelijke diagnose.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Waarschuwing"
+        },
+        {
+          "label": "Positief"
+        },
+        {
+          "label": "Toestand"
+        },
+        {
+          "label": "Onzekerheid"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX062",
+      "group": "diagnostics",
+      "label": "Antwoordpatroon",
+      "definition": "Beoordeling of beschrijving van mogelijke respons.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Correct"
+        },
+        {
+          "label": "Gedeeltelijk correct"
+        },
+        {
+          "label": "Incorrect"
+        },
+        {
+          "label": "Alternatief correct"
+        },
+        {
+          "label": "Ambigu"
+        },
+        {
+          "label": "Inconsistent"
+        },
+        {
+          "label": "Onvoldoende informatie"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX063",
+      "group": "diagnostics",
+      "label": "Interpretatiestatus",
+      "definition": "Mate waarin interpretatie ondersteund wordt.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Hypothese"
+        },
+        {
+          "label": "Onvoldoende informatie"
+        },
+        {
+          "label": "Ambigu"
+        },
+        {
+          "label": "Ondersteund"
+        },
+        {
+          "label": "Weerlegd"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX064",
+      "group": "assessment",
+      "label": "Vraagvorm",
+      "definition": "Vorm van de gevraagde respons.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Open"
+        },
+        {
+          "label": "Gesloten"
+        },
+        {
+          "label": "Meerkeuze"
+        },
+        {
+          "label": "Invul"
+        },
+        {
+          "label": "Mondeling"
+        },
+        {
+          "label": "Praktisch"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX065",
+      "group": "assessment",
+      "label": "Vraagfunctie",
+      "definition": "Inhoudelijk doel van de vraag; meerdere functies zijn mogelijk.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Voorkennis"
+        },
+        {
+          "label": "Check"
+        },
+        {
+          "label": "Diagnostiek"
+        },
+        {
+          "label": "Verklaring"
+        },
+        {
+          "label": "Vergelijking"
+        },
+        {
+          "label": "Voorspelling"
+        },
+        {
+          "label": "Reflectie"
+        },
+        {
+          "label": "Afsluiting"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX066",
+      "group": "assessment",
+      "label": "Opdrachttype",
+      "definition": "Aard van gevraagde taakuitvoering.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Oefening"
+        },
+        {
+          "label": "Verwerking"
+        },
+        {
+          "label": "Toepassing"
+        },
+        {
+          "label": "Onderzoek"
+        },
+        {
+          "label": "Ontwerp"
+        },
+        {
+          "label": "Praktische uitvoering"
+        },
+        {
+          "label": "Retentie"
+        },
+        {
+          "label": "Transfer"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX067",
+      "group": "assessment",
+      "label": "Cognitieve vereiste",
+      "definition": "Welke inhoudelijke operatie de taak vraagt.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX068",
+      "group": "assessment",
+      "label": "Beoordelingstype",
+      "definition": "Functie van beoordeling.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Diagnostisch"
+        },
+        {
+          "label": "Formatief"
+        },
+        {
+          "label": "Summatief"
+        },
+        {
+          "label": "Praktisch"
+        },
+        {
+          "label": "Mondeling"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX069",
+      "group": "assessment",
+      "label": "Bewijstype",
+      "definition": "Vorm van informatie voor beoordeling.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Eigen poging"
+        },
+        {
+          "label": "Verklaring"
+        },
+        {
+          "label": "Zelfstandige uitvoering"
+        },
+        {
+          "label": "Correctie"
+        },
+        {
+          "label": "Procesobservatie"
+        },
+        {
+          "label": "Herhaalde prestatie"
+        },
+        {
+          "label": "Nieuwe opgave"
+        },
+        {
+          "label": "Uitgestelde prestatie"
+        },
+        {
+          "label": "Nieuwe context"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX070",
+      "group": "assessment",
+      "label": "Bewijsfunctie",
+      "definition": "Welke uitspraak met informatie onderzocht wordt.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Begrip"
+        },
+        {
+          "label": "Correcte uitvoering"
+        },
+        {
+          "label": "Ondersteunde prestatie"
+        },
+        {
+          "label": "Zelfstandigheid"
+        },
+        {
+          "label": "Retentie"
+        },
+        {
+          "label": "Transfer"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX071",
+      "group": "assessment",
+      "label": "Beheersingsvoorwaarde",
+      "definition": "Hulp, middelen en taakcondities die interpretatie mogelijk maken.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX072",
+      "group": "assessment",
+      "label": "Zelfstandigheidsvoorwaarde",
+      "definition": "Toegestane en uitgesloten hulp voor beoogde menselijke operatie.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Contextgebonden beschrijving"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX073",
+      "group": "assessment",
+      "label": "Transferdimensie",
+      "definition": "Welk relevant aspect van taak of context verandert.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Context"
+        },
+        {
+          "label": "Representatie"
+        },
+        {
+          "label": "Toepassing"
+        },
+        {
+          "label": "Probleemstructuur"
+        },
+        {
+          "label": "Strategie"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX074",
+      "group": "assessment",
+      "label": "Retentiedimensie",
+      "definition": "Interval en voorwaarden van uitgestelde uitvoering.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Contextgebonden beschrijving"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX075",
+      "group": "quality",
+      "label": "Herkomsttype",
+      "definition": "Wijze waarop een record tot stand kwam, apart van kwaliteit.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Officiële bron"
+        },
+        {
+          "label": "Geëxtraheerd"
+        },
+        {
+          "label": "Afgeleid"
+        },
+        {
+          "label": "Synthetisch"
+        },
+        {
+          "label": "Handmatig"
+        },
+        {
+          "label": "Gemengd"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX076",
+      "group": "quality",
+      "label": "Bronstatus",
+      "definition": "Aard en gezag van bron, niet automatisch juistheid.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Officieel"
+        },
+        {
+          "label": "Wetenschappelijk"
+        },
+        {
+          "label": "Vakinhoudelijk"
+        },
+        {
+          "label": "Didactische ontwerpbron"
+        },
+        {
+          "label": "Historisch"
+        },
+        {
+          "label": "Onbekend"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX077",
+      "group": "quality",
+      "label": "Reviewstatus",
+      "definition": "Stand van inhoudelijke beoordeling.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Niet beoordeeld"
+        },
+        {
+          "label": "In beoordeling"
+        },
+        {
+          "label": "Beoordeeld"
+        },
+        {
+          "label": "Herziening nodig"
+        },
+        {
+          "label": "Afgewezen"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX078",
+      "group": "quality",
+      "label": "Onzekerheidsstatus",
+      "definition": "Stand van een expliciete onzekerheid.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Onbekend"
+        },
+        {
+          "label": "Hypothese"
+        },
+        {
+          "label": "Betwist"
+        },
+        {
+          "label": "Onderbouwd binnen voorwaarden"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX079",
+      "group": "quality",
+      "label": "Validatiestatus",
+      "definition": "Welke controle feitelijk uitgevoerd is.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Niet uitgevoerd"
+        },
+        {
+          "label": "Structuur gecontroleerd"
+        },
+        {
+          "label": "Vakinhoud gecontroleerd"
+        },
+        {
+          "label": "Didactisch beoordeeld"
+        },
+        {
+          "label": "Empirisch onderzocht"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX080",
+      "group": "quality",
+      "label": "Dekkingsstatus",
+      "definition": "Aanwezigheid van toepasselijke kennis per curriculumcontext.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Onbekend"
+        },
+        {
+          "label": "Ontbreekt"
+        },
+        {
+          "label": "Gedeeltelijk"
+        },
+        {
+          "label": "Aanwezig"
+        },
+        {
+          "label": "Niet van toepassing"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX081",
+      "group": "quality",
+      "label": "Rechtenstatus",
+      "definition": "Toestemming voor gebruik en redistributie per bron of record.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Onbekend"
+        },
+        {
+          "label": "Beperkt"
+        },
+        {
+          "label": "Toegestaan"
+        },
+        {
+          "label": "Eigen geautoriseerde inhoud"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "IX082",
+      "group": "quality",
+      "label": "Versie",
+      "definition": "Identiteit van revisie met historie.",
+      "multivalue": true,
+      "values": [
+        {
+          "label": "Recordverwijzing"
+        }
+      ],
+      "status": "candidate"
+    }
+  ],
+  "historical_knowledge_mapping": [
+    {
+      "code": "K0",
+      "meaning": "Ongedefinieerd",
+      "mapping": "unknown",
+      "exact": false
+    },
+    {
+      "code": "K1",
+      "meaning": "Feitenkennis",
+      "mapping": "Feitelijk",
+      "exact": false
+    },
+    {
+      "code": "K2",
+      "meaning": "Procedurele kennis",
+      "mapping": "Procedureel",
+      "exact": false
+    },
+    {
+      "code": "K3",
+      "meaning": "Metacognitie",
+      "mapping": "Metacognitief",
+      "exact": false
+    }
+  ],
+  "signal_candidates": [
+    {
+      "source_code": "AGENCY_RISK",
+      "label": "Mogelijk verlies van menselijke zeggenschap",
+      "polarity": "warning",
+      "interpretation": "Onderzoek wie relevante keuzes en handelingen uitvoert.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "BALANCED_INTERACTION",
+      "label": "Passende verdeling van bijdragen",
+      "polarity": "positive",
+      "interpretation": "Onderzoek of de verdeling past bij het doel en standhoudt.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "COGNITIVE_LOAD_RISK",
+      "label": "Mogelijke cognitieve overbelasting",
+      "polarity": "warning",
+      "interpretation": "Onderzoek welke taakvereisten of hulp de uitvoering bemoeilijken.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "DATA_QUALITY",
+      "label": "Kwaliteit en toereikendheid van informatie",
+      "polarity": "state",
+      "interpretation": "Onderzoek bron, volledigheid en relevantie van input.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "EPISTEMIC_RISK",
+      "label": "Onvoldoende onderbouwing",
+      "polarity": "warning",
+      "interpretation": "Onderzoek bronbasis, controle en reikwijdte van beweringen.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "EPISTEMIC_STRENGTH",
+      "label": "Onderbouwde en begrensde kennisclaim",
+      "polarity": "positive",
+      "interpretation": "Bewaar relevante controle en resterende onzekerheid.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "ETHICAL_STRENGTH",
+      "label": "Zichtbare normatieve afweging",
+      "polarity": "positive",
+      "interpretation": "Onderzoek de expliciet afgewogen waarden en gevolgen.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "ETHICS_RISK",
+      "label": "Onvoldoende onderzochte normatieve gevolgen",
+      "polarity": "warning",
+      "interpretation": "Onderzoek waarden, belangen en mogelijke gevolgen.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "KNOWLEDGE_TYPE",
+      "label": "Aard van kennis nog te bepalen of relevant",
+      "polarity": "state",
+      "interpretation": "Bepaal kennis- en handelingsvereisten voor verdere keuzes.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "POSITIVE_AGENCY",
+      "label": "Zichtbare menselijke zeggenschap",
+      "polarity": "positive",
+      "interpretation": "Bewaar het aandeel van de mens en onderzoek de voorwaarden.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "SOCIAL_RISK",
+      "label": "Mogelijke belemmering van sociale deelname",
+      "polarity": "warning",
+      "interpretation": "Onderzoek participatie, rolverdeling en afstemming.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "SOCIAL_STRENGTH",
+      "label": "Productieve sociale bijdrage",
+      "polarity": "positive",
+      "interpretation": "Onderzoek de bijdrage aan het gezamenlijke doel.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "TECHNOLOGY_RISK",
+      "label": "Onduidelijke of overschatte hulpmiddelbijdrage",
+      "polarity": "warning",
+      "interpretation": "Onderzoek wat het systeem werkelijk doet.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "TRANSFER_RISK",
+      "label": "Onvoldoende informatie over transfer",
+      "polarity": "warning",
+      "interpretation": "Ontwerp een nieuwe taak met relevante contextwijziging.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "TRANSFER_STRENGTH",
+      "label": "Mogelijke toepassing in nieuwe omstandigheden",
+      "polarity": "positive",
+      "interpretation": "Onderzoek relevante nieuwe omstandigheden en hulpvoorwaarden.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "UNDERUSE_OR_MISFIT",
+      "label": "Mogelijk niet-passende inzet van hulp",
+      "polarity": "state",
+      "interpretation": "Onderzoek aansluiting van de hulp op de beoogde handeling.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "FEEDBACK_LITERACY_RISK",
+      "label": "Mogelijke moeite met beoordelen of verwerken van feedback",
+      "polarity": "warning",
+      "interpretation": "Laat de ontvanger feedback beoordelen en keuzes verantwoorden.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "EVALUATIVE_JUDGMENT_STRENGTH",
+      "label": "Zichtbaar criteriumgericht oordeel",
+      "polarity": "positive",
+      "interpretation": "Onderzoek de onderbouwing van het oordeel.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "OVERRELIANCE_RISK",
+      "label": "Mogelijke afhankelijkheid van hulp",
+      "polarity": "warning",
+      "interpretation": "Onderzoek uitvoering met passende vermindering van hulp.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    },
+    {
+      "source_code": "SHARED_REGULATION_STRENGTH",
+      "label": "Productieve gedeelde sturing",
+      "polarity": "positive",
+      "interpretation": "Onderzoek wie doelen, keuzes en voortgang bepaalt.",
+      "status": "candidate_semantic_mapping",
+      "not_a_diagnosis": true
+    }
+  ]
+}
