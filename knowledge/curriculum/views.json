@@ -1,0 +1,67 @@
+{
+  "version": "0.1.0-candidate",
+  "as_of": "2026-11-30",
+  "scope": "Europees Nederland; Caribisch Nederland afzonderlijk inventariseren (art. 9.1a).",
+  "principle": "Curriculumeditie, wettelijke status, feitelijke schoolkeuze en herkomst zijn onafhankelijke dimensies. Geen duplicatie per weergave.",
+  "dimensions": {
+    "edition": [
+      "baseline_2006",
+      "revised_2026",
+      "future_revised",
+      "other_programme_version"
+    ],
+    "legal_status": [
+      "current_law",
+      "transition_allowed",
+      "adopted_not_yet_effective",
+      "definitive_concept",
+      "concept",
+      "historical",
+      "unverified"
+    ],
+    "school_adoption": [
+      "adopted",
+      "not_adopted",
+      "unknown_not_assumed",
+      "not_applicable"
+    ],
+    "provenance": [
+      "official_source",
+      "derived",
+      "synthetic",
+      "example",
+      "historical_source"
+    ]
+  },
+  "views": {
+    "as-is": {
+      "definition": "Geldende wettelijke programma's plus toegestane overgangsversies op peildatum. Schoolkeuze apart.",
+      "include_legal_status": [
+        "current_law",
+        "transition_allowed"
+      ]
+    },
+    "to-be": {
+      "definition": "Vernieuwd en toekomstig curriculum, inclusief al wettelijk ingevoerde nieuwe doelen. Status blijft zichtbaar.",
+      "include_editions": [
+        "revised_2026",
+        "future_revised"
+      ]
+    }
+  },
+  "identity": "Unieke doel-ID per broneditiescope. Geen automatische gelijkwaardigheid op nummer of label.",
+  "crosswalk_status": "not_reviewed",
+  "historical_layer_mapping": [
+    {
+      "source_value": "huidig_ob",
+      "edition": "baseline_2006",
+      "legal_status": "determine_per_verified_goal"
+    },
+    {
+      "source_value": "nieuw_ob",
+      "edition": "future_revised",
+      "legal_status": "unverified_per_record",
+      "note": "Labels uit 2025 niet stilzwijgend gebruiken als actueel wettelijk oordeel."
+    }
+  ]
+}

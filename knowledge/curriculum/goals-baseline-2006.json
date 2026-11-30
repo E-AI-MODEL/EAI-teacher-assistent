@@ -1,0 +1,1397 @@
+{
+  "version": "0.1.0-candidate",
+  "records": [
+    {
+      "id": "NLVO-KD2006-01",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 1",
+      "edition": "baseline_2006",
+      "number": 1,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-02",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 2",
+      "edition": "baseline_2006",
+      "number": 2,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert zich te houden aan conventies (spelling, grammaticaal correcte zinnen, woordgebruik) en leert het belang van die conventies te zien.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-03",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 3",
+      "edition": "baseline_2006",
+      "number": 3,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert strategieën te gebruiken voor het uitbreiden van zijn woordenschat.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-04",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 4",
+      "edition": "baseline_2006",
+      "number": 4,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert strategieën te gebruiken bij het verwerven van informatie uit gesproken en geschreven teksten.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-05",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 5",
+      "edition": "baseline_2006",
+      "number": 5,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert in schriftelijke en digitale bronnen informatie te zoeken, te ordenen en te beoordelen op waarde voor hemzelf en anderen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-06",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 6",
+      "edition": "baseline_2006",
+      "number": 6,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert deel te nemen aan overleg, planning, discussie in een groep.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-07",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 7",
+      "edition": "baseline_2006",
+      "number": 7,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert een mondelinge presentatie te geven.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-08",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 8",
+      "edition": "baseline_2006",
+      "number": 8,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert verhalen, gedichten en informatieve teksten te lezen die aan zijn belangstelling tegemoet komen en zijn belevingswereld uitbreiden.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-09",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 9",
+      "edition": "baseline_2006",
+      "number": 9,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert taalactiviteiten (spreken, luisteren, schrijven en lezen) planmatig voor te bereiden en uit te voeren.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-10",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 10",
+      "edition": "baseline_2006",
+      "number": 10,
+      "domain": "Nederlands",
+      "original_statement": "De leerling leert te reflecteren op de manier waarop hij zijn taalactiviteiten uitvoert en leert, op grond daarvan en van reacties van anderen, conclusies te trekken voor het uitvoeren van nieuwe taalactiviteiten.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-11",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel B: Engels, kerndoel 11",
+      "edition": "baseline_2006",
+      "number": 11,
+      "domain": "Engels",
+      "original_statement": "De leerling leert verder vertrouwd te raken met de klank van het Engels door veel te luisteren naar gesproken en gezongen teksten.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-12",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel B: Engels, kerndoel 12",
+      "edition": "baseline_2006",
+      "number": 12,
+      "domain": "Engels",
+      "original_statement": "De leerling leert strategieën te gebruiken voor het uitbreiden van zijn Engelse woordenschat.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-13",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel B: Engels, kerndoel 13",
+      "edition": "baseline_2006",
+      "number": 13,
+      "domain": "Engels",
+      "original_statement": "De leerling leert strategieën te gebruiken bij het verwerven van informatie uit gesproken en geschreven Engelstalige teksten.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-14",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel B: Engels, kerndoel 14",
+      "edition": "baseline_2006",
+      "number": 14,
+      "domain": "Engels",
+      "original_statement": "De leerling leert in Engelstalige schriftelijke en digitale bronnen informatie te zoeken, te ordenen en te beoordelen op waarde voor hemzelf en anderen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-15",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel B: Engels, kerndoel 15",
+      "edition": "baseline_2006",
+      "number": 15,
+      "domain": "Engels",
+      "original_statement": "De leerling leert in spreektaal anderen een beeld te geven van zijn dagelijks leven.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-16",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel B: Engels, kerndoel 16",
+      "edition": "baseline_2006",
+      "number": 16,
+      "domain": "Engels",
+      "original_statement": "De leerling leert standaardgesprekken te voeren om iets te kopen, inlichtingen te vragen en om hulp te vragen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-17",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel B: Engels, kerndoel 17",
+      "edition": "baseline_2006",
+      "number": 17,
+      "domain": "Engels",
+      "original_statement": "De leerling leert informeel contact in het Engels te onderhouden via e-mail, brief en chatten.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-18",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel B: Engels, kerndoel 18",
+      "edition": "baseline_2006",
+      "number": 18,
+      "domain": "Engels",
+      "original_statement": "De leerling leert welke rol het Engels speelt in verschillende soorten internationale contacten.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-19",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 19",
+      "edition": "baseline_2006",
+      "number": 19,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert passende wiskundetaal te gebruiken voor het ordenen van het eigen denken en voor uitleg aan anderen, en leert de wiskundetaal van anderen te begrijpen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-20",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 20",
+      "edition": "baseline_2006",
+      "number": 20,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert alleen en in samenwerking met anderen in praktische situaties wiskunde te herkennen en te gebruiken om problemen op te lossen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-21",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 21",
+      "edition": "baseline_2006",
+      "number": 21,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert een wiskundige argumentatie op te zetten en te onderscheiden van meningen en beweringen, en leert daarbij met respect voor ieders denkwijze wiskundige kritiek te geven en te krijgen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-22",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 22",
+      "edition": "baseline_2006",
+      "number": 22,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-23",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 23",
+      "edition": "baseline_2006",
+      "number": 23,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert exact en schattend rekenen en redeneren op basis van inzicht in nauwkeurigheid, orde van grootte en marges die in een gegeven situatie passend zijn.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-24",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 24",
+      "edition": "baseline_2006",
+      "number": 24,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert meten, leert structuur en samenhang doorzien van het metrieke stelsel, en leert rekenen met maten voor grootheden die gangbaar zijn in relevante toepassingen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-25",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 25",
+      "edition": "baseline_2006",
+      "number": 25,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert informele notaties, schematische voorstellingen, tabellen, grafieken en formules te gebruiken om greep te krijgen op verbanden tussen grootheden en variabelen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-26",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 26",
+      "edition": "baseline_2006",
+      "number": 26,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert te werken met platte en ruimtelijke vormen en structuren, leert daarvan afbeeldingen te maken en deze te interpreteren, en leert met hun eigenschappen en afmetingen te rekenen en te redeneren.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-27",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 27",
+      "edition": "baseline_2006",
+      "number": 27,
+      "domain": "rekenen en wiskunde",
+      "original_statement": "De leerling leert gegevens systematisch te beschrijven, ordenen en visualiseren, en leert gegevens, representaties en conclusies kritisch te beoordelen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "transition_allowed",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 art. 10.6, Stb. 2026, 198 art. II C",
+      "transition_until_exclusive": "2031-08-01",
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-28",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel D: mens en natuur, kerndoel 28",
+      "edition": "baseline_2006",
+      "number": 28,
+      "domain": "mens en natuur",
+      "original_statement": "De leerling leert vragen over natuurwetenschappelijke, technologische en zorggerelateerde onderwerpen om te zetten in onderzoeksvragen, een dergelijk onderzoek over een natuurwetenschappelijk onderwerp uit te voeren en de uitkomsten daarvan te presenteren.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-29",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel D: mens en natuur, kerndoel 29",
+      "edition": "baseline_2006",
+      "number": 29,
+      "domain": "mens en natuur",
+      "original_statement": "De leerling leert kennis te verwerven over en inzicht te verkrijgen in sleutelbegrippen uit het gebied van de levende en niet-levende natuur, en leert deze sleutelbegrippen te verbinden met situaties in het dagelijks leven.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-30",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel D: mens en natuur, kerndoel 30",
+      "edition": "baseline_2006",
+      "number": 30,
+      "domain": "mens en natuur",
+      "original_statement": "De leerling leert dat mensen, dieren en planten in wisselwerking staan met elkaar en hun omgeving (milieu), en dat technologische en natuurwetenschappelijke toepassingen de duurzame kwaliteit daarvan zowel positief als negatief kunnen beïnvloeden.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-31",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel D: mens en natuur, kerndoel 31",
+      "edition": "baseline_2006",
+      "number": 31,
+      "domain": "mens en natuur",
+      "original_statement": "De leerling leert onder andere door praktisch werk kennis te verwerven over en inzicht te verkrijgen in processen uit de levende en niet-levende natuur en hun relatie met omgeving en milieu.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-32",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel D: mens en natuur, kerndoel 32",
+      "edition": "baseline_2006",
+      "number": 32,
+      "domain": "mens en natuur",
+      "original_statement": "De leerling leert te werken met theorieën en modellen door onderzoek te doen naar natuurkundige en scheikundige verschijnselen als elektriciteit, geluid, licht, beweging, energie en materie.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-33",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel D: mens en natuur, kerndoel 33",
+      "edition": "baseline_2006",
+      "number": 33,
+      "domain": "mens en natuur",
+      "original_statement": "De leerling leert door onderzoek kennis te verwerven over voor hem relevante technische producten en systemen, leert deze kennis naar waarde te schatten en op planmatige wijze een technisch product te ontwerpen en te maken.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-34",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel D: mens en natuur, kerndoel 34",
+      "edition": "baseline_2006",
+      "number": 34,
+      "domain": "mens en natuur",
+      "original_statement": "De leerling leert hoofdzaken te begrijpen van bouw en functie van het menselijk lichaam, verbanden te leggen met het bevorderen van lichamelijke en psychische gezondheid, en daarin een eigen verantwoordelijkheid te nemen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-35",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel D: mens en natuur, kerndoel 35",
+      "edition": "baseline_2006",
+      "number": 35,
+      "domain": "mens en natuur",
+      "original_statement": "De leerling leert over zorg en leert zorgen voor zichzelf, anderen en zijn omgeving, en hoe hij de veiligheid van zichzelf en anderen in verschillende leefsituaties (wonen, leren, werken, uitgaan, verkeer) positief kan beïnvloeden.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-36",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 36",
+      "edition": "baseline_2006",
+      "number": 36,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling leert betekenisvolle vragen te stellen over maatschappelijke kwesties en verschijnselen, daarover een beargumenteerd standpunt in te nemen en te verdedigen, en daarbij respectvol met kritiek om te gaan.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-37",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 37",
+      "edition": "baseline_2006",
+      "number": 37,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling in het Europese deel van Nederland leert een kader van tien tijdvakken te gebruiken om gebeurtenissen, ontwikkelingen en personen in hun tijd te plaatsen. De leerling leert hierbij over kenmerkende aspecten van de volgende tijdvakken:",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-38",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 38",
+      "edition": "baseline_2006",
+      "number": 38,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling in het Europese deel van Nederland leert een eigentijds beeld van de eigen omgeving, Nederland, Europa en de wereld te gebruiken om verschijnselen en ontwikkelingen in hun omgeving te plaatsen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-39",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 39",
+      "edition": "baseline_2006",
+      "number": 39,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling leert een eenvoudig onderzoek uit te voeren naar een actueel maatschappelijk verschijnsel en de uitkomsten daarvan te presenteren.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-40",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 40",
+      "edition": "baseline_2006",
+      "number": 40,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling leert historische bronnen te gebruiken om zich een beeld van een tijdvak te vormen of antwoorden te vinden op vragen, en hij leert daarbij ook de eigen cultuurhistorische omgeving te betrekken.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-41",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 41",
+      "edition": "baseline_2006",
+      "number": 41,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling leert de atlas als informatiebron te gebruiken en kaarten te lezen en te analyseren om zich te oriënteren, zich een beeld van een gebied te vormen of antwoorden op vragen te vinden.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-42",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 42",
+      "edition": "baseline_2006",
+      "number": 42,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling leert in eigen ervaringen en in de eigen omgeving effecten te herkennen van keuzes op het gebied van werk en zorg, wonen en recreëren, consumeren en budgetteren, verkeer en milieu.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-43",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 43",
+      "edition": "baseline_2006",
+      "number": 43,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling in het Europese deel van Nederland leert over overeenkomsten, verschillen en veranderingen in cultuur en levensbeschouwing in Nederland, leert eigen en andermans leefwijze daarmee in verband te brengen, leert de betekenis voor de samenleving te zien van respect voor elkaars opvattingen en leefwijzen, en leert respectvol om te gaan met seksualiteit en met diversiteit binnen de samenleving, waaronder seksuele diversiteit.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-44",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 44",
+      "edition": "baseline_2006",
+      "number": 44,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling leert op hoofdlijnen hoe het Nederlandse politieke bestel als democratie functioneert en leert zien hoe mensen op verschillende manieren bij politieke processen betrokken kunnen zijn.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-45",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 45",
+      "edition": "baseline_2006",
+      "number": 45,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling in het Europese deel van Nederland leert de betekenis van Europese samenwerking en de Europese Unie te begrijpen voor zichzelf, Nederland en de wereld. De leerling in Bonaire, Sint Eustatius en Saba leert op hooflijnen de betekenis te begrijpen voor Nederland en de wereld, van Europese samenwerking en de Europese Unie.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-46",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 46",
+      "edition": "baseline_2006",
+      "number": 46,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling in het Europese deel van Nederland leert over de verdeling van welvaart en armoede over de wereld, hij leert de betekenis daarvan te zien voor de bevolking en het milieu, en relaties te leggen met het (eigen) leven in Nederland. De leerling in Bonaire, Sint Eustatius en Saba leert over de verdeling van welvaart en armoede over de wereld, hij leert de betekenis daarvan te zien voor de bevolking en het milieu, en relaties te leggen met het eigen leven.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-47",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel E: mens en maatschappij, kerndoel 47",
+      "edition": "baseline_2006",
+      "number": 47,
+      "domain": "mens en maatschappij",
+      "original_statement": "De leerling leert actuele spanningen en conflicten in de wereld te plaatsen tegen hun achtergrond, en leert daarbij de doorwerking ervan op individuen en samenleving (nationaal, Europees en internationaal), de grote onderlinge afhankelijkheid in de wereld, het belang van mensenrechten en de betekenis van internationale samenwerking te zien.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-48",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel F: kunst en cultuur, kerndoel 48",
+      "edition": "baseline_2006",
+      "number": 48,
+      "domain": "kunst en cultuur",
+      "original_statement": "De leerling leert door het gebruik van elementaire vaardigheden de zeggingskracht van verschillende kunstzinnige disciplines te onderzoeken en toe te passen om eigen gevoelens uit te drukken, ervaringen vast te leggen, verbeelding vorm te geven en communicatie te bewerkstelligen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-49",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel F: kunst en cultuur, kerndoel 49",
+      "edition": "baseline_2006",
+      "number": 49,
+      "domain": "kunst en cultuur",
+      "original_statement": "De leerling leert eigen kunstzinnig werk, alleen of als deelnemer in een groep, aan derden te presenteren.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-50",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel F: kunst en cultuur, kerndoel 50",
+      "edition": "baseline_2006",
+      "number": 50,
+      "domain": "kunst en cultuur",
+      "original_statement": "De leerling leert op basis van enige achtergrondkennis te kijken naar beeldende kunst, te luisteren naar muziek en te kijken en luisteren naar theater-, dans- of filmvoorstellingen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-51",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel F: kunst en cultuur, kerndoel 51",
+      "edition": "baseline_2006",
+      "number": 51,
+      "domain": "kunst en cultuur",
+      "original_statement": "De leerling leert met behulp van visuele of auditieve middelen verslag te doen van deelname aan kunstzinnige activiteiten, als toeschouwer en als deelnemer.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-52",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel F: kunst en cultuur, kerndoel 52",
+      "edition": "baseline_2006",
+      "number": 52,
+      "domain": "kunst en cultuur",
+      "original_statement": "De leerling leert mondeling of schriftelijk te reflecteren op eigen werk en werk van anderen, waaronder dat van kunstenaars.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-53",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel G: bewegen en sport, kerndoel 53",
+      "edition": "baseline_2006",
+      "number": 53,
+      "domain": "bewegen en sport",
+      "original_statement": "De leerling leert zich ook met het oog op buitenschoolse beoefening op praktische wijze te oriënteren op veel verschillende bewegingsactiviteiten uit gevarieerde gebieden als spel, turnen, atletiek, bewegen op muziek, zelfverdediging en actuele ontwikkelingen in de bewegingscultuur, en daarin de eigen mogelijkheden te verkennen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-54",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel G: bewegen en sport, kerndoel 54",
+      "edition": "baseline_2006",
+      "number": 54,
+      "domain": "bewegen en sport",
+      "original_statement": "De leerling leert door middel van uitdagende bewegingssituaties zijn bewegingsrepertoire uit te breiden.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-55",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel G: bewegen en sport, kerndoel 55",
+      "edition": "baseline_2006",
+      "number": 55,
+      "domain": "bewegen en sport",
+      "original_statement": "De leerling leert de hoofdbeginselen van de bewegingsactiviteiten op eigen niveau toe te passen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-56",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel G: bewegen en sport, kerndoel 56",
+      "edition": "baseline_2006",
+      "number": 56,
+      "domain": "bewegen en sport",
+      "original_statement": "De leerling leert tijdens bewegingsactiviteiten sportief te zijn, rekening te houden met de mogelijkheden en voorkeuren van anderen, en respect en zorg te hebben voor elkaar.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-57",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel G: bewegen en sport, kerndoel 57",
+      "edition": "baseline_2006",
+      "number": 57,
+      "domain": "bewegen en sport",
+      "original_statement": "De leerling leert eenvoudige regelende taken te vervullen die het mogelijk maken, zelfstandig en samen met andere leerlingen bewegingsactiviteiten te beoefenen.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    },
+    {
+      "id": "NLVO-KD2006-58",
+      "source_id": "stb-2021-521-bijlage-1",
+      "source_locator": "Bijlage 1, Onderdeel G: bewegen en sport, kerndoel 58",
+      "edition": "baseline_2006",
+      "number": 58,
+      "domain": "bewegen en sport",
+      "original_statement": "De leerling leert door deel te nemen aan praktische bewegingsactiviteiten de waarde van het bewegen voor gezondheid en welzijn kennen en ervaren.",
+      "actor": "leerling",
+      "goal_type": "not_classified",
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "eerste twee leerjaren",
+        "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "legal_basis": "Uitvoeringsbesluit WVO 2020 bijlage 1a, Stb. 2026, 198 art. II D/E",
+      "transition_until_exclusive": null,
+      "verification_scope": "Oorspronkelijke publicatie 2021 en wijziging 2026; geen volledige toets op tussenliggende wetswijzigingen."
+    }
+  ]
+}
