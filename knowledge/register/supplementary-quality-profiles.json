@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-candidate",
+  "version": "0.2.0-candidate",
   "status": "author_candidates_not_approved_contracts",
   "master_taxonomy_version": "0.2.0-candidate",
   "existing_quality_profiles": "quality-profiles.json",
@@ -122,7 +122,7 @@
     {
       "id": "learning_route",
       "label": "Leerroute of leerlijn",
-      "version": "0.1.0-candidate",
+      "version": "0.2.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "goal",
@@ -146,11 +146,11 @@
         },
         {
           "key": "entry_conditions",
-          "definition": "Wat vooraf nodig of aannemelijk is"
+          "definition": "Afgebakende voorwaarden voor instappen; onderscheid noodzakelijke, ondersteunende en nog onbevestigde voorkennis. Geen universele verplichte voorkennis of volgorde."
         },
         {
           "key": "exit_conditions",
-          "definition": "Waarop vervolg of afronding berust"
+          "definition": "Doelgebonden informatie die afronding of vervolg kan rechtvaardigen; geen verplichte vaste eindtoets of universele route."
         },
         {
           "key": "limitations",
@@ -372,7 +372,7 @@
     {
       "id": "performance_descriptor",
       "label": "Beschrijving van prestatiekwaliteit",
-      "version": "0.1.0-candidate",
+      "version": "0.2.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "assessment",
@@ -387,20 +387,16 @@
           "definition": "Concrete beschreven uitvoering"
         },
         {
-          "key": "met_conditions",
-          "definition": "Criteria waaraan de beschreven prestatie voldoet"
-        },
-        {
-          "key": "unmet_or_uncertain",
-          "definition": "Criteria die niet voldoen of nog niet beoordeeld kunnen worden"
-        },
-        {
           "key": "support_conditions",
           "definition": "Hulp en uitvoeringsvoorwaarden"
         },
         {
           "key": "interpretation_limits",
           "definition": "Reikwijdte van beoordeling"
+        },
+        {
+          "key": "criterion_results",
+          "definition": "Per relevant criterium: criteriumverwijzing, status met, not_met of unknown en grond voor de beschreven ontwerpvariant. Leg een volwaardige prestatie zonder verzonnen tekortkoming vast; unknown vereist een concrete informatiegrens."
         }
       ],
       "conditional": [
@@ -413,7 +409,7 @@
           "definition": "Andere geldige uitvoeringen"
         }
       ],
-      "semantic_acceptance": "Geen universele beheersingsschaal; geen echte leerlingbeoordeling uit ontwerpdescriptor afleiden."
+      "semantic_acceptance": "Een ontwerpdescriptor beschrijft kwaliteit per relevant criterium; volledig behaalde criteria vragen geen fictief tekort en beginnende uitvoering vraagt geen verzonnen succes. Geen universele schaal of werkelijk leerlingresultaat uit een ontwerpdescriptor."
     },
     {
       "id": "learning_process",
@@ -1052,7 +1048,7 @@
     {
       "id": "evidence_interpretation",
       "label": "Interpretatie van mogelijke leerinformatie",
-      "version": "0.1.0-candidate",
+      "version": "0.2.0-candidate",
       "status": "author_candidate_not_admitted",
       "approved_contract_group": null,
       "nearest_existing_contract_group": "evidence_design",
@@ -1081,10 +1077,6 @@
         {
           "key": "uncertainty",
           "definition": "Openstaande onzekerheid"
-        },
-        {
-          "key": "needed_information",
-          "definition": "Welke informatie nog nodig is"
         }
       ],
       "conditional": [
@@ -1095,6 +1087,10 @@
         {
           "key": "decision_boundary",
           "definition": "Grens voor oordeel indien uitgewerkt"
+        },
+        {
+          "key": "needed_information",
+          "definition": "Concrete aanvullende informatie die nodig is voor de afgebakende claim; niet van toepassing uitsluitend met reden wanneer de informatie voor die claim volstaat."
         }
       ],
       "semantic_acceptance": "Geen daadwerkelijk leerlingbewijs verzinnen; niet concluderen op basis van alleen product, score of perceptie."
@@ -1433,5 +1429,6 @@
       ],
       "semantic_acceptance": "Onzekerheid niet stilzwijgend als onjuistheid of goedkeuring behandelen."
     }
-  ]
+  ],
+  "revision_note": "Gerichte reparaties na zelfreview: criteriumuitkomsten zonder verzonnen tekortkoming of succes; aanvullende bewijsbehoefte alleen indien werkelijk nodig; geen stilzwijgende verplichte instaproute. Geen bestaande actieve records gebruiken deze kandidaatprofielen."
 }
