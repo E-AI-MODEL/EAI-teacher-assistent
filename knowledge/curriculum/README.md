@@ -15,3 +15,13 @@ As-is toont de huidige wettelijke mogelijkheden, inclusief overgangsrecht. To-be
 De 174 eerdere bronitems, 55 paden en 170 afgeleide nodes blijven integraal behouden. Oorspronkelijke labels blijven historische brondata. Vergelijk die met de actuele wettelijke tekst en SLO-versies voordat zij als actueel worden aangemerkt.
 
 SLO OpenData is geïdentificeerd als primaire importbron voor verdere landelijke dekking. Programmatische JSON-toegang vraagt registratie. Bovenbouw, overige vernieuwde doelen, beroepsgerichte programma's, praktijkonderwijs en aanvullende doelsets zijn nog niet volledig geïmporteerd. Geen afhankelijkheid van een oorspronkelijke applicatie of eigen onderwijsmodel.
+
+## Versievergelijking en toepasselijkheid
+
+- [Toepasselijkheidscontract](applicability-contract.json): datumgrenzen, schoolkeuze per leergebied, juridische status, gebied, cohort en examenjaar. Geen stille aanname van een schoolkeuze.
+- [Vergelijkingsrelaties](crosswalk-relations.json): definities van richting, overlap, scope en groepsveranderingen.
+- [Eerste vergelijking 2006-2026](crosswalk-2006-2026.json): 42 afgebakende kandidaat-koppelingen tussen de 19 oude doelen en 21 nieuwe subdoelen. Alle 38 nieuwe subdoelen hebben een afzonderlijke vergelijkingsstatus. Geen automatische gelijkwaardigheid of overdracht.
+
+Bij hercontrole van de oude wettelijke bijlage zijn vervolgparagrafen van 37, 38 en 43 alsnog aan de zoekrecords toegevoegd. De vijf doelen met regionale varianten hebben een afzonderlijke bronuitwerking voor Europees en Caribisch Nederland. Voor BES blijft actuele wettelijke verificatie apart nodig. De oorspronkelijke HTML is ongewijzigd.
+
+Friese doelen volgen een eigen regionale verordening; de bron en ministeriële goedkeuringspublicatie staan nu in het bronregister. Volledige bijlage 2 en oudere Friese doelset volgen afzonderlijk.

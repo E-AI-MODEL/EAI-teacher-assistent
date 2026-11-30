@@ -11,292 +11,350 @@
     {
       "official_id": "NLVO-KD2006-01",
       "prior_source_id": "OB/HUIDIG/NL/KD01",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-02",
       "prior_source_id": "OB/HUIDIG/NL/KD02",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-03",
       "prior_source_id": "OB/HUIDIG/NL/KD03",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-04",
       "prior_source_id": "OB/HUIDIG/NL/KD04",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-05",
       "prior_source_id": "OB/HUIDIG/NL/KD05",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-06",
       "prior_source_id": "OB/HUIDIG/NL/KD06",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-07",
       "prior_source_id": "OB/HUIDIG/NL/KD07",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-08",
       "prior_source_id": "OB/HUIDIG/NL/KD08",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-09",
       "prior_source_id": "OB/HUIDIG/NL/KD09",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-10",
       "prior_source_id": "OB/HUIDIG/NL/KD10",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-11",
       "prior_source_id": "OB/HUIDIG/EN/KD11",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-12",
       "prior_source_id": "OB/HUIDIG/EN/KD12",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-13",
       "prior_source_id": "OB/HUIDIG/EN/KD13",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-14",
       "prior_source_id": "OB/HUIDIG/EN/KD14",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-15",
       "prior_source_id": "OB/HUIDIG/EN/KD15",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-16",
       "prior_source_id": "OB/HUIDIG/EN/KD16",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-17",
       "prior_source_id": "OB/HUIDIG/EN/KD17",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-18",
       "prior_source_id": "OB/HUIDIG/EN/KD18",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-19",
       "prior_source_id": "OB/HUIDIG/WI/KD19",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-20",
       "prior_source_id": "OB/HUIDIG/WI/KD20",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-21",
       "prior_source_id": "OB/HUIDIG/WI/KD21",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-22",
       "prior_source_id": "OB/HUIDIG/WI/KD22",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-23",
       "prior_source_id": "OB/HUIDIG/WI/KD23",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-24",
       "prior_source_id": "OB/HUIDIG/WI/KD24",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-25",
       "prior_source_id": "OB/HUIDIG/WI/KD25",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-26",
       "prior_source_id": "OB/HUIDIG/WI/KD26",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-27",
       "prior_source_id": "OB/HUIDIG/WI/KD27",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-28",
       "prior_source_id": "OB/HUIDIG/MN/KD28",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-29",
       "prior_source_id": "OB/HUIDIG/MN/KD29",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-30",
       "prior_source_id": "OB/HUIDIG/MN/KD30",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-31",
       "prior_source_id": "OB/HUIDIG/MN/KD31",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-32",
       "prior_source_id": "OB/HUIDIG/MN/KD32",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-33",
       "prior_source_id": "OB/HUIDIG/MN/KD33",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-34",
       "prior_source_id": "OB/HUIDIG/MN/KD34",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-35",
       "prior_source_id": "OB/HUIDIG/MN/KD35",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-36",
       "prior_source_id": "OB/HUIDIG/MM/KD36",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-37",
       "prior_source_id": "OB/HUIDIG/MM/KD37",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-38",
       "prior_source_id": "OB/HUIDIG/MM/KD38",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-39",
       "prior_source_id": "OB/HUIDIG/MM/KD39",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-40",
       "prior_source_id": "OB/HUIDIG/MM/KD40",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-41",
       "prior_source_id": "OB/HUIDIG/MM/KD41",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-42",
       "prior_source_id": "OB/HUIDIG/MM/KD42",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-43",
       "prior_source_id": "OB/HUIDIG/MM/KD43",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-44",
       "prior_source_id": "OB/HUIDIG/MM/KD44",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-45",
       "prior_source_id": "OB/HUIDIG/MM/KD45",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-46",
       "prior_source_id": "OB/HUIDIG/MM/KD46",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-47",
       "prior_source_id": "OB/HUIDIG/MM/KD47",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-48",
       "prior_source_id": "OB/HUIDIG/KK/KD48",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-49",
       "prior_source_id": "OB/HUIDIG/KK/KD49",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-50",
       "prior_source_id": "OB/HUIDIG/KK/KD50",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-51",
       "prior_source_id": "OB/HUIDIG/KK/KD51",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-52",
       "prior_source_id": "OB/HUIDIG/KK/KD52",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-53",
       "prior_source_id": "OB/HUIDIG/BS/KD53",
-      "match": "text_difference_needs_review"
+      "match": "text_difference_needs_review",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-54",
       "prior_source_id": "OB/HUIDIG/BS/KD54",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-55",
       "prior_source_id": "OB/HUIDIG/BS/KD55",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-56",
       "prior_source_id": "OB/HUIDIG/BS/KD56",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-57",
       "prior_source_id": "OB/HUIDIG/BS/KD57",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     },
     {
       "official_id": "NLVO-KD2006-58",
       "prior_source_id": "OB/HUIDIG/BS/KD58",
-      "match": "identical_normalized_text"
+      "match": "identical_normalized_text",
+      "comparison_basis": "complete_source_paragraphs"
     }
   ],
   "prior_reference_issues": [],
@@ -304,11 +362,37 @@
     "HTML-fragmenten en volledige bronrijen behouden; tekstnormalisatie beperkt tot opmaak, entiteiten en witruimte.",
     "Aanvullingen havo/vwo afzonderlijk onder het betreffende subdoel; geen toevoeging aan vmbo.",
     "Historische verwijzingsproblemen worden niet stilzwijgend hersteld.",
-    "Drie volledig havo/vwo-specifieke subdoelen naast aanvullende rijen zijn uitdrukkelijk afgebakend; oorspronkelijke doelzinnen ongewijzigd."
+    "Drie volledig havo/vwo-specifieke subdoelen naast aanvullende rijen zijn uitdrukkelijk afgebakend; oorspronkelijke doelzinnen ongewijzigd.",
+    "Hercontrole van alle 58 genummerde paragrafen met tussenliggende tekst. Drie doelen hadden vervolgparagrafen die in de eerdere index ontbraken. Alle bronparagrafen en vijf territoriale varianten zijn nu afzonderlijk terugvindbaar."
   ],
   "havo_vwo_only_subgoals": [
     "NLVO-KD2026-06-C",
     "NLVO-KD2026-06-D",
     "NLVO-KD2026-09-D"
+  ],
+  "previous_legacy_match_counts": {
+    "identical_normalized_text": 35,
+    "text_difference_needs_review": 23
+  },
+  "old_continuation_repair": [
+    {
+      "id": "NLVO-KD2006-37",
+      "additional_paragraphs": 12
+    },
+    {
+      "id": "NLVO-KD2006-38",
+      "additional_paragraphs": 1
+    },
+    {
+      "id": "NLVO-KD2006-43",
+      "additional_paragraphs": 1
+    }
+  ],
+  "old_territorial_variants": [
+    "NLVO-KD2006-37",
+    "NLVO-KD2006-38",
+    "NLVO-KD2006-43",
+    "NLVO-KD2006-45",
+    "NLVO-KD2006-46"
   ]
 }

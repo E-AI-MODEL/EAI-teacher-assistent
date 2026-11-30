@@ -90,6 +90,27 @@
       "local_path": "source-versions/underbouw-2025-nodes.json",
       "status": "retrieved_exact_source",
       "note": "Oorspronkelijke metadata bewaard; formele status en inhoud nog per record verifiëren."
+    },
+    {
+      "id": "stb-2026-146",
+      "role": "statutory_commencement_framework",
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-146.html",
+      "status": "verified_source_reference",
+      "note": "Gefaseerde inwerkingtreding wettelijke grondslagen; niet hetzelfde als vaststelling van iedere nieuwe doelset."
+    },
+    {
+      "id": "fries-verordening-2026",
+      "role": "regional_statutory_curriculum",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2026-4446.html",
+      "status": "verified_source_reference_annex_pending",
+      "note": "Bijlage 2 betreft VO; Friese doelen en overgangsrecht afzonderlijk van landelijke doelset."
+    },
+    {
+      "id": "fries-goedkeuring-2026",
+      "role": "regional_approval",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-20008",
+      "status": "publication_metadata_verified_full_decision_pending",
+      "note": "Besluit van 27 mei, gepubliceerd 5 juni 2026; volledige besluittekst nog niet geïmporteerd."
     }
   ]
 }

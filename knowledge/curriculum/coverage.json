@@ -26,7 +26,13 @@
     "prior_misconceptions": 226,
     "new_subgoals_total": 38,
     "new_common_subgoals": 35,
-    "new_havo_vwo_only_subgoals": 3
+    "new_havo_vwo_only_subgoals": 3,
+    "old_goals_with_continuation_repaired": 3,
+    "old_territorial_variants": 5,
+    "candidate_curriculum_relations": 42,
+    "old_goals_with_candidate_relation": 19,
+    "new_subgoals_with_candidate_relation": 21,
+    "new_subgoals_without_candidate_relation": 17
   },
   "inventory": [
     {
@@ -104,5 +110,9 @@
     "Geen actuele wettelijke verificatie van alle 2025 bronitems.",
     "Geen inhoudelijke equivalentie tussen oude en nieuwe doelen afgeleid.",
     "Geen onafhankelijke inhoudelijke validatie."
+  ],
+  "notes": [
+    "Geen optelling van as-is en to-be als landelijke dekking; nieuwe wettelijke doelen kunnen in beide weergaven voorkomen.",
+    "Friese wettelijke bronnen geïdentificeerd; bijlage 2 en oudere doelset nog te importeren."
   ]
 }

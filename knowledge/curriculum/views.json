@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-candidate",
+  "version": "0.2.0-candidate",
   "as_of": "2026-11-30",
   "scope": "Europees Nederland; Caribisch Nederland afzonderlijk inventariseren (art. 9.1a).",
   "principle": "Curriculumeditie, wettelijke status, feitelijke schoolkeuze en herkomst zijn onafhankelijke dimensies. Geen duplicatie per weergave.",
@@ -31,6 +31,24 @@
       "synthetic",
       "example",
       "historical_source"
+    ],
+    "jurisdiction": [
+      "NL-Europees",
+      "NL-BES",
+      "NL-Fryslân"
+    ],
+    "evidence_status": [
+      "official_publication_retrieved",
+      "current_consolidation_verified",
+      "candidate",
+      "unverified"
+    ],
+    "selection_grain": [
+      "learning_area",
+      "programme",
+      "cohort",
+      "exam_year",
+      "school_choice"
     ]
   },
   "views": {
@@ -50,7 +68,7 @@
     }
   },
   "identity": "Unieke doel-ID per broneditiescope. Geen automatische gelijkwaardigheid op nummer of label.",
-  "crosswalk_status": "not_reviewed",
+  "crosswalk_status": "candidate_partial_comparison_not_reviewed",
   "historical_layer_mapping": [
     {
       "source_value": "huidig_ob",
@@ -63,5 +81,7 @@
       "legal_status": "unverified_per_record",
       "note": "Labels uit 2025 niet stilzwijgend gebruiken als actueel wettelijk oordeel."
     }
-  ]
+  ],
+  "crosswalk_file": "crosswalk-2006-2026.json",
+  "temporal_contract_file": "applicability-contract.json"
 }
