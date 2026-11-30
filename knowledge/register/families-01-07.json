@@ -1,0 +1,1631 @@
+{
+  "version": "0.2.0-candidate",
+  "status": "proposed",
+  "language": "nl",
+  "scope": "NL-VO",
+  "families": [
+    {
+      "id": "F01",
+      "label": "Onderwijscontext en curriculum",
+      "definition": "De plaats van doelen en kennis in het Nederlandse voortgezet onderwijs.",
+      "parents": [
+        {
+          "id": "F01.P01",
+          "label": "Onderwijsstructuur",
+          "definition": "Indeling van onderwijsaanbod en schoolloopbaan.",
+          "children": [
+            {
+              "id": "F01.P01.C01",
+              "label": "Schoolsoort",
+              "definition": "Type onderwijs waarvoor een programma bedoeld is",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P01.C02",
+              "label": "Leerweg",
+              "definition": "Route binnen een schoolsoort",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P01.C03",
+              "label": "Onderwijsfase",
+              "definition": "Bouw of fase binnen een schoolloopbaan",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P01.C04",
+              "label": "Leerjaar",
+              "definition": "Positie binnen de schoolloopbaan",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P01.C05",
+              "label": "Profiel",
+              "definition": "Samenhangend gekozen of voorgeschreven programma",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P01.C06",
+              "label": "Programmatype",
+              "definition": "Gemeenschappelijk, profielgebonden, keuze- of beroepsgericht onderwijs",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F01.P02",
+          "label": "Vakstructuur",
+          "definition": "Ordening van inhoud van onderwijsprogramma's.",
+          "children": [
+            {
+              "id": "F01.P02.C01",
+              "label": "Vakgebied",
+              "definition": "Overkoepelend onderwijsgebied",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P02.C02",
+              "label": "Vak",
+              "definition": "Afzonderlijk schoolvak of programma",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P02.C03",
+              "label": "Domein",
+              "definition": "Inhoudelijke hoofdgroep",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P02.C04",
+              "label": "Subdomein",
+              "definition": "Onderverdeling van een domein",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P02.C05",
+              "label": "Onderwerp",
+              "definition": "Afgebakend inhoudelijk thema",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P02.C06",
+              "label": "Deelonderwerp",
+              "definition": "Specifiekere inhoud binnen een thema",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F01.P03",
+          "label": "Curriculumstructuur",
+          "definition": "Formele doelen en de structuur waarin ze voorkomen.",
+          "children": [
+            {
+              "id": "F01.P03.C01",
+              "label": "Kerndoel",
+              "definition": "Doel uit een aangewezen kerndoelenbron",
+              "role": "record"
+            },
+            {
+              "id": "F01.P03.C02",
+              "label": "Eindterm",
+              "definition": "Doel uit een examenprogramma",
+              "role": "record"
+            },
+            {
+              "id": "F01.P03.C03",
+              "label": "Subdoel",
+              "definition": "Onderdeel van een doel in de bron",
+              "role": "record"
+            },
+            {
+              "id": "F01.P03.C04",
+              "label": "Referentieniveau",
+              "definition": "Brongebonden niveauomschrijving",
+              "role": "record"
+            },
+            {
+              "id": "F01.P03.C05",
+              "label": "Examenprogramma",
+              "definition": "Samenhangend programma van examendoelen",
+              "role": "record"
+            },
+            {
+              "id": "F01.P03.C06",
+              "label": "Leerlijn",
+              "definition": "Verbonden ontwikkeling van doelen over tijd",
+              "role": "record"
+            },
+            {
+              "id": "F01.P03.C07",
+              "label": "Syllabus",
+              "definition": "Brongebonden uitwerking van centraal te examineren inhoud",
+              "role": "record"
+            },
+            {
+              "id": "F01.P03.C08",
+              "label": "Examendomein",
+              "definition": "Onderdeel van een examenprogramma met toepasselijkheid voor SE of CE",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F01.P04",
+          "label": "Curriculumstatus",
+          "definition": "Formele status van een curriculumuitwerking, met geldigheidsperiode.",
+          "children": [
+            {
+              "id": "F01.P04.C01",
+              "label": "Wettelijk",
+              "definition": "Doel met formele grondslag gedurende een vastgelegde periode",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P04.C02",
+              "label": "Concept",
+              "definition": "Voorgestelde nog niet definitieve formulering",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P04.C03",
+              "label": "Voorbeeldmatig",
+              "definition": "Uitwerking zonder eigen wettelijke status",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P04.C04",
+              "label": "Schooleigen",
+              "definition": "Door een school vastgestelde uitwerking",
+              "role": "facet"
+            },
+            {
+              "id": "F01.P04.C05",
+              "label": "Historisch",
+              "definition": "Eerdere versie die als bron bewaard blijft",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F01.P05",
+          "label": "Onderwijscontext",
+          "definition": "Omstandigheden die de toepasselijkheid van kennis en taken beïnvloeden.",
+          "children": [
+            {
+              "id": "F01.P05.C01",
+              "label": "Klascontext",
+              "definition": "Algemene kenmerken van de beoogde onderwijsgroep zonder individuele gegevens",
+              "role": "record"
+            },
+            {
+              "id": "F01.P05.C02",
+              "label": "Onderwijsomgeving",
+              "definition": "Situatie waarin onderwijs plaatsvindt",
+              "role": "record"
+            },
+            {
+              "id": "F01.P05.C03",
+              "label": "Praktijkomgeving",
+              "definition": "Materiële of lichamelijke uitvoeringssituatie",
+              "role": "record"
+            },
+            {
+              "id": "F01.P05.C04",
+              "label": "Leertijd",
+              "definition": "Beschikbare tijd voor de activiteit",
+              "role": "record"
+            },
+            {
+              "id": "F01.P05.C05",
+              "label": "Materiële voorwaarden",
+              "definition": "Beschikbare of benodigde middelen",
+              "role": "record"
+            },
+            {
+              "id": "F01.P05.C06",
+              "label": "Toegankelijkheidsvoorwaarden",
+              "definition": "Voorwaarden voor deelname",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "label": "Vakinhoudelijke kennis",
+      "definition": "Datgene wat inhoudelijk gekend, begrepen en toegepast kan worden, los van lesmethode.",
+      "parents": [
+        {
+          "id": "F02.P01",
+          "label": "Kenniselementen",
+          "definition": "Afzonderlijke uitspraken, betekenissen en tekens.",
+          "children": [
+            {
+              "id": "F02.P01.C01",
+              "label": "Feit",
+              "definition": "Controleerbare uitspraak met afgebakende geldigheid",
+              "role": "record"
+            },
+            {
+              "id": "F02.P01.C02",
+              "label": "Begrip",
+              "definition": "Betekenis waarmee objecten of verschijnselen worden onderscheiden",
+              "role": "record"
+            },
+            {
+              "id": "F02.P01.C03",
+              "label": "Definitie",
+              "definition": "Expliciete afbakening van betekenis",
+              "role": "record"
+            },
+            {
+              "id": "F02.P01.C04",
+              "label": "Eigenschap",
+              "definition": "Kenmerk dat een object onder voorwaarden bezit",
+              "role": "record"
+            },
+            {
+              "id": "F02.P01.C05",
+              "label": "Kenmerk",
+              "definition": "Beschrijvend onderscheidend gegeven",
+              "role": "record"
+            },
+            {
+              "id": "F02.P01.C06",
+              "label": "Symbool",
+              "definition": "Teken met afgesproken betekenis",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F02.P02",
+          "label": "Georganiseerde kennis",
+          "definition": "Samenhangende inhoudelijke constructies.",
+          "children": [
+            {
+              "id": "F02.P02.C01",
+              "label": "Principe",
+              "definition": "Algemene samenhang of regel",
+              "role": "record"
+            },
+            {
+              "id": "F02.P02.C02",
+              "label": "Wet",
+              "definition": "Brongebonden regel met geldigheidsgebied",
+              "role": "record"
+            },
+            {
+              "id": "F02.P02.C03",
+              "label": "Theorie",
+              "definition": "Samenhangend verklarend stelsel",
+              "role": "record"
+            },
+            {
+              "id": "F02.P02.C04",
+              "label": "Model",
+              "definition": "Vereenvoudigde representatie voor beschrijving, verklaring of voorspelling",
+              "role": "record"
+            },
+            {
+              "id": "F02.P02.C05",
+              "label": "Formule",
+              "definition": "Symbolische uitdrukking van een relatie",
+              "role": "record"
+            },
+            {
+              "id": "F02.P02.C06",
+              "label": "Classificatie",
+              "definition": "Indeling naar beschreven eigenschappen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F02.P03",
+          "label": "Microkennis",
+          "definition": "Inhoudelijke onderdelen op betekenisvol microniveau.",
+          "children": [
+            {
+              "id": "F02.P03.C01",
+              "label": "Microconcept",
+              "definition": "Klein afgebakend begrip in een grotere inhoudsstructuur",
+              "role": "record"
+            },
+            {
+              "id": "F02.P03.C02",
+              "label": "Deelconcept",
+              "definition": "Begrip dat een breder concept verfijnt",
+              "role": "record"
+            },
+            {
+              "id": "F02.P03.C03",
+              "label": "Afzonderlijk kenniselement",
+              "definition": "Kleine afzonderlijk beschrijfbare kenniseenheid",
+              "role": "record"
+            },
+            {
+              "id": "F02.P03.C04",
+              "label": "Microrelatie",
+              "definition": "Verbinding tussen kleine kenniseenheden",
+              "role": "relation"
+            }
+          ]
+        },
+        {
+          "id": "F02.P04",
+          "label": "Kennisverbanden",
+          "definition": "Inhoudelijke verbindingen tussen kennisobjecten.",
+          "children": [
+            {
+              "id": "F02.P04.C01",
+              "label": "Causaal verband",
+              "definition": "Relatie tussen oorzaak en gevolg onder voorwaarden",
+              "role": "relation"
+            },
+            {
+              "id": "F02.P04.C02",
+              "label": "Logisch verband",
+              "definition": "Relatie volgens een redeneerregel",
+              "role": "relation"
+            },
+            {
+              "id": "F02.P04.C03",
+              "label": "Functioneel verband",
+              "definition": "Relatie tussen functie, onderdeel en werking",
+              "role": "relation"
+            },
+            {
+              "id": "F02.P04.C04",
+              "label": "Conceptueel verband",
+              "definition": "Samenhang tussen betekenissen",
+              "role": "relation"
+            },
+            {
+              "id": "F02.P04.C05",
+              "label": "Kwantitatief verband",
+              "definition": "Relatie tussen meetbare grootheden",
+              "role": "relation"
+            }
+          ]
+        },
+        {
+          "id": "F02.P05",
+          "label": "Representaties",
+          "definition": "Manieren waarop kennis wordt weergegeven.",
+          "children": [
+            {
+              "id": "F02.P05.C01",
+              "label": "Tekst",
+              "definition": "Talige weergave",
+              "role": "record"
+            },
+            {
+              "id": "F02.P05.C02",
+              "label": "Beeld",
+              "definition": "Visuele voorstelling",
+              "role": "record"
+            },
+            {
+              "id": "F02.P05.C03",
+              "label": "Grafiek",
+              "definition": "Weergave van variabelen of gegevens langs assen",
+              "role": "record"
+            },
+            {
+              "id": "F02.P05.C04",
+              "label": "Tabel",
+              "definition": "Geordende weergave in rijen en kolommen",
+              "role": "record"
+            },
+            {
+              "id": "F02.P05.C05",
+              "label": "Formuleweergave",
+              "definition": "Symbolische representatie",
+              "role": "record"
+            },
+            {
+              "id": "F02.P05.C06",
+              "label": "Schema",
+              "definition": "Schematische weergave van structuur of proces",
+              "role": "record"
+            },
+            {
+              "id": "F02.P05.C07",
+              "label": "Fysieke representatie",
+              "definition": "Materiële of lichamelijke voorstelling",
+              "role": "record"
+            },
+            {
+              "id": "F02.P05.C08",
+              "label": "Digitale representatie",
+              "definition": "Digitale weergave of modellering",
+              "role": "record"
+            },
+            {
+              "id": "F02.P05.C09",
+              "label": "Representatiewisseling",
+              "definition": "Omzetten tussen weergavevormen",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F02.P06",
+          "label": "Geldigheid",
+          "definition": "Voorwaarden en beperkingen van kennisuitspraken.",
+          "children": [
+            {
+              "id": "F02.P06.C01",
+              "label": "Aanname",
+              "definition": "Veronderstelling waarop een uitspraak rust",
+              "role": "record"
+            },
+            {
+              "id": "F02.P06.C02",
+              "label": "Toepassingsvoorwaarde",
+              "definition": "Voorwaarde voor geldige toepassing",
+              "role": "record"
+            },
+            {
+              "id": "F02.P06.C03",
+              "label": "Uitzondering",
+              "definition": "Situatie waarin een regel niet geldt",
+              "role": "record"
+            },
+            {
+              "id": "F02.P06.C04",
+              "label": "Grens",
+              "definition": "Afbakening van reikwijdte",
+              "role": "record"
+            },
+            {
+              "id": "F02.P06.C05",
+              "label": "Tegenvoorbeeld",
+              "definition": "Geval dat een algemene uitspraak weerlegt of begrenst",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "label": "Menselijke vaardigheden en handelingen",
+      "definition": "Wat leerlingen en onderwijsprofessionals zelf kunnen doen.",
+      "parents": [
+        {
+          "id": "F03.P01",
+          "label": "Cognitieve handelingen",
+          "definition": "Mentale activiteiten die in een taak zichtbaar kunnen worden.",
+          "children": [
+            {
+              "id": "F03.P01.C01",
+              "label": "Herkennen",
+              "definition": "Identificeren op basis van kenmerken",
+              "role": "record"
+            },
+            {
+              "id": "F03.P01.C02",
+              "label": "Ophalen",
+              "definition": "Uit geheugen beschikbaar maken",
+              "role": "record"
+            },
+            {
+              "id": "F03.P01.C03",
+              "label": "Analyseren",
+              "definition": "Ontleden en relaties onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F03.P01.C04",
+              "label": "Redeneren",
+              "definition": "Gevolgtrekkingen afleiden en onderbouwen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P01.C05",
+              "label": "Verklaren",
+              "definition": "Samenhang of oorzaak uitleggen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P01.C06",
+              "label": "Evalueren",
+              "definition": "Beoordelen met criteria",
+              "role": "record"
+            },
+            {
+              "id": "F03.P01.C07",
+              "label": "Creëren",
+              "definition": "Nieuwe oplossing of uitwerking maken",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F03.P02",
+          "label": "Praktische handelingen",
+          "definition": "Uitvoering met materialen, instrumenten of het lichaam.",
+          "children": [
+            {
+              "id": "F03.P02.C01",
+              "label": "Uitvoeren",
+              "definition": "Een voorgeschreven of gekozen handeling verrichten",
+              "role": "record"
+            },
+            {
+              "id": "F03.P02.C02",
+              "label": "Meten",
+              "definition": "Een grootheid volgens een methode bepalen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P02.C03",
+              "label": "Bedienen",
+              "definition": "Een instrument of systeem doelgericht gebruiken",
+              "role": "record"
+            },
+            {
+              "id": "F03.P02.C04",
+              "label": "Construeren",
+              "definition": "Een object samenstellen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P02.C05",
+              "label": "Experimenteren",
+              "definition": "Een vraag met een proef onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F03.P02.C06",
+              "label": "Motorische uitvoering",
+              "definition": "Een beweging of bewegingspatroon uitvoeren",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F03.P03",
+          "label": "Talige handelingen",
+          "definition": "Betekenis verwerken en uitdrukken in taal.",
+          "children": [
+            {
+              "id": "F03.P03.C01",
+              "label": "Lezen",
+              "definition": "Schriftelijke taal begrijpen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P03.C02",
+              "label": "Luisteren",
+              "definition": "Auditief aangeboden taal begrijpen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P03.C03",
+              "label": "Spreken",
+              "definition": "Mondeling betekenis uitdrukken",
+              "role": "record"
+            },
+            {
+              "id": "F03.P03.C04",
+              "label": "Schrijven",
+              "definition": "Schriftelijk betekenis formuleren",
+              "role": "record"
+            },
+            {
+              "id": "F03.P03.C05",
+              "label": "Interpreteren",
+              "definition": "Betekenis afleiden uit informatie of context",
+              "role": "record"
+            },
+            {
+              "id": "F03.P03.C06",
+              "label": "Argumenteren",
+              "definition": "Een standpunt met redenen en bewijs ondersteunen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F03.P04",
+          "label": "Sociale handelingen",
+          "definition": "Activiteiten waarin afstemming met anderen nodig is.",
+          "children": [
+            {
+              "id": "F03.P04.C01",
+              "label": "Samenwerken",
+              "definition": "Gezamenlijk bijdragen aan een taak",
+              "role": "record"
+            },
+            {
+              "id": "F03.P04.C02",
+              "label": "Overleggen",
+              "definition": "Informatie en standpunten uitwisselen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P04.C03",
+              "label": "Afstemmen",
+              "definition": "Eigen bijdrage aanpassen aan gezamenlijke behoeften",
+              "role": "record"
+            },
+            {
+              "id": "F03.P04.C04",
+              "label": "Perspectief nemen",
+              "definition": "Een andere positie onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F03.P04.C05",
+              "label": "Gezamenlijk beslissen",
+              "definition": "Een besluit vormen met meerdere betrokkenen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F03.P05",
+          "label": "Metacognitieve handelingen",
+          "definition": "Activiteiten gericht op het sturen van de eigen aanpak.",
+          "children": [
+            {
+              "id": "F03.P05.C01",
+              "label": "Plannen",
+              "definition": "Doelen, middelen en volgorde kiezen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P05.C02",
+              "label": "Monitoren",
+              "definition": "Voortgang of begrip controleren",
+              "role": "record"
+            },
+            {
+              "id": "F03.P05.C03",
+              "label": "Reflecteren",
+              "definition": "Terugkijken op aanpak en betekenis",
+              "role": "record"
+            },
+            {
+              "id": "F03.P05.C04",
+              "label": "Bijstellen",
+              "definition": "Aanpak wijzigen op basis van informatie",
+              "role": "record"
+            },
+            {
+              "id": "F03.P05.C05",
+              "label": "Eigen aanpak evalueren",
+              "definition": "Strategie met criteria beoordelen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F03.P06",
+          "label": "Professionele docenthandelingen",
+          "definition": "Handelingen van onderwijsprofessionals.",
+          "children": [
+            {
+              "id": "F03.P06.C01",
+              "label": "Ontwerpen",
+              "definition": "Onderwijs of taken doelgericht samenstellen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P06.C02",
+              "label": "Instrueren",
+              "definition": "Kennis of uitvoering begrijpelijk aanbieden",
+              "role": "record"
+            },
+            {
+              "id": "F03.P06.C03",
+              "label": "Observeren",
+              "definition": "Waarneembare informatie gericht verzamelen",
+              "role": "record"
+            },
+            {
+              "id": "F03.P06.C04",
+              "label": "Diagnosticeren",
+              "definition": "Mogelijke verklaringen voor een leerprobleem onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F03.P06.C05",
+              "label": "Beoordelen",
+              "definition": "Prestatie aan criteria relateren",
+              "role": "record"
+            },
+            {
+              "id": "F03.P06.C06",
+              "label": "Pedagogisch afwegen",
+              "definition": "Professionele beslissing met oog voor leerling en context",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F03.P07",
+          "label": "Microstructuren",
+          "definition": "Kleinere menselijke operaties binnen een gekozen handeling, niet noodzakelijk een vaste reeks.",
+          "children": [
+            {
+              "id": "F03.P07.C01",
+              "label": "Microhandeling",
+              "definition": "Kleine betekenisvolle menselijke operatie",
+              "role": "record"
+            },
+            {
+              "id": "F03.P07.C02",
+              "label": "Microbeslissing",
+              "definition": "Afzonderlijke keuze binnen een handeling",
+              "role": "record"
+            },
+            {
+              "id": "F03.P07.C03",
+              "label": "Microstap",
+              "definition": "Kleine uitvoeringscomponent met volgorde alleen indien relevant",
+              "role": "record"
+            },
+            {
+              "id": "F03.P07.C04",
+              "label": "Deelvaardigheid",
+              "definition": "Samenstelling van kleinere operaties",
+              "role": "record"
+            },
+            {
+              "id": "F03.P07.C05",
+              "label": "Alternatieve uitvoeringsroute",
+              "definition": "Andere geldige uitvoering van een handeling",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "label": "Leerdoelen en succescriteria",
+      "definition": "Wat geleerd moet worden en waaraan de bedoelde prestatie herkenbaar is.",
+      "parents": [
+        {
+          "id": "F04.P01",
+          "label": "Doelstructuur",
+          "definition": "Oorspronkelijke doelen en herleidbare uitwerkingen.",
+          "children": [
+            {
+              "id": "F04.P01.C01",
+              "label": "Brondoel",
+              "definition": "Ongewijzigde doeltekst gekoppeld aan de bron",
+              "role": "record"
+            },
+            {
+              "id": "F04.P01.C02",
+              "label": "Afgeleid leerdoel",
+              "definition": "Uitwerking van een brondoel met herleidbare afleiding",
+              "role": "record"
+            },
+            {
+              "id": "F04.P01.C03",
+              "label": "Lesdoel",
+              "definition": "Doel voor een afgebakende onderwijsactiviteit",
+              "role": "record"
+            },
+            {
+              "id": "F04.P01.C04",
+              "label": "Deelleerdoel",
+              "definition": "Kleiner doel dat aan een breder doel bijdraagt",
+              "role": "record"
+            },
+            {
+              "id": "F04.P01.C05",
+              "label": "Vaardigheidsdoel",
+              "definition": "Doel gericht op een menselijke handeling",
+              "role": "record"
+            },
+            {
+              "id": "F04.P01.C06",
+              "label": "Procesdoel",
+              "definition": "Doel gericht op een wijze van handelen of leren",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F04.P02",
+          "label": "Doeluitwerking",
+          "definition": "Velden die de bedoeling van een doel verduidelijken.",
+          "children": [
+            {
+              "id": "F04.P02.C01",
+              "label": "Oorspronkelijke formulering",
+              "definition": "Letterlijke doeltekst zonder stille herziening",
+              "role": "field"
+            },
+            {
+              "id": "F04.P02.C02",
+              "label": "Verhelderde formulering",
+              "definition": "Uitleg met behoud van betekenis",
+              "role": "field"
+            },
+            {
+              "id": "F04.P02.C03",
+              "label": "Contextspecifieke formulering",
+              "definition": "Uitwerking binnen expliciete voorwaarden",
+              "role": "field"
+            },
+            {
+              "id": "F04.P02.C04",
+              "label": "Beheersingsverwachting",
+              "definition": "Beschrijving van de verwachte prestatie",
+              "role": "field"
+            },
+            {
+              "id": "F04.P02.C05",
+              "label": "Afbakening",
+              "definition": "Wat wel en niet onder het doel valt",
+              "role": "field"
+            }
+          ]
+        },
+        {
+          "id": "F04.P03",
+          "label": "Succescriteria",
+          "definition": "Afzonderlijke criteria waarmee de beoogde prestatie onderzocht kan worden.",
+          "children": [
+            {
+              "id": "F04.P03.C01",
+              "label": "Inhoudelijk criterium",
+              "definition": "Nauwkeurigheid of volledigheid van relevante inhoud",
+              "role": "record"
+            },
+            {
+              "id": "F04.P03.C02",
+              "label": "Conceptueel criterium",
+              "definition": "Begrip van betekenissen en relaties",
+              "role": "record"
+            },
+            {
+              "id": "F04.P03.C03",
+              "label": "Procedureel criterium",
+              "definition": "Juiste uitvoering van een procedure",
+              "role": "record"
+            },
+            {
+              "id": "F04.P03.C04",
+              "label": "Argumentatief criterium",
+              "definition": "Geldige en voldoende onderbouwing",
+              "role": "record"
+            },
+            {
+              "id": "F04.P03.C05",
+              "label": "Kwaliteitscriterium",
+              "definition": "Beschreven kwaliteitseis aan een prestatie",
+              "role": "record"
+            },
+            {
+              "id": "F04.P03.C06",
+              "label": "Zelfstandigheidscriterium",
+              "definition": "Eis aan eigen uitvoering onder hulpvoorwaarden",
+              "role": "record"
+            },
+            {
+              "id": "F04.P03.C07",
+              "label": "Transfercriterium",
+              "definition": "Eis aan toepassing in gewijzigde omstandigheden",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F04.P04",
+          "label": "Beheersingsniveaus",
+          "definition": "Beschrijvingen van variatie in uitvoering ten opzichte van criteria.",
+          "children": [
+            {
+              "id": "F04.P04.C01",
+              "label": "Beginnende uitvoering",
+              "definition": "Beschrijving van eerste beperkte uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F04.P04.C02",
+              "label": "Gedeeltelijke beheersing",
+              "definition": "Beschrijving van onderdelen die wel en niet voldoen",
+              "role": "record"
+            },
+            {
+              "id": "F04.P04.C03",
+              "label": "Volledige uitvoering volgens criteria",
+              "definition": "Prestatie die aan de vastgelegde relevante criteria voldoet",
+              "role": "record"
+            },
+            {
+              "id": "F04.P04.C04",
+              "label": "Acceptabele variant",
+              "definition": "Andere uitvoering die aan dezelfde eisen voldoet",
+              "role": "record"
+            },
+            {
+              "id": "F04.P04.C05",
+              "label": "Grensgeval",
+              "definition": "Uitvoering waarvan beoordeling extra afweging vraagt",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F04.P05",
+          "label": "Doelafbakening",
+          "definition": "Elementen die doel en beoordeling begrenzen.",
+          "children": [
+            {
+              "id": "F04.P05.C01",
+              "label": "Beoogde kennis",
+              "definition": "Kennis waarop het doel betrekking heeft",
+              "role": "field"
+            },
+            {
+              "id": "F04.P05.C02",
+              "label": "Beoogde handeling",
+              "definition": "Menselijke uitvoering waarop het doel betrekking heeft",
+              "role": "field"
+            },
+            {
+              "id": "F04.P05.C03",
+              "label": "Complexiteit",
+              "definition": "Vereiste samenhang en afhankelijkheid van onderdelen",
+              "role": "field"
+            },
+            {
+              "id": "F04.P05.C04",
+              "label": "Toepassingsbereik",
+              "definition": "Contexten waarin uitvoering wordt verwacht",
+              "role": "field"
+            },
+            {
+              "id": "F04.P05.C05",
+              "label": "Niet-beoogd onderdeel",
+              "definition": "Kennis of handeling buiten het doel",
+              "role": "field"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "label": "Voorkennis en leerontwikkeling",
+      "definition": "Benodigde kennis en vaardigheden en mogelijke ontwikkelingsroutes.",
+      "parents": [
+        {
+          "id": "F05.P01",
+          "label": "Voorkennisvereisten",
+          "definition": "Contextgebonden voorwaarden, niet automatisch onderdelen van het doel.",
+          "children": [
+            {
+              "id": "F05.P01.C01",
+              "label": "Noodzakelijke voorkennis",
+              "definition": "Kennis zonder welke uitvoering onder gegeven omstandigheden niet mogelijk is",
+              "role": "relation"
+            },
+            {
+              "id": "F05.P01.C02",
+              "label": "Ondersteunende voorkennis",
+              "definition": "Kennis die uitvoering kan vergemakkelijken maar niet strikt nodig is",
+              "role": "relation"
+            },
+            {
+              "id": "F05.P01.C03",
+              "label": "Conditionele voorkennis",
+              "definition": "Kennis die alleen in bepaalde situaties vereist is",
+              "role": "relation"
+            },
+            {
+              "id": "F05.P01.C04",
+              "label": "Veronderstelde voorkennis",
+              "definition": "Nog niet geverifieerde aanname over beschikbare kennis",
+              "role": "relation"
+            }
+          ]
+        },
+        {
+          "id": "F05.P02",
+          "label": "Afhankelijkheden",
+          "definition": "Verbindingen die aangeven hoe onderdelen elkaar mogelijk maken.",
+          "children": [
+            {
+              "id": "F05.P02.C01",
+              "label": "Inhoudelijke afhankelijkheid",
+              "definition": "Kennis die begrip van andere kennis mogelijk maakt",
+              "role": "relation"
+            },
+            {
+              "id": "F05.P02.C02",
+              "label": "Procedurele afhankelijkheid",
+              "definition": "Uitvoering die een andere procedure mogelijk maakt",
+              "role": "relation"
+            },
+            {
+              "id": "F05.P02.C03",
+              "label": "Vaardigheidsafhankelijkheid",
+              "definition": "Vaardigheid die een andere handeling ondersteunt",
+              "role": "relation"
+            },
+            {
+              "id": "F05.P02.C04",
+              "label": "Volgordelijke voorwaarde",
+              "definition": "Expliciet gemotiveerde volgorde-eis",
+              "role": "relation"
+            }
+          ]
+        },
+        {
+          "id": "F05.P03",
+          "label": "Leerroutes",
+          "definition": "Mogelijke samenhang en ontwikkeling van doelen en handelingen.",
+          "children": [
+            {
+              "id": "F05.P03.C01",
+              "label": "Ontwikkelingsroute",
+              "definition": "Mogelijke voortgang door doelen en ervaringen",
+              "role": "record"
+            },
+            {
+              "id": "F05.P03.C02",
+              "label": "Alternatieve route",
+              "definition": "Andere route naar een vergelijkbaar doel",
+              "role": "record"
+            },
+            {
+              "id": "F05.P03.C03",
+              "label": "Herstelroute",
+              "definition": "Route om vastgelopen leren te hervatten",
+              "role": "record"
+            },
+            {
+              "id": "F05.P03.C04",
+              "label": "Verdiepingsroute",
+              "definition": "Route naar rijker begrip of toepassingen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F05.P04",
+          "label": "Kennisontwikkeling",
+          "definition": "Processen die onderwijs beoogt te ondersteunen.",
+          "children": [
+            {
+              "id": "F05.P04.C01",
+              "label": "Begripsvorming",
+              "definition": "Opbouwen of verfijnen van betekenis",
+              "role": "record"
+            },
+            {
+              "id": "F05.P04.C02",
+              "label": "Automatisering",
+              "definition": "Vlotter en accurater uitvoeren of ophalen door oefening",
+              "role": "record"
+            },
+            {
+              "id": "F05.P04.C03",
+              "label": "Integratie",
+              "definition": "Samenbrengen van kennis of vaardigheden",
+              "role": "record"
+            },
+            {
+              "id": "F05.P04.C04",
+              "label": "Verbinding",
+              "definition": "Relaties leggen tussen kenniselementen",
+              "role": "record"
+            },
+            {
+              "id": "F05.P04.C05",
+              "label": "Generalisatie",
+              "definition": "Afleiden van een algemenere betekenis of regel",
+              "role": "record"
+            },
+            {
+              "id": "F05.P04.C06",
+              "label": "Toenemende zelfstandigheid",
+              "definition": "Uitvoering met minder of andere hulp",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "label": "Didactische modellen en principes",
+      "definition": "Algemene onderwijskennis met eigen definities, voorwaarden en onderbouwing.",
+      "parents": [
+        {
+          "id": "F06.P01",
+          "label": "Didactische modellen",
+          "definition": "Brongebonden modellen en families van onderwijsbenaderingen, niet één generieke fase-indeling.",
+          "children": [
+            {
+              "id": "F06.P01.C01",
+              "label": "Directe instructie",
+              "definition": "Familie van instructiebenaderingen met expliciete begeleiding",
+              "role": "record"
+            },
+            {
+              "id": "F06.P01.C02",
+              "label": "Expliciete instructie",
+              "definition": "Benadering met expliciete doelen en uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F06.P01.C03",
+              "label": "Formatieve cyclus",
+              "definition": "Model van informatie verzamelen, interpreteren en vervolghandelen",
+              "role": "record"
+            },
+            {
+              "id": "F06.P01.C04",
+              "label": "Onderzoekend leren",
+              "definition": "Benadering waarin vragen en onderzoek het leren sturen",
+              "role": "record"
+            },
+            {
+              "id": "F06.P01.C05",
+              "label": "Samenwerkend leren",
+              "definition": "Benadering waarin samenwerking doelgericht wordt georganiseerd",
+              "role": "record"
+            },
+            {
+              "id": "F06.P01.C06",
+              "label": "Ander brongebonden model",
+              "definition": "Model met eigen bron, definitie en fasering",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F06.P02",
+          "label": "Modelstructuur",
+          "definition": "Onderdelen zoals de oorspronkelijke modelbron ze definieert.",
+          "children": [
+            {
+              "id": "F06.P02.C01",
+              "label": "Fase",
+              "definition": "Brongebonden onderdeel van een model",
+              "role": "record"
+            },
+            {
+              "id": "F06.P02.C02",
+              "label": "Faserelatie",
+              "definition": "Relatie of overgang tussen fasen",
+              "role": "relation"
+            },
+            {
+              "id": "F06.P02.C03",
+              "label": "Beslismoment",
+              "definition": "Moment waarop een vervolg wordt gekozen",
+              "role": "record"
+            },
+            {
+              "id": "F06.P02.C04",
+              "label": "Overgangsvoorwaarde",
+              "definition": "Voorwaarde voor overgang",
+              "role": "record"
+            },
+            {
+              "id": "F06.P02.C05",
+              "label": "Docentrol",
+              "definition": "Beschrijving van docentbijdrage",
+              "role": "record"
+            },
+            {
+              "id": "F06.P02.C06",
+              "label": "Leerlingrol",
+              "definition": "Beschrijving van leerlingbijdrage",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F06.P03",
+          "label": "Didactische principes",
+          "definition": "Algemene uitgangspunten voor onderwijsontwerp en uitvoering.",
+          "children": [
+            {
+              "id": "F06.P03.C01",
+              "label": "Voorkennis activeren",
+              "definition": "Relevante bestaande kennis beschikbaar maken",
+              "role": "record"
+            },
+            {
+              "id": "F06.P03.C02",
+              "label": "Modeling",
+              "definition": "Uitvoering en relevante keuzes zichtbaar voordoen",
+              "role": "record"
+            },
+            {
+              "id": "F06.P03.C03",
+              "label": "Actief ophalen",
+              "definition": "Kennis uit geheugen laten reproduceren of reconstrueren",
+              "role": "record"
+            },
+            {
+              "id": "F06.P03.C04",
+              "label": "Herhaling",
+              "definition": "Opnieuw oefenen of ophalen",
+              "role": "record"
+            },
+            {
+              "id": "F06.P03.C05",
+              "label": "Afwisseling",
+              "definition": "Variëren in inhoud, taak of oefencontext",
+              "role": "record"
+            },
+            {
+              "id": "F06.P03.C06",
+              "label": "Feedback",
+              "definition": "Informatie geven die verder handelen mogelijk maakt",
+              "role": "record"
+            },
+            {
+              "id": "F06.P03.C07",
+              "label": "Ondersteuning",
+              "definition": "Tijdelijke hulp bij een doel",
+              "role": "record"
+            },
+            {
+              "id": "F06.P03.C08",
+              "label": "Afbouw",
+              "definition": "Ondersteuning gericht verminderen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F06.P04",
+          "label": "Didactische mechanismen",
+          "definition": "Beschreven beoogde werking, apart van aangetoond effect.",
+          "children": [
+            {
+              "id": "F06.P04.C01",
+              "label": "Begrip expliciteren",
+              "definition": "Betekenis zichtbaar maken via uitleg of uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F06.P04.C02",
+              "label": "Cognitieve belasting reguleren",
+              "definition": "Taak en steun afstemmen op relevante belasting",
+              "role": "record"
+            },
+            {
+              "id": "F06.P04.C03",
+              "label": "Vergelijken",
+              "definition": "Overeenkomsten en verschillen actief onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F06.P04.C04",
+              "label": "Herstructureren",
+              "definition": "Kennisstructuur opnieuw organiseren",
+              "role": "record"
+            },
+            {
+              "id": "F06.P04.C05",
+              "label": "Zelfcorrectie",
+              "definition": "Eigen fout herkennen en herstellen",
+              "role": "record"
+            },
+            {
+              "id": "F06.P04.C06",
+              "label": "Kennis verbinden",
+              "definition": "Relaties tussen kenniselementen leggen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F06.P05",
+          "label": "Toepassingsvoorwaarden",
+          "definition": "Wanneer een model, principe of mechanisme passend kan zijn.",
+          "children": [
+            {
+              "id": "F06.P05.C01",
+              "label": "Geschikt doel",
+              "definition": "Doel waarop de aanpak is gericht",
+              "role": "field"
+            },
+            {
+              "id": "F06.P05.C02",
+              "label": "Geschikte procespositie",
+              "definition": "Plaats in het proces waar de aanpak past",
+              "role": "field"
+            },
+            {
+              "id": "F06.P05.C03",
+              "label": "Randvoorwaarde",
+              "definition": "Benodigde omstandigheid voor uitvoering",
+              "role": "field"
+            },
+            {
+              "id": "F06.P05.C04",
+              "label": "Contra-indicatie",
+              "definition": "Omstandigheid waarin aanpak niet passend is",
+              "role": "field"
+            },
+            {
+              "id": "F06.P05.C05",
+              "label": "Beperking",
+              "definition": "Bekende grens aan toepassing of bewijs",
+              "role": "field"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "label": "Instructie, werkvormen en verwerking",
+      "definition": "Concrete vormen van kennisaanbieding, oefening, deelname en toepassing.",
+      "parents": [
+        {
+          "id": "F07.P01",
+          "label": "Instructie",
+          "definition": "Uitleg of demonstratie gericht op kennis of uitvoering.",
+          "children": [
+            {
+              "id": "F07.P01.C01",
+              "label": "Begripsuitleg",
+              "definition": "Toelichting op betekenis en relaties",
+              "role": "record"
+            },
+            {
+              "id": "F07.P01.C02",
+              "label": "Procedurele uitleg",
+              "definition": "Toelichting op uitvoering en beslismomenten",
+              "role": "record"
+            },
+            {
+              "id": "F07.P01.C03",
+              "label": "Demonstratie",
+              "definition": "Zichtbaar uitvoeren of tonen",
+              "role": "record"
+            },
+            {
+              "id": "F07.P01.C04",
+              "label": "Hardop voordoen",
+              "definition": "Relevante beslissingen in een voorbeeld expliciteren",
+              "role": "record"
+            },
+            {
+              "id": "F07.P01.C05",
+              "label": "Analogie",
+              "definition": "Overeenkomst benutten met behoud van relevante verschillen",
+              "role": "record"
+            },
+            {
+              "id": "F07.P01.C06",
+              "label": "Metafoor",
+              "definition": "Figuurlijke weergave met uitgelegde grenzen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F07.P02",
+          "label": "Voorbeeldmateriaal",
+          "definition": "Concrete gevallen die inhoud, toepassing of grenzen zichtbaar maken.",
+          "children": [
+            {
+              "id": "F07.P02.C01",
+              "label": "Uitgewerkt voorbeeld",
+              "definition": "Volledig getoonde geldige uitwerking",
+              "role": "record"
+            },
+            {
+              "id": "F07.P02.C02",
+              "label": "Deelvoorbeeld",
+              "definition": "Voorbeeld van afgebakend onderdeel",
+              "role": "record"
+            },
+            {
+              "id": "F07.P02.C03",
+              "label": "Contrasterend voorbeeld",
+              "definition": "Geval dat relevante verschillen zichtbaar maakt",
+              "role": "record"
+            },
+            {
+              "id": "F07.P02.C04",
+              "label": "Tegenvoorbeeld",
+              "definition": "Geval dat een onjuiste generalisatie weerlegt",
+              "role": "record"
+            },
+            {
+              "id": "F07.P02.C05",
+              "label": "Geannoteerde uitwerking",
+              "definition": "Uitwerking met uitleg bij keuzes",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F07.P03",
+          "label": "Werkvormen",
+          "definition": "Herbruikbare organisatie van onderwijsactiviteiten.",
+          "children": [
+            {
+              "id": "F07.P03.C01",
+              "label": "Individuele werkvorm",
+              "definition": "Activiteit met eigen uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F07.P03.C02",
+              "label": "Interactieve werkvorm",
+              "definition": "Activiteit met uitwisseling en respons",
+              "role": "record"
+            },
+            {
+              "id": "F07.P03.C03",
+              "label": "Samenwerkingsvorm",
+              "definition": "Activiteit met georganiseerde onderlinge bijdragen",
+              "role": "record"
+            },
+            {
+              "id": "F07.P03.C04",
+              "label": "Formatieve werkvorm",
+              "definition": "Activiteit die informatie voor vervolghandelen kan opleveren",
+              "role": "record"
+            },
+            {
+              "id": "F07.P03.C05",
+              "label": "Praktische werkvorm",
+              "definition": "Activiteit met materiële of lichamelijke uitvoering",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F07.P04",
+          "label": "Oefening en verwerking",
+          "definition": "Didactische functies bij actief gebruik van kennis.",
+          "children": [
+            {
+              "id": "F07.P04.C01",
+              "label": "Begeleid oefenen",
+              "definition": "Oefenen met gerichte hulp",
+              "role": "record"
+            },
+            {
+              "id": "F07.P04.C02",
+              "label": "Zelfstandig oefenen",
+              "definition": "Oefenen zonder beoogde handeling uit te besteden",
+              "role": "record"
+            },
+            {
+              "id": "F07.P04.C03",
+              "label": "Herhaling",
+              "definition": "Opnieuw uitvoeren of ophalen",
+              "role": "record"
+            },
+            {
+              "id": "F07.P04.C04",
+              "label": "Toepassing",
+              "definition": "Kennis of vaardigheid in een taak inzetten",
+              "role": "record"
+            },
+            {
+              "id": "F07.P04.C05",
+              "label": "Onderzoek",
+              "definition": "Een vraag systematisch onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F07.P04.C06",
+              "label": "Reflectie",
+              "definition": "Uitvoering of aanpak gericht terugkijken",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F07.P05",
+          "label": "Differentiatie",
+          "definition": "Varianten die verschillen in onderwijsbehoefte of uitdaging ondersteunen.",
+          "children": [
+            {
+              "id": "F07.P05.C01",
+              "label": "Tempovariatie",
+              "definition": "Verschil in leertijd of tempo",
+              "role": "record"
+            },
+            {
+              "id": "F07.P05.C02",
+              "label": "Ondersteuningsvariatie",
+              "definition": "Verschil in aard of omvang van hulp",
+              "role": "record"
+            },
+            {
+              "id": "F07.P05.C03",
+              "label": "Talige toegankelijkheid",
+              "definition": "Taal aanpassen zonder betekenisverlies",
+              "role": "record"
+            },
+            {
+              "id": "F07.P05.C04",
+              "label": "Complexiteitsvariatie",
+              "definition": "Taakcomplexiteit aanpassen",
+              "role": "record"
+            },
+            {
+              "id": "F07.P05.C05",
+              "label": "Verdieping",
+              "definition": "Rijker begrip binnen een doel",
+              "role": "record"
+            },
+            {
+              "id": "F07.P05.C06",
+              "label": "Verrijking",
+              "definition": "Uitbreiding met nieuwe verbanden of toepassingen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F07.P06",
+          "label": "Leermiddelen",
+          "definition": "Inhoudelijke middelen, los van leveranciers en applicaties.",
+          "children": [
+            {
+              "id": "F07.P06.C01",
+              "label": "Brontekst",
+              "definition": "Tekst die als informatiebron wordt gebruikt",
+              "role": "record"
+            },
+            {
+              "id": "F07.P06.C02",
+              "label": "Visualisatie",
+              "definition": "Beeldende weergave van inhoud",
+              "role": "record"
+            },
+            {
+              "id": "F07.P06.C03",
+              "label": "Modelmateriaal",
+              "definition": "Materiële of abstracte voorstelling",
+              "role": "record"
+            },
+            {
+              "id": "F07.P06.C04",
+              "label": "Simulatie",
+              "definition": "Uitvoering van een beschreven model onder voorwaarden",
+              "role": "record"
+            },
+            {
+              "id": "F07.P06.C05",
+              "label": "Practicum",
+              "definition": "Praktische onderzoeks- of oefensituatie",
+              "role": "record"
+            },
+            {
+              "id": "F07.P06.C06",
+              "label": "Materiaal",
+              "definition": "Fysiek of digitaal benodigd middel",
+              "role": "record"
+            },
+            {
+              "id": "F07.P06.C07",
+              "label": "Interactieve oefening",
+              "definition": "Middel dat op leerlinghandelingen reageert",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
