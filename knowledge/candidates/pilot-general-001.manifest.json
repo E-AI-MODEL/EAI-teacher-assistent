@@ -1,0 +1,123 @@
+{
+  "batch_id": "pilot-general-001",
+  "scope_and_work_inventory": {
+    "scope": "Algemene didactische kennis; geen claim op landelijke curriculumdekking.",
+    "expected_candidate_records": 10,
+    "expected_relations": 8,
+    "not_a_full_source_extraction": true
+  },
+  "curriculum_source_versions": {
+    "status": "not_applicable",
+    "reason": "Algemene didactische kennis; geen curriculumdoelen in deze proef."
+  },
+  "taxonomy_version": "0.2.0-candidate",
+  "active_type_profile_map": {
+    "F10.P04.C01": "command",
+    "F10.P03.C01": "fix",
+    "F07.P03.C04": "workform",
+    "F09.P04.C01": "observation_pattern",
+    "F09.P05.C01": "flag",
+    "F10.P04.C07": "command",
+    "F10.P03.C02": "fix",
+    "F10.P06.C01": "support",
+    "F14.P01.C01": "definition"
+  },
+  "profile_versions": {
+    "quality_profiles": "0.3.0-candidate",
+    "active_map": "0.1.0-candidate"
+  },
+  "applicable_fields": {
+    "required_content": 69,
+    "conditional_values": 27,
+    "conditional_not_applicable": 7
+  },
+  "source_snapshot_ids": [
+    {
+      "id": "s-commands",
+      "blob_sha": "e95c62a902a6c089096af4db388e233369f50b10"
+    },
+    {
+      "id": "s-fixes",
+      "blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d"
+    },
+    {
+      "id": "s-flags",
+      "blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a"
+    },
+    {
+      "id": "s-formative",
+      "blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b"
+    },
+    {
+      "id": "s-website",
+      "blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d"
+    }
+  ],
+  "generation_or_extraction_method_version": "handmatig gestuurde bronafleiding, proef 0.1; geen geautomatiseerde generator",
+  "reference_set_version": {
+    "status": "not_established",
+    "reason": "Inhoudelijk beoordeelde referentieset en onafhankelijke controleset moeten nog worden samengesteld."
+  },
+  "review_plan": "Structurele controle en bronlocatorcontrole op alle records; alle tien inhoudelijk beoordelen voordat ze als gereed gelden.",
+  "rights_status": "Eigen kandidaat-uitwerking voor het project geautoriseerd; zelfstandige landelijke uitleverlicentie nog vast te leggen.",
+  "expected_deliverables": [
+    "10 zelfstandige kandidaat-records",
+    "8 expliciete relaties",
+    "Actieve type-profielmapping",
+    "Draagbare structurele validator en regressietests"
+  ],
+  "created_record_ids": [
+    "DK-000001",
+    "DK-000002",
+    "DK-000003",
+    "DK-000004",
+    "DK-000005",
+    "DK-000006",
+    "DK-000007",
+    "DK-000008",
+    "DK-000009",
+    "DK-000010"
+  ],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "status": "candidate_structural_checks_passed",
+    "data_check": "Directe controle van teruggelezen brondata en kandidaatdata in connectoromgeving; geen uitvoering van Python CLI tegen deze tien records.",
+    "counts": {
+      "records": 10,
+      "required_fields": 69,
+      "conditional_values": 27,
+      "not_applicable": 7,
+      "relations": 8
+    },
+    "source_hashes_matched": 5,
+    "source_selectors_resolved": 16,
+    "errors": [],
+    "local_python_regressions": {
+      "command": "python -m unittest -v test_validate.py",
+      "test_methods": 3,
+      "negative_mutations": 21,
+      "placeholder_cases": 7,
+      "passed": true,
+      "validator_blob_sha": "6e147ff8c546c5eb48394cc0525ae8241a471184",
+      "test_blob_sha": "db65edb409ff68a1e2d5e93192071f5ad07c7061",
+      "fixture": "synthetic; no educational evidence"
+    },
+    "semantic_review": "not_executed",
+    "release_admission": false
+  },
+  "coverage_delta": {
+    "curriculum": "Geen; deze batch is algemene kennis.",
+    "candidate_records": 10
+  },
+  "revision_log": [
+    {
+      "date": "2026-11-30",
+      "change": "Eerste afgeleide kennisrecords met lokale relaties en profielgebonden veldcontrole."
+    }
+  ],
+  "limitations": [
+    "Geen onafhankelijke didactische beoordeling of effectonderzoek.",
+    "Python-regressies gebruiken synthetische testgegevens; de daadwerkelijke kandidaatbatch is afzonderlijk structureel gecontroleerd in de connectoromgeving.",
+    "Nog geen volledig toelatingssysteem, semantische validator of nationale importproef."
+  ]
+}

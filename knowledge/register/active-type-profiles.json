@@ -1,0 +1,41 @@
+{
+  "version": "0.1.0-candidate",
+  "status": "pilot_only",
+  "taxonomy_version": "0.2.0-candidate",
+  "profile_version": "0.3.0-candidate",
+  "type_profile_map": {
+    "F10.P04.C01": "command",
+    "F10.P03.C01": "fix",
+    "F07.P03.C04": "workform",
+    "F09.P04.C01": "observation_pattern",
+    "F09.P05.C01": "flag",
+    "F10.P04.C07": "command",
+    "F10.P03.C02": "fix",
+    "F10.P06.C01": "support",
+    "F14.P01.C01": "definition"
+  },
+  "pilot_relation_profiles": {
+    "has_flag": [
+      [
+        "observation_pattern",
+        "flag"
+      ]
+    ],
+    "has_fix": [
+      [
+        "flag",
+        "fix"
+      ]
+    ],
+    "has_command": [
+      [
+        "fix",
+        "command"
+      ]
+    ]
+  },
+  "notes": [
+    "Alleen de mappings voor de eerste proef zijn geactiveerd. De overige 328 recordcategorieën blijven in de taxonomie aanwezig en moeten vóór productie aan een uitgewerkt profiel worden gekoppeld.",
+    "De relatierichtingregels gelden uitsluitend voor deze proef; uitbreiding vereist nieuwe expliciete mappings. Geen inhoudelijke selectie of algemene beperking van relatietypen."
+  ]
+}
