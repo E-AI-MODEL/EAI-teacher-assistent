@@ -29,3 +29,7 @@ Friese doelen volgen een eigen regionale verordening; de bron en ministeriële g
 ## Uitgevoerde selectiecontrole
 
 De platformonafhankelijke selectiefunctie staat in `knowledge/engineering/curriculum/selection.mjs`. De [testuitkomsten](selection-test-results.json) zijn gebaseerd op de werkelijk teruggelezen doelsets en 9 negatieve crosswalkmutaties. Herhaal in een eigen omgeving met `node knowledge/engineering/curriculum/test-selection.mjs`. De selectie is begrensd tot de beschreven bronmomentopname. Een scenario na de peildatum is uitdrukkelijk geen actuele juridische vaststelling. De code is een controle en voorbeeld van gegevensgebruik, geen vereiste voor de databank.
+
+## Veroudering van relaties voorkomen
+
+[Vergelijkingsmomentopname](crosswalk-version-lock.json) bewaart de precieze betekenisdragende invoer en vier bronblobhashes. De [uitgevoerde regressies](version-lock-test-results.json) toetsen wijzigingen van tekst (ook onder hetzelfde nummer), actor, niveau, aanvullende rijen, toepassingsregels en koppelingen. Herhaal met `node knowledge/engineering/curriculum/test-version-lock.mjs`. Een wijziging vraagt herbeoordeling. Een ongewijzigde kandidaatrelatie is nog altijd geen goedgekeurde kennisoverdracht. Dit is een controlehulpmiddel, niet een afhankelijkheid voor gebruik van de gegevens.
