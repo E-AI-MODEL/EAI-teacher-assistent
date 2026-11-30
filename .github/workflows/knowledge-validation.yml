@@ -1,0 +1,32 @@
+name: Knowledge candidate validation
+
+on:
+  pull_request:
+    paths:
+      - 'knowledge/**'
+      - '.github/workflows/knowledge-validation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  candidate-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: knowledge
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Record Python and Git version
+        run: |
+          python3 --version
+          git rev-parse HEAD
+      - name: Run existing negative and positive regression tests
+        run: python3 -m unittest discover -s engineering/validation -p 'test_*.py' -v
+      - name: Validate actual pilot candidate batch
+        run: python3 engineering/validation/validate.py candidates/pilot-general-001.json
