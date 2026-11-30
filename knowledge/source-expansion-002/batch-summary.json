@@ -1,0 +1,23 @@
+{
+  "batch": "source-expansion-002",
+  "as_of": "2026-11-30",
+  "source_count": 39,
+  "source_locator_count": 814,
+  "source_batches": [
+    "ssot-hub-manifest.json",
+    "standard-dictionary-actions-manifest.json",
+    "standard-registry-manifest.json"
+  ],
+  "source_inventory": [
+    "ssot-hub-inventory.json",
+    "standard-inventory.json"
+  ],
+  "source_preservation_only": true,
+  "previous_source_batch_pr": 7,
+  "quality_status": "source_hash_verification_required",
+  "limitations": [
+    "No independent semantic review",
+    "No new independent knowledge records yet",
+    "No nationwide coverage claim"
+  ]
+}
