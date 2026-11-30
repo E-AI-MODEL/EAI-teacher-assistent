@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-candidate",
+  "version": "0.3.0-candidate",
   "as_of": "2026-11-30",
   "scope": "Europees Nederland; Caribisch Nederland afzonderlijk inventariseren (art. 9.1a).",
   "principle": "Curriculumeditie, wettelijke status, feitelijke schoolkeuze en herkomst zijn onafhankelijke dimensies. Geen duplicatie per weergave.",
@@ -8,7 +8,8 @@
       "baseline_2006",
       "revised_2026",
       "future_revised",
-      "other_programme_version"
+      "other_programme_version",
+      "revised_2027"
     ],
     "legal_status": [
       "current_law",
@@ -67,7 +68,8 @@
       "definition": "Vernieuwd en toekomstig curriculum, inclusief al wettelijk ingevoerde nieuwe doelen. Status blijft zichtbaar.",
       "include_editions": [
         "revised_2026",
-        "future_revised"
+        "future_revised",
+        "revised_2027"
       ]
     }
   },
@@ -87,5 +89,57 @@
     }
   ],
   "crosswalk_file": "crosswalk-2006-2026.json",
-  "temporal_contract_file": "applicability-contract.json"
+  "temporal_contract_file": "applicability-contract.json",
+  "edition_registry": [
+    {
+      "edition": "baseline_2006",
+      "source_ids": [
+        "stb-2021-521-bijlage-1",
+        "stb-2026-198-art-ii"
+      ],
+      "data_refs": [
+        "goals-baseline-2006.json"
+      ],
+      "scope": "Onderbouw; geldigheid per doel en toepasselijkheidscontract."
+    },
+    {
+      "edition": "revised_2026",
+      "source_ids": [
+        "stb-2026-198-art-ii"
+      ],
+      "data_refs": [
+        "goals-revised-2026.json"
+      ],
+      "scope": "Onderbouw Nederlands en rekenen/wiskunde; wettelijke status en schoolkeuze afzonderlijk."
+    },
+    {
+      "edition": "revised_2027",
+      "source_ids": [
+        "stcrt-2026-33642"
+      ],
+      "data_refs": [
+        "upper-secondary/revised-vmbo-math-endterms.json"
+      ],
+      "scope": "Vernieuwde vmbo-wiskunde; geen automatische cohorttoepassing.",
+      "transition_ref": "upper-secondary/transition-register.json"
+    },
+    {
+      "edition": "future_revised",
+      "source_ids": [
+        "slo-new-kerndoelen",
+        "slo-new-exams",
+        "prior-2025-source"
+      ],
+      "scope": "Verzamelwaarde voor nog afzonderlijk te verifiëren toekomstige edities."
+    },
+    {
+      "edition": "other_programme_version",
+      "source_ids": [
+        "BWBR0022061-2026-10-01",
+        "BWBR0038193:2026-10-01"
+      ],
+      "scope": "Versiegebonden wettelijke bronarchieven; geen afgeleide doelidentiteit of cohorttoepassing."
+    }
+  ],
+  "integration_note": "De selectiecode voor de onderbouw blijft beperkt tot haar oorspronkelijke toepasselijkheidscontract. Deze registratie voegt geen automatische bovenbouwselectie toe."
 }

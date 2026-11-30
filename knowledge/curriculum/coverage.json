@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-candidate",
+  "version": "0.2.0-candidate",
   "as_of": "2026-11-30",
   "inventory_status": "partial",
   "national_denominator": null,
@@ -64,28 +64,50 @@
     {
       "scope": "Bovenbouw vmbo BB/KB/GL/TL, havo en vwo, inclusief SE-only en CE",
       "view": "as-is",
-      "status": "source_identified_not_imported",
+      "status": "statutory_source_partition_preserved_normalization_pending",
       "sources": [
         "slo-open-data",
-        "cvte-2027"
-      ]
+        "cvte-2027",
+        "BWBR0022061-2026-10-01"
+      ],
+      "source_manifest": "upper-secondary/as-is-manifest.json",
+      "counts": {
+        "source_sections": 117,
+        "tables": 231
+      },
+      "remaining": "Normalisatie van eindtermen, actuele cohorttoepassing, jaarlijkse syllabi en onafhankelijke inhoudelijke review."
     },
     {
       "scope": "Vernieuwde examenprogramma's per vak en cohort",
       "view": "to-be",
-      "status": "source_identified_not_imported",
+      "status": "partial_statutory_source_import_math_records_extracted",
       "sources": [
         "slo-new-exams",
-        "slo-planning"
-      ]
+        "slo-planning",
+        "stcrt-2026-33642"
+      ],
+      "source_manifest": "upper-secondary/amendment-manifest.json",
+      "counts": {
+        "source_sections": 19,
+        "math_endterms": 125
+      },
+      "remaining": "Overige vernieuwde programma's en afzonderlijke juridische cohortcontrole."
     },
     {
       "scope": "Beroepsgerichte profiel- en keuzevakken, praktijkgerichte programma's vmbo/havo",
       "view": "as-is + to-be",
-      "status": "inventory_pending",
+      "status": "partial_source_preservation_normalization_pending",
       "sources": [
-        "slo-open-data"
-      ]
+        "slo-open-data",
+        "BWBR0038193:2026-10-01",
+        "stcrt-2026-33642"
+      ],
+      "source_manifest": "vocational-electives/manifest.json",
+      "counts": {
+        "elective_source_sections": 228,
+        "table_bearing_programme_candidates": 198
+      },
+      "remaining": "Vakspecifieke doelrecords, praktijkgerichte programma's, profielprogramma's en juridische cohorttoepassing; geen volledige landelijke dekking."
     },
     {
       "scope": "Praktijkonderwijs en relevante functionele doelen",
@@ -113,6 +135,7 @@
   ],
   "notes": [
     "Geen optelling van as-is en to-be als landelijke dekking; nieuwe wettelijke doelen kunnen in beide weergaven voorkomen.",
-    "Friese wettelijke bronnen geïdentificeerd; bijlage 2 en oudere doelset nog te importeren."
+    "Friese wettelijke bronnen geïdentificeerd; bijlage 2 en oudere doelset nog te importeren.",
+    "Bovenbouw- en keuzevakbronnen zijn opgenomen. Bronsecties, tabellen, kandidaatprogramma's en doelrecords hebben verschillende teleenheden; tel ze niet op als landelijke dekking."
   ]
 }
