@@ -1,0 +1,1041 @@
+{
+  "version": "0.2.0-candidate",
+  "language": "nl",
+  "status": "proposed",
+  "relation_contract": {
+    "required": [
+      "subject_id",
+      "predicate",
+      "object_id",
+      "rationale",
+      "provenance",
+      "review_status"
+    ],
+    "conditional": [
+      "context_ref",
+      "conditions",
+      "direction",
+      "source_version",
+      "uncertainty",
+      "valid_from",
+      "valid_until"
+    ],
+    "notes": [
+      "Classificatieboom en inhoudelijke relaties zijn onafhankelijk.",
+      "Domein- en bereiklabels zijn voorlopige semantische groepen, geen gevalideerde runtime-enums.",
+      "Inverse labels zijn leesrichtingen, geen tweede automatisch opgeslagen relatie. Symmetrische relaties worden eenmaal vastgelegd.",
+      "Veel-op-veel is uitgangspunt. Specifieke maximum- en minimumcardinaliteiten volgen per recordcontract; afwezigheid van een relatie betekent niet onwaar.",
+      "Bewaar n-aire context via een koppelrecord of een relatie met gekwalificeerde context. Leg alternatieve hypotheses en routes afzonderlijk vast.",
+      "Voorkennis is een conditionele relatie; microkennis en menselijke microstructuren zijn afzonderlijke ontledingen."
+    ]
+  },
+  "relations": [
+    {
+      "id": "is_a",
+      "family": "structure",
+      "label": "is een subtype van",
+      "definition": "Een nauwer begrip valt onder de definitie van een breder begrip.",
+      "inverse_label": "broader_than",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": false,
+      "domain_range_hints": [
+        "taxonomy_or_concept",
+        "taxonomy_or_concept"
+      ],
+      "constraints": [
+        "no_self_link",
+        "no_cycles_within_same_decomposition_scheme"
+      ]
+    },
+    {
+      "id": "part_of",
+      "family": "structure",
+      "label": "is onderdeel van",
+      "definition": "Een element is een inhoudelijk bestanddeel van een geheel; dit zegt niets over vereiste voorkennis.",
+      "inverse_label": "has_part",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": false,
+      "domain_range_hints": [
+        "knowledge_or_action_or_model",
+        "knowledge_or_action_or_model"
+      ],
+      "constraints": [
+        "no_self_link",
+        "no_cycles_within_same_decomposition_scheme"
+      ]
+    },
+    {
+      "id": "decomposes_into",
+      "family": "structure",
+      "label": "kan worden ontleed in",
+      "definition": "Een geheel heeft betekenisvolle afzonderlijke componenten; volgorde alleen wanneer onderbouwd.",
+      "inverse_label": "component_of",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": false,
+      "domain_range_hints": [
+        "knowledge_or_action_or_model",
+        "knowledge_or_action_or_model"
+      ],
+      "constraints": [
+        "no_self_link",
+        "no_cycles_within_same_decomposition_scheme"
+      ]
+    },
+    {
+      "id": "related_to",
+      "family": "structure",
+      "label": "is verwant aan",
+      "definition": "Beschreven inhoudelijke samenhang zonder sterkere implicatie.",
+      "inverse_label": "related_to",
+      "symmetric": true,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": false,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "equivalent_to",
+      "family": "structure",
+      "label": "is gelijkwaardig aan",
+      "definition": "Gelijkwaardigheid binnen expliciete betekenis en voorwaarden; niet alleen gelijke labels.",
+      "inverse_label": "equivalent_to",
+      "symmetric": true,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": [
+        "explicit_scope",
+        "not_inferred_from_label"
+      ]
+    },
+    {
+      "id": "contrasts_with",
+      "family": "structure",
+      "label": "verschilt van",
+      "definition": "Relevant inhoudelijk verschil dat expliciet wordt beschreven.",
+      "inverse_label": "contrasts_with",
+      "symmetric": true,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "represents",
+      "family": "structure",
+      "label": "geeft weer",
+      "definition": "Een representatie geeft inhoud in een bepaalde vorm weer.",
+      "inverse_label": "represented_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": false,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "generalizes",
+      "family": "structure",
+      "label": "generaliseert",
+      "definition": "Leidt of beschrijft een algemenere regel binnen vastgelegde voorwaarden.",
+      "inverse_label": "specializes",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "specializes",
+      "family": "structure",
+      "label": "specificeert",
+      "definition": "Beschrijft een specifiekere uitwerking van algemene kennis.",
+      "inverse_label": "generalizes",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "constrained_by",
+      "family": "structure",
+      "label": "wordt begrensd door",
+      "definition": "Geldigheid of uitvoering hangt af van de genoemde voorwaarde.",
+      "inverse_label": "constrains",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "derived_from",
+      "family": "curriculum",
+      "label": "is afgeleid van",
+      "definition": "Herleidbare afleiding met behoud van bronidentiteit en onderbouwde wijzigingen.",
+      "inverse_label": "has_derivation",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "goal_or_record",
+        "source_or_record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "refines",
+      "family": "curriculum",
+      "label": "verfijnt",
+      "definition": "Maakt een doel, verwachting of criterium nader specifiek.",
+      "inverse_label": "refined_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "aligned_with",
+      "family": "curriculum",
+      "label": "sluit aan op",
+      "definition": "Inhoudelijke aansluiting op een curriculumdoel zonder automatische gelijkwaardigheid.",
+      "inverse_label": "has_alignment",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "goal_or_task_or_route",
+        "curriculum_element"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "applicable_in",
+      "family": "curriculum",
+      "label": "is toepasbaar binnen",
+      "definition": "Geldt in een gespecificeerde onderwijscontext.",
+      "inverse_label": "has_applicable_item",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "targets_knowledge",
+      "family": "curriculum",
+      "label": "richt zich op kennis",
+      "definition": "Het doel of de activiteit beoogt bepaalde kennis.",
+      "inverse_label": "targeted_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": false,
+      "domain_range_hints": [
+        "goal_or_task_or_activity",
+        "knowledge_element"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "targets_action",
+      "family": "curriculum",
+      "label": "richt zich op handeling",
+      "definition": "Het doel of de activiteit beoogt een bepaalde menselijke operatie.",
+      "inverse_label": "action_targeted_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "goal_or_task_or_activity",
+        "human_action_or_microstructure"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "requires",
+      "family": "curriculum",
+      "label": "vereist",
+      "definition": "Een doel of uitvoering is onder de vastgelegde omstandigheden afhankelijk van kennis, vaardigheid of voorwaarde.",
+      "inverse_label": "required_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "goal_or_task_or_action",
+        "knowledge_or_action_or_condition"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "supported_by",
+      "family": "curriculum",
+      "label": "wordt ondersteund door",
+      "definition": "Ondersteunt uitvoering zonder te impliceren dat het noodzakelijk is.",
+      "inverse_label": "supports",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "builds_on",
+      "family": "curriculum",
+      "label": "bouwt voort op",
+      "definition": "Een doel of route ontwikkelt eerdere kennis of vaardigheden verder.",
+      "inverse_label": "basis_for",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "precedes",
+      "family": "curriculum",
+      "label": "gaat vooraf aan",
+      "definition": "Volgorde die voor deze context nodig of passend is, niet een universele rangorde.",
+      "inverse_label": "follows",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "contributes_to",
+      "family": "curriculum",
+      "label": "draagt bij aan",
+      "definition": "Onderbouwde bijdrage zonder garantie dat het geheel daarmee gerealiseerd wordt.",
+      "inverse_label": "has_contribution",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "may_indicate",
+      "family": "diagnostics",
+      "label": "kan wijzen op",
+      "definition": "Observatie of antwoord kan een aanwijzing vormen voor een interpretatie, niet een diagnose.",
+      "inverse_label": "may_be_indicated_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "observation_or_response",
+        "hypothesis_or_flag"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "may_result_from",
+      "family": "diagnostics",
+      "label": "kan voortkomen uit",
+      "definition": "Mogelijke verklaring voor een waargenomen patroon.",
+      "inverse_label": "may_cause",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "observation_or_response",
+        "hypothesis"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "investigates",
+      "family": "diagnostics",
+      "label": "onderzoekt",
+      "definition": "Gerichte vraag, observatie of taak onderzoekt een hypothese of behoefte.",
+      "inverse_label": "investigated_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "task_or_observation_pattern",
+        "hypothesis_or_need"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "elicits",
+      "family": "diagnostics",
+      "label": "lokt uit",
+      "definition": "Taak is bedoeld om een respons of handeling uit te lokken; niet gegarandeerd.",
+      "inverse_label": "elicited_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "distinguishes_between",
+      "family": "diagnostics",
+      "label": "helpt onderscheiden",
+      "definition": "Gerichte informatie helpt tussen minstens twee mogelijke verklaringen onderscheid maken.",
+      "inverse_label": "distinguished_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "task_or_observation_pattern",
+        "hypothesis_set"
+      ],
+      "constraints": [
+        "at_least_two_hypothesis_targets"
+      ]
+    },
+    {
+      "id": "is_consistent_with",
+      "family": "diagnostics",
+      "label": "is verenigbaar met",
+      "definition": "Informatie past bij een interpretatie zonder die te bewijzen.",
+      "inverse_label": "consistent_with",
+      "symmetric": true,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "contradicts",
+      "family": "diagnostics",
+      "label": "spreekt tegen",
+      "definition": "Informatie is onder vastgelegde voorwaarden onverenigbaar met een bewering of hypothese.",
+      "inverse_label": "contradicted_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "requires_clarification",
+      "family": "diagnostics",
+      "label": "vraagt om verduidelijking",
+      "definition": "Er ontbreekt specifieke informatie voor een voldoende begrensde interpretatie.",
+      "inverse_label": "clarifies",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "addresses",
+      "family": "didactics",
+      "label": "richt zich op behoefte",
+      "definition": "Gerichte reactie op vastgestelde of vermoedelijke didactische behoefte.",
+      "inverse_label": "addressed_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "intervention_or_fix_or_workform",
+        "need_or_hypothesis"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "implements",
+      "family": "didactics",
+      "label": "geeft uitvoering aan",
+      "definition": "Activiteit werkt een beschreven didactisch principe of modelonderdeel uit.",
+      "inverse_label": "implemented_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "scaffolds",
+      "family": "didactics",
+      "label": "ondersteunt tijdelijk",
+      "definition": "Afgebakende hulp ondersteunt beoogde menselijke uitvoering.",
+      "inverse_label": "scaffolded_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "support_pattern",
+        "human_action_or_microstructure"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "reduces_support_for",
+      "family": "didactics",
+      "label": "bouwt hulp af voor",
+      "definition": "Een overgang vermindert een gespecificeerd onderdeel van ondersteuning.",
+      "inverse_label": "support_reduced_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "preserves",
+      "family": "didactics",
+      "label": "behoudt menselijke uitvoering",
+      "definition": "Configuratie beschermt een beoogde menselijke handeling tegen overname.",
+      "inverse_label": "preserved_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "hands_back",
+      "family": "didactics",
+      "label": "geeft handeling terug",
+      "definition": "Een eerder ondersteunde of overgenomen handeling wordt weer door de mens uitgevoerd.",
+      "inverse_label": "handed_back_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "transition_or_fix",
+        "human_action_or_microstructure"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "triggers_review_of",
+      "family": "didactics",
+      "label": "geeft aanleiding tot onderzoek",
+      "definition": "Signaal of uitkomst vraagt heroverweging of vervolgdiagnostiek, geen automatische beslissing.",
+      "inverse_label": "review_triggered_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "alternative_to",
+      "family": "didactics",
+      "label": "is een alternatief voor",
+      "definition": "Een andere geldige aanpak binnen vermelde voorwaarden.",
+      "inverse_label": "alternative_to",
+      "symmetric": true,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "followed_by",
+      "family": "didactics",
+      "label": "kan gevolgd worden door",
+      "definition": "Voorwaardelijke vervolgactie; geen vast stappenplan.",
+      "inverse_label": "may_follow",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "inappropriate_when",
+      "family": "didactics",
+      "label": "is ongeschikt wanneer",
+      "definition": "Omstandigheid waarin een aanpak niet passend is.",
+      "inverse_label": "rules_out",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "assesses",
+      "family": "assessment",
+      "label": "onderzoekt criterium",
+      "definition": "Taak of instrument onderzoekt een criterium of vaardigheid.",
+      "inverse_label": "assessed_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "task_or_instrument",
+        "criterion_or_action"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "operationalizes",
+      "family": "assessment",
+      "label": "maakt concreet toetsbaar",
+      "definition": "Verwachting wordt uitgewerkt naar een waarneembare of beoordeelbare prestatie.",
+      "inverse_label": "operationalized_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "can_elicit_evidence_for",
+      "family": "assessment",
+      "label": "kan bewijs opleveren voor",
+      "definition": "Een activiteit kan informatie voor een claim uitlokken; de activiteit is zelf geen gerealiseerd bewijs.",
+      "inverse_label": "potential_evidence_from",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "task_or_observation_pattern",
+        "claim"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "demonstrates",
+      "family": "assessment",
+      "label": "toont onder voorwaarden aan",
+      "definition": "Daadwerkelijk geregistreerde en beoordeelde prestatie ondersteunt een begrensde claim; verboden voor louter geplande of synthetische leerlingobservaties.",
+      "inverse_label": "demonstrated_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "actual_evidence_record",
+        "claim"
+      ],
+      "constraints": [
+        "actual_evidence_only",
+        "no_synthetic_learner_claims"
+      ]
+    },
+    {
+      "id": "requires_independence",
+      "family": "assessment",
+      "label": "vereist zelfstandige uitvoering",
+      "definition": "Claim of taak specificeert welke hulp niet toegestaan is.",
+      "inverse_label": "independence_required_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "retests",
+      "family": "assessment",
+      "label": "onderzoekt opnieuw",
+      "definition": "Nieuwe informatie wordt verzameld over een eerder onderzochte prestatie.",
+      "inverse_label": "retested_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "tests_retention_of",
+      "family": "assessment",
+      "label": "onderzoekt retentie",
+      "definition": "Prestatie na gespecificeerd tijdsinterval onderzoekt behoud van kennis of vaardigheid.",
+      "inverse_label": "retention_tested_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "task",
+        "knowledge_or_action"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "tests_transfer_of",
+      "family": "assessment",
+      "label": "onderzoekt transfer",
+      "definition": "Een taak met relevante nieuwe omstandigheden onderzoekt toepassing.",
+      "inverse_label": "transfer_tested_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "task",
+        "knowledge_or_action"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "varies_context_of",
+      "family": "assessment",
+      "label": "varieert context van",
+      "definition": "Specificeert veranderde en gelijkblijvende kenmerken van een referentietaak.",
+      "inverse_label": "has_context_variant",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "sourced_from",
+      "family": "provenance",
+      "label": "is afkomstig uit",
+      "definition": "Record verwijst naar identificeerbare bronpassage en versie.",
+      "inverse_label": "source_of",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "source"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "grounded_in",
+      "family": "provenance",
+      "label": "is onderbouwd door",
+      "definition": "Onderbouwt een specifiek deel van de inhoud, met reikwijdte.",
+      "inverse_label": "grounds",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "supports_claim",
+      "family": "provenance",
+      "label": "ondersteunt bewering",
+      "definition": "Bron of bewijs ondersteunt een expliciete bewering binnen haar reikwijdte.",
+      "inverse_label": "claim_supported_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "source_or_actual_evidence_record",
+        "claim"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "qualifies_claim",
+      "family": "provenance",
+      "label": "begrenst bewering",
+      "definition": "Bron, voorwaarde of tegenbewijs beperkt de geldigheid van een claim.",
+      "inverse_label": "claim_qualified_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "revises",
+      "family": "provenance",
+      "label": "herziet",
+      "definition": "Nieuwe versie wijzigt een oudere recordversie met behoud van herkomst.",
+      "inverse_label": "revised_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "supersedes",
+      "family": "provenance",
+      "label": "vervangt",
+      "definition": "Nieuwe versie is aangewezen als opvolger van een eerdere versie.",
+      "inverse_label": "superseded_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "has_success_criterion",
+      "family": "crosscutting",
+      "label": "heeft succescriterium",
+      "definition": "Een leerdoel is verbonden met een concrete verwachting voor de prestatie.",
+      "inverse_label": "criterion_of",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "goal",
+        "success_criterion"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "has_response_pattern",
+      "family": "crosscutting",
+      "label": "heeft antwoordpatroon",
+      "definition": "Een taak heeft een mogelijke respons met afzonderlijke beoordeling en hypothesen.",
+      "inverse_label": "response_to",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "task",
+        "response_pattern"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "has_didactic_use",
+      "family": "crosscutting",
+      "label": "heeft didactische functie",
+      "definition": "Een taak of middel wordt in een bepaalde context voor een specifieke functie ingezet, bijvoorbeeld als exit ticket.",
+      "inverse_label": "use_of",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "has_flag",
+      "family": "crosscutting",
+      "label": "is verbonden met signaal",
+      "definition": "Een observatiepatroon kan onder beschreven voorwaarden aanleiding zijn tot een flag.",
+      "inverse_label": "flag_of",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "observation_pattern",
+        "flag"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "has_fix",
+      "family": "crosscutting",
+      "label": "heeft mogelijk herstelpatroon",
+      "definition": "Een behoefte, fout of signaal heeft een conditioneel passend herstelpatroon.",
+      "inverse_label": "fix_for",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "flag_or_error_or_need",
+        "fix"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "instantiates",
+      "family": "crosscutting",
+      "label": "is concrete uitwerking van",
+      "definition": "Een vakspecifieke of contextspecifieke invulling werkt een algemeen patroon uit.",
+      "inverse_label": "instantiated_by",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "has_command",
+      "family": "crosscutting",
+      "label": "heeft handelingsinstructie",
+      "definition": "Een fix of interventie kan worden uitgewerkt via een concrete handelingsinstructie.",
+      "inverse_label": "command_for",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "fix_or_intervention",
+        "command"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "performed_by",
+      "family": "crosscutting",
+      "label": "wordt uitgevoerd door",
+      "definition": "Identificeert de actor die de beschreven handeling uitvoert of geacht wordt uit te voeren.",
+      "inverse_label": "performs",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "human_action_or_system_action",
+        "actor"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "allocated_to",
+      "family": "crosscutting",
+      "label": "is toegewezen aan",
+      "definition": "Legt beoogde verdeling van een operatie tussen actoren vast; niet hetzelfde als waargenomen uitvoering.",
+      "inverse_label": "allocated_action",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "action",
+        "actor"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "has_followup_criterion",
+      "family": "crosscutting",
+      "label": "heeft vervolgcriterium",
+      "definition": "Een interventie of werkvorm heeft een criterium om de vervolgactie te bepalen.",
+      "inverse_label": "followup_criterion_of",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "has_expected_observation",
+      "family": "crosscutting",
+      "label": "heeft verwachte observatie",
+      "definition": "Patroon beschrijft wat na toepassing relevant kan zijn om waar te nemen, geen werkelijke waarneming.",
+      "inverse_label": "expected_after",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "maps_source_classification",
+      "family": "crosscutting",
+      "label": "heeft bronclassificatiekoppeling",
+      "definition": "Legt relatie tussen historische of externe indeling en huidig begrip vast, met mate van overeenkomst.",
+      "inverse_label": "mapped_from",
+      "symmetric": false,
+      "cardinality": "many_to_many_default",
+      "context_or_conditions_required": true,
+      "domain_range_hints": [
+        "record",
+        "record"
+      ],
+      "constraints": []
+    }
+  ]
+}
