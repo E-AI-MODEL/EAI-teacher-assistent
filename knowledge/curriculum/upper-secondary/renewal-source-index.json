@@ -1,0 +1,204 @@
+{
+  "version": "0.1.0-candidate",
+  "as_of": "2026-11-30",
+  "source_pages": [
+    "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/",
+    "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/"
+  ],
+  "lower_secondary": [
+    {
+      "id": "KD-SLO-01",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-nederlands/",
+      "label": "definitieve conceptkerndoelen Nederlands",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-02",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-rekenen/",
+      "label": "definitieve conceptkerndoelen rekenen en wiskunde",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-03",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen/",
+      "label": "definitieve conceptkerndoelen burgerschap",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-04",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-digitale/",
+      "label": "definitieve conceptkerndoelen digitale geletterdheid",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-05",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-bewegen/",
+      "label": "definitieve conceptkerndoelen bewegen en sport",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-06",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-kunst/",
+      "label": "definitieve conceptkerndoelen kunst en cultuur",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-07",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-mens/",
+      "label": "definitieve conceptkerndoelen mens en maatschappij",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-08",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-mens-0/",
+      "label": "definitieve conceptkerndoelen mens en natuur",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-09",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-moderne/",
+      "label": "definitieve conceptkerndoelen moderne vreemde talen",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-10",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/def-conceptkerndoelen-ned-gebarentaal/",
+      "label": "kerndoelen Nederlandse Gebarentaal (definitief concept)",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    },
+    {
+      "id": "KD-SLO-11",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-friese/",
+      "label": "definitieve conceptkerndoelen Friese taal en cultuur",
+      "phase": "onderbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_edition_and_jurisdiction"
+    }
+  ],
+  "upper_secondary": [
+    {
+      "id": "EX-SLO-01",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-friese-taal-cultuur/",
+      "label": "Definitieve concept-examenprogramma's Friese taal en cultuur",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-02",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-klassieke-talen/",
+      "label": "Definitieve concept-examenprogramma's klassieke talen",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-03",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-maatschappijleer/",
+      "label": "Definitieve concept-examenprogramma's maatschappijleer",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-04",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-moderne-vreemde-talen/",
+      "label": "Definitieve en conceptexamenpr. moderne vreemde talen",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-05",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-natuurwetenschappelijke/",
+      "label": "Definitieve en conceptexamenpr. natuurwetenschappelijke vakken",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-06",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-nederlands/",
+      "label": "Definitieve concept-examenprogramma's Nederlands",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-07",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-wiskunde/",
+      "label": "Definitieve en conceptexamenprogramma's wiskunde",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-08",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-bewegen-sport/",
+      "label": "Concept-examenprogramma's bewegen en sport",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-09",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-kunst-cultuur/",
+      "label": "Concept-examenprogramma's kunst en cultuur",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    },
+    {
+      "id": "EX-SLO-10",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-mens-maatschappij/",
+      "label": "Concept-examenprogramma's mens en maatschappij",
+      "phase": "bovenbouw",
+      "status": "source_page_identified_not_imported",
+      "legal_status": "verify_per_programme_and_cohort"
+    }
+  ],
+  "planning_sources": [
+    {
+      "url": "https://www.slo.nl/publish/pages/24449/planning-invoering-nieuwe-examenprogrammas-en-examinering-slo-2026.pdf",
+      "label": "Tabel invoering en examinering nieuwe examenprogramma's (pdf, 319 kB)",
+      "status": "source_identified_not_imported",
+      "planned_dates_are_not_legal_effective_dates": true
+    },
+    {
+      "url": "https://www.slo.nl/publish/pages/24450/tijdlijn-invoering-nieuwe-examenprogrammas-en-examinering-slo-2026.pdf",
+      "label": "Tijdlijn invoering en examinering nieuwe examenprogramma's (pdf, 219 kB)",
+      "status": "source_identified_not_imported",
+      "planned_dates_are_not_legal_effective_dates": true
+    }
+  ],
+  "reported_programme_counts": {
+    "source": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/",
+    "definitive_concept_programmes_reported": 56,
+    "concept_v1_programmes_reported": 47,
+    "note": "Door SLO gerapporteerde aantallen, niet aantal geïmporteerde documenten. Wiskunde vmbo inmiddels afzonderlijk wettelijk gepubliceerd; juridische status per record."
+  },
+  "notes": [
+    "Bronindex, geen volledige inhoudsimport. Verdere doelteksten en metadata ophalen uit de specifieke officiële publicaties met bronversie en toepasselijkheid.",
+    "Geen wettelijke status afleiden uit de titel van een SLO-webpagina. Vergelijk met de actuele wetgeving."
+  ]
+}

@@ -1,0 +1,725 @@
+{
+  "source_id": "stcrt-2026-33642",
+  "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html",
+  "publication_date": "2026-09-30",
+  "as_of": "2026-11-30",
+  "source_kind": "statutory_amendment",
+  "rights": "Wettelijke publicatie",
+  "status": "source_sections_preserved",
+  "counts": {
+    "source_sections": 19,
+    "math_programmes": 3,
+    "profile_programmes": 8,
+    "elective_programmes": 3,
+    "math_endterms": 125
+  },
+  "records": [
+    {
+      "id": "revision-01",
+      "group": "legal_context",
+      "label": "ARTIKEL I. WIJZIGING REGELING EXAMENPROGRAMMA’S VOORTGEZET ONDERWIJS",
+      "number": null,
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e69",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e69",
+        "html_character_start": 18164,
+        "html_character_end_exclusive": 23084
+      },
+      "counts": {
+        "tables": 0,
+        "paragraphs": 19
+      },
+      "path": "amendment-sections/revision-01.json"
+    },
+    {
+      "id": "revision-02",
+      "group": "math",
+      "label": "2.13.1 wiskunde vmbo gemengde en theoretische leerweg (gl/tl)",
+      "number": "2.13.1",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e151",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e151",
+        "html_character_start": 23084,
+        "html_character_end_exclusive": 170025
+      },
+      "counts": {
+        "tables": 45,
+        "paragraphs": 359
+      },
+      "path": "amendment-sections/revision-02.json"
+    },
+    {
+      "id": "revision-03",
+      "group": "math",
+      "label": "2.13.2 wiskunde vmbo kaderberoepsgerichte leerweg (kb)",
+      "number": "2.13.2",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e2342",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e2342",
+        "html_character_start": 170025,
+        "html_character_end_exclusive": 307626
+      },
+      "counts": {
+        "tables": 42,
+        "paragraphs": 337
+      },
+      "path": "amendment-sections/revision-03.json"
+    },
+    {
+      "id": "revision-04",
+      "group": "math",
+      "label": "2.13.3 wiskunde vmbo basisberoepsgerichte leerweg (bb)",
+      "number": "2.13.3",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e4409",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e4409",
+        "html_character_start": 307626,
+        "html_character_end_exclusive": 439687
+      },
+      "counts": {
+        "tables": 41,
+        "paragraphs": 321
+      },
+      "path": "amendment-sections/revision-04.json"
+    },
+    {
+      "id": "revision-05",
+      "group": "profile",
+      "label": "2.53 Bouwen, wonen en interieur (BWI)",
+      "number": "2.53",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e6403",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e6403",
+        "html_character_start": 439687,
+        "html_character_end_exclusive": 533238
+      },
+      "counts": {
+        "tables": 5,
+        "paragraphs": 310
+      },
+      "path": "amendment-sections/revision-05.json"
+    },
+    {
+      "id": "revision-06",
+      "group": "profile",
+      "label": "2.54 Dienstverlening en producten (D&P)",
+      "number": "2.54",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e8111",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e8111",
+        "html_character_start": 533238,
+        "html_character_end_exclusive": 613273
+      },
+      "counts": {
+        "tables": 5,
+        "paragraphs": 261
+      },
+      "path": "amendment-sections/revision-06.json"
+    },
+    {
+      "id": "revision-07",
+      "group": "profile",
+      "label": "2.56 Groen (G)",
+      "number": "2.56",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e9528",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e9528",
+        "html_character_start": 613273,
+        "html_character_end_exclusive": 722816
+      },
+      "counts": {
+        "tables": 5,
+        "paragraphs": 343
+      },
+      "path": "amendment-sections/revision-07.json"
+    },
+    {
+      "id": "revision-08",
+      "group": "profile",
+      "label": "2.57 Horeca, bakkerij en recreatie (HBR)",
+      "number": "2.57",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e11434",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e11434",
+        "html_character_start": 722816,
+        "html_character_end_exclusive": 813904
+      },
+      "counts": {
+        "tables": 5,
+        "paragraphs": 302
+      },
+      "path": "amendment-sections/revision-08.json"
+    },
+    {
+      "id": "revision-09",
+      "group": "profile",
+      "label": "2.59 Media, vormgeving en ICT (MVI)",
+      "number": "2.59",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e13082",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e13082",
+        "html_character_start": 813904,
+        "html_character_end_exclusive": 941412
+      },
+      "counts": {
+        "tables": 5,
+        "paragraphs": 411
+      },
+      "path": "amendment-sections/revision-09.json"
+    },
+    {
+      "id": "revision-10",
+      "group": "profile",
+      "label": "2.60 Mobiliteit en transport (M&T)",
+      "number": "2.60",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e15425",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e15425",
+        "html_character_start": 941412,
+        "html_character_end_exclusive": 1033361
+      },
+      "counts": {
+        "tables": 5,
+        "paragraphs": 311
+      },
+      "path": "amendment-sections/revision-10.json"
+    },
+    {
+      "id": "revision-11",
+      "group": "profile",
+      "label": "2.61 Produceren, installeren en energie (PIE)",
+      "number": "2.61",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e17083",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e17083",
+        "html_character_start": 1033361,
+        "html_character_end_exclusive": 1122294
+      },
+      "counts": {
+        "tables": 5,
+        "paragraphs": 289
+      },
+      "path": "amendment-sections/revision-11.json"
+    },
+    {
+      "id": "revision-12",
+      "group": "profile",
+      "label": "2.62 Zorg en welzijn (Z&W)",
+      "number": "2.62",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e18654",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e18654",
+        "html_character_start": 1122294,
+        "html_character_end_exclusive": 1238505
+      },
+      "counts": {
+        "tables": 5,
+        "paragraphs": 392
+      },
+      "path": "amendment-sections/revision-12.json"
+    },
+    {
+      "id": "revision-13",
+      "group": "legal_context",
+      "label": "ARTIKEL II. WIJZIGING REGELING BEROEPSGERICHTE KEUZEVAKKEN VMBO",
+      "number": null,
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e20762",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e20762",
+        "html_character_start": 1238505,
+        "html_character_end_exclusive": 1239009
+      },
+      "counts": {
+        "tables": 0,
+        "paragraphs": 2
+      },
+      "path": "amendment-sections/revision-13.json"
+    },
+    {
+      "id": "revision-14",
+      "group": "elective",
+      "label": "2.28 Edelmetaal bewerken",
+      "number": "2.28",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e20773",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e20773",
+        "html_character_start": 1239009,
+        "html_character_end_exclusive": 1253927
+      },
+      "counts": {
+        "tables": 1,
+        "paragraphs": 49
+      },
+      "path": "amendment-sections/revision-14.json"
+    },
+    {
+      "id": "revision-15",
+      "group": "elective",
+      "label": "2.29 Composiet",
+      "number": "2.29",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e21065",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e21065",
+        "html_character_start": 1253927,
+        "html_character_end_exclusive": 1279900
+      },
+      "counts": {
+        "tables": 1,
+        "paragraphs": 82
+      },
+      "path": "amendment-sections/revision-15.json"
+    },
+    {
+      "id": "revision-16",
+      "group": "elective",
+      "label": "9.21 Paard & Welzijn",
+      "number": "9.21",
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e21547",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e21547",
+        "html_character_start": 1279900,
+        "html_character_end_exclusive": 1315054
+      },
+      "counts": {
+        "tables": 1,
+        "paragraphs": 109
+      },
+      "path": "amendment-sections/revision-16.json"
+    },
+    {
+      "id": "revision-17",
+      "group": "legal_context",
+      "label": "ARTIKEL III. WIJZIGING SUBSIDIEREGELING BEPROEVEN EXAMENPROGRAMMA’S",
+      "number": null,
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e22174",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e22174",
+        "html_character_start": 1315054,
+        "html_character_end_exclusive": 1315493
+      },
+      "counts": {
+        "tables": 0,
+        "paragraphs": 1
+      },
+      "path": "amendment-sections/revision-17.json"
+    },
+    {
+      "id": "revision-18",
+      "group": "legal_context",
+      "label": "ARTIKEL IV. INWERKINGTREDING",
+      "number": null,
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e22180",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e22180",
+        "html_character_start": 1315493,
+        "html_character_end_exclusive": 1317930
+      },
+      "counts": {
+        "tables": 0,
+        "paragraphs": 7
+      },
+      "path": "amendment-sections/revision-18.json"
+    },
+    {
+      "id": "revision-19",
+      "group": "legal_context",
+      "label": "TOELICHTING",
+      "number": null,
+      "source_id": "stcrt-2026-33642",
+      "source_locator": {
+        "anchor": "d17e22228",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-33642.html#d17e22228",
+        "html_character_start": 1317930,
+        "html_character_end_exclusive": 1346411
+      },
+      "counts": {
+        "tables": 3,
+        "paragraphs": 81
+      },
+      "path": "amendment-sections/revision-19.json"
+    }
+  ],
+  "math_extraction": {
+    "checks": [
+      {
+        "section": "revision-02",
+        "level": [
+          "GL",
+          "TL"
+        ],
+        "term_count": 44,
+        "source_tables": 45,
+        "numbered_endterm_headers": 44,
+        "counts_match": true
+      },
+      {
+        "section": "revision-03",
+        "level": [
+          "KB"
+        ],
+        "term_count": 41,
+        "source_tables": 42,
+        "numbered_endterm_headers": 41,
+        "counts_match": true
+      },
+      {
+        "section": "revision-04",
+        "level": [
+          "BB"
+        ],
+        "term_count": 40,
+        "source_tables": 41,
+        "numbered_endterm_headers": 40,
+        "counts_match": true
+      }
+    ],
+    "issues": [
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-03",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-07",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-08",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-16",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-24",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-31",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-32",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-GLTL-33",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-02",
+        "type": "missing_goal_type_in_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-03",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-07",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-15",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-21",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-28",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-29",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-KB-30",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-03",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-03",
+        "type": "source_statement_wording_preserved_check_original_publication"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-14",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-20",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-27",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-28",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-28",
+        "type": "missing_subdomain_heading_no_automatic_assignment"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-29",
+        "type": "no_separate_elaboration_in_retrieved_source"
+      },
+      {
+        "id": "NLVO-EXAM-2027-WIS-BB-29",
+        "type": "missing_subdomain_heading_no_automatic_assignment"
+      }
+    ],
+    "review_status": "source_extraction_candidate",
+    "notes": [
+      "Alle genummerde eindtermtabellen geteld; classificatieproblemen afzonderlijk geregistreerd.",
+      "Bronparagrafen en broncelstructuur blijven beschikbaar; geen vakinhoudelijke beoordeling of automatische koppeling aan oude eindtermen."
+    ],
+    "previous_extraction_issues": [
+      {
+        "section": "revision-02",
+        "n": 3,
+        "reason": "classification gaps",
+        "domain": "Domein B: Verhoudingen en procenten",
+        "subdomain": "Subdomein B1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-02",
+        "n": 7,
+        "reason": "classification gaps",
+        "domain": "Domein B: Verhoudingen en procenten",
+        "subdomain": "Subdomein B5: Wiskundig modelleren (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-02",
+        "n": 8,
+        "reason": "classification gaps",
+        "domain": "Domein B: Verhoudingen en procenten",
+        "subdomain": "Subdomein B6: Wiskundig redeneren (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-02",
+        "n": 16,
+        "reason": "classification gaps",
+        "domain": "Domein D: Kwantitatieve informatie en kansen",
+        "subdomain": "Subdomein D1: Wiskundig probleemoplossen (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-02",
+        "n": 24,
+        "reason": "classification gaps",
+        "domain": "Domein E: Verbanden, verschijningsvormen en vergelijkingen",
+        "subdomain": "Subdomein E1 Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-02",
+        "n": 31,
+        "reason": "classification gaps",
+        "domain": "Domein E: Verbanden, verschijningsvormen en vergelijkingen",
+        "subdomain": "Subdomein E6: Wiskundig redeneren (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-02",
+        "n": 32,
+        "reason": "classification gaps",
+        "domain": "Domein F: Twee- en driedimensionale ruimte",
+        "subdomain": "Subdomein F1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-02",
+        "n": 33,
+        "reason": "classification gaps",
+        "domain": "Domein F: Twee- en driedimensionale ruimte",
+        "subdomain": "Subdomein F1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-03",
+        "n": 2,
+        "reason": "B/E-code ontbreekt in bronkop; niet ingevuld."
+      },
+      {
+        "section": "revision-03",
+        "n": 3,
+        "reason": "classification gaps",
+        "domain": "Domein B: Verhoudingen en procenten",
+        "subdomain": "Subdomein B1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-03",
+        "n": 7,
+        "reason": "classification gaps",
+        "domain": "Domein B: Verhoudingen en procenten",
+        "subdomain": "Subdomein B5 Wiskundig modelleren (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-03",
+        "n": 15,
+        "reason": "classification gaps",
+        "domain": "Domein D: Kwantitatieve informatie en kansen",
+        "subdomain": "Subdomein D1: Wiskundig probleemoplossen (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-03",
+        "n": 21,
+        "reason": "classification gaps",
+        "domain": "Domein E: Verbanden, verschijningsvormen en vergelijkingen",
+        "subdomain": "Subdomein E1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-03",
+        "n": 28,
+        "reason": "classification gaps",
+        "domain": "Domein E: Verbanden, verschijningsvormen en vergelijkingen",
+        "subdomain": "Subdomein E6: Wiskundig redeneren (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-03",
+        "n": 29,
+        "reason": "classification gaps",
+        "domain": "Domein F: Twee- en driedimensionale ruimte",
+        "subdomain": "Subdomein F1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-03",
+        "n": 30,
+        "reason": "classification gaps",
+        "domain": "Domein F: Twee- en driedimensionale ruimte",
+        "subdomain": "Subdomein F1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-04",
+        "n": 3,
+        "reason": "classification gaps",
+        "domain": "Domein B: Verhoudingen en procenten",
+        "subdomain": "Subdomein B1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-04",
+        "n": 14,
+        "reason": "classification gaps",
+        "domain": "Domein D: Kwantitatieve informatie en kansen",
+        "subdomain": "Subdomein D1: Wiskundig probleemoplossen (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-04",
+        "n": 20,
+        "reason": "classification gaps",
+        "domain": "Domein E: Verbanden, verschijningsvormen en vergelijkingen",
+        "subdomain": "Subdomein E1: Wiskundig probleemoplossen (CE)",
+        "exam": "CE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-04",
+        "n": 27,
+        "reason": "classification gaps",
+        "domain": "Domein E: Verbanden, verschijningsvormen en vergelijkingen",
+        "subdomain": "Subdomein E6: Wiskundig redeneren (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-04",
+        "n": 28,
+        "reason": "classification gaps",
+        "domain": "Domein F: Twee- en driedimensionale ruimte",
+        "subdomain": "Subdomein E6: Wiskundig redeneren (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      },
+      {
+        "section": "revision-04",
+        "n": 29,
+        "reason": "classification gaps",
+        "domain": "Domein F: Twee- en driedimensionale ruimte",
+        "subdomain": "Subdomein E6: Wiskundig redeneren (SE)",
+        "exam": "SE",
+        "elaboration": 0,
+        "unclassified": []
+      }
+    ],
+    "source_recheck": {
+      "status": "all_125_table_locators_resolved",
+      "no_separate_elaboration": 21,
+      "missing_goal_type": 1,
+      "unresolved_subdomain": 2
+    }
+  }
+}

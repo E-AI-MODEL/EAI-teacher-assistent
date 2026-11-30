@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-11-30",
+  "checked_commit": "81918b8b00f179a94cebd110af7eaf6fc1a945ba",
+  "scope": "Readback of manifests and saved math tables; existence checks for all source files; not independent content or legal review.",
+  "source_paths_verified": 136,
+  "math_table_locators_verified": 125,
+  "manifest_partitions_contiguous": true,
+  "source_header_counts": [
+    {
+      "section": "revision-02",
+      "level": [
+        "GL",
+        "TL"
+      ],
+      "term_count": 44,
+      "source_tables": 45,
+      "numbered_endterm_headers": 44,
+      "counts_match": true
+    },
+    {
+      "section": "revision-03",
+      "level": [
+        "KB"
+      ],
+      "term_count": 41,
+      "source_tables": 42,
+      "numbered_endterm_headers": 41,
+      "counts_match": true
+    },
+    {
+      "section": "revision-04",
+      "level": [
+        "BB"
+      ],
+      "term_count": 40,
+      "source_tables": 41,
+      "numbered_endterm_headers": 40,
+      "counts_match": true
+    }
+  ],
+  "renewal_source_pages": {
+    "lower": 11,
+    "upper": 10
+  },
+  "source_issues": {
+    "status": "all_125_table_locators_resolved",
+    "no_separate_elaboration": 21,
+    "missing_goal_type": 1,
+    "unresolved_subdomain": 2
+  },
+  "errors": []
+}
