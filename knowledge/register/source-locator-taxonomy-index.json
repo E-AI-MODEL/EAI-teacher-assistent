@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-candidate",
+  "version": "0.2.0-candidate",
   "as_of": "2026-11-30",
   "path_base": "knowledge/",
   "taxonomy_version": "0.2.0-candidate",
@@ -7,9 +7,10 @@
     "total": 814,
     "parent_route_candidate": 475,
     "family_route_candidate": 256,
-    "unclassified_review_required": 83
+    "historical_source_only_reviewed": 83,
+    "unclassified_review_required": 0
   },
-  "policy": "Alle bestaande bronlocators worden meegenomen. Zoekroutes zijn bronstructuurgebonden kandidaten, geen semantische normalisatie, actieve recordclassificatie of verplichte EAI-voorwaarden. Onbekende koppelingen blijven zichtbaar; er wordt geen bronrecord verwijderd.",
+  "policy": "Alle bestaande bronlocators worden meegenomen. Zoekroutes zijn bronstructuurgebonden kandidaten, geen semantische normalisatie, actieve recordclassificatie of verplichte EAI-voorwaarden. Onbekende koppelingen blijven zichtbaar; er wordt geen bronrecord verwijderd. Voor de 83 oorspronkelijke openstaande locators is de broninhoud gelezen. Zij hebben nu een expliciete bronstatus en onderwerpzoekroute, geen inhoudelijke toelating. De overige 731 zoekroutes zijn nog niet per locator inhoudelijk beoordeeld.",
   "locators": [
     {
       "id": "SSOT_17:bc3f4ac557374e843fa5ada9a9a52346ab762417:/legacy_to_gamma_rubrics/0",
@@ -1132,852 +1133,1495 @@
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/hard_constraints/0",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F11",
+        "F13"
+      ],
+      "parent_ids": [
+        "F11.P01",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Toezicht bij oefenen en toetsing; de historische fase- en toezichtsgrenzen worden niet overgenomen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/1",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/hard_constraints/1",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F11",
+        "F13"
+      ],
+      "parent_ids": [
+        "F11.P01",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Toezicht bij diplomering; geen juridische of didactische geldigheid van de oude drempel vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/2",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/hard_constraints/2",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F13"
+      ],
+      "parent_ids": [
+        "F13.P02",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Verdeling en controle van agentbijdragen; oude agent- en faseniveaus blijven brongebonden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/3",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/hard_constraints/3",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F13"
+      ],
+      "parent_ids": [
+        "F13.P02",
+        "F13.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Taakoverdracht versus eigen uitvoering; het oude numerieke uitsluitingscriterium is geen algemene eis.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/4",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/hard_constraints/4",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P03",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Controleerbaarheid van modelbijdragen; geen eis tot inzage in interne modelredenering overgenomen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/5",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/hard_constraints/5",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F11",
+        "F12",
+        "F14"
+      ],
+      "parent_ids": [
+        "F11.P01",
+        "F12.P04",
+        "F14.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Bias en zorgvuldigheid bij kritieke beslissingen; juridische claim en oude drempels niet geverifieerd.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/0",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/soft_constraints/0",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F12",
+        "F05"
+      ],
+      "parent_ids": [
+        "F12.P01",
+        "F05.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Zelfregulatie en leren over tijd; geen causale leerwinstclaim uit historische schaalwaarden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/1",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/soft_constraints/1",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F13",
+        "F11"
+      ],
+      "parent_ids": [
+        "F13.P02",
+        "F11.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Onderscheid tussen actuele prestatie en duurzaam leren; oude scorecombinatie is geen bewijs.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/2",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/soft_constraints/2",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F12",
+        "F13"
+      ],
+      "parent_ids": [
+        "F12.P02",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Adaptiviteit en metacognitieve handelingen; geen bewezen verdringing of vaste modelconfiguratie afgeleid.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/3",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/soft_constraints/3",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F03",
+        "F12"
+      ],
+      "parent_ids": [
+        "F03.P04",
+        "F12.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Sociale interactie en deelname; historische norm over eenzaam leren niet als universele eis overgenomen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/4",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/soft_constraints/4",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F02",
+        "F03"
+      ],
+      "parent_ids": [
+        "F02.P01",
+        "F03.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Kennissoort en gevraagde verwerking; oude deliberatiedrempel is geen noodzakelijkheidsclaim.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/0",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/synergies/0",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F12",
+        "F13"
+      ],
+      "parent_ids": [
+        "F12.P01",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische configuratiehypothese over zelfregulatie; optimale werking en geciteerde bron nog te beoordelen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/1",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/synergies/1",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F13"
+      ],
+      "parent_ids": [
+        "F13.P02",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische configuratie met menselijke controle en sessieondersteuning; geen effectclaim uit bronlabel.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/2",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/synergies/2",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F12",
+        "F13"
+      ],
+      "parent_ids": [
+        "F12.P02",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Adaptiviteit en metacognitie; oorspronkelijke bronverwijzing en werking nog te toetsen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/3",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/synergies/3",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P03",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Verifieerbaarheid van redenering; geen optimale configuratie of verplichte transparantieschaal afgeleid.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/0",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/0",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/1",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/1",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F06"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F06.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/2",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/2",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/3",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/3",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F12",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/4",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/4",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F12",
+        "F06"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F06.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/5",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/5",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F06",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/6",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/6",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F06",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F03.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/7",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/7",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13",
+        "F12"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F12.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/8",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/8",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13",
+        "F06"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F06.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/9",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/9",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/10",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/10",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03",
+        "F06"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F06.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/11",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/11",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03",
+        "F12"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F12.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/12",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/12",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/13",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/13",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F08.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/14",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/14",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P06",
+        "F14.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/15",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/15",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P06",
+        "F08.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/16",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/16",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03",
+        "F12"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F12.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/17",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/17",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F08.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/18",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/18",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F14.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/19",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/19",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08",
+        "F06"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F06.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/20",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/20",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F03.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/21",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/21",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F14.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/22",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/22",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F14.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/23",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/23",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/24",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/24",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F03.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/25",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/25",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/26",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/26",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F06"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F06.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/27",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/27",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/28",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/28",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13",
+        "F12"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F12.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/29",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/29",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F06",
+        "F12"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F12.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/30",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/30",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13",
+        "F06"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F06.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/31",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/31",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03",
+        "F06"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F06.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/32",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/32",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F12",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/33",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/33",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F06",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/34",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/34",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F03.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/35",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/35",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F06",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F03.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/36",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/36",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F12",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F03.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/37",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/37",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P06",
+        "F14.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/38",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/38",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F14.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/39",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/39",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/40",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/40",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F13.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/41",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/41",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F12",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F03.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/42",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/42",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F03.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/43",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/43",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F03.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/44",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/44",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F06",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F08.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/45",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/45",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F08.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/46",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/46",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F08.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/47",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/47",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F14.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/48",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/48",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F13.P06",
+        "F14.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/49",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/49",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F14.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/50",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/50",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F03",
+        "F12"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F12.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/51",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/51",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F12",
+        "F03"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F03.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/52",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/52",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F14.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/53",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/53",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F14.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/54",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/54",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F08",
+        "F13"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F13.P02"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/55",
       "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
       "source_locator": "/legacy_relation_model_reference/edges/55",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F12",
+        "F08"
+      ],
+      "parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F08.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/declared_relation_catalog/0",
@@ -2752,108 +3396,186 @@
       "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
       "source_locator": "/interaction_protocol/logic_gates/0",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F02",
+        "F06",
+        "F10"
+      ],
+      "parent_ids": [
+        "F02.P01",
+        "F06.P03",
+        "F10.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Feiten ophalen en oefenen; uitsluiting van conceptuele uitleg en vaste TD-grens niet overnemen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/1",
       "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
       "source_locator": "/interaction_protocol/logic_gates/1",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F06",
+        "F07",
+        "F10"
+      ],
+      "parent_ids": [
+        "F06.P03",
+        "F07.P04",
+        "F10.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Voordoen en begeleid oefenen; niet als verplichte volgorde of toegestane AI-drempel behandelen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/2",
       "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
       "source_locator": "/interaction_protocol/logic_gates/2",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F12"
+      ],
+      "parent_ids": [
+        "F12.P01",
+        "F12.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Reflectie en zelfregulatie; historische AI-beperking niet tot algemene voorwaarde maken.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/3",
       "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
       "source_locator": "/interaction_protocol/logic_gates/3",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F13",
+        "F10"
+      ],
+      "parent_ids": [
+        "F13.P02",
+        "F13.P04",
+        "F10.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Eigen uitvoering na mogelijke overname; oude code, blokkeerregel en tracevereiste blijven historische implementatie.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/4",
       "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
       "source_locator": "/interaction_protocol/logic_gates/4",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F10"
+      ],
+      "parent_ids": [
+        "F14.P03",
+        "F10.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Bronweging en verificatie; geen verplichte slashcodes of oude scorebanden.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/5",
       "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
       "source_locator": "/interaction_protocol/logic_gates/5",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F03",
+        "F12"
+      ],
+      "parent_ids": [
+        "F03.P04",
+        "F12.P01"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gezamenlijke regulatie bij samenwerken; geen verplicht logformaat of command.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/6",
       "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
       "source_locator": "/interaction_protocol/logic_gates/6",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F08",
+        "F11"
+      ],
+      "parent_ids": [
+        "F08.P04",
+        "F11.P06"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Zelfstandigheid, retentie en transfer; afzonderlijke bewijsvoorwaarden per claim in plaats van automatische oude drempel.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b:/delivery_guardrails/rules/0",
       "source_id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
       "source_locator": "/delivery_guardrails/rules/0",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F14",
+        "F01"
+      ],
+      "parent_ids": [
+        "F14.P05",
+        "F01.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Gegevensbescherming bij groepsinformatie; geen automatische juridische conclusie uit deze historische regel. De kennisbank bevat geen individuele leerlinggegevens.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b:/delivery_guardrails/rules/1",
       "source_id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
       "source_locator": "/delivery_guardrails/rules/1",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F09",
+        "F12",
+        "F14"
+      ],
+      "parent_ids": [
+        "F09.P04",
+        "F12.P04",
+        "F14.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Beschrijvende observatie en pedagogische zorgvuldigheid; geen verplichte bronrubrics of individuele beoordeling.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "SSOT_17:3d26f81aa2b589bdaad2dbad1134ef338b493c53:/source_manifest/0",
@@ -3452,36 +4174,63 @@
       "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
       "source_locator": "/interaction_protocol/logic_gates/0",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F02",
+        "F06",
+        "F10"
+      ],
+      "parent_ids": [
+        "F02.P01",
+        "F06.P03",
+        "F10.P04"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Feiten ophalen en oefenen; uitsluiting van conceptuele uitleg en vaste TD-grens niet overnemen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/interaction_protocol/logic_gates/1",
       "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
       "source_locator": "/interaction_protocol/logic_gates/1",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F06",
+        "F07",
+        "F10"
+      ],
+      "parent_ids": [
+        "F06.P03",
+        "F07.P04",
+        "F10.P05"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Voordoen en begeleid oefenen; niet als verplichte volgorde of toegestane AI-drempel behandelen.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/interaction_protocol/logic_gates/2",
       "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
       "source_locator": "/interaction_protocol/logic_gates/2",
       "locator_catalog": "source-expansion-002/ssot-hub-locators.json",
-      "family_ids": [],
-      "parent_ids": [],
+      "family_ids": [
+        "F12"
+      ],
+      "parent_ids": [
+        "F12.P01",
+        "F12.P03"
+      ],
       "candidate_type_ids": [],
-      "status": "unclassified_review_required",
-      "reason": "Gemengde, model- of runtimegebonden bronstructuur; geen inhoudelijke taxonomie afleiden zonder beoordeling.",
-      "production_admitted": false
+      "status": "historical_source_only_reviewed",
+      "reason": "Reflectie en zelfregulatie; historische AI-beperking niet tot algemene voorwaarde maken.",
+      "production_admitted": false,
+      "source_review_ref": "register/historical-source-review-083.json",
+      "route_semantics": "topic_discovery_only_not_record_classification"
     },
     {
       "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/srl_model/states/0",

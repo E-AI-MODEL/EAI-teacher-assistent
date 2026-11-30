@@ -1,0 +1,2499 @@
+{
+  "version": "0.1.0-candidate",
+  "as_of": "2026-11-30",
+  "status": "author_source_review_no_independent_review",
+  "scope": "Alle 83 eerder ongeclassificeerde locators in vier bewaarde bronbestanden. Oorspronkelijke inhoud, bronlocators en bronhashes blijven behouden. Zoekroutes zijn onderwerpsaanduidingen, geen gevalideerde taxonomische recordclassificaties of masterrelaties.",
+  "counts": {
+    "reviewed": 83,
+    "historical_model_hard_rule": 6,
+    "historical_model_warning": 5,
+    "historical_model_configuration_claim": 4,
+    "historical_model_relation": 56,
+    "historical_interaction_gate": 10,
+    "historical_delivery_rule": 2,
+    "generated_mirror_edges": 25
+  },
+  "policy": "Bewaar alle broninhoud, ook modelregels en niet-gevalideerde beweringen. Geen historische drempel, score, EAI-classificatie, command, implementatievereiste of relatie automatisch toepassen. Inhoudelijke herformulering, brononderzoek en expliciete contracttoelating zijn afzonderlijke werkzaamheden. Geen bewijs voor juridische of didactische werking uit de oorspronkelijke regel afleiden.",
+  "rows": [
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/0",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/hard_constraints/0",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_hard_rule",
+      "source_identity_details": {
+        "source_rule_id": "HC1"
+      },
+      "topic_parent_ids": [
+        "F11.P01",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F11",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Toezicht bij oefenen en toetsing; de historische fase- en toezichtsgrenzen worden niet overgenomen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/1",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/hard_constraints/1",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_hard_rule",
+      "source_identity_details": {
+        "source_rule_id": "HC2"
+      },
+      "topic_parent_ids": [
+        "F11.P01",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F11",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Toezicht bij diplomering; geen juridische of didactische geldigheid van de oude drempel vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/2",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/hard_constraints/2",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_hard_rule",
+      "source_identity_details": {
+        "source_rule_id": "HC3"
+      },
+      "topic_parent_ids": [
+        "F13.P02",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Verdeling en controle van agentbijdragen; oude agent- en faseniveaus blijven brongebonden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/3",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/hard_constraints/3",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_hard_rule",
+      "source_identity_details": {
+        "source_rule_id": "HC4"
+      },
+      "topic_parent_ids": [
+        "F13.P02",
+        "F13.P04"
+      ],
+      "topic_family_ids": [
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Taakoverdracht versus eigen uitvoering; het oude numerieke uitsluitingscriterium is geen algemene eis.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/4",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/hard_constraints/4",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_hard_rule",
+      "source_identity_details": {
+        "source_rule_id": "HC5"
+      },
+      "topic_parent_ids": [
+        "F14.P03",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Controleerbaarheid van modelbijdragen; geen eis tot inzage in interne modelredenering overgenomen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/hard_constraints/5",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/hard_constraints/5",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_hard_rule",
+      "source_identity_details": {
+        "source_rule_id": "HC6"
+      },
+      "topic_parent_ids": [
+        "F11.P01",
+        "F12.P04",
+        "F14.P05"
+      ],
+      "topic_family_ids": [
+        "F11",
+        "F12",
+        "F14"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Bias en zorgvuldigheid bij kritieke beslissingen; juridische claim en oude drempels niet geverifieerd.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/0",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/soft_constraints/0",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_warning",
+      "source_identity_details": {
+        "source_rule_id": "SC1"
+      },
+      "topic_parent_ids": [
+        "F12.P01",
+        "F05.P04"
+      ],
+      "topic_family_ids": [
+        "F12",
+        "F05"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Zelfregulatie en leren over tijd; geen causale leerwinstclaim uit historische schaalwaarden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/1",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/soft_constraints/1",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_warning",
+      "source_identity_details": {
+        "source_rule_id": "SC2"
+      },
+      "topic_parent_ids": [
+        "F13.P02",
+        "F11.P06"
+      ],
+      "topic_family_ids": [
+        "F13",
+        "F11"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Onderscheid tussen actuele prestatie en duurzaam leren; oude scorecombinatie is geen bewijs.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/2",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/soft_constraints/2",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_warning",
+      "source_identity_details": {
+        "source_rule_id": "SC3"
+      },
+      "topic_parent_ids": [
+        "F12.P02",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F12",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Adaptiviteit en metacognitieve handelingen; geen bewezen verdringing of vaste modelconfiguratie afgeleid.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/3",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/soft_constraints/3",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_warning",
+      "source_identity_details": {
+        "source_rule_id": "SC4"
+      },
+      "topic_parent_ids": [
+        "F03.P04",
+        "F12.P04"
+      ],
+      "topic_family_ids": [
+        "F03",
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Sociale interactie en deelname; historische norm over eenzaam leren niet als universele eis overgenomen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/soft_constraints/4",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/soft_constraints/4",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_warning",
+      "source_identity_details": {
+        "source_rule_id": "SC5"
+      },
+      "topic_parent_ids": [
+        "F02.P01",
+        "F03.P01"
+      ],
+      "topic_family_ids": [
+        "F02",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Kennissoort en gevraagde verwerking; oude deliberatiedrempel is geen noodzakelijkheidsclaim.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/0",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/synergies/0",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_configuration_claim",
+      "source_identity_details": {
+        "source_rule_id": "SY1",
+        "unverified_source_citation": "XuEtAl2025"
+      },
+      "topic_parent_ids": [
+        "F12.P01",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F12",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische configuratiehypothese over zelfregulatie; optimale werking en geciteerde bron nog te beoordelen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/1",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/synergies/1",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_configuration_claim",
+      "source_identity_details": {
+        "source_rule_id": "SY2",
+        "unverified_source_citation": "EediDeepMind2025"
+      },
+      "topic_parent_ids": [
+        "F13.P02",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische configuratie met menselijke controle en sessieondersteuning; geen effectclaim uit bronlabel.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/2",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/synergies/2",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_configuration_claim",
+      "source_identity_details": {
+        "source_rule_id": "SY3",
+        "unverified_source_citation": "AdaptiveThinkingLRM2025"
+      },
+      "topic_parent_ids": [
+        "F12.P02",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F12",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Adaptiviteit en metacognitie; oorspronkelijke bronverwijzing en werking nog te toetsen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/synergies/3",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/synergies/3",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_configuration_claim",
+      "source_identity_details": {
+        "source_rule_id": "SY4",
+        "unverified_source_citation": "ClarkDMelloBobrowicz2024"
+      },
+      "topic_parent_ids": [
+        "F14.P03",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Verifieerbaarheid van redenering; geen optimale configuratie of verplichte transparantieschaal afgeleid.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/0",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/0",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "K_KennisType",
+        "source_to": "TD_Taakdichtheid",
+        "source_predicate": "constrains",
+        "source_semantic_role": "knowledge_type_sets_density_bounds",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/1",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/1",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "K_KennisType",
+        "source_to": "P_Procesfase",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "knowledge_type_frames_phase_interpretation",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F06.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F06"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/2",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/2",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "K_KennisType",
+        "source_to": "E_EpistemischeBetrouwbaarheid",
+        "source_predicate": "moderates",
+        "source_semantic_role": "knowledge_type_changes_epistemic_risk_profile",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P03"
+      ],
+      "topic_family_ids": [
+        "F14"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/3",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/3",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "C_CoRegulatie",
+        "source_to": "TD_Taakdichtheid",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "kwantitatieve_taakverdeling",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F12",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/4",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/4",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "C_CoRegulatie",
+        "source_to": "P_Procesfase",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "leerfase_context",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F06.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F12",
+        "F06"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/5",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/5",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "P_Procesfase",
+        "source_to": "TD_Taakdichtheid",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "denkwerkverdeling_per_fase",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F06",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/6",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/6",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "P_Procesfase",
+        "source_to": "V_Vaardigheidspotentieel",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "denkhandeling_in_fase",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F03.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F06",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/7",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/7",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "TD_Taakdichtheid",
+        "source_to": "C_CoRegulatie",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "regieverdeling",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F12.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13",
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/8",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/8",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "TD_Taakdichtheid",
+        "source_to": "P_Procesfase",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "leerfase_context",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F06.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13",
+        "F06"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/9",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/9",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "V_Vaardigheidspotentieel",
+        "source_to": "TD_Taakdichtheid",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "taakverdeling",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/10",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/10",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "V_Vaardigheidspotentieel",
+        "source_to": "P_Procesfase",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "fase",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F06.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03",
+        "F06"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/11",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/11",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "V_Vaardigheidspotentieel",
+        "source_to": "C_CoRegulatie",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "regie",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F12.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03",
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/12",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/12",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "E_EpistemischeBetrouwbaarheid",
+        "source_to": "T_TechnologischeIntegratieVisibility",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "transparantie",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/13",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/13",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "E_EpistemischeBetrouwbaarheid",
+        "source_to": "L_LeercontinuiteitTransfer",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "duurzame_kennisopbouw",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F08.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/14",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/14",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "T_TechnologischeIntegratieVisibility",
+        "source_to": "E_EpistemischeBetrouwbaarheid",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "kennisbetrouwbaarheid",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P06",
+        "F14.P03"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/15",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/15",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "T_TechnologischeIntegratieVisibility",
+        "source_to": "L_LeercontinuiteitTransfer",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "duurzaamheid_van_transparantie",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P06",
+        "F08.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/16",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/16",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "S_SocialeInteractie",
+        "source_to": "C_CoRegulatie",
+        "source_predicate": "supports",
+        "source_semantic_role": "shared_regulation_context",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F12.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03",
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/17",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/17",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "S_SocialeInteractie",
+        "source_to": "L_LeercontinuiteitTransfer",
+        "source_predicate": "supports",
+        "source_semantic_role": "collaborative_continuity",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F08.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/18",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/18",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "S_SocialeInteractie",
+        "source_to": "B_BiasCorrectie",
+        "source_predicate": "moderates",
+        "source_semantic_role": "participation_equity",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F14.P05"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/19",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/19",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "L_LeercontinuiteitTransfer",
+        "source_to": "P_Procesfase",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "fase_cyclus",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F06.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08",
+        "F06"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/20",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/20",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "L_LeercontinuiteitTransfer",
+        "source_to": "V_Vaardigheidspotentieel",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "denkhandeling_continuiteit",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F03.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/21",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/21",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "L_LeercontinuiteitTransfer",
+        "source_to": "E_EpistemischeBetrouwbaarheid",
+        "source_predicate": "contextualizes",
+        "source_semantic_role": "kennisbetrouwbaarheid_over_tijd",
+        "source_relation_origin": "legacy_links"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F14.P03"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/22",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/22",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "B_BiasCorrectie",
+        "source_to": "E_EpistemischeBetrouwbaarheid",
+        "source_predicate": "moderates",
+        "source_semantic_role": "fairness_of_knowledge_claims",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F14.P03"
+      ],
+      "topic_family_ids": [
+        "F14"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/23",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/23",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "B_BiasCorrectie",
+        "source_to": "T_TechnologischeIntegratieVisibility",
+        "source_predicate": "depends_on",
+        "source_semantic_role": "algorithmic_visibility",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/24",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/24",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "B_BiasCorrectie",
+        "source_to": "S_SocialeInteractie",
+        "source_predicate": "moderates",
+        "source_semantic_role": "participation_equity",
+        "source_relation_origin": "v16_foundation"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F03.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/25",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/25",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "TD_Taakdichtheid",
+        "source_to": "K_KennisType",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:knowledge_type_sets_density_bounds",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/26",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/26",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "P_Procesfase",
+        "source_to": "K_KennisType",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:knowledge_type_frames_phase_interpretation",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F06.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F06"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/27",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/27",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "E_EpistemischeBetrouwbaarheid",
+        "source_to": "K_KennisType",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:knowledge_type_changes_epistemic_risk_profile",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P03"
+      ],
+      "topic_family_ids": [
+        "F14"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/28",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/28",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "TD_Taakdichtheid",
+        "source_to": "C_CoRegulatie",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:kwantitatieve_taakverdeling",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F12.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13",
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/29",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/29",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "P_Procesfase",
+        "source_to": "C_CoRegulatie",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:leerfase_context",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F12.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F06",
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/30",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/30",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "TD_Taakdichtheid",
+        "source_to": "P_Procesfase",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:denkwerkverdeling_per_fase",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F06.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13",
+        "F06"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/31",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/31",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "V_Vaardigheidspotentieel",
+        "source_to": "P_Procesfase",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:denkhandeling_in_fase",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F06.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03",
+        "F06"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/32",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/32",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "C_CoRegulatie",
+        "source_to": "TD_Taakdichtheid",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:regieverdeling",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F12",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/33",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/33",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "P_Procesfase",
+        "source_to": "TD_Taakdichtheid",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:leerfase_context",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F06",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/34",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/34",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "TD_Taakdichtheid",
+        "source_to": "V_Vaardigheidspotentieel",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:taakverdeling",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P02",
+        "F03.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/35",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/35",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "P_Procesfase",
+        "source_to": "V_Vaardigheidspotentieel",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:fase",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F03.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F06",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/36",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/36",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "C_CoRegulatie",
+        "source_to": "V_Vaardigheidspotentieel",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:regie",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F03.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F12",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/37",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/37",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "T_TechnologischeIntegratieVisibility",
+        "source_to": "E_EpistemischeBetrouwbaarheid",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:transparantie",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P06",
+        "F14.P03"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/38",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/38",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "L_LeercontinuiteitTransfer",
+        "source_to": "E_EpistemischeBetrouwbaarheid",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:duurzame_kennisopbouw",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F14.P03"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/39",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/39",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "E_EpistemischeBetrouwbaarheid",
+        "source_to": "T_TechnologischeIntegratieVisibility",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:kennisbetrouwbaarheid",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/40",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/40",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "L_LeercontinuiteitTransfer",
+        "source_to": "T_TechnologischeIntegratieVisibility",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:duurzaamheid_van_transparantie",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F13.P06"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/41",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/41",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "C_CoRegulatie",
+        "source_to": "S_SocialeInteractie",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:shared_regulation_context",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F03.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F12",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/42",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/42",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "L_LeercontinuiteitTransfer",
+        "source_to": "S_SocialeInteractie",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:collaborative_continuity",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F03.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/43",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/43",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "B_BiasCorrectie",
+        "source_to": "S_SocialeInteractie",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:participation_equity",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F03.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/44",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/44",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "P_Procesfase",
+        "source_to": "L_LeercontinuiteitTransfer",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:fase_cyclus",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F06.P02",
+        "F08.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F06",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/45",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/45",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "V_Vaardigheidspotentieel",
+        "source_to": "L_LeercontinuiteitTransfer",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:denkhandeling_continuiteit",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P01",
+        "F08.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/46",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/46",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "E_EpistemischeBetrouwbaarheid",
+        "source_to": "L_LeercontinuiteitTransfer",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:kennisbetrouwbaarheid_over_tijd",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F08.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/47",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/47",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "E_EpistemischeBetrouwbaarheid",
+        "source_to": "B_BiasCorrectie",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:fairness_of_knowledge_claims",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F14.P05"
+      ],
+      "topic_family_ids": [
+        "F14"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/48",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/48",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "T_TechnologischeIntegratieVisibility",
+        "source_to": "B_BiasCorrectie",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:algorithmic_visibility",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F13.P06",
+        "F14.P05"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/49",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/49",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "S_SocialeInteractie",
+        "source_to": "B_BiasCorrectie",
+        "source_predicate": "mirrors",
+        "source_semantic_role": "reverse_of:participation_equity",
+        "source_relation_origin": "v16_generated_reciprocal"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F14.P05"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegenereerde historische spiegelrelatie; geen onafhankelijke ondersteuning en geen semantische inverse in het masterregister vastgesteld.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/50",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/50",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "S_SocialeInteractie",
+        "source_to": "C_CoRegulatie",
+        "source_predicate": "supports",
+        "source_semantic_role": "social_context_enables_shared_regulation",
+        "source_relation_origin": "v16_1_science_check"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F03.P04",
+        "F12.P01"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F03",
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/51",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/51",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "C_CoRegulatie",
+        "source_to": "S_SocialeInteractie",
+        "source_predicate": "moderates",
+        "source_semantic_role": "regie_shapes_social_participation",
+        "source_relation_origin": "v16_1_science_check"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F03.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F12",
+        "F03"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/52",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/52",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "E_EpistemischeBetrouwbaarheid",
+        "source_to": "B_BiasCorrectie",
+        "source_predicate": "supports",
+        "source_semantic_role": "evidence_quality_supports_fairness",
+        "source_relation_origin": "v16_1_science_check"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P03",
+        "F14.P05"
+      ],
+      "topic_family_ids": [
+        "F14"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/53",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/53",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "B_BiasCorrectie",
+        "source_to": "E_EpistemischeBetrouwbaarheid",
+        "source_predicate": "moderates",
+        "source_semantic_role": "normative_bias_changes_epistemic_weighting",
+        "source_relation_origin": "v16_1_science_check"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F14.P05",
+        "F14.P03"
+      ],
+      "topic_family_ids": [
+        "F14"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/54",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/54",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "L_LeercontinuiteitTransfer",
+        "source_to": "TD_Taakdichtheid",
+        "source_predicate": "constrains",
+        "source_semantic_role": "durable_learning_claim_requires_non_dominant_ai",
+        "source_relation_origin": "v16_1_science_check"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F08.P04",
+        "F13.P02"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F08",
+        "F13"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a:/legacy_relation_model_reference/edges/55",
+      "source_id": "SSOT_17:cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_locator": "/legacy_relation_model_reference/edges/55",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "source_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "source_kind": "historical_model_relation",
+      "source_identity_details": {
+        "source_from": "C_CoRegulatie",
+        "source_to": "L_LeercontinuiteitTransfer",
+        "source_predicate": "supports",
+        "source_semantic_role": "shared_agency_supports_continuity",
+        "source_relation_origin": "v16_1_science_check"
+      },
+      "topic_parent_ids": [
+        "F14.P02",
+        "F12.P01",
+        "F08.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F12",
+        "F08"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Historische relatie tussen brongebonden classificaties; richting, type en rol bewaren, geen masterpredicaat of gelijkwaardigheid afleiden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/0",
+      "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+      "source_locator": "/interaction_protocol/logic_gates/0",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "K1",
+        "historical_priority": "CRITICAL"
+      },
+      "topic_parent_ids": [
+        "F02.P01",
+        "F06.P03",
+        "F10.P04"
+      ],
+      "topic_family_ids": [
+        "F02",
+        "F06",
+        "F10"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Feiten ophalen en oefenen; uitsluiting van conceptuele uitleg en vaste TD-grens niet overnemen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/1",
+      "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+      "source_locator": "/interaction_protocol/logic_gates/1",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "K2",
+        "historical_priority": "HIGH"
+      },
+      "topic_parent_ids": [
+        "F06.P03",
+        "F07.P04",
+        "F10.P05"
+      ],
+      "topic_family_ids": [
+        "F06",
+        "F07",
+        "F10"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Voordoen en begeleid oefenen; niet als verplichte volgorde of toegestane AI-drempel behandelen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/2",
+      "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+      "source_locator": "/interaction_protocol/logic_gates/2",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "K3",
+        "historical_priority": "CRITICAL"
+      },
+      "topic_parent_ids": [
+        "F12.P01",
+        "F12.P03"
+      ],
+      "topic_family_ids": [
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Reflectie en zelfregulatie; historische AI-beperking niet tot algemene voorwaarde maken.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/3",
+      "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+      "source_locator": "/interaction_protocol/logic_gates/3",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "TD5",
+        "historical_priority": "CRITICAL"
+      },
+      "topic_parent_ids": [
+        "F13.P02",
+        "F13.P04",
+        "F10.P06"
+      ],
+      "topic_family_ids": [
+        "F13",
+        "F10"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Eigen uitvoering na mogelijke overname; oude code, blokkeerregel en tracevereiste blijven historische implementatie.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/4",
+      "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+      "source_locator": "/interaction_protocol/logic_gates/4",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "E1|E2",
+        "historical_priority": "HIGH"
+      },
+      "topic_parent_ids": [
+        "F14.P03",
+        "F10.P04"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F10"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Bronweging en verificatie; geen verplichte slashcodes of oude scorebanden.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/5",
+      "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+      "source_locator": "/interaction_protocol/logic_gates/5",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "S4|S5",
+        "historical_priority": "HIGH"
+      },
+      "topic_parent_ids": [
+        "F03.P04",
+        "F12.P01"
+      ],
+      "topic_family_ids": [
+        "F03",
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gezamenlijke regulatie bij samenwerken; geen verplicht logformaat of command.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47:/interaction_protocol/logic_gates/6",
+      "source_id": "SSOT_17:b45917ac987565525293a9ade006b282fa1dae47",
+      "source_locator": "/interaction_protocol/logic_gates/6",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "L4|L5",
+        "historical_priority": "HIGH"
+      },
+      "topic_parent_ids": [
+        "F08.P04",
+        "F11.P06"
+      ],
+      "topic_family_ids": [
+        "F08",
+        "F11"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Zelfstandigheid, retentie en transfer; afzonderlijke bewijsvoorwaarden per claim in plaats van automatische oude drempel.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b:/delivery_guardrails/rules/0",
+      "source_id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+      "source_locator": "/delivery_guardrails/rules/0",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.governance.17.0.0.json",
+      "source_blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+      "source_kind": "historical_delivery_rule",
+      "source_identity_details": {
+        "source_rule_id": "privacy_by_design"
+      },
+      "topic_parent_ids": [
+        "F14.P05",
+        "F01.P05"
+      ],
+      "topic_family_ids": [
+        "F14",
+        "F01"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Gegevensbescherming bij groepsinformatie; geen automatische juridische conclusie uit deze historische regel. De kennisbank bevat geen individuele leerlinggegevens.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b:/delivery_guardrails/rules/1",
+      "source_id": "SSOT_17:6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+      "source_locator": "/delivery_guardrails/rules/1",
+      "source_file": "source-expansion-002/source-versions/SSOT_17/modules/ssot.governance.17.0.0.json",
+      "source_blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+      "source_kind": "historical_delivery_rule",
+      "source_identity_details": {
+        "source_rule_id": "non_judgmental_framing"
+      },
+      "topic_parent_ids": [
+        "F09.P04",
+        "F12.P04",
+        "F14.P05"
+      ],
+      "topic_family_ids": [
+        "F09",
+        "F12",
+        "F14"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Beschrijvende observatie en pedagogische zorgvuldigheid; geen verplichte bronrubrics of individuele beoordeling.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/interaction_protocol/logic_gates/0",
+      "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+      "source_locator": "/interaction_protocol/logic_gates/0",
+      "source_file": "source-expansion-002/source-versions/eaihub/src/data/ssot_v15.json",
+      "source_blob_sha": "f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "K1",
+        "historical_priority": "CRITICAL"
+      },
+      "topic_parent_ids": [
+        "F02.P01",
+        "F06.P03",
+        "F10.P04"
+      ],
+      "topic_family_ids": [
+        "F02",
+        "F06",
+        "F10"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Feiten ophalen en oefenen; uitsluiting van conceptuele uitleg en vaste TD-grens niet overnemen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/interaction_protocol/logic_gates/1",
+      "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+      "source_locator": "/interaction_protocol/logic_gates/1",
+      "source_file": "source-expansion-002/source-versions/eaihub/src/data/ssot_v15.json",
+      "source_blob_sha": "f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "K2",
+        "historical_priority": "HIGH"
+      },
+      "topic_parent_ids": [
+        "F06.P03",
+        "F07.P04",
+        "F10.P05"
+      ],
+      "topic_family_ids": [
+        "F06",
+        "F07",
+        "F10"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Voordoen en begeleid oefenen; niet als verplichte volgorde of toegestane AI-drempel behandelen.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    },
+    {
+      "id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8:/interaction_protocol/logic_gates/2",
+      "source_id": "eaihub:f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+      "source_locator": "/interaction_protocol/logic_gates/2",
+      "source_file": "source-expansion-002/source-versions/eaihub/src/data/ssot_v15.json",
+      "source_blob_sha": "f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+      "source_kind": "historical_interaction_gate",
+      "source_identity_details": {
+        "source_trigger_band": "K3",
+        "historical_priority": "CRITICAL"
+      },
+      "topic_parent_ids": [
+        "F12.P01",
+        "F12.P03"
+      ],
+      "topic_family_ids": [
+        "F12"
+      ],
+      "disposition": "historical_source_only",
+      "review_basis": "Reflectie en zelfregulatie; historische AI-beperking niet tot algemene voorwaarde maken.",
+      "review_status": "author_source_content_inspected_no_independent_review",
+      "master_relation_id": null,
+      "admitted_record_type_id": null,
+      "production_admitted": false,
+      "source_content_preserved": true
+    }
+  ]
+}
