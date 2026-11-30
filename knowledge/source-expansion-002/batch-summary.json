@@ -14,7 +14,7 @@
   ],
   "source_preservation_only": true,
   "previous_source_batch_pr": 7,
-  "quality_status": "source_hash_verification_required",
+  "quality_status": "source_hash_and_index_consistency_verified",
   "limitations": [
     "No independent semantic review",
     "No new independent knowledge records yet",

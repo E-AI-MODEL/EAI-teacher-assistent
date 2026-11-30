@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-11-30",
+  "checked_commit": "d1bae40b89ccff7d14d61937fce8d44baa460a6a",
+  "checks": {
+    "allSourceHashes": true,
+    "manifestCount": true,
+    "locatorCount": true,
+    "uniqueSourceIds": true,
+    "uniquePaths": true,
+    "uniqueLocators": true,
+    "allLocatorSources": true,
+    "perSourceCounts": true,
+    "noTruncation": true
+  },
+  "source_count": 39,
+  "locator_count": 814,
+  "inventory_counts": [
+    {
+      "repo": "E-AI-MODEL/SSOT_17",
+      "all": 140,
+      "stored": 9,
+      "previous": 7,
+      "unclassified": 124
+    },
+    {
+      "repo": "E-AI-MODEL/eaihub",
+      "all": 176,
+      "stored": 1,
+      "previous": 0,
+      "unclassified": 175
+    },
+    {
+      "repo": "E-AI-MODEL/EAI-standard",
+      "all": 183,
+      "stored": 29,
+      "previous": 0,
+      "unclassified": 154
+    }
+  ],
+  "scope": "Git tree readback and manifest/index consistency, not independent review or complete semantic extraction"
+}
