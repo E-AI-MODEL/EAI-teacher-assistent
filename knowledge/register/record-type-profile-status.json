@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-candidate",
+  "version": "0.2.0-candidate",
   "as_of": "2026-11-30",
   "taxonomy_version": "0.2.0-candidate",
   "taxonomy_source_blobs": {
@@ -15,2038 +15,3390 @@
   "counts": {
     "record_categories": 337,
     "pilot_active": 9,
-    "unresolved": 328,
+    "candidate_mappings": 337,
+    "unresolved_activation": 328,
+    "contract_gap_candidates": 176,
     "production_admitted": 0
   },
-  "policy": "Elke bestaande recordcategorie staat hier precies één keer. Een null-profiel is een expliciete blokkade voor productie, geen nieuwe indeling of verwijdering. De negen proefmappings blijven beperkt tot de bestaande proef. Geen automatische profieltoekenning op grond van naam of oudercategorie.",
+  "policy": "Elke bestaande recordcategorie staat hier precies één keer. Een kandidaatprofiel is niet actief. profile_id blijft null buiten de bestaande negen proefmappings. Aanvullende profielvoorstellen vereisen expliciete beoordeling binnen de 23 mastercontractgroepen. Geen nieuwe import of productieactivatie op grond van kandidaatmappings.",
   "records": [
     {
       "type_id": "F01.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
+      "status": "candidate_profile_assigned_review_required",
       "production_admitted": false,
       "candidate_contract": "goal",
-      "qualification": "Statutaire doeltypen vereisen afzonderlijke beoordeling van actor, bronversie, juridische toepasselijkheid en verplichte inhoudsvelden; niet activeren op grond van bronextractie."
+      "qualification": "Statutaire doeltypen vereisen afzonderlijke beoordeling van actor, bronversie, juridische toepasselijkheid en verplichte inhoudsvelden; niet activeren op grond van bronextractie.",
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F01.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
+      "status": "candidate_profile_assigned_review_required",
       "production_admitted": false,
       "candidate_contract": "goal",
-      "qualification": "Statutaire doeltypen vereisen afzonderlijke beoordeling van actor, bronversie, juridische toepasselijkheid en verplichte inhoudsvelden; niet activeren op grond van bronextractie."
+      "qualification": "Statutaire doeltypen vereisen afzonderlijke beoordeling van actor, bronversie, juridische toepasselijkheid en verplichte inhoudsvelden; niet activeren op grond van bronextractie.",
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F01.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
+      "status": "candidate_profile_assigned_review_required",
       "production_admitted": false,
       "candidate_contract": "goal",
-      "qualification": "Statutaire doeltypen vereisen afzonderlijke beoordeling van actor, bronversie, juridische toepasselijkheid en verplichte inhoudsvelden; niet activeren op grond van bronextractie."
+      "qualification": "Statutaire doeltypen vereisen afzonderlijke beoordeling van actor, bronversie, juridische toepasselijkheid en verplichte inhoudsvelden; niet activeren op grond van bronextractie.",
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F01.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "curriculum_reference",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F01.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "curriculum_programme",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F01.P03.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_route",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F01.P03.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "curriculum_programme",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F01.P03.C08",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "curriculum_programme",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F01.P05.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "education_context",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F01.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "education_context",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F01.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "education_context",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F01.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "education_context",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F01.P05.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "education_context",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F01.P05.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "education_context",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F02.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P01.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P02.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P05.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "representation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "representation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "representation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "representation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P05.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "representation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P05.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "representation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P05.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "representation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P05.C08",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "representation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P06.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "validity_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P06.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "validity_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P06.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "validity_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P06.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "validity_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F02.P06.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "validity_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F03.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P01.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P01.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P02.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P03.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P04.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P05.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P05.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P06.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P06.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P06.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P06.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P06.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P06.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P07.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "microstructure",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "microstructure",
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P07.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "microstructure",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "microstructure",
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P07.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "microstructure",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "microstructure",
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P07.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "microstructure",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "microstructure",
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F03.P07.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "microstructure",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "microstructure",
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F04.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F04.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F04.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F04.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F04.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F04.P01.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "goal",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "goal",
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F04.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "criterion",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "criterion",
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F04.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "criterion",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "criterion",
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F04.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "criterion",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "criterion",
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F04.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "criterion",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "criterion",
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F04.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "criterion",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "criterion",
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F04.P03.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "criterion",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "criterion",
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F04.P03.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "criterion",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "criterion",
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F04.P04.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "performance_descriptor",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F04.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "performance_descriptor",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F04.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "performance_descriptor",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F04.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "performance_descriptor",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F04.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "performance_descriptor",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F05.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_route",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F05.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_route",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F05.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_route",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F05.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_route",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "goal"
     },
     {
       "type_id": "F05.P04.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_process",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F05.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_process",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F05.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_process",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F05.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_process",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F05.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_process",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F05.P04.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_process",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_model",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "didactic_model",
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_model",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "didactic_model",
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_model",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "didactic_model",
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_model",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "didactic_model",
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_model",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "didactic_model",
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P01.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_model",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "didactic_model",
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "model_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "model_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "model_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "model_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P02.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "model_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P03.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P03.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P03.C08",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P04.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F06.P04.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "didactic_principle",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "didactic_model"
     },
     {
       "type_id": "F07.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "instruction_material",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "instruction_material",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "instruction_material",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "instruction_material",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "instruction_material",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P01.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "instruction_material",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "worked_example",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F07.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "worked_example",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F07.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "worked_example",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F07.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "worked_example",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F07.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "worked_example",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F07.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P03.C04",
       "profile_id": "workform",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P04.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P04.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P05.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "differentiation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "differentiation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "differentiation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "differentiation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P05.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "differentiation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P05.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "differentiation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P06.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_resource",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P06.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_resource",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P06.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_resource",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P06.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_resource",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P06.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "workform",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "workform",
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P06.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_resource",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F07.P06.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "learning_resource",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "workform"
     },
     {
       "type_id": "F08.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P01.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P01.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P02.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "exit_ticket",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "exit_ticket",
+      "candidate_contract_anchor": "exit_ticket"
     },
     {
       "type_id": "F08.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P04.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P05.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P05.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P06.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "task_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P06.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "task_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P06.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "task_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F08.P06.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "task_component",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F09.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "misconception",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "misconception",
+      "candidate_contract_anchor": "misconception"
     },
     {
       "type_id": "F09.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "misconception",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "misconception",
+      "candidate_contract_anchor": "misconception"
     },
     {
       "type_id": "F09.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "misconception",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "misconception",
+      "candidate_contract_anchor": "misconception"
     },
     {
       "type_id": "F09.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "misconception",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "misconception",
+      "candidate_contract_anchor": "misconception"
     },
     {
       "type_id": "F09.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "response_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "response_pattern",
+      "candidate_contract_anchor": "response_pattern"
     },
     {
       "type_id": "F09.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "response_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "response_pattern",
+      "candidate_contract_anchor": "response_pattern"
     },
     {
       "type_id": "F09.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "response_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "response_pattern",
+      "candidate_contract_anchor": "response_pattern"
     },
     {
       "type_id": "F09.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "response_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "response_pattern",
+      "candidate_contract_anchor": "response_pattern"
     },
     {
       "type_id": "F09.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "response_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "response_pattern",
+      "candidate_contract_anchor": "response_pattern"
     },
     {
       "type_id": "F09.P03.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "response_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "response_pattern",
+      "candidate_contract_anchor": "response_pattern"
     },
     {
       "type_id": "F09.P03.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "response_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "response_pattern",
+      "candidate_contract_anchor": "response_pattern"
     },
     {
       "type_id": "F09.P04.C01",
       "profile_id": "observation_pattern",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "observation_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "observation_pattern",
+      "candidate_contract_anchor": "observation_pattern"
     },
     {
       "type_id": "F09.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "observation_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "observation_pattern",
+      "candidate_contract_anchor": "observation_pattern"
     },
     {
       "type_id": "F09.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "observation_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "observation_pattern",
+      "candidate_contract_anchor": "observation_pattern"
     },
     {
       "type_id": "F09.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "observation_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "observation_pattern",
+      "candidate_contract_anchor": "observation_pattern"
     },
     {
       "type_id": "F09.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "observation_pattern",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "observation_pattern",
+      "candidate_contract_anchor": "observation_pattern"
     },
     {
       "type_id": "F09.P05.C01",
       "profile_id": "flag",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "flag",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "flag",
+      "candidate_contract_anchor": "flag"
     },
     {
       "type_id": "F09.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "flag",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "flag",
+      "candidate_contract_anchor": "flag"
     },
     {
       "type_id": "F09.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "flag",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "flag",
+      "candidate_contract_anchor": "flag"
     },
     {
       "type_id": "F09.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "flag",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "flag",
+      "candidate_contract_anchor": "flag"
     },
     {
       "type_id": "F09.P05.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "flag",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "flag",
+      "candidate_contract_anchor": "flag"
     },
     {
       "type_id": "F09.P05.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "flag",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "flag",
+      "candidate_contract_anchor": "flag"
     },
     {
       "type_id": "F09.P06.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "diagnostic_hypothesis",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "observation_pattern"
     },
     {
       "type_id": "F09.P06.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "diagnostic_hypothesis",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "observation_pattern"
     },
     {
       "type_id": "F09.P06.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "diagnostic_hypothesis",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "observation_pattern"
     },
     {
       "type_id": "F09.P06.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F10.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "feedback_guidance",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "feedback"
     },
     {
       "type_id": "F10.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "feedback",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "feedback",
+      "candidate_contract_anchor": "feedback"
     },
     {
       "type_id": "F10.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "feedback_guidance",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "feedback"
     },
     {
       "type_id": "F10.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "feedback",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "feedback",
+      "candidate_contract_anchor": "feedback"
     },
     {
       "type_id": "F10.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "feedback",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "feedback",
+      "candidate_contract_anchor": "feedback"
     },
     {
       "type_id": "F10.P01.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F10.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "intervention",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "intervention",
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F10.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "intervention",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "intervention",
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F10.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "intervention",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "intervention",
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F10.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "intervention",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "intervention",
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F10.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "intervention",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "intervention",
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F10.P02.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "intervention",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "intervention",
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F10.P03.C01",
       "profile_id": "fix",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "fix",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "fix",
+      "candidate_contract_anchor": "fix"
     },
     {
       "type_id": "F10.P03.C02",
       "profile_id": "fix",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "fix",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "fix",
+      "candidate_contract_anchor": "fix"
     },
     {
       "type_id": "F10.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "fix",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "fix",
+      "candidate_contract_anchor": "fix"
     },
     {
       "type_id": "F10.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "fix",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "fix",
+      "candidate_contract_anchor": "fix"
     },
     {
       "type_id": "F10.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "fix",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "fix",
+      "candidate_contract_anchor": "fix"
     },
     {
       "type_id": "F10.P03.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "fix",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "fix",
+      "candidate_contract_anchor": "fix"
     },
     {
       "type_id": "F10.P04.C01",
       "profile_id": "command",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "command",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "command",
+      "candidate_contract_anchor": "command"
     },
     {
       "type_id": "F10.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "command",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "command",
+      "candidate_contract_anchor": "command"
     },
     {
       "type_id": "F10.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "command",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "command",
+      "candidate_contract_anchor": "command"
     },
     {
       "type_id": "F10.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "command",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "command",
+      "candidate_contract_anchor": "command"
     },
     {
       "type_id": "F10.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "command",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "command",
+      "candidate_contract_anchor": "command"
     },
     {
       "type_id": "F10.P04.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "command",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "command",
+      "candidate_contract_anchor": "command"
     },
     {
       "type_id": "F10.P04.C07",
       "profile_id": "command",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "command",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "command",
+      "candidate_contract_anchor": "command"
     },
     {
       "type_id": "F10.P05.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "support",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "support",
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "support",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "support",
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "support",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "support",
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "support",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "support",
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P05.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "support",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "support",
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P05.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "support",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "support",
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P06.C01",
       "profile_id": "support",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "support",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "support",
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P06.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "support_transition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P06.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "support",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "support",
+      "candidate_contract_anchor": "support"
     },
     {
       "type_id": "F10.P06.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "task",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "task",
+      "candidate_contract_anchor": "task"
     },
     {
       "type_id": "F11.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_instrument",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_instrument",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_instrument",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_instrument",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_instrument",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_structure",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_structure",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_structure",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_structure",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "assessment_structure",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P02.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "performance_descriptor",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "assessment"
     },
     {
       "type_id": "F11.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_design",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "evidence_design",
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_design",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "evidence_design",
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_design",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "evidence_design",
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_design",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "evidence_design",
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_design",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "evidence_design",
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P03.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_design",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "evidence_design",
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P06.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_interpretation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P06.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_interpretation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P06.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_interpretation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P06.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_interpretation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F11.P06.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "evidence_interpretation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "evidence_design"
     },
     {
       "type_id": "F12.P01.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P01.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P01.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P01.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P01.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P01.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F12.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F12.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F12.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "knowledge",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "knowledge",
+      "candidate_contract_anchor": "knowledge"
     },
     {
       "type_id": "F12.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "human_action",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "microstructure"
     },
     {
       "type_id": "F12.P04.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "pedagogical_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P04.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "pedagogical_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P04.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "pedagogical_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "pedagogical_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P04.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "pedagogical_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P04.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "pedagogical_condition",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P05.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "professional_judgment",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "professional_judgment",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "professional_judgment",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F12.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "professional_judgment",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "intervention"
     },
     {
       "type_id": "F13.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "action_allocation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "action_allocation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "action_allocation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "action_allocation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "action_allocation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P04.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "action_allocation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P04.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "action_allocation",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P06.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "configuration",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "configuration",
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P06.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "configuration",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "configuration",
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P06.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "configuration",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "configuration",
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F13.P06.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "configuration",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "configuration",
+      "candidate_contract_anchor": "configuration"
     },
     {
       "type_id": "F14.P01.C01",
       "profile_id": "definition",
       "status": "pilot_active",
-      "production_admitted": false
+      "production_admitted": false,
+      "candidate_profile_id": "definition",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "definition",
+      "candidate_contract_anchor": "definition"
     },
     {
       "type_id": "F14.P02.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "definition",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "definition",
+      "candidate_contract_anchor": "definition"
     },
     {
       "type_id": "F14.P02.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "definition",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "definition",
+      "candidate_contract_anchor": "definition"
     },
     {
       "type_id": "F14.P02.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "definition",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "definition",
+      "candidate_contract_anchor": "definition"
     },
     {
       "type_id": "F14.P02.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "definition",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "definition",
+      "candidate_contract_anchor": "definition"
     },
     {
       "type_id": "F14.P02.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "definition",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "definition",
+      "candidate_contract_anchor": "definition"
     },
     {
       "type_id": "F14.P02.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "definition",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "definition",
+      "candidate_contract_anchor": "definition"
     },
     {
       "type_id": "F14.P02.C07",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "definition",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "definition",
+      "candidate_contract_anchor": "definition"
     },
     {
       "type_id": "F14.P03.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "source_identity",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "source"
     },
     {
       "type_id": "F14.P03.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "source",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "source",
+      "candidate_contract_anchor": "source"
     },
     {
       "type_id": "F14.P03.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "source",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "source",
+      "candidate_contract_anchor": "source"
     },
     {
       "type_id": "F14.P03.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "source",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "source",
+      "candidate_contract_anchor": "source"
     },
     {
       "type_id": "F14.P03.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "source",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "source",
+      "candidate_contract_anchor": "source"
     },
     {
       "type_id": "F14.P03.C06",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_review_required",
+      "production_admitted": false,
+      "candidate_profile_id": "source",
+      "candidate_profile_origin": "existing_quality_profile",
+      "candidate_contract_group": "source",
+      "candidate_contract_anchor": "source"
     },
     {
       "type_id": "F14.P05.C01",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "quality_criterion",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F14.P05.C02",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "quality_criterion",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F14.P05.C03",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "quality_criterion",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "criterion"
     },
     {
       "type_id": "F14.P05.C04",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "review_finding",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "source"
     },
     {
       "type_id": "F14.P05.C05",
       "profile_id": null,
-      "status": "profile_definition_and_subtype_review_required",
-      "production_admitted": false
+      "status": "candidate_profile_assigned_contract_gap",
+      "production_admitted": false,
+      "candidate_profile_id": "open_uncertainty",
+      "candidate_profile_origin": "supplementary_candidate_profile",
+      "candidate_contract_group": null,
+      "candidate_contract_anchor": "source"
     }
-  ]
+  ],
+  "candidate_profile_map_ref": "type-profile-candidates.json",
+  "supplementary_profiles_ref": "supplementary-quality-profiles.json"
 }
