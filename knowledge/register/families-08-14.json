@@ -1,0 +1,1700 @@
+{
+  "version": "0.2.0-candidate",
+  "status": "proposed",
+  "language": "nl",
+  "scope": "NL-VO",
+  "families": [
+    {
+      "id": "F08",
+      "label": "Vragen en opdrachten",
+      "definition": "Taken die kennis of menselijke handelingen uitlokken; dezelfde taak kan meerdere didactische functies hebben.",
+      "parents": [
+        {
+          "id": "F08.P01",
+          "label": "Vraagitems",
+          "definition": "Afgebakende vragen met een gevraagde respons.",
+          "children": [
+            {
+              "id": "F08.P01.C01",
+              "label": "Startvraag",
+              "definition": "Vraag om een activiteit te openen",
+              "role": "record"
+            },
+            {
+              "id": "F08.P01.C02",
+              "label": "Voorkennisvraag",
+              "definition": "Vraag die relevante voorafgaande kennis onderzoekt",
+              "role": "record"
+            },
+            {
+              "id": "F08.P01.C03",
+              "label": "Checkvraag",
+              "definition": "Vraag om informatie over actuele uitvoering of begrip",
+              "role": "record"
+            },
+            {
+              "id": "F08.P01.C04",
+              "label": "Diagnostische vraag",
+              "definition": "Vraag die een mogelijke verklaring onderzoekt",
+              "role": "record"
+            },
+            {
+              "id": "F08.P01.C05",
+              "label": "Verdiepingsvraag",
+              "definition": "Vraag naar verdere samenhang of onderbouwing",
+              "role": "record"
+            },
+            {
+              "id": "F08.P01.C06",
+              "label": "Reflectievraag",
+              "definition": "Vraag over eigen aanpak of ervaring",
+              "role": "record"
+            },
+            {
+              "id": "F08.P01.C07",
+              "label": "Vervolgvraag",
+              "definition": "Vraag op basis van eerdere respons",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F08.P02",
+          "label": "Taakitems",
+          "definition": "Opdrachten met een beschreven gevraagde prestatie.",
+          "children": [
+            {
+              "id": "F08.P02.C01",
+              "label": "Oefenopgave",
+              "definition": "Taak om kennis of uitvoering te oefenen",
+              "role": "record"
+            },
+            {
+              "id": "F08.P02.C02",
+              "label": "Verwerkingsopdracht",
+              "definition": "Taak om aangeboden kennis actief te verwerken",
+              "role": "record"
+            },
+            {
+              "id": "F08.P02.C03",
+              "label": "Praktische opdracht",
+              "definition": "Taak met materiële of lichamelijke uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F08.P02.C04",
+              "label": "Onderzoekstaak",
+              "definition": "Taak waarin een vraag systematisch onderzocht wordt",
+              "role": "record"
+            },
+            {
+              "id": "F08.P02.C05",
+              "label": "Ontwerpopdracht",
+              "definition": "Taak waarin een oplossing wordt ontworpen",
+              "role": "record"
+            },
+            {
+              "id": "F08.P02.C06",
+              "label": "Toepassingsopdracht",
+              "definition": "Taak waarin kennis in een context gebruikt wordt",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F08.P03",
+          "label": "Afsluitende taken",
+          "definition": "Taken die bij afronding informatie voor verder handelen kunnen opleveren.",
+          "children": [
+            {
+              "id": "F08.P03.C01",
+              "label": "Exit ticket",
+              "definition": "Korte doelgerichte afsluitende taak met interpretatie en mogelijke vervolgstap",
+              "role": "record"
+            },
+            {
+              "id": "F08.P03.C02",
+              "label": "Samenvattende opdracht",
+              "definition": "Taak om inhoud of samenhang compact te reconstrueren",
+              "role": "record"
+            },
+            {
+              "id": "F08.P03.C03",
+              "label": "Afsluitende begripstoets",
+              "definition": "Taak die informatie over vastgesteld begrip kan opleveren",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F08.P04",
+          "label": "Beheersingstaken",
+          "definition": "Taken die verschillende uitspraken over uitvoering onderzoeken.",
+          "children": [
+            {
+              "id": "F08.P04.C01",
+              "label": "Zelfstandige uitvoering",
+              "definition": "Taak onder expliciete hulpvoorwaarden",
+              "role": "record"
+            },
+            {
+              "id": "F08.P04.C02",
+              "label": "Nieuwe vergelijkbare opgave",
+              "definition": "Niet eerder uitgevoerde taak gericht op dezelfde operatie",
+              "role": "record"
+            },
+            {
+              "id": "F08.P04.C03",
+              "label": "Herhaalde uitvoering",
+              "definition": "Opnieuw uitvoeren onder gespecificeerde voorwaarden",
+              "role": "record"
+            },
+            {
+              "id": "F08.P04.C04",
+              "label": "Retentieopdracht",
+              "definition": "Taak na een vastgelegd interval om behoud te onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F08.P04.C05",
+              "label": "Transferopdracht",
+              "definition": "Taak met relevante wijziging van context of toepassing",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F08.P05",
+          "label": "Taakvarianten",
+          "definition": "Doelgerichte variatie met expliciete vergelijking met een referentietaak.",
+          "children": [
+            {
+              "id": "F08.P05.C01",
+              "label": "Gecontroleerde variant",
+              "definition": "Variant met beschreven verandering en gelijkblijvende aspecten",
+              "role": "record"
+            },
+            {
+              "id": "F08.P05.C02",
+              "label": "Representatievariant",
+              "definition": "Variant met andere weergave",
+              "role": "record"
+            },
+            {
+              "id": "F08.P05.C03",
+              "label": "Moeilijkheidsvariant",
+              "definition": "Variant met gespecificeerde verandering in vereiste uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F08.P05.C04",
+              "label": "Ondersteuningsvariant",
+              "definition": "Variant met andere hulpvoorwaarden",
+              "role": "record"
+            },
+            {
+              "id": "F08.P05.C05",
+              "label": "Contextvariant",
+              "definition": "Variant met gewijzigde toepassingssituatie",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F08.P06",
+          "label": "Taakonderdelen",
+          "definition": "Informatie die samen de taak en interpretatie mogelijk maakt.",
+          "children": [
+            {
+              "id": "F08.P06.C01",
+              "label": "Vraagstelling",
+              "definition": "Exacte instructie of vraag",
+              "role": "field"
+            },
+            {
+              "id": "F08.P06.C02",
+              "label": "Bronmateriaal",
+              "definition": "Informatie die beschikbaar is bij de taak",
+              "role": "record"
+            },
+            {
+              "id": "F08.P06.C03",
+              "label": "Uitvoeringsvoorwaarde",
+              "definition": "Hulp, tijd, middelen of andere taakvoorwaarden",
+              "role": "field"
+            },
+            {
+              "id": "F08.P06.C04",
+              "label": "Verwachte respons",
+              "definition": "Beschrijving van een mogelijke bijdrage",
+              "role": "record"
+            },
+            {
+              "id": "F08.P06.C05",
+              "label": "Referentieantwoord",
+              "definition": "Vakinhoudelijk onderbouwde voorbeeldprestatie",
+              "role": "record"
+            },
+            {
+              "id": "F08.P06.C06",
+              "label": "Oplossingsroute",
+              "definition": "Geldige uitvoering met relevante beslismomenten",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "label": "Diagnostiek en observatie",
+      "definition": "Kennis om uitvoering te onderzoeken zonder signalen als bewezen diagnose te behandelen.",
+      "parents": [
+        {
+          "id": "F09.P01",
+          "label": "Misconcepties",
+          "definition": "Mogelijke onjuiste opvattingen of mentale modellen, met herkomst en onzekerheid.",
+          "children": [
+            {
+              "id": "F09.P01.C01",
+              "label": "Conceptuele misconceptie",
+              "definition": "Onjuiste betekenis of begripsstructuur",
+              "role": "record"
+            },
+            {
+              "id": "F09.P01.C02",
+              "label": "Relationele misconceptie",
+              "definition": "Onjuist verband tussen begrippen",
+              "role": "record"
+            },
+            {
+              "id": "F09.P01.C03",
+              "label": "Causale misconceptie",
+              "definition": "Onjuist model van oorzaak en gevolg",
+              "role": "record"
+            },
+            {
+              "id": "F09.P01.C04",
+              "label": "Onjuiste regeltoepassing",
+              "definition": "Stelselmatige toepassing van een regel buiten haar voorwaarden",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F09.P02",
+          "label": "Fouttypen",
+          "definition": "Classificatie van onjuiste uitvoering, los van de veronderstelde oorzaak.",
+          "children": [
+            {
+              "id": "F09.P02.C01",
+              "label": "Procedurefout",
+              "definition": "Afwijking in uitvoering van een geldige procedure",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C02",
+              "label": "Redeneerfout",
+              "definition": "Ongeldige gevolgtrekking",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C03",
+              "label": "Interpretatiefout",
+              "definition": "Onjuiste betekenisgeving aan informatie",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C04",
+              "label": "Representatiefout",
+              "definition": "Onjuiste weergave of omzetting",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C05",
+              "label": "Overgeneralisatie",
+              "definition": "Regel of uitspraak buiten haar geldigheidsgebied toepassen",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C06",
+              "label": "Domeinverwarring",
+              "definition": "Kennis zonder geldige koppeling naar ander domein overbrengen",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C07",
+              "label": "Incidentele fout",
+              "definition": "Afwijking zonder voldoende aanwijzing voor stabiele misconceptie",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C08",
+              "label": "Causale shortcut",
+              "definition": "Oorzaak te snel of zonder voldoende onderbouwing aanwijzen",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C09",
+              "label": "Cirkelredenering",
+              "definition": "Conclusie gebruiken als grond voor die conclusie",
+              "role": "facet"
+            },
+            {
+              "id": "F09.P02.C10",
+              "label": "Procesincoherentie",
+              "definition": "Onverenigbaarheid in uitvoering of redenering",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F09.P03",
+          "label": "Antwoordpatronen",
+          "definition": "Mogelijke reacties met afzonderlijke beoordeling en interpretatie.",
+          "children": [
+            {
+              "id": "F09.P03.C01",
+              "label": "Correct",
+              "definition": "Respons voldoet aan relevante criteria",
+              "role": "record"
+            },
+            {
+              "id": "F09.P03.C02",
+              "label": "Gedeeltelijk correct",
+              "definition": "Respons voldoet aan deel van criteria",
+              "role": "record"
+            },
+            {
+              "id": "F09.P03.C03",
+              "label": "Incorrect",
+              "definition": "Respons voldoet niet aan relevante criteria",
+              "role": "record"
+            },
+            {
+              "id": "F09.P03.C04",
+              "label": "Alternatief correct",
+              "definition": "Andere geldige respons",
+              "role": "record"
+            },
+            {
+              "id": "F09.P03.C05",
+              "label": "Ambigu",
+              "definition": "Respons laat meerdere redelijke interpretaties toe",
+              "role": "record"
+            },
+            {
+              "id": "F09.P03.C06",
+              "label": "Inconsistent",
+              "definition": "Respons bevat onverenigbare onderdelen",
+              "role": "record"
+            },
+            {
+              "id": "F09.P03.C07",
+              "label": "Onvoldoende informatie",
+              "definition": "Respons geeft te weinig informatie voor de beoogde uitspraak",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F09.P04",
+          "label": "Observatiepatronen",
+          "definition": "Waarneembare kenmerken zonder de interpretatie vooruit te lopen.",
+          "children": [
+            {
+              "id": "F09.P04.C01",
+              "label": "Leerlingobservatie",
+              "definition": "Kenmerk van zichtbare leerlinguitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F09.P04.C02",
+              "label": "Docentobservatie",
+              "definition": "Kenmerk van professioneel handelen",
+              "role": "record"
+            },
+            {
+              "id": "F09.P04.C03",
+              "label": "Procesobservatie",
+              "definition": "Kenmerk van verloop van uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F09.P04.C04",
+              "label": "AI-bijdrageobservatie",
+              "definition": "Kenmerk van feitelijke bijdrage van hulpmiddel",
+              "role": "record"
+            },
+            {
+              "id": "F09.P04.C05",
+              "label": "Bewijskenmerk",
+              "definition": "Waarneembaar element dat relevant kan zijn voor een claim",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F09.P05",
+          "label": "Didactische signalen (flags)",
+          "definition": "Herbruikbare signalen die aandacht of nadere beoordeling vragen.",
+          "children": [
+            {
+              "id": "F09.P05.C01",
+              "label": "Waarschuwingssignaal",
+              "definition": "Mogelijke belemmering of ongewenste toestand",
+              "role": "record"
+            },
+            {
+              "id": "F09.P05.C02",
+              "label": "Positief signaal",
+              "definition": "Mogelijke productieve ontwikkeling of sterkte",
+              "role": "record"
+            },
+            {
+              "id": "F09.P05.C03",
+              "label": "Toestandsindicator",
+              "definition": "Beschrijvende status zonder waardeoordeel",
+              "role": "record"
+            },
+            {
+              "id": "F09.P05.C04",
+              "label": "Onzekerheidssignaal",
+              "definition": "Indicatie dat interpretatie of bewijs onvoldoende is",
+              "role": "record"
+            },
+            {
+              "id": "F09.P05.C05",
+              "label": "Specifieke rubric-flag",
+              "definition": "Signaal gekoppeld aan een brongebonden beoordelingsdimensie",
+              "role": "record"
+            },
+            {
+              "id": "F09.P05.C06",
+              "label": "Overkoepelende meta-flag",
+              "definition": "Signaal dat verschillende observatiepatronen kan verbinden",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F09.P06",
+          "label": "Diagnostische interpretaties",
+          "definition": "Mogelijke verklaringen die met gerichte informatie worden onderzocht.",
+          "children": [
+            {
+              "id": "F09.P06.C01",
+              "label": "Verklaringshypothese",
+              "definition": "Mogelijke oorzaak of betekenis van observatie",
+              "role": "record"
+            },
+            {
+              "id": "F09.P06.C02",
+              "label": "Concurrerende verklaring",
+              "definition": "Alternatieve hypothese die eveneens bij observatie past",
+              "role": "record"
+            },
+            {
+              "id": "F09.P06.C03",
+              "label": "Onderscheidend kenmerk",
+              "definition": "Informatie die verklaringen uit elkaar helpt houden",
+              "role": "record"
+            },
+            {
+              "id": "F09.P06.C04",
+              "label": "Vervolgdiagnostiek",
+              "definition": "Vraag of taak om onzekerheid te verkleinen",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "label": "Feedback, interventies en ondersteuning",
+      "definition": "Herbruikbare didactische reacties met voorwaarden en vervolgcontrole.",
+      "parents": [
+        {
+          "id": "F10.P01",
+          "label": "Feedback",
+          "definition": "Informatie over doel, uitvoering of mogelijke vervolgstap.",
+          "children": [
+            {
+              "id": "F10.P01.C01",
+              "label": "Feedup",
+              "definition": "Informatie over doel en criteria",
+              "role": "record"
+            },
+            {
+              "id": "F10.P01.C02",
+              "label": "Feedback op uitvoering",
+              "definition": "Informatie over actuele prestatie",
+              "role": "record"
+            },
+            {
+              "id": "F10.P01.C03",
+              "label": "Feedforward",
+              "definition": "Informatie over een passende vervolgstap",
+              "role": "record"
+            },
+            {
+              "id": "F10.P01.C04",
+              "label": "Correctieve feedback",
+              "definition": "Informatie waarmee een fout hersteld kan worden",
+              "role": "record"
+            },
+            {
+              "id": "F10.P01.C05",
+              "label": "Procesfeedback",
+              "definition": "Informatie over aanpak of proces",
+              "role": "record"
+            },
+            {
+              "id": "F10.P01.C06",
+              "label": "Feedbackverwerking",
+              "definition": "Activiteit waarin ontvanger feedback beoordeelt en gebruikt",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F10.P02",
+          "label": "Interventies",
+          "definition": "Gerichte reactie op een beschreven didactische behoefte.",
+          "children": [
+            {
+              "id": "F10.P02.C01",
+              "label": "Verduidelijking",
+              "definition": "Reactie op onduidelijkheid over doel of betekenis",
+              "role": "record"
+            },
+            {
+              "id": "F10.P02.C02",
+              "label": "Herinstructie",
+              "definition": "Opnieuw of anders uitleggen",
+              "role": "record"
+            },
+            {
+              "id": "F10.P02.C03",
+              "label": "Begripsherstel",
+              "definition": "Beoogd herstel van onjuist of ontbrekend begrip",
+              "role": "record"
+            },
+            {
+              "id": "F10.P02.C04",
+              "label": "Procedureherstel",
+              "definition": "Ondersteuning bij herstel van uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F10.P02.C05",
+              "label": "Strategieaanpassing",
+              "definition": "Ondersteuning bij keuze van andere aanpak",
+              "role": "record"
+            },
+            {
+              "id": "F10.P02.C06",
+              "label": "Verdieping",
+              "definition": "Gericht verder onderzoeken of begrijpen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F10.P03",
+          "label": "Herstelpatronen (fixes)",
+          "definition": "Zelfstandige herbruikbare herstelhandelingen, zonder automatische diagnose of verplichte inzet.",
+          "children": [
+            {
+              "id": "F10.P03.C01",
+              "label": "Stapreparatie",
+              "definition": "Afgebakend uitvoeringsonderdeel gericht herstellen",
+              "role": "record"
+            },
+            {
+              "id": "F10.P03.C02",
+              "label": "Aanname-onderzoek",
+              "definition": "Mogelijk onjuiste aanname zichtbaar en toetsbaar maken",
+              "role": "record"
+            },
+            {
+              "id": "F10.P03.C03",
+              "label": "Conceptuele herkadering",
+              "definition": "Andere uitleg of representatie onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F10.P03.C04",
+              "label": "Grenscontrole",
+              "definition": "Nagaan waar een regel wel of niet geldig is",
+              "role": "record"
+            },
+            {
+              "id": "F10.P03.C05",
+              "label": "Teruggave van handeling",
+              "definition": "Beoogde menselijke handeling weer zelf laten uitvoeren",
+              "role": "record"
+            },
+            {
+              "id": "F10.P03.C06",
+              "label": "Nieuwe zelfstandige poging",
+              "definition": "Opnieuw uitvoeren met vastgelegde beperktere hulp",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F10.P04",
+          "label": "Handelingsinstructies (commands)",
+          "definition": "Zelfstandig begrijpelijke instructies voor didactische activiteiten; oorspronkelijke slashcode is optioneel.",
+          "children": [
+            {
+              "id": "F10.P04.C01",
+              "label": "Actief ophalen",
+              "definition": "Kennis gericht uit geheugen reconstrueren",
+              "role": "record"
+            },
+            {
+              "id": "F10.P04.C02",
+              "label": "Voordoen",
+              "definition": "Uitvoering zichtbaar maken",
+              "role": "record"
+            },
+            {
+              "id": "F10.P04.C03",
+              "label": "Vergelijken",
+              "definition": "Relevante overeenkomsten en verschillen onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F10.P04.C04",
+              "label": "Verifiëren",
+              "definition": "Uitspraak aan geschikte controle onderwerpen",
+              "role": "record"
+            },
+            {
+              "id": "F10.P04.C05",
+              "label": "Generaliseren",
+              "definition": "Algemenere regel met voorwaarden afleiden",
+              "role": "record"
+            },
+            {
+              "id": "F10.P04.C06",
+              "label": "Reflecteren",
+              "definition": "Gericht terugkijken op aanpak",
+              "role": "record"
+            },
+            {
+              "id": "F10.P04.C07",
+              "label": "Feedback beoordelen",
+              "definition": "Feedback accepteren, aanpassen of afwijzen met redenen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F10.P05",
+          "label": "Scaffolding",
+          "definition": "Tijdelijke hulp die afhangt van beoogde handeling en waargenomen behoefte.",
+          "children": [
+            {
+              "id": "F10.P05.C01",
+              "label": "Hint",
+              "definition": "Kleine aanwijzing om verder te handelen",
+              "role": "record"
+            },
+            {
+              "id": "F10.P05.C02",
+              "label": "Gerichte vraag",
+              "definition": "Vraag die relevante operatie uitlokt",
+              "role": "record"
+            },
+            {
+              "id": "F10.P05.C03",
+              "label": "Tussenstap",
+              "definition": "Ondersteuning bij afgebakend onderdeel",
+              "role": "record"
+            },
+            {
+              "id": "F10.P05.C04",
+              "label": "Gedeeltelijke uitwerking",
+              "definition": "Hulp waarbij een deel van uitvoering voor leerling resteert",
+              "role": "record"
+            },
+            {
+              "id": "F10.P05.C05",
+              "label": "Model",
+              "definition": "Voorbeeld van uitvoering of representatie",
+              "role": "record"
+            },
+            {
+              "id": "F10.P05.C06",
+              "label": "Visuele ondersteuning",
+              "definition": "Beeld of schema ter ondersteuning",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F10.P06",
+          "label": "Reverse scaffolding en afbouw",
+          "definition": "Patronen om het menselijke aandeel gericht te vergroten; bronspecifieke termen blijven onderscheiden.",
+          "children": [
+            {
+              "id": "F10.P06.C01",
+              "label": "Ondersteuningsafbouw",
+              "definition": "Gericht verminderen van bestaande hulp",
+              "role": "record"
+            },
+            {
+              "id": "F10.P06.C02",
+              "label": "Afbouwvoorwaarde",
+              "definition": "Informatie voor besluit over vermindering",
+              "role": "field"
+            },
+            {
+              "id": "F10.P06.C03",
+              "label": "Overgangscriterium",
+              "definition": "Criterium voor wijziging van hulpvorm",
+              "role": "record"
+            },
+            {
+              "id": "F10.P06.C04",
+              "label": "Teruggeven van verantwoordelijkheid",
+              "definition": "Mens voert eerder ondersteund of overgenomen onderdeel zelf uit",
+              "role": "record"
+            },
+            {
+              "id": "F10.P06.C05",
+              "label": "Nieuwe uitvoering",
+              "definition": "Taak om uitvoering onder gewijzigde hulpvoorwaarden te onderzoeken",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F10.P07",
+          "label": "Interventievoorwaarden",
+          "definition": "Voorwaarden en grenzen bij een specifieke reactie.",
+          "children": [
+            {
+              "id": "F10.P07.C01",
+              "label": "Aanleiding",
+              "definition": "Waarneming of behoefte die reactie relevant kan maken",
+              "role": "field"
+            },
+            {
+              "id": "F10.P07.C02",
+              "label": "Toepassingscriterium",
+              "definition": "Voorwaarde voor selectie",
+              "role": "field"
+            },
+            {
+              "id": "F10.P07.C03",
+              "label": "Beperking",
+              "definition": "Grens van interventie of bewijsbasis",
+              "role": "field"
+            },
+            {
+              "id": "F10.P07.C04",
+              "label": "Stopvoorwaarde",
+              "definition": "Situatie waarin interventie beëindigd moet worden",
+              "role": "field"
+            },
+            {
+              "id": "F10.P07.C05",
+              "label": "Vervolgactie",
+              "definition": "Mogelijke vervolgreactie onder voorwaarden",
+              "role": "relation"
+            },
+            {
+              "id": "F10.P07.C06",
+              "label": "Controle na interventie",
+              "definition": "Taak of observatie die het vervolg onderzoekt",
+              "role": "relation"
+            },
+            {
+              "id": "F10.P07.C07",
+              "label": "Escalatievoorwaarde",
+              "definition": "Omstandigheid waarin meer of andere hulp onderzocht moet worden",
+              "role": "field"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "label": "Toetsing, beoordeling en bewijs",
+      "definition": "Instrumenten, criteria en bewijsvoorwaarden voor begrensde uitspraken over prestaties.",
+      "parents": [
+        {
+          "id": "F11.P01",
+          "label": "Toetsinstrumenten",
+          "definition": "Samenstellingen van items en beoordelingsafspraken.",
+          "children": [
+            {
+              "id": "F11.P01.C01",
+              "label": "Diagnostisch instrument",
+              "definition": "Instrument om mogelijke behoeften of verklaringen te onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F11.P01.C02",
+              "label": "Formatief instrument",
+              "definition": "Instrument dat informatie voor vervolghandelen kan opleveren",
+              "role": "record"
+            },
+            {
+              "id": "F11.P01.C03",
+              "label": "Summatief instrument",
+              "definition": "Instrument voor beoordeling volgens vastgelegde eisen",
+              "role": "record"
+            },
+            {
+              "id": "F11.P01.C04",
+              "label": "Praktijkbeoordeling",
+              "definition": "Instrument voor praktische uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F11.P01.C05",
+              "label": "Mondelinge beoordeling",
+              "definition": "Instrument voor mondelinge prestaties",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F11.P02",
+          "label": "Beoordelingsstructuren",
+          "definition": "Referenties voor inhoudelijke beoordeling.",
+          "children": [
+            {
+              "id": "F11.P02.C01",
+              "label": "Antwoordmodel",
+              "definition": "Beschreven geldige responsen",
+              "role": "record"
+            },
+            {
+              "id": "F11.P02.C02",
+              "label": "Correctievoorschrift",
+              "definition": "Brongebonden toekenning van beoordelingen of punten",
+              "role": "record"
+            },
+            {
+              "id": "F11.P02.C03",
+              "label": "Beoordelingsrubric",
+              "definition": "Criteriumgerichte beschrijving van kwaliteitsverschillen",
+              "role": "record"
+            },
+            {
+              "id": "F11.P02.C04",
+              "label": "Scorecriterium",
+              "definition": "Expliciete voorwaarde voor scoretoekenning",
+              "role": "record"
+            },
+            {
+              "id": "F11.P02.C05",
+              "label": "Gelijkwaardig antwoord",
+              "definition": "Alternatieve geldige respons",
+              "role": "record"
+            },
+            {
+              "id": "F11.P02.C06",
+              "label": "Gedeeltelijke beheersing",
+              "definition": "Beschrijving van deels behaalde criteria",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F11.P03",
+          "label": "Bewijsvormen",
+          "definition": "Vormen van informatie die onder voorwaarden een uitspraak kunnen ondersteunen, geen werkelijke observaties.",
+          "children": [
+            {
+              "id": "F11.P03.C01",
+              "label": "Eigen poging",
+              "definition": "Waarneembare poging van beoogde actor",
+              "role": "record"
+            },
+            {
+              "id": "F11.P03.C02",
+              "label": "Mondelinge verklaring",
+              "definition": "Eigen mondelinge uitleg",
+              "role": "record"
+            },
+            {
+              "id": "F11.P03.C03",
+              "label": "Zelfstandige uitvoering",
+              "definition": "Uitvoering zonder ontoegestane overname",
+              "role": "record"
+            },
+            {
+              "id": "F11.P03.C04",
+              "label": "Procesregistratie",
+              "definition": "Registratie van waarneembare uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F11.P03.C05",
+              "label": "Correctie",
+              "definition": "Herstel met zichtbare eigen bijdrage",
+              "role": "record"
+            },
+            {
+              "id": "F11.P03.C06",
+              "label": "Herhaalde uitvoering",
+              "definition": "Nieuwe uitvoering onder vastgelegde omstandigheden",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F11.P04",
+          "label": "Bewijsvoorwaarden",
+          "definition": "Context die nodig is om een prestatie te interpreteren.",
+          "children": [
+            {
+              "id": "F11.P04.C01",
+              "label": "Toegestane ondersteuning",
+              "definition": "Afbakening van toegestane hulp",
+              "role": "field"
+            },
+            {
+              "id": "F11.P04.C02",
+              "label": "Beschikbare hulpmiddelen",
+              "definition": "Overzicht inzetbare hulpmiddelen",
+              "role": "field"
+            },
+            {
+              "id": "F11.P04.C03",
+              "label": "Tijdsvoorwaarde",
+              "definition": "Tijdstip, duur of interval",
+              "role": "field"
+            },
+            {
+              "id": "F11.P04.C04",
+              "label": "Taaknieuwheid",
+              "definition": "Mate waarin taak of uitwerking al bekend was",
+              "role": "field"
+            },
+            {
+              "id": "F11.P04.C05",
+              "label": "Contextverschil",
+              "definition": "Relevante verandering ten opzichte van eerdere uitvoering",
+              "role": "field"
+            }
+          ]
+        },
+        {
+          "id": "F11.P05",
+          "label": "Beoogde beheersingsclaims",
+          "definition": "Soorten uitspraken die met informatie onderzocht worden, niet de uitkomst zelf.",
+          "children": [
+            {
+              "id": "F11.P05.C01",
+              "label": "Begrip",
+              "definition": "Uitspraak over betekenis en samenhang",
+              "role": "facet"
+            },
+            {
+              "id": "F11.P05.C02",
+              "label": "Correcte uitvoering",
+              "definition": "Uitspraak over uitvoering volgens criteria",
+              "role": "facet"
+            },
+            {
+              "id": "F11.P05.C03",
+              "label": "Ondersteunde prestatie",
+              "definition": "Uitvoering met beschreven hulp",
+              "role": "facet"
+            },
+            {
+              "id": "F11.P05.C04",
+              "label": "Zelfstandigheid",
+              "definition": "Eigen uitvoering onder hulpvoorwaarden",
+              "role": "facet"
+            },
+            {
+              "id": "F11.P05.C05",
+              "label": "Retentie",
+              "definition": "Behoud na interval",
+              "role": "facet"
+            },
+            {
+              "id": "F11.P05.C06",
+              "label": "Transfer",
+              "definition": "Uitvoering in relevante nieuwe omstandigheden",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F11.P06",
+          "label": "Bewijsinterpretatie",
+          "definition": "Criteria om reikwijdte en beperkingen van bewijs te beoordelen.",
+          "children": [
+            {
+              "id": "F11.P06.C01",
+              "label": "Toereikendheid",
+              "definition": "Welke informatie voor een claim nodig is",
+              "role": "record"
+            },
+            {
+              "id": "F11.P06.C02",
+              "label": "Alternatieve verklaring",
+              "definition": "Andere mogelijke oorzaak van prestatie",
+              "role": "record"
+            },
+            {
+              "id": "F11.P06.C03",
+              "label": "Reikwijdte",
+              "definition": "Afbakening van uitspraak",
+              "role": "record"
+            },
+            {
+              "id": "F11.P06.C04",
+              "label": "Onzekerheid",
+              "definition": "Nog niet opgeloste onzekerheid",
+              "role": "record"
+            },
+            {
+              "id": "F11.P06.C05",
+              "label": "Aanvullende bewijsbehoefte",
+              "definition": "Informatie die nog nodig is",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "label": "Zelfregulatie, metacognitie en pedagogiek",
+      "definition": "Kennis over sturen van eigen leren en professioneel begeleiden.",
+      "parents": [
+        {
+          "id": "F12.P01",
+          "label": "Zelfregulatie",
+          "definition": "Strategieën voor eigen sturing van leren.",
+          "children": [
+            {
+              "id": "F12.P01.C01",
+              "label": "Doeloriëntatie",
+              "definition": "Begrijpen en kiezen van doel",
+              "role": "record"
+            },
+            {
+              "id": "F12.P01.C02",
+              "label": "Planning",
+              "definition": "Voorbereiden van aanpak",
+              "role": "record"
+            },
+            {
+              "id": "F12.P01.C03",
+              "label": "Monitoring",
+              "definition": "Eigen voortgang gericht waarnemen",
+              "role": "record"
+            },
+            {
+              "id": "F12.P01.C04",
+              "label": "Strategiekeuze",
+              "definition": "Passende aanpak selecteren",
+              "role": "record"
+            },
+            {
+              "id": "F12.P01.C05",
+              "label": "Aanpassing",
+              "definition": "Aanpak bijstellen",
+              "role": "record"
+            },
+            {
+              "id": "F12.P01.C06",
+              "label": "Evaluatie",
+              "definition": "Uitvoering en aanpak beoordelen",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F12.P02",
+          "label": "Metacognitieve kennis",
+          "definition": "Kennis over taken, strategieën en eigen leren.",
+          "children": [
+            {
+              "id": "F12.P02.C01",
+              "label": "Taakkennis",
+              "definition": "Kennis over taakvereisten",
+              "role": "record"
+            },
+            {
+              "id": "F12.P02.C02",
+              "label": "Strategiekennis",
+              "definition": "Kennis over mogelijke aanpakken",
+              "role": "record"
+            },
+            {
+              "id": "F12.P02.C03",
+              "label": "Kennis over eigen leren",
+              "definition": "Kennis over eigen relevante mogelijkheden en behoeften",
+              "role": "record"
+            },
+            {
+              "id": "F12.P02.C04",
+              "label": "Voorwaardelijke kennis",
+              "definition": "Weten wanneer aanpak passend kan zijn",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F12.P03",
+          "label": "Reflectie",
+          "definition": "Activiteiten om uitvoering en keuzes gericht te onderzoeken.",
+          "children": [
+            {
+              "id": "F12.P03.C01",
+              "label": "Procesreflectie",
+              "definition": "Terugkijken op verloop",
+              "role": "record"
+            },
+            {
+              "id": "F12.P03.C02",
+              "label": "Productreflectie",
+              "definition": "Resultaat bekijken in relatie tot criteria",
+              "role": "record"
+            },
+            {
+              "id": "F12.P03.C03",
+              "label": "Strategiereflectie",
+              "definition": "Geschiktheid van aanpak onderzoeken",
+              "role": "record"
+            },
+            {
+              "id": "F12.P03.C04",
+              "label": "Feedbackreflectie",
+              "definition": "Betekenis en bruikbaarheid van feedback onderzoeken",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F12.P04",
+          "label": "Pedagogische ondersteuning",
+          "definition": "Algemene benaderingen om deelname en ontwikkeling te ondersteunen.",
+          "children": [
+            {
+              "id": "F12.P04.C01",
+              "label": "Motivatie",
+              "definition": "Aandacht voor redenen en bereidheid om te leren",
+              "role": "record"
+            },
+            {
+              "id": "F12.P04.C02",
+              "label": "Betrokkenheid",
+              "definition": "Ondersteuning van betekenisvolle deelname",
+              "role": "record"
+            },
+            {
+              "id": "F12.P04.C03",
+              "label": "Veilig leerklimaat",
+              "definition": "Voorwaarden om vragen te stellen en fouten te maken",
+              "role": "record"
+            },
+            {
+              "id": "F12.P04.C04",
+              "label": "Relatie",
+              "definition": "Professionele interactie met aandacht voor persoon",
+              "role": "record"
+            },
+            {
+              "id": "F12.P04.C05",
+              "label": "Vertrouwen",
+              "definition": "Ruimte voor handelen binnen passende grenzen",
+              "role": "record"
+            },
+            {
+              "id": "F12.P04.C06",
+              "label": "Passende uitdaging",
+              "definition": "Afstemmen van moeilijkheid en ondersteuning",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F12.P05",
+          "label": "Professionele afweging",
+          "definition": "Structuren voor contextgebonden professioneel oordeel.",
+          "children": [
+            {
+              "id": "F12.P05.C01",
+              "label": "Pedagogisch oordeel",
+              "definition": "Afweging van passende pedagogische reactie",
+              "role": "record"
+            },
+            {
+              "id": "F12.P05.C02",
+              "label": "Ondersteuningsbehoefte",
+              "definition": "Onderzoek van benodigde hulp",
+              "role": "record"
+            },
+            {
+              "id": "F12.P05.C03",
+              "label": "Menselijk contact",
+              "definition": "Situaties waarin directe menselijke interactie passend is",
+              "role": "record"
+            },
+            {
+              "id": "F12.P05.C04",
+              "label": "Contextafstemming",
+              "definition": "Afweging van omstandigheden en beschikbare informatie",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "label": "Handelingsverdeling en onderwijsconfiguraties",
+      "definition": "Wie welke handeling uitvoert, met of zonder AI of andere hulpmiddelen.",
+      "parents": [
+        {
+          "id": "F13.P01",
+          "label": "Actoren",
+          "definition": "Rollen die aan een handeling gekoppeld kunnen worden.",
+          "children": [
+            {
+              "id": "F13.P01.C01",
+              "label": "Leerling",
+              "definition": "Persoon die beoogde leerhandeling uitvoert",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P01.C02",
+              "label": "Docent",
+              "definition": "Onderwijsprofessional met begeleidende of beoordelende taak",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P01.C03",
+              "label": "Medeleerling",
+              "definition": "Andere deelnemende leerling",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P01.C04",
+              "label": "Groep",
+              "definition": "Meerdere deelnemers met gezamenlijke bijdrage",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P01.C05",
+              "label": "AI-systeem",
+              "definition": "Digitaal systeem dat een beschreven bijdrage kan leveren",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P01.C06",
+              "label": "Ander hulpmiddel",
+              "definition": "Niet noodzakelijk AI-gebaseerd middel",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P01.C07",
+              "label": "School",
+              "definition": "Organisatorische actor bij onderwijsaanbod",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F13.P02",
+          "label": "Handelingsverdeling",
+          "definition": "Beschrijvingen van beoogde of feitelijke bijdrage per actor.",
+          "children": [
+            {
+              "id": "F13.P02.C01",
+              "label": "Zelfstandige uitvoering",
+              "definition": "Mens voert beoogde handeling zelf uit onder gegeven voorwaarden",
+              "role": "record"
+            },
+            {
+              "id": "F13.P02.C02",
+              "label": "Docentondersteuning",
+              "definition": "Docent geeft afgebakende hulp",
+              "role": "record"
+            },
+            {
+              "id": "F13.P02.C03",
+              "label": "Gedeelde uitvoering",
+              "definition": "Meerdere actoren dragen onderdelen bij",
+              "role": "record"
+            },
+            {
+              "id": "F13.P02.C04",
+              "label": "AI-ondersteuning",
+              "definition": "AI helpt bij afgebakend onderdeel",
+              "role": "record"
+            },
+            {
+              "id": "F13.P02.C05",
+              "label": "Overname",
+              "definition": "Andere actor voert de beoogde menselijke operatie uit",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F13.P03",
+          "label": "Procespositie",
+          "definition": "Plaats van een handeling in het relevante proces, modelgebonden waar nodig.",
+          "children": [
+            {
+              "id": "F13.P03.C01",
+              "label": "Leerproces",
+              "definition": "Positie in ontwikkeling van kennis of vaardigheid",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P03.C02",
+              "label": "Lesproces",
+              "definition": "Positie binnen lesactiviteit",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P03.C03",
+              "label": "Docentproces",
+              "definition": "Positie binnen professioneel handelen",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P03.C04",
+              "label": "Taakfase",
+              "definition": "Positie binnen uitvoering van taak",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P03.C05",
+              "label": "Beoordelingsfase",
+              "definition": "Positie binnen beoordelen",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F13.P04",
+          "label": "Handelingsbescherming",
+          "definition": "Bepalen welke menselijke handelingen behouden of teruggegeven moeten worden.",
+          "children": [
+            {
+              "id": "F13.P04.C01",
+              "label": "Beoogde menselijke handeling",
+              "definition": "Handeling die de mens voor het betreffende doel zelf moet uitvoeren",
+              "role": "record"
+            },
+            {
+              "id": "F13.P04.C02",
+              "label": "Toegestane ondersteuning",
+              "definition": "Afgebakende hulp die verenigbaar is met dat doel",
+              "role": "field"
+            },
+            {
+              "id": "F13.P04.C03",
+              "label": "Handelingsgrens",
+              "definition": "Onderdeel dat niet door andere actor mag worden vervangen",
+              "role": "field"
+            },
+            {
+              "id": "F13.P04.C04",
+              "label": "Teruggave",
+              "definition": "Mens laat eerdere overgenomen operatie opnieuw zelf zien",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F13.P05",
+          "label": "Regulatieverdeling",
+          "definition": "Wie doelen, strategie, controle en vervolgstappen bepaalt.",
+          "children": [
+            {
+              "id": "F13.P05.C01",
+              "label": "Zelfregulatie",
+              "definition": "Leerling stuurt eigen aanpak",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P05.C02",
+              "label": "Docentregulatie",
+              "definition": "Docent stuurt relevante onderdelen",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P05.C03",
+              "label": "Gedeelde regulatie",
+              "definition": "Meerdere menselijke actoren stemmen sturing af",
+              "role": "facet"
+            },
+            {
+              "id": "F13.P05.C04",
+              "label": "Systeemregulatie",
+              "definition": "Systeem stuurt een beschreven onderdeel",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F13.P06",
+          "label": "Configuraties",
+          "definition": "Contextgebonden beschrijving van doel, handelingen, hulp en bewijsvoorwaarden.",
+          "children": [
+            {
+              "id": "F13.P06.C01",
+              "label": "Zonder AI",
+              "definition": "Configuratie waarin geen AI-bijdrage plaatsvindt",
+              "role": "record"
+            },
+            {
+              "id": "F13.P06.C02",
+              "label": "Met AI",
+              "definition": "Configuratie met beschreven AI-bijdrage",
+              "role": "record"
+            },
+            {
+              "id": "F13.P06.C03",
+              "label": "Alternatieve configuratie",
+              "definition": "Andere verdeling bij vergelijkbaar doel",
+              "role": "record"
+            },
+            {
+              "id": "F13.P06.C04",
+              "label": "Contextspecifieke toepassing",
+              "definition": "Uitwerking binnen expliciete onderwijscontext",
+              "role": "record"
+            },
+            {
+              "id": "F13.P06.C05",
+              "label": "Bewijsvoorwaarde",
+              "definition": "Voorwaarde voor interpretatie van uitvoering",
+              "role": "field"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F14",
+      "label": "Begrippen, onderbouwing en herkomst",
+      "definition": "Verklarende kennis waarmee alle families begrijpelijk en controleerbaar blijven.",
+      "parents": [
+        {
+          "id": "F14.P01",
+          "label": "Begrippenregister",
+          "definition": "Expliciete betekenissen, verschillen en toegankelijke taal.",
+          "children": [
+            {
+              "id": "F14.P01.C01",
+              "label": "Definitie",
+              "definition": "Afbakening van betekenis",
+              "role": "record"
+            },
+            {
+              "id": "F14.P01.C02",
+              "label": "Synoniem",
+              "definition": "Andere benaming met gecontroleerde betekenisovereenkomst",
+              "role": "facet"
+            },
+            {
+              "id": "F14.P01.C03",
+              "label": "Begripsverschil",
+              "definition": "Relevante afwijking tussen begrippen",
+              "role": "relation"
+            },
+            {
+              "id": "F14.P01.C04",
+              "label": "Vertaling",
+              "definition": "Benaming in andere taal met betekeniscontrole",
+              "role": "field"
+            },
+            {
+              "id": "F14.P01.C05",
+              "label": "Historische term",
+              "definition": "Eerdere naam met bron en versie",
+              "role": "field"
+            }
+          ]
+        },
+        {
+          "id": "F14.P02",
+          "label": "Classificatieregisters",
+          "definition": "Beheerde waardelijsten met afzonderlijke definities en toepasselijkheid.",
+          "children": [
+            {
+              "id": "F14.P02.C01",
+              "label": "Kennistype",
+              "definition": "Aard van de gevraagde of beschreven kennis",
+              "role": "record"
+            },
+            {
+              "id": "F14.P02.C02",
+              "label": "Handelingstype",
+              "definition": "Aard van menselijke handeling",
+              "role": "record"
+            },
+            {
+              "id": "F14.P02.C03",
+              "label": "Vraagtype",
+              "definition": "Vorm of functie van vraag",
+              "role": "record"
+            },
+            {
+              "id": "F14.P02.C04",
+              "label": "Fouttype",
+              "definition": "Aard van onjuiste uitvoering",
+              "role": "record"
+            },
+            {
+              "id": "F14.P02.C05",
+              "label": "Interventietype",
+              "definition": "Functie van gerichte reactie",
+              "role": "record"
+            },
+            {
+              "id": "F14.P02.C06",
+              "label": "Bewijstype",
+              "definition": "Aard van informatie voor een claim",
+              "role": "record"
+            },
+            {
+              "id": "F14.P02.C07",
+              "label": "Relatietype",
+              "definition": "Vastgelegde betekenis van een verbinding",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F14.P03",
+          "label": "Wetenschappelijke onderbouwing",
+          "definition": "Bronnen en de precieze uitspraken die ze wel en niet ondersteunen.",
+          "children": [
+            {
+              "id": "F14.P03.C01",
+              "label": "Bron",
+              "definition": "Identificeerbare oorspronkelijke publicatie of document",
+              "role": "record"
+            },
+            {
+              "id": "F14.P03.C02",
+              "label": "Onderzoeksbevinding",
+              "definition": "Brongebonden uitkomst met beschreven onderzoeksmethode",
+              "role": "record"
+            },
+            {
+              "id": "F14.P03.C03",
+              "label": "Onderbouwd principe",
+              "definition": "Didactisch uitgangspunt gekoppeld aan specifieke onderbouwing",
+              "role": "record"
+            },
+            {
+              "id": "F14.P03.C04",
+              "label": "Ondersteunde bewering",
+              "definition": "Afgebakende uitspraak waarvoor bewijs is geregistreerd",
+              "role": "record"
+            },
+            {
+              "id": "F14.P03.C05",
+              "label": "Tegenbewijs",
+              "definition": "Informatie die uitspraak beperkt of tegenspreekt",
+              "role": "record"
+            },
+            {
+              "id": "F14.P03.C06",
+              "label": "Beperking",
+              "definition": "Grens aan generaliseerbaarheid of onderbouwing",
+              "role": "record"
+            }
+          ]
+        },
+        {
+          "id": "F14.P04",
+          "label": "Herkomst",
+          "definition": "Aard van het ontstaan van een kennisrecord, los van kwaliteit.",
+          "children": [
+            {
+              "id": "F14.P04.C01",
+              "label": "Officiële bron",
+              "definition": "Herleidbare aangewezen curriculum- of regelbron",
+              "role": "facet"
+            },
+            {
+              "id": "F14.P04.C02",
+              "label": "Bestaande kennis",
+              "definition": "Eerder beschikbaar kennisrecord",
+              "role": "facet"
+            },
+            {
+              "id": "F14.P04.C03",
+              "label": "Afgeleide kennis",
+              "definition": "Expliciet uit bron of ander record afgeleid",
+              "role": "facet"
+            },
+            {
+              "id": "F14.P04.C04",
+              "label": "Synthetische kennis",
+              "definition": "Gegenereerde inhoud zonder veronderstelde empirische waarneming",
+              "role": "facet"
+            },
+            {
+              "id": "F14.P04.C05",
+              "label": "Handmatig ontwikkelde kennis",
+              "definition": "Door mens samengestelde inhoud",
+              "role": "facet"
+            }
+          ]
+        },
+        {
+          "id": "F14.P05",
+          "label": "Kwaliteitskennis",
+          "definition": "Inhoudelijke beoordelingscriteria en controlebevindingen.",
+          "children": [
+            {
+              "id": "F14.P05.C01",
+              "label": "Vakinhoudelijk criterium",
+              "definition": "Eis aan juistheid en volledigheid van inhoud",
+              "role": "record"
+            },
+            {
+              "id": "F14.P05.C02",
+              "label": "Didactisch criterium",
+              "definition": "Eis aan passende inzet en uitleg",
+              "role": "record"
+            },
+            {
+              "id": "F14.P05.C03",
+              "label": "Validatiecriterium",
+              "definition": "Eis aan een beschreven controle",
+              "role": "record"
+            },
+            {
+              "id": "F14.P05.C04",
+              "label": "Reviewbevinding",
+              "definition": "Vastgelegde uitkomst van beoordeling",
+              "role": "record"
+            },
+            {
+              "id": "F14.P05.C05",
+              "label": "Openstaande onzekerheid",
+              "definition": "Nog niet beantwoorde vraag over juistheid, toepasselijkheid of bewijs",
+              "role": "record"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

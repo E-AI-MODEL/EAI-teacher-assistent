@@ -1,0 +1,459 @@
+{
+  "version": "0.2.0-candidate",
+  "status": "proposed",
+  "scope": "NL-VO",
+  "common": {
+    "required": [
+      "id",
+      "type_id",
+      "label",
+      "definition_ref_or_definition",
+      "content",
+      "provenance",
+      "revision",
+      "review_status"
+    ],
+    "conditional": [
+      "context_refs",
+      "classification_refs",
+      "relation_refs",
+      "application_conditions",
+      "limitations",
+      "examples",
+      "counterexamples",
+      "evidence_refs",
+      "uncertainty",
+      "rights_status"
+    ],
+    "notes": [
+      "Recordtypen en categorieën zijn niet hetzelfde als fysieke tabellen. De onderstaande 23 contractgroepen zijn een eerste inhoudelijke set; niet alle 337 recordcategorieën zijn al afzonderlijk gespecificeerd.",
+      "Gebruik stabiele identiteit en afzonderlijke versies. Verwijzingen moeten binnen een uitlevering opgelost kunnen worden; betekenis moet lokaal leesbaar zijn zonder toegang tot besloten bronnen.",
+      "Geen ontbrekende waarde verzinnen. Registreer unknown, not_applicable en missing afzonderlijk.",
+      "Kwaliteit per dimensie en bron; geen totaalscore.",
+      "Dekking per doel en context: toepasselijk, aanwezig, ontbrekend, beoordeeld of onbekend."
+    ]
+  },
+  "contracts": [
+    {
+      "id": "goal",
+      "label": "Leerdoel",
+      "content_requirements": [
+        "Doelbron",
+        "oorspronkelijke formulering",
+        "verhelderde formulering",
+        "context",
+        "beoogde kennis",
+        "beoogde handeling",
+        "afbakening"
+      ],
+      "relation_examples": [
+        "derived_from",
+        "targets_knowledge",
+        "targets_action",
+        "has_success_criterion"
+      ],
+      "constraint": "Bewaar bronformulering; afgeleide doelen wijzigen de bron niet."
+    },
+    {
+      "id": "criterion",
+      "label": "Succescriterium",
+      "content_requirements": [
+        "Waarneembare prestatie",
+        "inhoudelijke kwaliteit",
+        "acceptabele varianten",
+        "hulpvoorwaarden"
+      ],
+      "relation_examples": [
+        "criterion_of",
+        "assessed_by"
+      ],
+      "constraint": "Geen automatische conclusie over beheersing uit een criterium."
+    },
+    {
+      "id": "knowledge",
+      "label": "Vakinhoud",
+      "content_requirements": [
+        "Definitie",
+        "inhoud",
+        "relaties",
+        "geldigheid",
+        "aannames",
+        "voorbeelden",
+        "tegenvoorbeelden"
+      ],
+      "relation_examples": [
+        "part_of",
+        "related_to",
+        "represented_by"
+      ],
+      "constraint": "Geen ongecontroleerde formule of feit."
+    },
+    {
+      "id": "microstructure",
+      "label": "Microstructuur",
+      "content_requirements": [
+        "Beoogde menselijke operatie",
+        "actor",
+        "positie",
+        "benodigde kennis",
+        "beslismomenten",
+        "waarneembare uitvoering"
+      ],
+      "relation_examples": [
+        "component_of",
+        "requires",
+        "action_targeted_by"
+      ],
+      "constraint": "Geen verplichte volgorde of één-op-één voorkenniskoppeling."
+    },
+    {
+      "id": "prerequisite",
+      "label": "Voorkennis",
+      "content_requirements": [
+        "Doelcontext",
+        "vereiste kennis of vaardigheid",
+        "aard afhankelijkheid",
+        "voorwaarden",
+        "reden"
+      ],
+      "relation_examples": [
+        "requires",
+        "supported_by"
+      ],
+      "constraint": "Beschrijf relatie, geen aanname dat leerling kennis bezit."
+    },
+    {
+      "id": "task",
+      "label": "Vraag of opdracht",
+      "content_requirements": [
+        "Exacte vraag",
+        "bronmateriaal",
+        "gevraagde respons",
+        "referentieantwoord",
+        "oplossingsvarianten",
+        "hulpvoorwaarden",
+        "functie"
+      ],
+      "relation_examples": [
+        "assesses",
+        "elicits",
+        "has_response_pattern",
+        "has_didactic_use"
+      ],
+      "constraint": "Een taak kan meerdere functies hebben; beoordeling en interpretatie blijven apart."
+    },
+    {
+      "id": "exit_ticket",
+      "label": "Exit ticket",
+      "content_requirements": [
+        "Korte inhoudelijke taak",
+        "gekoppelde succescriteria",
+        "verwachte respons",
+        "interpretatie",
+        "mogelijke vervolgacties"
+      ],
+      "relation_examples": [
+        "assesses",
+        "has_response_pattern",
+        "can_elicit_evidence_for",
+        "followed_by"
+      ],
+      "constraint": "Reflectie alleen is geen bewijs voor beheersing."
+    },
+    {
+      "id": "misconception",
+      "label": "Misconceptie",
+      "content_requirements": [
+        "Onjuiste opvatting",
+        "context",
+        "mogelijke oorsprong",
+        "alternatieve verklaringen",
+        "onderscheidende diagnostiek",
+        "herkomst"
+      ],
+      "relation_examples": [
+        "investigated_by",
+        "may_be_indicated_by",
+        "has_fix"
+      ],
+      "constraint": "Synthetische hypothese niet als waargenomen of veelvoorkomend labelen."
+    },
+    {
+      "id": "response_pattern",
+      "label": "Antwoordpatroon",
+      "content_requirements": [
+        "Mogelijke respons",
+        "beoordeling per criterium",
+        "interpretatiehypothesen",
+        "onzekerheid",
+        "vervolgdiagnostiek"
+      ],
+      "relation_examples": [
+        "may_indicate",
+        "is_consistent_with",
+        "has_fix"
+      ],
+      "constraint": "Correctheid is niet gelijk aan zelfstandig begrip."
+    },
+    {
+      "id": "observation_pattern",
+      "label": "Observatiepatroon",
+      "content_requirements": [
+        "Waarneembaar kenmerk",
+        "actor",
+        "omstandigheden",
+        "mogelijke interpretaties",
+        "tegenindicaties"
+      ],
+      "relation_examples": [
+        "may_indicate",
+        "has_flag"
+      ],
+      "constraint": "Geen individuele waarnemingen fabriceren."
+    },
+    {
+      "id": "flag",
+      "label": "Didactisch signaal",
+      "content_requirements": [
+        "Betekenis",
+        "type",
+        "mogelijke observaties",
+        "interpretatiegrenzen",
+        "vervolgonderzoek",
+        "broncode optioneel"
+      ],
+      "relation_examples": [
+        "flag_of",
+        "triggers_review_of",
+        "has_fix"
+      ],
+      "constraint": "Signaal is geen diagnose; positieve, neutrale, negatieve en onzekere signalen apart."
+    },
+    {
+      "id": "fix",
+      "label": "Herstelpatroon",
+      "content_requirements": [
+        "Betekenis",
+        "doel",
+        "aanleiding",
+        "voorwaarden",
+        "actor",
+        "concrete stappen",
+        "contra-indicaties",
+        "vervolginformatie",
+        "stop- of escalatievoorwaarden",
+        "bronverwijzing"
+      ],
+      "relation_examples": [
+        "fix_for",
+        "has_command",
+        "has_followup_criterion",
+        "has_expected_observation"
+      ],
+      "constraint": "Zelfstandig herbruikbaar; geen automatische selectie op basis van signaal."
+    },
+    {
+      "id": "command",
+      "label": "Handelingsinstructie",
+      "content_requirements": [
+        "Gewone naam",
+        "intentie",
+        "concrete instructie",
+        "passende context",
+        "beperkingen",
+        "actor",
+        "menselijke handeling",
+        "bewijsverwachting",
+        "historische alias optioneel"
+      ],
+      "relation_examples": [
+        "command_for",
+        "implements"
+      ],
+      "constraint": "Geen verplichte slashcode of applicatieafhankelijkheid."
+    },
+    {
+      "id": "intervention",
+      "label": "Interventie",
+      "content_requirements": [
+        "Doel",
+        "aanleiding",
+        "actor",
+        "handeling",
+        "voorwaarden",
+        "redenen",
+        "vervolgcontrole",
+        "alternatieven"
+      ],
+      "relation_examples": [
+        "addresses",
+        "has_command",
+        "has_followup_criterion"
+      ],
+      "constraint": "Geen interventie-effect als feit zonder passende waarneming."
+    },
+    {
+      "id": "support",
+      "label": "Ondersteuning en afbouw",
+      "content_requirements": [
+        "Beoogde menselijke handeling",
+        "aard en omvang hulp",
+        "resterende handeling",
+        "aanpassing",
+        "afbouwvoorwaarde",
+        "vervolgtaak"
+      ],
+      "relation_examples": [
+        "scaffolds",
+        "reduces_support_for",
+        "hands_back"
+      ],
+      "constraint": "Geen automatische lineaire afbouw."
+    },
+    {
+      "id": "feedback",
+      "label": "Feedback",
+      "content_requirements": [
+        "Doel",
+        "informatie over uitvoering",
+        "concrete vervolghandeling",
+        "verwerking",
+        "hernieuwde poging"
+      ],
+      "relation_examples": [
+        "addresses",
+        "followed_by"
+      ],
+      "constraint": "Feedbackontvangst is niet feedbackverwerking."
+    },
+    {
+      "id": "workform",
+      "label": "Werkvorm",
+      "content_requirements": [
+        "Doel",
+        "deelnemers",
+        "procespositie",
+        "benodigdheden",
+        "uitvoering",
+        "zichtbare respons",
+        "docentbesluit",
+        "beperkingen"
+      ],
+      "relation_examples": [
+        "implements",
+        "elicits",
+        "can_elicit_evidence_for"
+      ],
+      "constraint": "Bronmodel en eigen fasering behouden."
+    },
+    {
+      "id": "didactic_model",
+      "label": "Didactisch model",
+      "content_requirements": [
+        "Bron",
+        "definitie",
+        "fasen",
+        "functies",
+        "relaties",
+        "rollen",
+        "beslismomenten",
+        "voorwaarden"
+      ],
+      "relation_examples": [
+        "decomposes_into",
+        "grounded_in"
+      ],
+      "constraint": "Geen generieke lesfasering opleggen."
+    },
+    {
+      "id": "assessment",
+      "label": "Beoordeling",
+      "content_requirements": [
+        "Taak",
+        "beoordelingscriteria",
+        "geldige antwoorden",
+        "scorevoorwaarden",
+        "hulpmiddelen",
+        "grenzen"
+      ],
+      "relation_examples": [
+        "assesses",
+        "operationalizes"
+      ],
+      "constraint": "Geen universele beheersingsscore."
+    },
+    {
+      "id": "evidence_design",
+      "label": "Bewijsontwerp",
+      "content_requirements": [
+        "Beoogde claim",
+        "benodigde informatie",
+        "taak",
+        "hulpvoorwaarden",
+        "interval of contextwijziging",
+        "interpretatiegrenzen"
+      ],
+      "relation_examples": [
+        "can_elicit_evidence_for",
+        "tests_retention_of",
+        "tests_transfer_of"
+      ],
+      "constraint": "Geen daadwerkelijk bewijs of leerlinggegevens opslaan in dit ontwerp."
+    },
+    {
+      "id": "configuration",
+      "label": "Onderwijsconfiguratie",
+      "content_requirements": [
+        "Doel",
+        "procespositie",
+        "actoren",
+        "beoogde menselijke handeling",
+        "bijdragen",
+        "grenzen",
+        "bewijsvoorwaarden"
+      ],
+      "relation_examples": [
+        "allocated_to",
+        "preserves",
+        "hands_back"
+      ],
+      "constraint": "Met of zonder AI; beoogde en feitelijke bijdrage apart."
+    },
+    {
+      "id": "definition",
+      "label": "Begripsdefinitie",
+      "content_requirements": [
+        "Gewone naam",
+        "betekenis",
+        "functie",
+        "afbakening",
+        "verwante begrippen",
+        "synoniemen",
+        "toepassingsvoorwaarden"
+      ],
+      "relation_examples": [
+        "contrasts_with",
+        "related_to"
+      ],
+      "constraint": "Geen verplichte kennis van EAI."
+    },
+    {
+      "id": "source",
+      "label": "Bron en onderbouwing",
+      "content_requirements": [
+        "Bronidentiteit",
+        "versie",
+        "passage",
+        "rechten",
+        "ondersteunde bewering",
+        "reikwijdte",
+        "beperkingen"
+      ],
+      "relation_examples": [
+        "supports_claim",
+        "qualifies_claim"
+      ],
+      "constraint": "Geen bronvermelding als vervanging van daadwerkelijke onderbouwing."
+    }
+  ]
+}
