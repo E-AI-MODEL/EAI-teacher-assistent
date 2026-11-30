@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0-candidate",
+  "version": "0.6.0-candidate",
   "taxonomy_version": "0.2.0-candidate",
   "base_quality_profile_version": "0.3.0-candidate",
   "supplementary_profile_version": "0.3.0-candidate",
@@ -143,7 +143,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P03.C05",
@@ -164,7 +166,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P03.C06",
@@ -185,7 +189,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P03.C07",
@@ -211,7 +217,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P03.C08",
@@ -241,7 +249,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P05.C01",
@@ -262,7 +272,9 @@
         "contract_anchor": "configuration",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P05.C02",
@@ -283,7 +295,9 @@
         "contract_anchor": "configuration",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P05.C03",
@@ -304,7 +318,9 @@
         "contract_anchor": "configuration",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P05.C04",
@@ -330,7 +346,9 @@
         "contract_anchor": "configuration",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P05.C05",
@@ -356,7 +374,9 @@
         "contract_anchor": "configuration",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F01.P05.C06",
@@ -382,7 +402,9 @@
         "contract_anchor": "configuration",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F02.P01.C01",
@@ -1084,7 +1106,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P01.C02",
@@ -1105,7 +1129,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P01.C03",
@@ -1126,7 +1152,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P01.C04",
@@ -1147,7 +1175,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P01.C05",
@@ -1168,7 +1198,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P01.C06",
@@ -1189,7 +1221,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P01.C07",
@@ -1210,7 +1244,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P02.C01",
@@ -1236,7 +1272,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P02.C02",
@@ -1262,7 +1300,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P02.C03",
@@ -1288,7 +1328,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P02.C04",
@@ -1314,7 +1356,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P02.C05",
@@ -1340,7 +1384,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P02.C06",
@@ -1366,7 +1412,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P03.C01",
@@ -1387,7 +1435,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P03.C02",
@@ -1408,7 +1458,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P03.C03",
@@ -1429,7 +1481,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P03.C04",
@@ -1450,7 +1504,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P03.C05",
@@ -1471,7 +1527,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P03.C06",
@@ -1497,7 +1555,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P04.C01",
@@ -1523,7 +1583,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P04.C02",
@@ -1549,7 +1611,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P04.C03",
@@ -1575,7 +1639,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P04.C04",
@@ -1601,7 +1667,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P04.C05",
@@ -1627,7 +1695,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P05.C01",
@@ -1653,7 +1723,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P05.C02",
@@ -1679,7 +1751,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P05.C03",
@@ -1705,7 +1779,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P05.C04",
@@ -1731,7 +1807,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P05.C05",
@@ -1757,7 +1835,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P06.C01",
@@ -1783,7 +1863,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P06.C02",
@@ -1809,7 +1891,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P06.C03",
@@ -1835,7 +1919,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P06.C04",
@@ -1861,7 +1947,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P06.C05",
@@ -1887,7 +1975,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P06.C06",
@@ -1913,7 +2003,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F03.P07.C01",
@@ -2485,7 +2577,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P03.C02",
@@ -2506,7 +2600,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P03.C03",
@@ -2527,7 +2623,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P03.C04",
@@ -2548,7 +2646,9 @@
         "contract_anchor": "goal",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P04.C01",
@@ -2569,7 +2669,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P04.C02",
@@ -2590,7 +2692,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P04.C03",
@@ -2611,7 +2715,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P04.C04",
@@ -2632,7 +2738,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P04.C05",
@@ -2653,7 +2761,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F05.P04.C06",
@@ -2674,7 +2784,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P01.C01",
@@ -2954,7 +3066,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P03.C02",
@@ -2975,7 +3089,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P03.C03",
@@ -2996,7 +3112,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P03.C04",
@@ -3017,7 +3135,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P03.C05",
@@ -3038,7 +3158,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P03.C06",
@@ -3059,7 +3181,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P03.C07",
@@ -3080,7 +3204,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P03.C08",
@@ -3101,7 +3227,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P04.C01",
@@ -3122,7 +3250,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P04.C02",
@@ -3143,7 +3273,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P04.C03",
@@ -3164,7 +3296,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P04.C04",
@@ -3185,7 +3319,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P04.C05",
@@ -3206,7 +3342,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F06.P04.C06",
@@ -3227,7 +3365,9 @@
         "contract_anchor": "didactic_model",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P01.C01",
@@ -3248,7 +3388,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P01.C02",
@@ -3269,7 +3411,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P01.C03",
@@ -3290,7 +3434,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P01.C04",
@@ -3317,7 +3463,9 @@
           "reason": "Hardop voordoen maakt de relevante beslissingen in het voorbeeld zichtbaar.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P01.C05",
@@ -3343,7 +3491,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P01.C06",
@@ -3369,7 +3519,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P02.C01",
@@ -3390,7 +3542,9 @@
         "contract_anchor": "task",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P02.C02",
@@ -3411,7 +3565,9 @@
         "contract_anchor": "task",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P02.C03",
@@ -3438,7 +3594,9 @@
           "reason": "Contrast of tegenvoorbeeld vereist een concreet vergelijkingsgeval of algemene uitspraak.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P02.C04",
@@ -3465,7 +3623,9 @@
           "reason": "Contrast of tegenvoorbeeld vereist een concreet vergelijkingsgeval of algemene uitspraak.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P02.C05",
@@ -3492,7 +3652,9 @@
           "reason": "Een geannoteerde uitwerking heeft inhoudelijke toelichtingen bij concrete stappen of keuzes.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P03.C01",
@@ -3744,7 +3906,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P05.C02",
@@ -3771,7 +3935,9 @@
           "reason": "De aard of omvang van hulp moet bij een ondersteuningsvariant concreet veranderen.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P05.C03",
@@ -3798,7 +3964,9 @@
           "reason": "Talige aanpassing vraagt controle van betekenisbehoud en concrete toegankelijkheid.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P05.C04",
@@ -3819,7 +3987,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P05.C05",
@@ -3840,7 +4010,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P05.C06",
@@ -3861,7 +4033,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P06.C01",
@@ -3882,7 +4056,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P06.C02",
@@ -3903,7 +4079,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P06.C03",
@@ -3924,7 +4102,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P06.C04",
@@ -3951,7 +4131,9 @@
           "reason": "Een simulatie heeft een beschreven model en aannames nodig.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P06.C05",
@@ -3998,7 +4180,9 @@
         "contract_anchor": "workform",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F07.P06.C07",
@@ -4025,7 +4209,9 @@
           "reason": "Een interactieve oefening beschrijft de reactie op de eigen invoer.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F08.P01.C01",
@@ -5284,7 +5470,9 @@
         "contract_anchor": "observation_pattern",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F09.P06.C02",
@@ -5305,7 +5493,9 @@
         "contract_anchor": "observation_pattern",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F09.P06.C03",
@@ -5326,7 +5516,9 @@
         "contract_anchor": "observation_pattern",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F09.P06.C04",
@@ -5373,7 +5565,9 @@
         "contract_anchor": "feedback",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F10.P01.C02",
@@ -5415,7 +5609,9 @@
         "contract_anchor": "feedback",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F10.P01.C04",
@@ -5483,7 +5679,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F10.P02.C01",
@@ -6517,7 +6715,9 @@
         "contract_anchor": "evidence_design",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F11.P06.C02",
@@ -6538,7 +6738,9 @@
         "contract_anchor": "evidence_design",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F11.P06.C03",
@@ -6559,7 +6761,9 @@
         "contract_anchor": "evidence_design",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F11.P06.C04",
@@ -6580,7 +6784,9 @@
         "contract_anchor": "evidence_design",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F11.P06.C05",
@@ -6607,7 +6813,9 @@
           "reason": "Een record over aanvullende bewijsbehoefte moet de ontbrekende informatie daadwerkelijk benoemen.",
           "required_state": "value"
         }
-      ]
+      ],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P01.C01",
@@ -6633,7 +6841,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P01.C02",
@@ -6659,7 +6869,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P01.C03",
@@ -6685,7 +6897,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P01.C04",
@@ -6711,7 +6925,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P01.C05",
@@ -6737,7 +6953,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P01.C06",
@@ -6763,7 +6981,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P02.C01",
@@ -6893,7 +7113,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P03.C02",
@@ -6919,7 +7141,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P03.C03",
@@ -6945,7 +7169,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P03.C04",
@@ -6971,7 +7197,9 @@
         "contract_anchor": "microstructure",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P04.C01",
@@ -6992,7 +7220,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P04.C02",
@@ -7013,7 +7243,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P04.C03",
@@ -7034,7 +7266,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P04.C04",
@@ -7055,7 +7289,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P04.C05",
@@ -7076,7 +7312,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P04.C06",
@@ -7097,7 +7335,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P05.C01",
@@ -7118,7 +7358,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P05.C02",
@@ -7139,7 +7381,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P05.C03",
@@ -7160,7 +7404,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F12.P05.C04",
@@ -7181,7 +7427,9 @@
         "contract_anchor": "intervention",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F13.P02.C01",
@@ -7662,7 +7910,9 @@
         "contract_anchor": "source",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F14.P03.C02",
@@ -7804,7 +8054,9 @@
         "contract_anchor": "criterion",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F14.P05.C02",
@@ -7825,7 +8077,9 @@
         "contract_anchor": "criterion",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F14.P05.C03",
@@ -7846,7 +8100,9 @@
         "contract_anchor": "criterion",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F14.P05.C04",
@@ -7867,7 +8123,9 @@
         "contract_anchor": "source",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     },
     {
       "type_id": "F14.P05.C05",
@@ -7888,7 +8146,9 @@
         "contract_anchor": "source",
         "status": "author_proposal"
       },
-      "required_conditional_values": []
+      "required_conditional_values": [],
+      "contract_fit_disposition": "blocked_scope_gap",
+      "contract_fit_review_ref": "supplementary-contract-review.json"
     }
   ],
   "semantic_checks_status": "author_written_not_independently_reviewed",
