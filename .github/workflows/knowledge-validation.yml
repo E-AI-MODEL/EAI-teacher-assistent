@@ -26,6 +26,8 @@ jobs:
         run: |
           python3 --version
           git rev-parse HEAD
+      - name: Resolve all versioned candidate contracts
+        run: python3 engineering/validation/contract_registry.py
       - name: Run existing negative and positive regression tests
         run: python3 -m unittest discover -s engineering/validation -p 'test_*.py' -v
       - name: Validate actual pilot candidate batch
