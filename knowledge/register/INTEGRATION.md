@@ -1,0 +1,18 @@
+# Gezamenlijke integratie van de kennisbank
+
+Kandidaatversie 0.1.0-candidate, 30 november 2026. Gebaseerd op de volledig gecontroleerde combinatie van PR's #7–12 (commit `f30c2c2c13d388fd8bbfffc1fd873ea41d8e5d0f`). Het oorspronkelijke masterregister v0.2, de zes registerbestanden, alle bestaande bronbestanden en de technische Teacher Assistant-lijn blijven ongewijzigd.
+
+## Leesroute
+
+- [Collectie-index](collection-index.json): alle zes verzamelingen, hun bronmanifesten, indexen en afzonderlijke teleenheden.
+- [Bronindex](source-index.json): 88 bronidentiteiten en vijf expliciete aliassen van de proefbatch. Rechten blijven brongebonden.
+- [Recordcategorieën en profielstatus](record-type-profile-status.json): alle 337 recordcategorieën. Negen mappings zijn uitsluitend actief in de bestaande proef; 328 wachten op profieluitwerking en beoordeling. Geen productieactivatie.
+- [Curriculumkoppelingen](curriculum-taxonomy-links.json): 238 doelrecords met bestaande taxonomie-ID's, 42 kandidaatrelaties met behoud van oorspronkelijke relationele betekenis en scope. Geen automatische equivalentie.
+- [Bronlocatorindex](source-locator-taxonomy-index.json): alle 814 bestaande locators, met bronstructuurgebonden zoekroute (475 parent, 256 family) of expliciete openstaande classificatie (83). Geen automatische semantische indeling.
+- [Gezamenlijke curriculumbronnen](../curriculum/sources.json), [edities](../curriculum/views.json), [dekking](../curriculum/coverage.json) en [bovenbouwdekking](../curriculum/upper-secondary/coverage.json).
+
+## Grenzen en vervolg
+
+Een bronlocator, bronsectie, taxonomisch recordtype, kandidaatkennisrecord en toegelaten kennisrecord zijn verschillende dingen. Geen broninhoud verwijderen of stilzwijgend samenvoegen. Geen historische EAI-classificaties, scores, AI-configuraties of softwarevereisten als verplichte voorwaarden voor de onafhankelijke kennisbank.
+
+Deze integratie is niet gereed voor productie. De 328 niet-geactiveerde categorieën vragen expliciete inhoudelijke profielen en subtypespecificaties. Alle bronroutes moeten semantisch worden beoordeeld; gemengde of onduidelijke bronlocators worden niet geforceerd ingedeeld. De historische curriculumdatasets en ruwe bovenbouw- en keuzevaksecties vragen doelnormalisatie; de versiegebonden wettelijke status en cohorttoepasselijkheid blijven afzonderlijk. De 42 vergelijkingsrelaties blijven auteurkandidaten. Onafhankelijke review, bronrechten voor landelijke uitlevering, referentiesets en overdrachtsproef ontbreken. Geen nieuwe losse importbatches vóór beoordeling van de aansluiting.
