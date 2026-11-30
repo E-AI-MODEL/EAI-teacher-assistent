@@ -1,0 +1,23 @@
+{
+  "id": "BWBR0038193:2026-10-01:Artikel6",
+  "source_id": "BWBR0038193:2026-10-01",
+  "source_locator": {
+    "anchor": "Artikel6",
+    "url": "https://wetten.overheid.nl/BWBR0038193/2026-10-01#Artikel6",
+    "html_character_start": 38264,
+    "html_character_end_exclusive": 42105
+  },
+  "source_section_kind": "artikel",
+  "label": "Artikel 6. vaststelling examenprogramma’s beroepsgerichte keuzevakken",
+  "profile_context": null,
+  "programme_candidate": false,
+  "counts": {
+    "tables": 0,
+    "rows": 0
+  },
+  "path": "sections/Artikel6.json",
+  "source_html_fragment": "<div class=\"artikel\" id=\"Artikel6\">\n\n<div class=\"article__header--law artikel\">\n<h4 id=\"C33754271\">Artikel 6. vaststelling examenprogramma’s beroepsgerichte keuzevakken</h4>\n<ul role=\"list\" aria-label=\"Lijst met mogelijke acties voor Artikel 6. vaststelling examenprogramma’s beroepsgerichte keuzevakken.\">\n<li role=\"listitem\" aria-label=\"Actie: Toon relaties in LiDO.\" class=\"action--relations aantallen-lido-onbekend visually-hidden\" data-bwbngid=\"http://wetten.overheid.nl/id/BWBR0038193/2026-10-01/0/Artikel6\"><a href=\"https://wetten.overheid.nl/jci1.3:c:BWBR0038193&amp;artikel=6&amp;z=2026-10-01&amp;g=2026-10-01\" class=\"popuplidorelaties\" data-juriconnectverwijzing=\"jci1.3:c:BWBR0038193&amp;artikel=6&amp;z=2026-10-01&amp;g=2026-10-01\" data-decorator=\"init-modal\" data-handler=\"open-modal\" data-modal=\"popuplidorelaties\"><span>Toon relaties in LiDO</span></a></li>\n<li role=\"listitem\" aria-label=\"Actie: Maak een permanente link.\" class=\"action--permalink\"><a href=\"https://wetten.overheid.nl/jci1.3:c:BWBR0038193&amp;artikel=6&amp;z=2026-10-01&amp;g=2026-10-01\" class=\"popuppermanentelink\" data-juriconnectverwijzing=\"jci1.3:c:BWBR0038193&amp;artikel=6&amp;z=2026-10-01&amp;g=2026-10-01\" data-citeertitel=\"\" data-linktoolurl=\"http://linkeddata.overheid.nl/front/portal/linktool-bwb-verfijnen?ext-id=http%3A%2F%2Fwetten.overheid.nl%2Fid%2FBWBR0038193%2F2026-10-01%2F0%2FArtikel6&amp;geldigheidsdatum=2026-10-01&amp;zichtdatum=2026-10-01\" data-decorator=\"init-modal\" data-handler=\"open-modal\" data-inwerking=\"01-10-2026\" data-modal=\"popuppermanentelink\"><span>Maak een permanente link</span></a></li>\n<li role=\"listitem\" aria-label=\"Actie: Toon wetstechnische informatie.\" class=\"action--version\"><a href=\"https://wetten.overheid.nl/BWBR0038193/2026-10-01/0/Artikel6/informatie\"><span>Toon wetstechnische informatie</span></a></li>\n<li role=\"listitem\" aria-label=\"Actie: Vergelijk met andere versie tekst regeling.\" class=\"action--compare\"><a href=\"https://wetten.overheid.nl/BWBR0038193/2026-10-01/0/Artikel6\" data-decorator=\"init-modal\" data-handler=\"open-modal\" data-modal=\"popupvergelijken\" data-inwerking=\"01-10-2026\" data-hashfragmentid=\"Artikel6\" data-bwb-id=\"BWBR0038193\" data-iwt-datum=\"2016-08-01\" data-toestand-id=\"2026-10-01\" data-volgnummer=\"0\" class=\"popupvergelijken\" data-label-id=\"13643824\"><span>...</span></a></li>\n<li role=\"listitem\" aria-label=\"Actie: Druk het regelingonderdeel af.\" class=\"action--print\"><a href=\"https://wetten.overheid.nl/BWBR0038193/2026-10-01/0/Artikel6\" class=\"popupafdrukken\" data-decorator=\"init-modal\" data-handler=\"open-modal\" data-modal=\"popupafdrukken\"><span>Druk het regelingonderdeel af</span></a></li>\n<li role=\"listitem\" aria-label=\"Actie: Sla het regelingonderdeel op.\" class=\"action--download\"><a href=\"https://wetten.overheid.nl/BWBR0038193/2026-10-01/0/Artikel6\" class=\"popupexporteren\" data-decorator=\"init-modal\" data-handler=\"open-modal\" data-modal=\"popupexporteren\"><span>Sla het regelingonderdeel op</span></a></li>\n</ul>\n</div>\n\n<p class=\"al\">De examenprogramma’s van de beroepsgerichte keuzevakken worden vastgesteld zoals aangegeven\nin <a href=\"https://wetten.overheid.nl/BWBR0038193/2026-10-01#Bijlage3\">bijlage 3</a>.</p>\n</div>\n\n",
+  "table_projection": [],
+  "extraction_status": "source_fragment_with_structural_projection",
+  "semantic_status": "not_reviewed"
+}

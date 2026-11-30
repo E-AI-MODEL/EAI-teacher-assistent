@@ -1,0 +1,23 @@
+{
+  "id": "BWBR0038193:2026-10-01:regulation-preamble",
+  "source_id": "BWBR0038193:2026-10-01",
+  "source_locator": {
+    "anchor": null,
+    "url": "https://wetten.overheid.nl/BWBR0038193/2026-10-01",
+    "html_character_start": 6974,
+    "html_character_end_exclusive": 7064
+  },
+  "source_section_kind": "preamble",
+  "label": "",
+  "profile_context": null,
+  "programme_candidate": false,
+  "counts": {
+    "tables": 0,
+    "rows": 0
+  },
+  "path": "sections/regulation-preamble.json",
+  "source_html_fragment": "<div class=\"regeling-tekst\">\n\n",
+  "table_projection": [],
+  "extraction_status": "source_fragment_with_structural_projection",
+  "semantic_status": "not_reviewed"
+}

@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "source_sections": 11,
+    "semantic_divisions": 10,
+    "articles": 10,
+    "annexes": 0,
+    "divisions": 0,
+    "table_bearing_programme_candidates": 0,
+    "tables": 0,
+    "rows": 0,
+    "cells": 0
+  },
+  "checks": {
+    "source_region_contiguous": true,
+    "unique_ids": true,
+    "unique_paths": true,
+    "table_count_matches_source": true,
+    "row_count_matches_source": true,
+    "parse_warnings": []
+  },
+  "source_html_length": 7547874,
+  "regulation_region_length": 50277,
+  "normalized_html_length": 38493,
+  "source_markdown_length": 480479,
+  "markdown_heading_count": 227,
+  "source_status_code": 200,
+  "source_last_modified": "2026-10-07",
+  "notes": "The markdown heading count is a cross-check, not an independently validated semantic programme count."
+}
