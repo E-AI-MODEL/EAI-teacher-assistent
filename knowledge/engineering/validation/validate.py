@@ -2,11 +2,13 @@
 import argparse
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 BAD = {'todo', 'tbd', 'nvt', 'n.v.t', 'unknown', 'onbekend', 'missing',
        'ontbreekt', 'nader in te vullen', 'diverse voorbeelden',
        'passende interventie', 'controleer begrip', 'niet van toepassing'}
+BAD_REASONS = BAD | {'niet nodig', 'geen reden', 'geen toelichting', 'nvt want nvt'}
 DIMENSIONS = {'structure', 'source_fidelity', 'subject_matter', 'didactic_fit',
               'relationship_validity', 'evidence_scope', 'rights', 'portability'}
 REF_FIELDS = {'probe_refs', 'signal_refs', 'fix_refs', 'instruction_refs',
@@ -15,12 +17,21 @@ REF_FIELDS = {'probe_refs', 'signal_refs', 'fix_refs', 'instruction_refs',
               'assessment_ref', 'model_ref', 'feedback_refs'}
 
 
+def normalized_placeholder(x):
+    normalized = ' '.join(unicodedata.normalize('NFKC', x).casefold().split())
+    return re.sub(r'^[\W_]+|[\W_]+$', '', normalized)
+
+
 def meaningful(x):
     if isinstance(x, str):
-        return bool(x.strip()) and x.strip().lower().rstrip('.') not in BAD
+        return bool(x.strip()) and normalized_placeholder(x) not in BAD
     if isinstance(x, (list, dict)):
         return bool(x) and all(meaningful(v) for v in (x.values() if isinstance(x, dict) else x))
     return x is not None and isinstance(x, (int, float, bool))
+
+
+def meaningful_reason(x):
+    return isinstance(x, str) and meaningful(x) and normalized_placeholder(x) not in BAD_REASONS
 
 
 def check(batch, profiles, families, relations, facets, active):
@@ -94,7 +105,7 @@ def check(batch, profiles, families, relations, facets, active):
                 err(rid, f'conditional field {key} lacks state')
             elif value.get('status') == 'value' and meaningful(value.get('value')):
                 counts['conditional_values'] += 1
-            elif value.get('status') == 'not_applicable' and isinstance(value.get('reason'), str) and meaningful(value['reason']):
+            elif value.get('status') == 'not_applicable' and meaningful_reason(value.get('reason')):
                 counts['not_applicable'] += 1
             else:
                 err(rid, f'conditional field {key} is incomplete or lacks reason')
