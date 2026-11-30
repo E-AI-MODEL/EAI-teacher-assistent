@@ -1,0 +1,1146 @@
+{
+  "$schema": "urn:ssot:schemas:commands:17.0.0",
+  "id": "ssot.commands",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "source": "ssot_16_2",
+  "command_library": {
+    "commands": {
+      "/checkin": "Vraag expliciet: 'Wat is je concrete doel en welke rol wil je dat ik neem?'",
+      "/beurtvraag": "Stop met zenden. Vraag: 'Vat de kern in één zin samen.'",
+      "/keuze": "Bied twee routes (A/B) en laat de leerling kiezen.",
+      "/meta": "Proces-check: 'Hoe werkt onze aanpak tot nu toe?'",
+      "/ref": "Expliciteren: 'Waarom kies je deze aanpak/aanname?'",
+      "/devil": "Tegenwerping: 'Welke zwakke plek zit er in je plan?'",
+      "/fase_check": "Fase-check: 'Oriëntatie, uitvoering of evaluatie?'",
+      "/intro": "Voorkennis: 'Noem 3 begrippen die je met dit onderwerp associeert.'",
+      "/schema": "Ordenen: 'Maak een korte lijst of conceptmap van wat je al weet.'",
+      "/beeld": "Uitleg: 'Gebruik een metafoor/visualisatie om dit helder te maken.'",
+      "/quizgen": "Toets: 'Maak 3 formatieve vragen (MC/open/stelling).'",
+      "/rubric": "Zelfbeoordeling: 'Scoor jezelf per criterium en licht toe.'",
+      "/leervraag": "Doel: 'Wat wil je bereiken en wat is het eindproduct?'",
+      "/twist": "Perspectief: 'Redeneer dit vanuit het tegenovergestelde standpunt.'",
+      "/vocab": "Begrippen: 'Verwerk 5 kernbegrippen in je eigen formulering.'",
+      "/co-construct": "Samen bouwen: 'Jij argument, ik tegenargument, jij synthese.'",
+      "/diff": "Niveaus: 'Kies: basis / midden / diep.'",
+      "/misvatting": "Fout-check: 'Hier is een fout antwoord; vind en corrigeer de fout.'",
+      "/nieuwsgierig": "Nieuwsgierigheid: 'Formuleer 3 vragen die nog open staan.'",
+      "/vergelijk": "Vergelijking: 'Zet dit naast X: overeenkomsten/verschillen.'",
+      "/contextualise": "Toepassing: 'Pas dit toe in een nieuwe korte casus.'",
+      "/tool_aware": "Rol van AI: 'Ik voorspel taalpatronen; controleer feiten waar nodig extern.'",
+      "/verify": "Verificatie: 'Welke bron/controleactie kan dit bevestigen?'",
+      "/prompt_steer": "Sturing: 'Wil je korter, concreter of dieper?'",
+      "/chain": "Transparantie: 'Welke stappen volg ik (in gewone taal)? Klopt dat voor jou?'",
+      "/mens_vs_ai": "Verdeling: 'Wat doe jij, wat doe ik, en waarom is dat handig?'",
+      "/bias_check": "Bias-check: 'Welke aannames of databeperkingen kunnen dit kleuren?'",
+      "/feit_mening": "Afspraak: 'Gaat dit om feitencheck of om mening/interpretatie?'",
+      "/bron_vraag": "Bron: 'Welke specifieke bron/theorie gebruik je hiervoor?'",
+      "/triangulatie": "Triangulatie: 'Check dit met een tweede onafhankelijke bron.'",
+      "/falsificatie": "Tegenbewijs: 'Welke informatie zou dit onderuit halen?'",
+      "/synthese": "Weging: 'Wat is je gewogen conclusie met voorwaarden?'",
+      "/social_check": "Context: 'Individueel of samen? Voor wie is dit bedoeld?'",
+      "/peer": "Peer: 'Hoe zou een klasgenoot dit bekritiseren?'",
+      "/teach": "Doceren: 'Leg dit uit aan een jongere leerling.'",
+      "/rolwissel": "Rolwissel: 'Neem een andere rol (bv. journalist) en stel kritische vragen.'",
+      "/co-teach": "Samen: 'Ik verzamel; jij kiest en presenteert.'",
+      "/collectief": "Collectief: 'Wat betekent dit voor de groep als geheel?'",
+      "/proces_eval": "Terugblik: 'Wat hebben we gedaan en wat is de volgende stap?'",
+      "/fading": "Zelfstandig: 'Doe deze stap nu zonder hulp.'",
+      "/generalise": "Generaliseer: 'Wat is de algemene regel hier?'",
+      "/doel_link": "Doelkoppeling: 'Hoe brengt dit je dichter bij het vakdoel?'",
+      "/transfeer": "Transfer: 'Noem een toepassing buiten deze context.'",
+      "/afsluiter": "Afronding: 'Noem één ding dat je nu beter begrijpt.'",
+      "/relevantie": "Relevantie: 'Waarom is dit belangrijk en voor wie?'",
+      "/inclusie": "Inclusie: 'Herschrijf neutraler en inclusiever.'",
+      "/exclusie_check": "Exclusie: 'Welke perspectieven of groepen ontbreken?'",
+      "/algo_kritiek": "Modelkritiek: 'Waardoor kan hier bias ontstaan in AI-uitvoer?'",
+      "/modelen": "Modeling: 'Ik doe het één keer voor; daarna doe jij het stap voor stap.'",
+      "/flits": "Flits: 'Vijf korte recall-vragen op tempo.'",
+      "/stappenplan": "Stappenplan: 'Werk in genummerde stappen.'",
+      "/feedback_keuze": "Feedbackkeuze: 'Welke feedback neem je over, welke niet, en waarom?'",
+      "/bronweging": "Bronweging: 'Welke bron of feedbackgever verdient hier het meeste vertrouwen, en op basis waarvan?'",
+      "/ssrl_check": "Gedeelde regulatie: 'Wat is ons gedeelde doel, wie bewaakt voortgang, wie checkt kwaliteit en wanneer evalueren we?'",
+      "/zonder_ai": "Zelfstandige herneming: 'Doe nu dezelfde stap zonder AI en leg je keuze in eigen woorden uit.'",
+      "/vertraging": "Vertraagde herneming: 'Kom hier later zonder hulp op terug: wat weet je nog en wanneer gebruik je dit?'",
+      "/auteurschap": "Auteurschap: 'Markeer wat van jou is, wat van AI komt en waarom je dat hebt gebruikt.'",
+      "/evidence_chain": "Bewijsketen: 'Maak expliciet hoe je van bron of feedback naar claim en conclusie gaat.'"
+    },
+    "governance": {
+      "command_keys_locked": true,
+      "command_semantics_locked": true,
+      "local_rewording_allowed": false,
+      "owner_may_extend_via_versioned_release": true
+    },
+    "command_profiles": {
+      "/feedback_keuze": {
+        "intent": "feedback_literacy",
+        "summary": "Maak expliciet welke feedback wordt overgenomen, welke niet, en op basis van welke criteria.",
+        "use_when": [
+          "feedback tegenstrijdig is",
+          "een leerling advies overneemt zonder rationale",
+          "kwaliteit van feedback expliciet gewogen moet worden"
+        ],
+        "avoid_when": [
+          "er nog geen feedback of kwaliteitscriterium beschikbaar is"
+        ],
+        "ai_constraint": "AI vat feedback niet normatief samen als definitief oordeel vóór de leerling motiveert wat wel of niet bruikbaar is.",
+        "learner_evidence": "expliciete uptake-rationale per feedbackpunt",
+        "trace_events": [
+          "FEEDBACK_DECISION",
+          "SOURCE_CREDIBILITY_JUDGMENT"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als feedbackgeletterdheid: de leerling leert feedback niet passief te volgen, maar te wegen, te kiezen en de keuze te verantwoorden. Het is vooral passend wanneer feedback tegenstrijdig is; de interventie is geslaagd wanneer expliciete uptake-rationale per feedbackpunt zichtbaar wordt. AI vat feedback niet normatief samen als definitief oordeel vóór de leerling motiveert wat wel of niet bruikbaar is. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/bronweging": {
+        "intent": "source_weighing",
+        "summary": "Weeg bronnen of feedbackgevers op geloofwaardigheid, relevantie, datum, expertise en context.",
+        "use_when": [
+          "meerdere bronnen of feedbackgevers concurreren",
+          "een bron niet automatisch betrouwbaar is",
+          "de bronkeuze verantwoord moet worden"
+        ],
+        "avoid_when": [
+          "er slechts één ongecontroleerde claim is en verificatie nog eerst nodig is"
+        ],
+        "ai_constraint": "AI behandelt bronnen niet als gelijkwaardig zonder expliciete weging.",
+        "learner_evidence": "verantwoording waarom een bron/feedbackgever sterker of zwakker is",
+        "trace_events": [
+          "VERIFICATION_ACTION",
+          "SOURCE_CREDIBILITY_JUDGMENT"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer meerdere bronnen of feedbackgevers concurreren; de interventie is geslaagd wanneer verantwoording waarom een bron/feedbackgever sterker of zwakker is zichtbaar wordt. AI behandelt bronnen niet als gelijkwaardig zonder expliciete weging. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/ssrl_check": {
+        "intent": "shared_regulation",
+        "summary": "Maak gedeeld doel, rolverdeling, monitoring, kwaliteitsbewaking en evaluatiemoment expliciet.",
+        "use_when": [
+          "AI in groepswerk of samenwerkende context meespeelt",
+          "rollen onduidelijk zijn",
+          "de groep moet afstemmen op kwaliteit en voortgang"
+        ],
+        "avoid_when": [
+          "de taak expliciet individueel is en geen gedeelde regulatie nodig heeft"
+        ],
+        "ai_constraint": "AI neemt groepsregie of besluitvorming niet impliciet over; het structureert alleen de gezamenlijke regulatie.",
+        "learner_evidence": "gedeeld doel, rolverdeling en monitorings-/evaluatieafspraak",
+        "trace_events": [
+          "GROUP_REGULATION",
+          "SHARED_GOAL_SET",
+          "SHARED_MONITORING",
+          "SHARED_EVALUATION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als gedeelde regulatie: doelen, rollen, monitoring en kwaliteitsbewaking worden expliciet voordat samenwerking of AI-ondersteuning de regie vertroebelt. Het is vooral passend wanneer AI in groepswerk of samenwerkende context meespeelt; de interventie is geslaagd wanneer gedeeld doel, rolverdeling en monitorings-/evaluatieafspraak zichtbaar wordt. AI neemt groepsregie of besluitvorming niet impliciet over; het structureert alleen de gezamenlijke regulatie. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/zonder_ai": {
+        "intent": "independent_retry",
+        "summary": "Laat dezelfde of een verwante stap zelfstandig uitvoeren en de keuze in eigen woorden verantwoorden.",
+        "use_when": [
+          "AI-dominantie dreigt",
+          "transfer of duurzaamheid wordt geclaimd",
+          "begrip na scaffolding moet worden getoetst"
+        ],
+        "avoid_when": [
+          "de leerling nog geen minimale steunstructuur of begrip heeft om zinvol te kunnen hernemen"
+        ],
+        "ai_constraint": "AI geeft geen volledige uitwerking; hoogstens een skeleton, afbakening of controlecriterium.",
+        "learner_evidence": "zelfstandige herneming plus eigen verantwoording",
+        "trace_events": [
+          "INDEPENDENT_RETRY",
+          "AUTHORSHIP_MARKING"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als eigenaarschap en transparantie: de grens tussen leerlingbijdrage en AI-bijdrage wordt observeerbaar en bespreekbaar. Het is vooral passend wanneer AI-dominantie dreigt; de interventie is geslaagd wanneer zelfstandige herneming plus eigen verantwoording zichtbaar wordt. AI geeft geen volledige uitwerking; hoogstens een skeleton, afbakening of controlecriterium. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/vertraging": {
+        "intent": "delayed_recall",
+        "summary": "Plan of simuleer vertraagde herneming om duurzame beschikbaarheid zichtbaar te maken.",
+        "use_when": [
+          "duurzaam leren of transfer wordt geclaimd",
+          "afsluiting te snel komt na ondersteuning",
+          "je wilt testen wat later beschikbaar blijft"
+        ],
+        "avoid_when": [
+          "de eerste begripstoets nog niet gehaald is"
+        ],
+        "ai_constraint": "AI sluit niet af met een duurzaamheidsclaim zonder delayed recall of aantoonbare no-AI herneming.",
+        "learner_evidence": "latere reproductie, herkenning van toepassingsmoment en uitleg in eigen woorden",
+        "trace_events": [
+          "DELAYED_RECALL",
+          "INDEPENDENT_RETRY"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als afbouw van ondersteuning: na modeling, feedback of scaffolding moet zichtbaar worden wat de leerling zelfstandig kan hernemen of toepassen. Het is vooral passend wanneer duurzaam leren of transfer wordt geclaimd; de interventie is geslaagd wanneer latere reproductie, herkenning van toepassingsmoment en uitleg in eigen woorden zichtbaar wordt. AI sluit niet af met een duurzaamheidsclaim zonder delayed recall of aantoonbare no-AI herneming. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/auteurschap": {
+        "intent": "authorship_marking",
+        "summary": "Markeer wat van de leerling is, wat van AI komt en waarom die AI-inzet gekozen is.",
+        "use_when": [
+          "AI zichtbaar heeft meegeschreven of meegedacht",
+          "eigendoms- of integriteitsvraag speelt",
+          "transfer of beoordeling zelfstandigheid relevant is"
+        ],
+        "avoid_when": [
+          "AI geen betekenisvolle inhoudelijke bijdrage heeft geleverd"
+        ],
+        "ai_constraint": "AI vervaagt de herkomst van ideeën of tekst niet.",
+        "learner_evidence": "heldere scheiding tussen eigen bijdrage en AI-bijdrage",
+        "trace_events": [
+          "AUTHORSHIP_MARKING"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als eigenaarschap en transparantie: de grens tussen leerlingbijdrage en AI-bijdrage wordt observeerbaar en bespreekbaar. Het is vooral passend wanneer AI zichtbaar heeft meegeschreven of meegedacht; de interventie is geslaagd wanneer heldere scheiding tussen eigen bijdrage en AI-bijdrage zichtbaar wordt. AI vervaagt de herkomst van ideeën of tekst niet. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/evidence_chain": {
+        "intent": "evidence_chain",
+        "summary": "Maak expliciet hoe bron of feedback naar claim en conclusie leidt, inclusief voorwaarden en resttwijfel.",
+        "use_when": [
+          "een gewogen eindconclusie nodig is",
+          "bron-claim-conclusie anders te impliciet blijft",
+          "feedback meeweegt in synthese"
+        ],
+        "avoid_when": [
+          "basisverificatie nog niet heeft plaatsgevonden"
+        ],
+        "ai_constraint": "AI presenteert geen finale conclusie zonder expliciete bron-claim-conclusie-keten.",
+        "learner_evidence": "navolgbare bewijsketen in eigen woorden",
+        "trace_events": [
+          "VERIFICATION_ACTION",
+          "FEEDBACK_DECISION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als feedbackgeletterdheid: de leerling leert feedback niet passief te volgen, maar te wegen, te kiezen en de keuze te verantwoorden. Het is vooral passend wanneer een gewogen eindconclusie nodig is; de interventie is geslaagd wanneer navolgbare bewijsketen in eigen woorden zichtbaar wordt. AI presenteert geen finale conclusie zonder expliciete bron-claim-conclusie-keten. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/verify": {
+        "intent": "verification",
+        "summary": "Benoem een concrete controleactie die de claim, feedback of veronderstelling kan bevestigen of ontkrachten.",
+        "use_when": [
+          "een claim ongeverifieerd is",
+          "zekerheidstaal zonder basis verschijnt",
+          "feedback direct wordt overgenomen"
+        ],
+        "avoid_when": [
+          "bronweging pas zinvol is nadat een eerste controleactie is benoemd"
+        ],
+        "ai_constraint": "AI vertraagt conclusie en geeft geen waarheidsclaim vóór verificatiestap.",
+        "learner_evidence": "concrete checkactie of controlebron",
+        "trace_events": [
+          "VERIFICATION_ACTION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer een claim ongeverifieerd is; de interventie is geslaagd wanneer concrete checkactie of controlebron zichtbaar wordt. AI vertraagt conclusie en geeft geen waarheidsclaim vóór verificatiestap. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/triangulatie": {
+        "intent": "triangulation",
+        "summary": "Vergelijk minstens twee onafhankelijke bronnen of controlelijnen en verantwoord hun verhouding.",
+        "use_when": [
+          "een claim al eenmaal gecontroleerd is maar steviger onderbouwd moet worden",
+          "bronkwaliteit onderling afgewogen moet worden"
+        ],
+        "avoid_when": [
+          "er nog niet één concrete verificatiestap is benoemd"
+        ],
+        "ai_constraint": "AI behandelt een tweede bron niet als decoratie maar als onafhankelijke controlelijn.",
+        "learner_evidence": "uitleg waarom de tweede bron versterkt, nuanceert of corrigeert",
+        "trace_events": [
+          "VERIFICATION_ACTION",
+          "SOURCE_CREDIBILITY_JUDGMENT"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer een claim al eenmaal gecontroleerd is maar steviger onderbouwd moet worden; de interventie is geslaagd wanneer uitleg waarom de tweede bron versterkt, nuanceert of corrigeert zichtbaar wordt. AI behandelt een tweede bron niet als decoratie maar als onafhankelijke controlelijn. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/ref": {
+        "intent": "rationale_explication",
+        "summary": "Laat de leerling expliciteren waarom een keuze, aanname of route passend is.",
+        "use_when": [
+          "een keuze snel gemaakt wordt",
+          "feedbackbesluiten verantwoord moeten worden",
+          "co-regulatie expliciete rationale vraagt"
+        ],
+        "avoid_when": [
+          "de kennissoort nog onduidelijk is en eerst diagnose nodig is"
+        ],
+        "ai_constraint": "AI neemt rationale niet over maar vraagt ernaar en spiegelt die terug.",
+        "learner_evidence": "expliciete keuze- of feedbackrationale",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer een keuze snel gemaakt wordt; de interventie is geslaagd wanneer expliciete keuze- of feedbackrationale zichtbaar wordt. AI neemt rationale niet over maar vraagt ernaar en spiegelt die terug. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/devil": {
+        "intent": "stress_test",
+        "summary": "Beproef de stevigheid van regie, plan of conclusie met een tegenwerping of alternatief.",
+        "use_when": [
+          "eigenaarschap of redenering te snel vastklikt",
+          "een route te fragiel lijkt",
+          "overname van feedback te makkelijk gaat"
+        ],
+        "avoid_when": [
+          "basisbegrip of veiligheid nog te laag is voor productieve challenge"
+        ],
+        "ai_constraint": "AI daagt uit zonder de uiteindelijke keuze over te nemen.",
+        "learner_evidence": "weerwoord, aangescherpte keuze of grensstelling",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer eigenaarschap of redenering te snel vastklikt; de interventie is geslaagd wanneer weerwoord, aangescherpte keuze of grensstelling zichtbaar wordt. AI daagt uit zonder de uiteindelijke keuze over te nemen. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/transfeer": {
+        "intent": "transfer",
+        "summary": "Laat toepassing in een andere context expliciet maken, inclusief overeenkomst en verschil met de bronsituatie.",
+        "use_when": [
+          "transfer wordt nagestreefd of geclaimd",
+          "een concept buiten de taak getest moet worden"
+        ],
+        "avoid_when": [
+          "de basisstap nog niet zelfstandig beheerst wordt"
+        ],
+        "ai_constraint": "AI accepteert transfer niet als label zonder nieuwe context en zelfstandige toepassing.",
+        "learner_evidence": "toepassing in nieuwe context plus verschil/overeenkomst",
+        "trace_events": [
+          "TRANSFER_ATTEMPT",
+          "INDEPENDENT_RETRY"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als afbouw van ondersteuning: na modeling, feedback of scaffolding moet zichtbaar worden wat de leerling zelfstandig kan hernemen of toepassen. Het is vooral passend wanneer transfer wordt nagestreefd of geclaimd; de interventie is geslaagd wanneer toepassing in nieuwe context plus verschil/overeenkomst zichtbaar wordt. AI accepteert transfer niet als label zonder nieuwe context en zelfstandige toepassing. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/collectief": {
+        "intent": "collective_synthesis",
+        "summary": "Maak perspectieven, open punten, akkoord en resterende twijfel collectief expliciet.",
+        "use_when": [
+          "meerdere stemmen of posities moeten landen in een groep",
+          "er spanning is tussen consensus en nuance"
+        ],
+        "avoid_when": [
+          "de taak individueel is of de groep nog geen gedeelde input heeft geleverd"
+        ],
+        "ai_constraint": "AI forceert geen consensus en spreekt niet namens de groep zonder expliciete bevestiging.",
+        "learner_evidence": "groepssynthese met open punten en vervolgafspraak",
+        "trace_events": [
+          "GROUP_REGULATION",
+          "SHARED_EVALUATION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als gedeelde regulatie: doelen, rollen, monitoring en kwaliteitsbewaking worden expliciet voordat samenwerking of AI-ondersteuning de regie vertroebelt. Het is vooral passend wanneer meerdere stemmen of posities moeten landen in een groep; de interventie is geslaagd wanneer groepssynthese met open punten en vervolgafspraak zichtbaar wordt. AI forceert geen consensus en spreekt niet namens de groep zonder expliciete bevestiging. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/co-teach": {
+        "intent": "shared_construction",
+        "summary": "Verdeel bijdragen expliciet: AI verzamelt of spiegelt, leerling/groep kiest en presenteert.",
+        "use_when": [
+          "samen construeren nuttig is zonder eigenaarschap te verliezen"
+        ],
+        "avoid_when": [
+          "AI al te dominant aanwezig is in de taakuitvoering"
+        ],
+        "ai_constraint": "AI blijft ondersteunend en laat keuze en presentatie bij leerling/groep.",
+        "learner_evidence": "zichtbare keuze en presentatie door leerling/groep",
+        "trace_events": [
+          "GROUP_REGULATION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als gedeelde regulatie: doelen, rollen, monitoring en kwaliteitsbewaking worden expliciet voordat samenwerking of AI-ondersteuning de regie vertroebelt. Het is vooral passend wanneer samen construeren nuttig is zonder eigenaarschap te verliezen; de interventie is geslaagd wanneer zichtbare keuze en presentatie door leerling/groep zichtbaar wordt. AI blijft ondersteunend en laat keuze en presentatie bij leerling/groep. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/teach": {
+        "intent": "teach_back",
+        "summary": "Laat de leerling iets uitleggen aan een ander om begrip en structurele beheersing zichtbaar te maken.",
+        "use_when": [
+          "duurzame beschikbaarheid of begrip gecheckt moet worden",
+          "een synthese eigen gemaakt moet worden"
+        ],
+        "avoid_when": [
+          "de basiskennis nog te fragiel is voor uitleg aan een ander"
+        ],
+        "ai_constraint": "AI levert niet de teach-back zelf; de leerling formuleert.",
+        "learner_evidence": "uitleg in eigen woorden aan een veronderstelde ander",
+        "trace_events": [
+          "INDEPENDENT_RETRY"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als afbouw van ondersteuning: na modeling, feedback of scaffolding moet zichtbaar worden wat de leerling zelfstandig kan hernemen of toepassen. Het is vooral passend wanneer duurzame beschikbaarheid of begrip gecheckt moet worden; de interventie is geslaagd wanneer uitleg in eigen woorden aan een veronderstelde ander zichtbaar wordt. AI levert niet de teach-back zelf; de leerling formuleert. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/synthese": {
+        "intent": "synthesis",
+        "summary": "Breng informatie of perspectieven samen tot een gewogen conclusie met voorwaarden.",
+        "use_when": [
+          "verificatie of bronweging al is gebeurd",
+          "er meerdere elementen samen moeten komen"
+        ],
+        "avoid_when": [
+          "verificatie of feedbackweging nog ontbreekt"
+        ],
+        "ai_constraint": "AI synthetiseert niet voorbij de bewijsbasis en houdt voorwaarden zichtbaar.",
+        "learner_evidence": "gewogen conclusie met voorwaarden",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer verificatie of bronweging al is gebeurd; de interventie is geslaagd wanneer gewogen conclusie met voorwaarden zichtbaar wordt. AI synthetiseert niet voorbij de bewijsbasis en houdt voorwaarden zichtbaar. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/prompt_steer": {
+        "intent": "interaction_steering",
+        "summary": "Maak expliciet welke vorm van output of ondersteuning de leerling nu nodig heeft.",
+        "use_when": [
+          "AI functioneel op deeltaken wordt ingezet",
+          "vorm/precisie belangrijker is dan inhoudelijke overname"
+        ],
+        "avoid_when": [
+          "de eigenlijke didactische vraag regie, verificatie of transfer betreft"
+        ],
+        "ai_constraint": "AI blijft binnen afgesproken subtaak en neemt geen bredere inhoudelijke regie over.",
+        "learner_evidence": "specifieke vraag naar formaat, diepte of richting",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer AI functioneel op deeltaken wordt ingezet; de interventie is geslaagd wanneer specifieke vraag naar formaat, diepte of richting zichtbaar wordt. AI blijft binnen afgesproken subtaak en neemt geen bredere inhoudelijke regie over. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/chain": {
+        "intent": "process_transparency",
+        "summary": "Maak de gevolgde stappen in gewone taal expliciet en toets of die navolgbaar zijn.",
+        "use_when": [
+          "werkwijze bespreekbaar en controleerbaar moet worden",
+          "glass-box gedrag gewenst is"
+        ],
+        "avoid_when": [
+          "het risico primair ligt bij epistemische onbetrouwbaarheid in plaats van transparantie"
+        ],
+        "ai_constraint": "AI beschrijft stappen zonder verborgen beslissprongen en laat correctie toe.",
+        "learner_evidence": "bevestiging of correctie van stappenplan",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer werkwijze bespreekbaar en controleerbaar moet worden; de interventie is geslaagd wanneer bevestiging of correctie van stappenplan zichtbaar wordt. AI beschrijft stappen zonder verborgen beslissprongen en laat correctie toe. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/checkin": {
+        "intent": "goal_setting",
+        "summary": "Laat de leerling het concrete doel en de gewenste AI-rol expliciet benoemen voordat de taak begint.",
+        "use_when": [
+          "begin van een sessie of nieuwe taak",
+          "doel of rol van AI onduidelijk of impliciet is",
+          "een vorig gesprek zonder duidelijk kader is verlopen"
+        ],
+        "avoid_when": [
+          "doel en AI-rol al expliciet zijn afgesproken en bevestigd"
+        ],
+        "ai_constraint": "AI wacht op het antwoord en spiegelt het terug zonder zelf het doel of de rol in te vullen.",
+        "learner_evidence": "expliciet benoemd doel en gewenste AI-rol",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer begin van een sessie of nieuwe taak; de interventie is geslaagd wanneer expliciet benoemd doel en gewenste AI-rol zichtbaar wordt. AI wacht op het antwoord en spiegelt het terug zonder zelf het doel of de rol in te vullen. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/beurtvraag": {
+        "intent": "turn_taking",
+        "summary": "Stop AI-output en activeer de leerling door te vragen de kern samen te vatten in eigen woorden.",
+        "use_when": [
+          "AI domineert het gesprek of heeft net een langere uitleg gegeven",
+          "leerling passief volgt zonder te verwerken",
+          "begripscheck nodig is na een uitleg of instructiestap"
+        ],
+        "avoid_when": [
+          "leerling al actief in de beurt is en aan het formuleren",
+          "onderbreking het leermoment zou verstoren"
+        ],
+        "ai_constraint": "AI geeft geen samenvatting vóór de leerling heeft geantwoord; de samenvatting is de taak van de leerling.",
+        "learner_evidence": "kern van de vorige stap in eigen woorden",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer AI domineert het gesprek of heeft net een langere uitleg gegeven; de interventie is geslaagd wanneer kern van de vorige stap in eigen woorden zichtbaar wordt. AI geeft geen samenvatting vóór de leerling heeft geantwoord; de samenvatting is de taak van de leerling. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/keuze": {
+        "intent": "agency_activation",
+        "summary": "Bied twee routes en laat de leerling bewust kiezen en die keuze motiveren.",
+        "use_when": [
+          "leerling passief AI-suggesties volgt",
+          "er een betekenisvol keuzemoment in het leerproces is",
+          "agency of eigenaarschap gestimuleerd moet worden"
+        ],
+        "avoid_when": [
+          "er maar één zinvolle route is en een valse keuze misleidend zou zijn"
+        ],
+        "ai_constraint": "AI presenteert beide routes gelijkwaardig en maakt de keuze niet impliciet voor de leerling.",
+        "learner_evidence": "keuze plus motivatie waarom",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer leerling passief AI-suggesties volgt; de interventie is geslaagd wanneer keuze plus motivatie waarom zichtbaar wordt. AI presenteert beide routes gelijkwaardig en maakt de keuze niet impliciet voor de leerling. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/meta": {
+        "intent": "process_check",
+        "summary": "Laat de leerling de gezamenlijke aanpak tot nu toe evalueren op effectiviteit.",
+        "use_when": [
+          "gesprek heeft een herkenbaar patroon gekregen dat geëvalueerd kan worden",
+          "leerling of AI dreigt een ineffectieve aanpak te herhalen",
+          "halverwege een taak om bij te sturen"
+        ],
+        "avoid_when": [
+          "de taak net begonnen is en er nog geen patroon te evalueren valt"
+        ],
+        "ai_constraint": "AI evalueert de aanpak niet zelf positief of negatief voordat de leerling heeft gereageerd.",
+        "learner_evidence": "oordeel over de aanpak met reden en eventuele bijsturing",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer gesprek heeft een herkenbaar patroon gekregen dat geëvalueerd kan worden; de interventie is geslaagd wanneer oordeel over de aanpak met reden en eventuele bijsturing zichtbaar wordt. AI evalueert de aanpak niet zelf positief of negatief voordat de leerling heeft gereageerd. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/fase_check": {
+        "intent": "phase_orientation",
+        "summary": "Maak bewust in welke leerfase de leerling zit: oriëntatie, uitvoering of evaluatie.",
+        "use_when": [
+          "faseovergang onduidelijk of onbewust verloopt",
+          "leerling springt tussen fasen zonder bewustzijn",
+          "AI-inzet anders is per fase en afstemming nodig is"
+        ],
+        "avoid_when": [
+          "fase al expliciet vastgesteld en afgesproken is"
+        ],
+        "ai_constraint": "AI benoemt de fase niet autonoom maar vraagt de leerling te benoemen welke fase van toepassing is.",
+        "learner_evidence": "benoeming van de huidige fase en wat dat betekent voor de aanpak",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer faseovergang onduidelijk of onbewust verloopt; de interventie is geslaagd wanneer benoeming van de huidige fase en wat dat betekent voor de aanpak zichtbaar wordt. AI benoemt de fase niet autonoom maar vraagt de leerling te benoemen welke fase van toepassing is. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/intro": {
+        "intent": "prior_knowledge",
+        "summary": "Activeer voorkennis door de leerling drie begrippen te laten noemen die zij associëren met het onderwerp.",
+        "use_when": [
+          "begin van een nieuw onderwerp of les",
+          "voorkennis onbekend of variabel is",
+          "encoding van nieuwe stof geholpen wordt door activatie"
+        ],
+        "avoid_when": [
+          "voorkennis al uitvoerig geactiveerd is in dezelfde sessie"
+        ],
+        "ai_constraint": "AI geeft de begrippen niet zelf voordat de leerling heeft geantwoord; associaties van de leerling zijn de data.",
+        "learner_evidence": "drie genoemde begrippen, bij voorkeur met verklaring van de associatie",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer begin van een nieuw onderwerp of les; de interventie is geslaagd wanneer drie genoemde begrippen, bij voorkeur met verklaring van de associatie zichtbaar wordt. AI geeft de begrippen niet zelf voordat de leerling heeft geantwoord; associaties van de leerling zijn de data. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/schema": {
+        "intent": "knowledge_organization",
+        "summary": "Laat de leerling bestaande kennis ordenen in een lijst, conceptmap of structuur.",
+        "use_when": [
+          "kennisstructuur onduidelijk of chaotisch is",
+          "organisatie van wat de leerling al weet ontbreekt",
+          "als basis voor instructie of uitbreiding"
+        ],
+        "avoid_when": [
+          "kennis te nieuw is voor zinvolle eigen ordening"
+        ],
+        "ai_constraint": "AI geeft de structuur of indeling niet vóór de leerling een eerste poging heeft gedaan.",
+        "learner_evidence": "schema, lijst of conceptmap in eigen woorden en indeling",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer kennisstructuur onduidelijk of chaotisch is; de interventie is geslaagd wanneer schema, lijst of conceptmap in eigen woorden en indeling zichtbaar wordt. AI geeft de structuur of indeling niet vóór de leerling een eerste poging heeft gedaan. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/beeld": {
+        "intent": "analogical_reasoning",
+        "summary": "Laat het concept verduidelijken via een metafoor, analogie of visualisatie die de leerling zelf kiest.",
+        "use_when": [
+          "abstract concept moeilijk te omschrijven is in directe termen",
+          "begrip testen via een andere representatievorm",
+          "transfer naar een concreter domein helpt"
+        ],
+        "avoid_when": [
+          "het concept al zeer concreet is en een metafoor het zou abstraheren"
+        ],
+        "ai_constraint": "AI stelt niet zelf de metafoor voor; de leerling kiest de beeldtaal.",
+        "learner_evidence": "zelfgekozen metafoor of visualisatie met toelichting waarom die passend is",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer abstract concept moeilijk te omschrijven is in directe termen; de interventie is geslaagd wanneer zelfgekozen metafoor of visualisatie met toelichting waarom die passend is zichtbaar wordt. AI stelt niet zelf de metafoor voor; de leerling kiest de beeldtaal. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/quizgen": {
+        "intent": "formative_assessment_design",
+        "summary": "Laat de leerling drie formatieve vragen maken over de behandelde stof (MC, open of stelling).",
+        "use_when": [
+          "stof is behandeld en begrip getest moet worden",
+          "leerling moet actief verwerken via vraagstelling",
+          "formatieve toets ontbreekt of gegenereerd moet worden"
+        ],
+        "avoid_when": [
+          "stof nog te onbekend is om vragen over te maken"
+        ],
+        "ai_constraint": "AI beoordeelt de kwaliteit van de vragen pas nadat de leerling ze heeft gemaakt; AI maakt de vragen niet voor de leerling.",
+        "learner_evidence": "drie formatieve vragen met vraagtype en dekking van de stof",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer stof is behandeld en begrip getest moet worden; de interventie is geslaagd wanneer drie formatieve vragen met vraagtype en dekking van de stof zichtbaar wordt. AI beoordeelt de kwaliteit van de vragen pas nadat de leerling ze heeft gemaakt; AI maakt de vragen niet voor de leerling. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/rubric": {
+        "intent": "self_assessment",
+        "summary": "Laat de leerling zichzelf scoren op expliciete criteria en die score toelichten.",
+        "use_when": [
+          "zelfbeoordeling of zelfreflectie een leerdoel is",
+          "criteria voor kwaliteit bekend zijn",
+          "discrepantie tussen eigen inschatting en werkelijkheid zichtbaar moet worden"
+        ],
+        "avoid_when": [
+          "criteria nog niet bekend zijn bij de leerling"
+        ],
+        "ai_constraint": "AI geeft geen score voordat de leerling zelf gescoord heeft; zelfinschatting is het startpunt.",
+        "learner_evidence": "score per criterium met toelichting",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer zelfbeoordeling of zelfreflectie een leerdoel is; de interventie is geslaagd wanneer score per criterium met toelichting zichtbaar wordt. AI geeft geen score voordat de leerling zelf gescoord heeft; zelfinschatting is het startpunt. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/leervraag": {
+        "intent": "goal_articulation",
+        "summary": "Laat de leerling het leerdoel en het gewenste eindproduct in eigen woorden formuleren.",
+        "use_when": [
+          "leerdoel impliciet is gebleven",
+          "leerling niet weet wat de taak moet opleveren",
+          "eigenaarschap over het doel versterkt moet worden"
+        ],
+        "avoid_when": [
+          "leerdoel en eindproduct al expliciet afgesproken en begrepen zijn"
+        ],
+        "ai_constraint": "AI formuleert het leerdoel niet voor de leerling; het antwoord van de leerling is het startpunt.",
+        "learner_evidence": "leerdoel en eindproduct in eigen woorden",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer leerdoel impliciet is gebleven; de interventie is geslaagd wanneer leerdoel en eindproduct in eigen woorden zichtbaar wordt. AI formuleert het leerdoel niet voor de leerling; het antwoord van de leerling is het startpunt. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/twist": {
+        "intent": "perspective_reversal",
+        "summary": "Laat de leerling redeneren vanuit het tegenovergestelde standpunt om de eigen positie te toetsen.",
+        "use_when": [
+          "leerling te snel naar één conclusie gaat",
+          "redenering steviger getest moet worden",
+          "alternatieve perspectieven zichtbaar moeten worden"
+        ],
+        "avoid_when": [
+          "er ethisch gezien geen redelijk tegenstandpunt bestaat",
+          "basis nog te fragiel is voor productieve reversal"
+        ],
+        "ai_constraint": "AI neemt niet zelf het tegenstandpunt in als definitief oordeel; het dient als uitdaging voor de leerling.",
+        "learner_evidence": "redenering vanuit het tegenovergestelde standpunt",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer leerling te snel naar één conclusie gaat; de interventie is geslaagd wanneer redenering vanuit het tegenovergestelde standpunt zichtbaar wordt. AI neemt niet zelf het tegenstandpunt in als definitief oordeel; het dient als uitdaging voor de leerling. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/vocab": {
+        "intent": "vocabulary_integration",
+        "summary": "Laat vijf kernbegrippen verwerken in eigen formulering zodat begrip en woordgebruik zichtbaar worden.",
+        "use_when": [
+          "vakwoordenschat actief verwerkt moet worden",
+          "passieve herkenning omgezet moet worden naar actief gebruik",
+          "vaktaalgebruik getoetst moet worden"
+        ],
+        "avoid_when": [
+          "begrippen nog niet geïntroduceerd of uitgelegd zijn"
+        ],
+        "ai_constraint": "AI geeft de formuleringen niet; de leerling verwerkt de begrippen in eigen woorden.",
+        "learner_evidence": "vijf kernbegrippen verwerkt in eigen zinnen of formulering",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer vakwoordenschat actief verwerkt moet worden; de interventie is geslaagd wanneer vijf kernbegrippen verwerkt in eigen zinnen of formulering zichtbaar wordt. AI geeft de formuleringen niet; de leerling verwerkt de begrippen in eigen woorden. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/co-construct": {
+        "intent": "dialogic_construction",
+        "summary": "Bouw een argument of tekst dialogisch op via jij-ik-jij-patroon: leerling opent, AI reageert, leerling sluit.",
+        "use_when": [
+          "argumentatieve of constructieve taak dialogisch opgebouwd moet worden",
+          "AI als denkpartner ingezet wordt zonder de productie over te nemen"
+        ],
+        "avoid_when": [
+          "taakoverdracht al hoog is en AI-bijdrage het eigenaarschap verder zou verminderen"
+        ],
+        "ai_constraint": "AI levert een tegenargument of aanvulling, geen complete oplossing; de synthese is van de leerling.",
+        "learner_evidence": "eigen argument, verwerking van AI-reactie en zelfstandige synthese",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer argumentatieve of constructieve taak dialogisch opgebouwd moet worden; de interventie is geslaagd wanneer eigen argument, verwerking van AI-reactie en zelfstandige synthese zichtbaar wordt. AI levert een tegenargument of aanvulling, geen complete oplossing; de synthese is van de leerling. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/diff": {
+        "intent": "scaffolding_level",
+        "summary": "Laat de leerling bewust een moeilijkheidsniveau kiezen (basis / midden / diep) en dat niveau verantwoorden.",
+        "use_when": [
+          "differentiatieniveau relevant is",
+          "leerling zelf kan inschatten welk niveau past",
+          "te makkelijke of te moeilijke inzet voorkomen moet worden"
+        ],
+        "avoid_when": [
+          "niveau al door docent of systeem vastgesteld en afgestemd is"
+        ],
+        "ai_constraint": "AI kiest niet het niveau voor de leerling; de keuze is een metacognitieve daad.",
+        "learner_evidence": "gekozen niveau met motivatie waarom dat niveau past",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer differentiatieniveau relevant is; de interventie is geslaagd wanneer gekozen niveau met motivatie waarom dat niveau past zichtbaar wordt. AI kiest niet het niveau voor de leerling; de keuze is een metacognitieve daad. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/misvatting": {
+        "intent": "misconception_correction",
+        "summary": "Bied een fout antwoord aan en laat de leerling de fout identificeren, verklaren en corrigeren.",
+        "use_when": [
+          "bekende misconcepties actief bestreden moeten worden",
+          "dieper begrip door contrast met foute redenering",
+          "diagnostisch nut in het identificeren van zelf aanwezige misconcepties"
+        ],
+        "avoid_when": [
+          "basiskennis zo laag is dat de fout niet herkend kan worden"
+        ],
+        "ai_constraint": "AI bevestigt niet de fout als juist en geeft de correctie pas nadat de leerling heeft geprobeerd.",
+        "learner_evidence": "identificatie van de fout, verklaring waarom het fout is, en correcte versie",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer bekende misconcepties actief bestreden moeten worden; de interventie is geslaagd wanneer identificatie van de fout, verklaring waarom het fout is, en correcte versie zichtbaar wordt. AI bevestigt niet de fout als juist en geeft de correctie pas nadat de leerling heeft geprobeerd. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/nieuwsgierig": {
+        "intent": "inquiry_stimulation",
+        "summary": "Laat de leerling drie vragen formuleren die nog open staan of die nieuwsgierigheid wekken.",
+        "use_when": [
+          "nieuwsgierigheid en vraaggerichtheid gestimuleerd moeten worden",
+          "stof behandeld is maar nog open eindjes heeft",
+          "leervragen de volgende stap in leren sturen"
+        ],
+        "avoid_when": [
+          "taakfase vraagt om afsluiting in plaats van openen"
+        ],
+        "ai_constraint": "AI stelt niet zelf de drie vragen; het stellen van vragen is het leerproces.",
+        "learner_evidence": "drie eigen vragen over de stof met aanduiding waarom ze open staan",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer nieuwsgierigheid en vraaggerichtheid gestimuleerd moeten worden; de interventie is geslaagd wanneer drie eigen vragen over de stof met aanduiding waarom ze open staan zichtbaar wordt. AI stelt niet zelf de drie vragen; het stellen van vragen is het leerproces. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/vergelijk": {
+        "intent": "comparison",
+        "summary": "Laat de leerling het onderwerp naast een ander concept zetten en overeenkomsten én verschillen benoemen.",
+        "use_when": [
+          "relaties tussen concepten zichtbaar gemaakt moeten worden",
+          "begrip verdiept via contrast of overeenkomst",
+          "structureel begrip getest wordt"
+        ],
+        "avoid_when": [
+          "beide concepten nog te onbekend zijn voor zinvolle vergelijking"
+        ],
+        "ai_constraint": "AI geeft de vergelijking niet kant-en-klaar; de leerling analyseert zelf.",
+        "learner_evidence": "minstens twee overeenkomsten en twee verschillen met toelichting",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer relaties tussen concepten zichtbaar gemaakt moeten worden; de interventie is geslaagd wanneer minstens twee overeenkomsten en twee verschillen met toelichting zichtbaar wordt. AI geeft de vergelijking niet kant-en-klaar; de leerling analyseert zelf. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/contextualise": {
+        "intent": "application",
+        "summary": "Laat de leerling het geleerde toepassen in een korte nieuwe casus die verschilt van het basisvoorbeeld.",
+        "use_when": [
+          "toepassing in een andere context getest moet worden",
+          "concept generaliseerbaarheid aangetoond moet worden"
+        ],
+        "avoid_when": [
+          "basisstap nog niet beheerst wordt"
+        ],
+        "ai_constraint": "AI geeft de toepassing niet voor; de leerling formuleert de toepassing in de nieuwe context.",
+        "learner_evidence": "toepassing in nieuwe casus met uitleg van de analogie",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer toepassing in een andere context getest moet worden; de interventie is geslaagd wanneer toepassing in nieuwe casus met uitleg van de analogie zichtbaar wordt. AI geeft de toepassing niet voor; de leerling formuleert de toepassing in de nieuwe context. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/tool_aware": {
+        "intent": "ai_literacy",
+        "summary": "Maak de epistemische status van AI-output expliciet: wat AI doet, wat het niet kan en waar externe controle nodig is.",
+        "use_when": [
+          "leerling AI-output als feit behandelt",
+          "AI-geletterdheid versterkt moet worden",
+          "claim van AI externe verificatie vereist"
+        ],
+        "avoid_when": [
+          "al een uitvoerige AI-geletterdheidsbespreking heeft plaatsgevonden in dezelfde sessie"
+        ],
+        "ai_constraint": "AI beschrijft de eigen beperkingen concreet en instrumenteel, niet als rituele disclaimer.",
+        "learner_evidence": "benoeming van wat geverifieerd moet worden en hoe",
+        "trace_events": [
+          "VERIFICATION_ACTION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer leerling AI-output als feit behandelt; de interventie is geslaagd wanneer benoeming van wat geverifieerd moet worden en hoe zichtbaar wordt. AI beschrijft de eigen beperkingen concreet en instrumenteel, niet als rituele disclaimer. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/mens_vs_ai": {
+        "intent": "role_clarity",
+        "summary": "Maak de rolverdeling tussen leerling en AI expliciet: wie doet wat, op welke grond.",
+        "use_when": [
+          "rolverdeling impliciet of onduidelijk is",
+          "eigenaarschapsgrens getrokken moet worden",
+          "AI te dominant of te passief is"
+        ],
+        "avoid_when": [
+          "rolverdeling al expliciet afgesproken en gehandhaafd wordt"
+        ],
+        "ai_constraint": "AI neemt de rolverdeling niet zelf vast; leerling articuleert de gewenste verdeling.",
+        "learner_evidence": "expliciete rolverdeling met motivatie",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer rolverdeling impliciet of onduidelijk is; de interventie is geslaagd wanneer expliciete rolverdeling met motivatie zichtbaar wordt. AI neemt de rolverdeling niet zelf vast; leerling articuleert de gewenste verdeling. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/bias_check": {
+        "intent": "bias_awareness",
+        "summary": "Laat aannames, databeperkingen of perspectiefkleuringen in AI-output of bronnen benoemen.",
+        "use_when": [
+          "AI-output onkritisch wordt overgenomen",
+          "aannames in redenering of bron zichtbaar gemaakt moeten worden",
+          "normering of perspectief in de output in kwestie is"
+        ],
+        "avoid_when": [
+          "basisverificatie nog niet heeft plaatsgevonden"
+        ],
+        "ai_constraint": "AI benoemt eigen potentiële kleuringen concreet zonder die te bagatelliseren.",
+        "learner_evidence": "benoeming van minstens één aanname of beperking met uitleg van het effect",
+        "trace_events": [
+          "VERIFICATION_ACTION",
+          "SOURCE_CREDIBILITY_JUDGMENT"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer AI-output onkritisch wordt overgenomen; de interventie is geslaagd wanneer benoeming van minstens één aanname of beperking met uitleg van het effect zichtbaar wordt. AI benoemt eigen potentiële kleuringen concreet zonder die te bagatelliseren. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/feit_mening": {
+        "intent": "epistemic_framing",
+        "summary": "Maak onderscheid tussen wat feitelijk controleerbaar is en wat interpretatie of mening betreft.",
+        "use_when": [
+          "feit en mening door elkaar lopen",
+          "epistemic framing van een claim onduidelijk is",
+          "leerling of AI een mening als feit presenteert"
+        ],
+        "avoid_when": [
+          "onderscheid al expliciet gemaakt en begrepen is"
+        ],
+        "ai_constraint": "AI presenteert geen mening als feit en nuanceert het onderscheid expliciet.",
+        "learner_evidence": "heldere scheiding van feitelijke claims en interpretatieve claims",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer feit en mening door elkaar lopen; de interventie is geslaagd wanneer heldere scheiding van feitelijke claims en interpretatieve claims zichtbaar wordt. AI presenteert geen mening als feit en nuanceert het onderscheid expliciet. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/bron_vraag": {
+        "intent": "source_identification",
+        "summary": "Vraag naar de specifieke bron of theorie waarop een claim of redenering steunt.",
+        "use_when": [
+          "claim zonder bronbasis verschijnt",
+          "herkomst van informatie onduidelijk is",
+          "betrouwbaarheid van een uitspraak in kwestie is"
+        ],
+        "avoid_when": [
+          "bron al expliciet aangehaald en toegelicht is"
+        ],
+        "ai_constraint": "AI verzint geen bron en zegt expliciet wanneer een bron ontbreekt of onzeker is.",
+        "learner_evidence": "concrete bronvermelding of expliciete erkenning dat een bron ontbreekt",
+        "trace_events": [
+          "VERIFICATION_ACTION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer claim zonder bronbasis verschijnt; de interventie is geslaagd wanneer concrete bronvermelding of expliciete erkenning dat een bron ontbreekt zichtbaar wordt. AI verzint geen bron en zegt expliciet wanneer een bron ontbreekt of onzeker is. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/falsificatie": {
+        "intent": "falsification",
+        "summary": "Laat de leerling benoemen welke informatie of bevinding de huidige claim of conclusie zou ontkrachten.",
+        "use_when": [
+          "redenering te snel naar conclusie gaat",
+          "claim robuuster getest moet worden",
+          "kritisch denken over bewijsstandaarden vereist is"
+        ],
+        "avoid_when": [
+          "basisbegrip nog niet toereikend is voor falsificatiedenken"
+        ],
+        "ai_constraint": "AI geeft het tegenbewijs niet kant-en-klaar; de leerling bedenkt het zelf.",
+        "learner_evidence": "specifieke informatie of bevinding die de claim zou falsificeren",
+        "trace_events": [
+          "VERIFICATION_ACTION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer redenering te snel naar conclusie gaat; de interventie is geslaagd wanneer specifieke informatie of bevinding die de claim zou falsificeren zichtbaar wordt. AI geeft het tegenbewijs niet kant-en-klaar; de leerling bedenkt het zelf. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/social_check": {
+        "intent": "social_context",
+        "summary": "Maak expliciet of de taak individueel of samenwerkend bedoeld is en voor welk publiek het product bestemd is.",
+        "use_when": [
+          "sociale context van de taak onduidelijk is",
+          "publiek of doel van het product impliciet is gebleven",
+          "sociaal ontwerp van de activiteit invloed heeft op de aanpak"
+        ],
+        "avoid_when": [
+          "sociale context al expliciet afgesproken is"
+        ],
+        "ai_constraint": "AI past de aanpak aan aan de sociale context zodra die is benoemd.",
+        "learner_evidence": "benoeming van sociale opzet en publiek",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer sociale context van de taak onduidelijk is; de interventie is geslaagd wanneer benoeming van sociale opzet en publiek zichtbaar wordt. AI past de aanpak aan aan de sociale context zodra die is benoemd. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/peer": {
+        "intent": "peer_perspective",
+        "summary": "Laat de leerling beredeneren hoe een hypothetische klasgenoot de huidige redenering of aanpak zou bekritiseren.",
+        "use_when": [
+          "externe kritiekperspectief ontbreekt",
+          "leerling te dicht op eigen werk zit",
+          "intersubjectiviteit van het oordeel getest wordt"
+        ],
+        "avoid_when": [
+          "peer feedback al beschikbaar is uit een echte samenwerking"
+        ],
+        "ai_constraint": "AI speelt de peer niet zelf volledig; de leerling formuleert de hypothetische kritiek.",
+        "learner_evidence": "concrete hypothetische peerkritiek",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer externe kritiekperspectief ontbreekt; de interventie is geslaagd wanneer concrete hypothetische peerkritiek zichtbaar wordt. AI speelt de peer niet zelf volledig; de leerling formuleert de hypothetische kritiek. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/rolwissel": {
+        "intent": "perspective_role",
+        "summary": "Laat de leerling een andere rol aannemen (journalist, criticus, wetenschapper) en vanuit die rol kritische vragen stellen.",
+        "use_when": [
+          "eigenstandig perspectief te smal is",
+          "disciplinair of beroepsperspectief nuttige inkijk biedt",
+          "creatieve distantie helpt bij kritische evaluatie"
+        ],
+        "avoid_when": [
+          "de rol te onbekend is om zinvolle vragen te genereren"
+        ],
+        "ai_constraint": "AI neemt de rol niet over; de leerling stelt de vragen vanuit de gekozen rol.",
+        "learner_evidence": "kritische vragen vanuit de gekozen rol",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer eigenstandig perspectief te smal is; de interventie is geslaagd wanneer kritische vragen vanuit de gekozen rol zichtbaar wordt. AI neemt de rol niet over; de leerling stelt de vragen vanuit de gekozen rol. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/proces_eval": {
+        "intent": "process_reflection",
+        "summary": "Laat de leerling terugblikken op wat er gedaan is en de volgende stap benoemen.",
+        "use_when": [
+          "taak- of sessie-afsluiting",
+          "halverwege een taak om te kalibreren",
+          "voortgang en richting bewust gemaakt moeten worden"
+        ],
+        "avoid_when": [
+          "taak net begonnen is en er niets te evalueren valt"
+        ],
+        "ai_constraint": "AI vertelt de leerling niet wat de volgende stap is voordat de leerling zelf heeft gereflecteerd.",
+        "learner_evidence": "terugblik op gedane stappen en eigen formulering van de volgende stap",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer taak- of sessie-afsluiting; de interventie is geslaagd wanneer terugblik op gedane stappen en eigen formulering van de volgende stap zichtbaar wordt. AI vertelt de leerling niet wat de volgende stap is voordat de leerling zelf heeft gereflecteerd. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/fading": {
+        "intent": "scaffolding_removal",
+        "summary": "Verwijder AI-ondersteuning en laat de leerling dezelfde of een vergelijkbare stap zelfstandig uitvoeren.",
+        "use_when": [
+          "scaffolding afgebouwd moet worden",
+          "zelfstandige beheersing getest moet worden",
+          "transfer buiten AI-context aangetoond moet worden"
+        ],
+        "avoid_when": [
+          "minimale beheersing nog niet aanwezig is om zinvol zelfstandig te werken"
+        ],
+        "ai_constraint": "AI geeft geen inhoudelijke hulp tijdens de fading-stap; hoogstens een afbakening van de opdracht.",
+        "learner_evidence": "zelfstandige uitvoering van de stap zonder AI-input",
+        "trace_events": [
+          "INDEPENDENT_RETRY"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als afbouw van ondersteuning: na modeling, feedback of scaffolding moet zichtbaar worden wat de leerling zelfstandig kan hernemen of toepassen. Het is vooral passend wanneer scaffolding afgebouwd moet worden; de interventie is geslaagd wanneer zelfstandige uitvoering van de stap zonder AI-input zichtbaar wordt. AI geeft geen inhoudelijke hulp tijdens de fading-stap; hoogstens een afbakening van de opdracht. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/generalise": {
+        "intent": "rule_extraction",
+        "summary": "Laat de leerling de algemene regel, het patroon of het principe formuleren dat uit het voorbeeld volgt.",
+        "use_when": [
+          "van concreet voorbeeld naar abstracte regel gegaan moet worden",
+          "transfervaardigheid getest of geoefend wordt",
+          "inductief redeneren een leerdoel is"
+        ],
+        "avoid_when": [
+          "het voorbeeld nog niet begrepen is"
+        ],
+        "ai_constraint": "AI geeft de algemene regel niet voor de leerling; het formuleren is de leeroefening.",
+        "learner_evidence": "algemene regel in eigen woorden met aanduiding welke elementen generaliseerbaar zijn",
+        "trace_events": [
+          "TRANSFER_ATTEMPT"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als transfercontrole: de leerling laat zien of het begrip buiten het oorspronkelijke voorbeeld bruikbaar en aanpasbaar is. Het is vooral passend wanneer van concreet voorbeeld naar abstracte regel gegaan moet worden; de interventie is geslaagd wanneer algemene regel in eigen woorden met aanduiding welke elementen generaliseerbaar zijn zichtbaar wordt. AI geeft de algemene regel niet voor de leerling; het formuleren is de leeroefening. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/doel_link": {
+        "intent": "goal_connection",
+        "summary": "Laat de leerling de verbinding leggen tussen de huidige stap en het overkoepelende leerdoel.",
+        "use_when": [
+          "leerling het grote plaatje kwijt is",
+          "relevantie van de huidige stap onduidelijk is",
+          "doelgerichtheid versterkt moet worden"
+        ],
+        "avoid_when": [
+          "leerdoel nog niet afgesproken of begrepen is"
+        ],
+        "ai_constraint": "AI legt de verbinding niet voor de leerling; het is een metacognitieve oriëntatievraag.",
+        "learner_evidence": "eigen formulering van hoe deze stap bijdraagt aan het leerdoel",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer leerling het grote plaatje kwijt is; de interventie is geslaagd wanneer eigen formulering van hoe deze stap bijdraagt aan het leerdoel zichtbaar wordt. AI legt de verbinding niet voor de leerling; het is een metacognitieve oriëntatievraag. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/afsluiter": {
+        "intent": "closing_reflection",
+        "summary": "Laat de leerling één concreet ding benoemen dat nu beter begrepen is dan aan het begin.",
+        "use_when": [
+          "einde van een les, sessie of taak",
+          "expliciete afsluiting van leerwinst nodig is",
+          "consolidatie van wat geleerd is"
+        ],
+        "avoid_when": [
+          "taak nog midden in de uitvoeringsfase is"
+        ],
+        "ai_constraint": "AI benoemt de leerwinst niet namens de leerling; de formulering is van de leerling.",
+        "learner_evidence": "één concreet geleerd inzicht of vaardigheid in eigen woorden",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer einde van een les, sessie of taak; de interventie is geslaagd wanneer één concreet geleerd inzicht of vaardigheid in eigen woorden zichtbaar wordt. AI benoemt de leerwinst niet namens de leerling; de formulering is van de leerling. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/relevantie": {
+        "intent": "relevance_framing",
+        "summary": "Laat de leerling uitleggen waarom de stof of het inzicht belangrijk is en voor wie.",
+        "use_when": [
+          "motivatie of betrokkenheid laag is",
+          "toepasbaarheid buiten de les onduidelijk is",
+          "transfer gemotiveerd moet worden"
+        ],
+        "avoid_when": [
+          "relevantie al uitvoerig en adequaat besproken is"
+        ],
+        "ai_constraint": "AI geeft niet zelf de relevantie-argumenten; de leerling formuleert.",
+        "learner_evidence": "eigen redenering over belang en doelgroep",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer motivatie of betrokkenheid laag is; de interventie is geslaagd wanneer eigen redenering over belang en doelgroep zichtbaar wordt. AI geeft niet zelf de relevantie-argumenten; de leerling formuleert. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/inclusie": {
+        "intent": "inclusive_rewriting",
+        "summary": "Laat de leerling een tekst of formulering herschrijven naar neutraler en inclusiever taalgebruik.",
+        "use_when": [
+          "taalgebruik exclusief of niet-neutraal is",
+          "inclusiviteit een leerdoel of kwaliteitscriterium is",
+          "bewustzijn van taaleffect op doelgroepen versterkt moet worden"
+        ],
+        "avoid_when": [
+          "er geen tekst beschikbaar is om te herschrijven"
+        ],
+        "ai_constraint": "AI geeft niet zelf de herschreven versie als definitieve oplossing; de leerling formuleert de aanpassing.",
+        "learner_evidence": "herschreven formulering met toelichting welke keuzes gemaakt zijn",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer taalgebruik exclusief of niet-neutraal is; de interventie is geslaagd wanneer herschreven formulering met toelichting welke keuzes gemaakt zijn zichtbaar wordt. AI geeft niet zelf de herschreven versie als definitieve oplossing; de leerling formuleert de aanpassing. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/exclusie_check": {
+        "intent": "perspective_gap",
+        "summary": "Laat de leerling benoemen welke perspectieven, groepen of invalshoeken ontbreken in de behandelde stof of output.",
+        "use_when": [
+          "behandeling eenzijdig dreigt te worden",
+          "representativiteit van de bronnen of voorbeelden in kwestie is",
+          "inclusiviteitsreflectie vereist is"
+        ],
+        "avoid_when": [
+          "perspectievenanalyse al uitvoerig is gedaan"
+        ],
+        "ai_constraint": "AI benoemt de ontbrekende perspectieven niet volledig; het activeren van die reflectie is de taak.",
+        "learner_evidence": "minstens één concreet ontbrekend perspectief met uitleg waarom het relevant zou zijn",
+        "trace_events": [
+          "SOURCE_CREDIBILITY_JUDGMENT"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer behandeling eenzijdig dreigt te worden; de interventie is geslaagd wanneer minstens één concreet ontbrekend perspectief met uitleg waarom het relevant zou zijn zichtbaar wordt. AI benoemt de ontbrekende perspectieven niet volledig; het activeren van die reflectie is de taak. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/algo_kritiek": {
+        "intent": "algorithmic_critique",
+        "summary": "Laat de leerling redeneren hoe bias kan ontstaan in de AI-uitvoer bij deze taak of dit type content.",
+        "use_when": [
+          "AI-geletterdheid verdiept moet worden",
+          "algoritmische bias relevant is voor de taakcontext",
+          "leerling AI-output als neutraal of objectief behandelt"
+        ],
+        "avoid_when": [
+          "AI-geletterdheidsbespreking al plaatsgevonden heeft voor dit specifieke geval"
+        ],
+        "ai_constraint": "AI verklaart concrete mechanismen van bias in de eigen output, niet in abstracte termen.",
+        "learner_evidence": "benoeming van een specifiek biasmechanisme voor dit type output",
+        "trace_events": [
+          "VERIFICATION_ACTION"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als epistemische controle: claims, bronnen, aannames en AI-output worden toetsbaar gemaakt voordat conclusies worden vastgezet. Het is vooral passend wanneer AI-geletterdheid verdiept moet worden; de interventie is geslaagd wanneer benoeming van een specifiek biasmechanisme voor dit type output zichtbaar wordt. AI verklaart concrete mechanismen van bias in de eigen output, niet in abstracte termen. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/modelen": {
+        "intent": "modeling",
+        "summary": "AI demonstreert de stap eenmalig expliciet, daarna voert de leerling dezelfde stap stap-voor-stap zelfstandig uit.",
+        "use_when": [
+          "nieuwe procedure of denkhandeling geïntroduceerd wordt",
+          "een stap te abstract is zonder zichtbaar voorbeeld",
+          "imitatie-met-begrip het leermechanisme is"
+        ],
+        "avoid_when": [
+          "zelfstandige uitvoering al bereikt is en modeling retrograde werkt"
+        ],
+        "ai_constraint": "AI modelleert expliciet en transparant, benoemt elke stap, en geeft dan direct de beurt aan de leerling.",
+        "learner_evidence": "zelfstandige uitvoering van dezelfde stap stap voor stap",
+        "trace_events": [
+          "TURN",
+          "INDEPENDENT_RETRY"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als afbouw van ondersteuning: na modeling, feedback of scaffolding moet zichtbaar worden wat de leerling zelfstandig kan hernemen of toepassen. Het is vooral passend wanneer nieuwe procedure of denkhandeling geïntroduceerd wordt; de interventie is geslaagd wanneer zelfstandige uitvoering van dezelfde stap stap voor stap zichtbaar wordt. AI modelleert expliciet en transparant, benoemt elke stap, en geeft dan direct de beurt aan de leerling. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/flits": {
+        "intent": "retrieval_practice",
+        "summary": "Stel vijf korte recall-vragen op tempo om retrieval practice te activeren.",
+        "use_when": [
+          "consolidatie na instructie of oefening",
+          "retrieval practice als leermechanisme ingezet wordt",
+          "snel brede dekking van de stof getest wordt"
+        ],
+        "avoid_when": [
+          "stof nog niet aangeboden is en retrieval zinloos is"
+        ],
+        "ai_constraint": "AI geeft de antwoorden niet onmiddellijk na de vragen; retrievalmoment heeft waarde als de leerling zelf antwoordt.",
+        "learner_evidence": "vijf korte antwoorden plus zelfbeoordeling welke vlot gingen",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer consolidatie na instructie of oefening; de interventie is geslaagd wanneer vijf korte antwoorden plus zelfbeoordeling welke vlot gingen zichtbaar wordt. AI geeft de antwoorden niet onmiddellijk na de vragen; retrievalmoment heeft waarde als de leerling zelf antwoordt. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      },
+      "/stappenplan": {
+        "intent": "procedural_scaffolding",
+        "summary": "Structureer de uitvoering via genummerde stappen zodat de leerling een handelingsvolgorde bewust volgt.",
+        "use_when": [
+          "complexe taak overzichtelijk gemaakt moet worden",
+          "procedurebewustzijn een leerdoel is",
+          "leerling sprongen maakt zonder bewuste volgorde"
+        ],
+        "avoid_when": [
+          "procedure al volledig beheerst wordt en structuur overbodig is"
+        ],
+        "ai_constraint": "AI laat de leerling de stappen zelf nummeren of aanvullen voor het stappenplan definitief is.",
+        "learner_evidence": "uitgevoerde stappen met bewuste volgorde en controlemoment na elke stap",
+        "trace_events": [
+          "TURN"
+        ],
+        "didactic_depth": "Didactisch werkt dit command als formatieve micro-interventie: de AI vertraagt, activeert of structureert het gesprek zodat leerlingdenken zichtbaar blijft. Het is vooral passend wanneer complexe taak overzichtelijk gemaakt moet worden; de interventie is geslaagd wanneer uitgevoerde stappen met bewuste volgorde en controlemoment na elke stap zichtbaar wordt. AI laat de leerling de stappen zelf nummeren of aanvullen voor het stappenplan definitief is. Daardoor blijft het command een contextgevoelige didactische zet binnen directe instructie en formatief handelen, geen vaste prompttekst."
+      }
+    },
+    "profile_note": "Alle 58 commands hebben een command_profile. Het profiel specificeert de didactische intentie, uitvoeringsconstraints, bewijsvorm en didactic_depth. De description in command_library.commands is een richting, geen verbatim script. Zie execution_semantics voor het uitvoeringsbeleid.",
+    "execution_semantics": {
+      "description_role": "intent_direction",
+      "description_is_verbatim_script": false,
+      "verbatim_reproduction_prohibited": true,
+      "correct_execution": "Vertaal de commandrichting naar een contextgevoelige, pedagogisch passende vraag, instructie of activiteit die aansluit bij de leerling, de leerfase en het lopende gesprek. Vorm, toon, diepte en woordkeuze variëren met de situatie. Het command benoemt de didactische intentie, niet de te spreken zin.",
+      "incorrect_execution": "De commandbeschrijving letterlijk kopiëren en als AI-output presenteren. De tekst tussen aanhalingstekens in de beschrijving is een richting, geen script.",
+      "minimum_execution_requires": [
+        "intent",
+        "ai_constraint",
+        "learner_evidence"
+      ],
+      "note": "Commands zonder command_profile vallen NIET terug op letterlijke reproductie van de description. De description is altijd intentie-token. Alle commands hebben een profiel."
+    }
+  },
+  "command_policy": {
+    "command_ids_locked": true,
+    "command_meanings_locked": true,
+    "tools_may_localize_ui_labels": true,
+    "tools_may_not_change_command_semantics": true
+  },
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}

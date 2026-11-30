@@ -1,0 +1,136 @@
+{
+  "version": "0.2.0-candidate",
+  "batch": "first-source-collections",
+  "scope": "complete_source_snapshots_not_exhaustive_research",
+  "authorization": "Opdrachtgever heeft toevoeging van alle eigen onderwijsinhoud uit de bestaande bronnen uitdrukkelijk geautoriseerd. Oorspronkelijke licenties en bronidentiteit blijven van toepassing; deze toevoeging verleent geen nieuwe algemene licentie aan derden.",
+  "sources": [
+    {
+      "id": "ssot-17-rubrics",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.rubrics.17.0.0.json",
+      "blob_sha": "bd42634bdc84cda6c91ba303fef4791a4984fe1c",
+      "version": "17.0.0",
+      "local_path": "source-versions/ssot-17-rubrics.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 126
+    },
+    {
+      "id": "ssot-17-commands",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.commands.17.0.0.json",
+      "blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "version": "17.0.0",
+      "local_path": "source-versions/ssot-17-commands.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 58
+    },
+    {
+      "id": "ssot-17-flags",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.flags_interventions.17.0.0.json",
+      "blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "version": "17.0.0",
+      "local_path": "source-versions/ssot-17-flags.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 35
+    },
+    {
+      "id": "ssot-17-fixes",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.fix_routing.17.0.0.json",
+      "blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "version": "17.0.0",
+      "local_path": "source-versions/ssot-17-fixes.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 58
+    },
+    {
+      "id": "ssot-17-workforms",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.formative_workforms.17.0.0.json",
+      "blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "version": "17.0.0",
+      "local_path": "source-versions/ssot-17-workforms.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 64
+    },
+    {
+      "id": "ssot-17-micro-observations",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.micro_observations.17.0.0.json",
+      "blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+      "version": "17.0.0",
+      "local_path": "source-versions/ssot-17-micro-observations.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 6
+    },
+    {
+      "id": "ssot-17-microdescriptors",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.microdescriptors.17.0.0.json",
+      "blob_sha": "d845ec570e5be41beaec69443dfc9a0bde5c3781",
+      "version": "17.0.0",
+      "local_path": "source-versions/ssot-17-microdescriptors.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 108
+    },
+    {
+      "id": "hub-16",
+      "repository": "E-AI-MODEL/eaihub",
+      "path": "src/data/ssot_v16.json",
+      "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
+      "version": "16.2.0-governed",
+      "local_path": "source-versions/hub-16.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 204
+    },
+    {
+      "id": "learn-12-3",
+      "repository": "E-AI-MODEL/eailearn3",
+      "path": "src/data/EAI_Rubrics_12_3_0_master_full.json",
+      "blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35",
+      "version": "12.3.0",
+      "local_path": "source-versions/learn-12-3.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 165
+    },
+    {
+      "id": "website-workforms",
+      "repository": "E-AI-MODEL/website",
+      "path": "content/workforms.json",
+      "blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "version": "1.1",
+      "local_path": "source-versions/website-workforms.json",
+      "preservation": "complete source JSON, original fields and values",
+      "review_status": "not_independently_reviewed",
+      "record_count": 57
+    }
+  ],
+  "record_counts": {
+    "fix": 170,
+    "command": 164,
+    "flag": 40,
+    "intervention_mode": 15,
+    "workform": 106,
+    "prompt_category": 15,
+    "observation": 6,
+    "microdescriptor": 108,
+    "rubric": 37,
+    "rubric_band": 220
+  },
+  "total_records": 881,
+  "limitations": [
+    "Bronrecords uit verschillende versies kunnen dezelfde betekenis hebben; dit is nog geen ontdubbelde verzameling.",
+    "Historische rubric scores, drempels en routering zijn bronkennis, geen geldende runtime-regels of gevalideerde leerclaims.",
+    "Nog geen volledige bronextractie, geen actuele curriculumdekking, geen empirische validatie."
+  ]
+}
