@@ -1447,19 +1447,25 @@
         "path": "src/data/curriculum/curriculum.nodes.ob.nieuw.pilot_core.json",
         "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
         "size": 435056,
-        "status": "registered_not_yet_examined_or_classified"
+        "status": "already_preserved_PR9",
+        "destination_path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+        "destination_pr": 9
       },
       {
         "path": "src/data/curriculum/curriculum.paths.ob.nieuw.pilot_core.json",
         "blob_sha": "f2797647baf8ad80a9c65d0faacdc5c16d806a06",
         "size": 60684,
-        "status": "registered_not_yet_examined_or_classified"
+        "status": "already_preserved_PR9",
+        "destination_path": "knowledge/curriculum/source-versions/underbouw-2025-paths.json",
+        "destination_pr": 9
       },
       {
         "path": "src/data/curriculum/curriculum.source.ob.nieuw.pilot_core.json",
         "blob_sha": "bc4366d3a26de1acd784c317c005576db5f2eac3",
         "size": 154600,
-        "status": "registered_not_yet_examined_or_classified"
+        "status": "already_preserved_PR9",
+        "destination_path": "knowledge/curriculum/source-versions/underbouw-2025-source.json",
+        "destination_pr": 9
       },
       {
         "path": "src/data/curriculumLoader.ts",
@@ -1483,7 +1489,9 @@
         "path": "src/data/ssot_v16.json",
         "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
         "size": 392203,
-        "status": "registered_not_yet_examined_or_classified"
+        "status": "already_preserved_PR7",
+        "destination_path": "knowledge/data/source-versions/hub-16.json",
+        "destination_pr": 7
       },
       {
         "path": "src/hooks/use-mobile.tsx",
