@@ -1,0 +1,1176 @@
+{
+  "version": "0.3.0-candidate",
+  "status": "proposed",
+  "base_contract": "record-contracts.json",
+  "purpose": "Inhoudelijke profielen voor de eerste 23 contractgroepen. Geen applicatie- of modelgebonden vereisten. Voor actieve subtypen eerst toepasselijkheid en aanvullende eisen vaststellen.",
+  "common": {
+    "required": [
+      {
+        "key": "id",
+        "definition": "Stabiele unieke recordidentiteit."
+      },
+      {
+        "key": "type_id",
+        "definition": "Verwijzing naar verklaard recordtype uit masterregister."
+      },
+      {
+        "key": "profile_id",
+        "definition": "Toepasselijk inhoudelijk profiel."
+      },
+      {
+        "key": "profile_version",
+        "definition": "Vastgelegde versie van het profiel."
+      },
+      {
+        "key": "label",
+        "definition": "Begrijpelijke naam."
+      },
+      {
+        "key": "definition_or_ref",
+        "definition": "Zelfstandige definitie of lokaal oplosbare definitieverwijzing."
+      },
+      {
+        "key": "content",
+        "definition": "Concrete inhoud volgens het profiel."
+      },
+      {
+        "key": "applicability",
+        "definition": "Toepassingscontext, inclusief algemene of specifieke geldigheid."
+      },
+      {
+        "key": "provenance",
+        "definition": "Herkomst, bronidentiteit waar relevant, afleiding en bronversie."
+      },
+      {
+        "key": "revision",
+        "definition": "Recordversie en wijzigingshistorie."
+      },
+      {
+        "key": "quality_status",
+        "definition": "Afzonderlijke stand van uitgevoerde controles en beoordeling."
+      },
+      {
+        "key": "rights_status",
+        "definition": "Gedocumenteerde rechtenstatus voor de betreffende inhoud."
+      }
+    ],
+    "conditional": [
+      {
+        "key": "classification_refs",
+        "definition": "Relevante indexwaarden met lokaal verklaarde betekenis."
+      },
+      {
+        "key": "relation_refs",
+        "definition": "Relevante expliciete inhoudelijke relaties met voorwaarden."
+      },
+      {
+        "key": "uncertainty",
+        "definition": "Openstaande inhoudelijke onzekerheid indien aanwezig."
+      },
+      {
+        "key": "examples",
+        "definition": "Voorbeelden indien nodig om betekenis of gebruik begrijpelijk te maken."
+      }
+    ],
+    "missing_policy": "Verplichte inhoud moet concreet zijn. Onbekend en ontbrekend blokkeren toelating als gereed; niet-toepasselijk alleen bij voorwaardelijke velden met reden. Onvoltooide kandidaten blijven bewaard."
+  },
+  "profiles": [
+    {
+      "id": "goal",
+      "label": "Leerdoel",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "source_goal_ref",
+          "definition": "Identiteit en versie van het oorspronkelijke doel"
+        },
+        {
+          "key": "original_statement",
+          "definition": "Oorspronkelijke formulering zonder stille wijziging"
+        },
+        {
+          "key": "clarified_statement",
+          "definition": "Concrete betekenis van het doel"
+        },
+        {
+          "key": "context",
+          "definition": "Onderwijscontext en status van toewijzing"
+        },
+        {
+          "key": "goal_kind",
+          "definition": "Doeltype uit de bron"
+        },
+        {
+          "key": "scope",
+          "definition": "Wat wel en niet onder het doel valt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "target_knowledge",
+          "definition": "Relevante kennis wanneer het doel kennis beoogt"
+        },
+        {
+          "key": "target_action",
+          "definition": "Beoogde menselijke operatie wanneer uitvoering wordt gevraagd"
+        },
+        {
+          "key": "success_criteria",
+          "definition": "Criteria voor een beoordeelbare prestatie, indien van toepassing"
+        },
+        {
+          "key": "derivation",
+          "definition": "Reden en stappen van afleiding bij een afgeleid doel"
+        }
+      ],
+      "semantic_acceptance": "Brondoel blijft intact; uitwerking verandert de betekenis niet; geen beheersingsclaim bij uitsluitend aanboddoel; alle toegewezen niveaus zijn brongebonden of expliciet afgeleid.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "criterion",
+      "label": "Succescriterium",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "observable_performance",
+          "definition": "Waarneembare prestatie waarop het criterium betrekking heeft"
+        },
+        {
+          "key": "quality_condition",
+          "definition": "Inhoudelijke eis die voldoende uitvoering beschrijft"
+        },
+        {
+          "key": "goal_ref",
+          "definition": "Gekoppeld doel of deeldoel"
+        },
+        {
+          "key": "acceptable_variants",
+          "definition": "Geldige alternatieven of expliciete grenzen"
+        },
+        {
+          "key": "support_conditions",
+          "definition": "Omstandigheden en toegestane hulp"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "assessment_ref",
+          "definition": "Geschikte taak of beoordelingswijze indien uitgewerkt"
+        },
+        {
+          "key": "boundary_examples",
+          "definition": "Concrete grensgevallen indien relevant"
+        }
+      ],
+      "semantic_acceptance": "Het criterium is toetsbaar, niet alleen een werkwoord of een algemene vaardigheid; alternatieve correcte routes worden niet onterecht uitgesloten.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "knowledge",
+      "label": "Vakinhoud",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "statement",
+          "definition": "Exacte vakinhoudelijke uitleg of uitspraak"
+        },
+        {
+          "key": "scope",
+          "definition": "Geldigheidsgebied"
+        },
+        {
+          "key": "related_knowledge",
+          "definition": "Relevante betekenissen en inhoudelijke samenhang"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "assumptions",
+          "definition": "Aannames bij wet, model of formule"
+        },
+        {
+          "key": "examples",
+          "definition": "Concrete geldige toepassingen indien relevant"
+        },
+        {
+          "key": "counterexamples",
+          "definition": "Uitzonderingen of tegenvoorbeelden bij generalisaties"
+        },
+        {
+          "key": "representation",
+          "definition": "Weergave indien relevant"
+        },
+        {
+          "key": "derivation",
+          "definition": "Onderbouwing of afleiding bij verklaarde relaties"
+        }
+      ],
+      "semantic_acceptance": "Inhoud is specifiek, juist en controleerbaar; voorwaarden blijven behouden; voorbeeld en definitie worden niet verwisseld.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "microstructure",
+      "label": "Microstructuur",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "operation",
+          "definition": "Afgebakende menselijke operatie"
+        },
+        {
+          "key": "actor",
+          "definition": "Wie de operatie uitvoert"
+        },
+        {
+          "key": "parent_action_ref",
+          "definition": "Grotere handeling waarop de operatie betrekking heeft"
+        },
+        {
+          "key": "position",
+          "definition": "Context of procespositie"
+        },
+        {
+          "key": "observable_execution",
+          "definition": "Hoe eigen uitvoering zichtbaar kan worden"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "required_knowledge",
+          "definition": "Afzonderlijk benoemde voorkennisrelaties indien nodig"
+        },
+        {
+          "key": "decisions",
+          "definition": "Relevante beslismomenten"
+        },
+        {
+          "key": "order_constraints",
+          "definition": "Volgorde alleen als nodig"
+        },
+        {
+          "key": "alternative_routes",
+          "definition": "Andere geldige uitvoeringen"
+        }
+      ],
+      "semantic_acceptance": "Microhandeling is niet automatisch microconcept, voorafgaande stap of voorkennis; ontleding is betekenisvol en toetsbaar.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "prerequisite",
+      "label": "Voorkennisrelatie",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "goal_or_action_ref",
+          "definition": "Doel of handeling waarvoor kennis nodig kan zijn"
+        },
+        {
+          "key": "prerequisite_ref",
+          "definition": "Kennis of vaardigheid waarop relatie betrekking heeft"
+        },
+        {
+          "key": "dependency_kind",
+          "definition": "Noodzakelijk, ondersteunend, conditioneel of verondersteld"
+        },
+        {
+          "key": "conditions",
+          "definition": "Context waarin afhankelijkheid geldt"
+        },
+        {
+          "key": "rationale",
+          "definition": "Waarom de relatie bestaat"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "diagnostic_ref",
+          "definition": "Manier om beschikbare voorkennis te onderzoeken indien uitgewerkt"
+        },
+        {
+          "key": "alternative",
+          "definition": "Andere geldige route indien relevant"
+        }
+      ],
+      "semantic_acceptance": "De afhankelijkheid wordt niet afgeleid uit enkel nabijheid in een leerlijn; geen aanname over daadwerkelijke leerlingkennis.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "task",
+      "label": "Vraag of opdracht",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "task_text",
+          "definition": "Volledige concrete vraag of taakstelling"
+        },
+        {
+          "key": "requested_performance",
+          "definition": "Wat uitgevoerd of geantwoord moet worden"
+        },
+        {
+          "key": "target_refs",
+          "definition": "Beoogde doelen, handelingen of criteria"
+        },
+        {
+          "key": "reference_response",
+          "definition": "Inhoudelijk correcte referentieprestatie of beoordelingsbasis"
+        },
+        {
+          "key": "conditions",
+          "definition": "Hulp, middelen en andere uitvoeringsvoorwaarden"
+        },
+        {
+          "key": "function",
+          "definition": "Didactische toepassing in context"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "materials",
+          "definition": "Benodigde bron- of praktijkmaterialen"
+        },
+        {
+          "key": "solution_routes",
+          "definition": "Geldige oplossingsroutes indien relevant"
+        },
+        {
+          "key": "response_patterns",
+          "definition": "Mogelijke antwoordpatronen indien voor diagnostiek bedoeld"
+        },
+        {
+          "key": "scoring",
+          "definition": "Beoordelingsafspraken indien de taak beoordeeld wordt"
+        }
+      ],
+      "semantic_acceptance": "Taak is uitvoerbaar zonder ontbrekende informatie; juiste antwoorden zijn niet prijsgegeven in de leerlingopdracht; referentieprestatie en interpretatie zijn afzonderlijk.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "exit_ticket",
+      "label": "Exit ticket",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "task_text",
+          "definition": "Concrete korte afsluitende vraag of activiteit"
+        },
+        {
+          "key": "criterion_refs",
+          "definition": "De criteria of informatiebehoefte die onderzocht worden"
+        },
+        {
+          "key": "reference_response",
+          "definition": "Geldige respons of beoordelingsbasis"
+        },
+        {
+          "key": "response_patterns",
+          "definition": "Relevante mogelijke antwoorden of uitvoeringen"
+        },
+        {
+          "key": "interpretation",
+          "definition": "Wat elk patroon wel en niet kan betekenen"
+        },
+        {
+          "key": "followup",
+          "definition": "Concrete mogelijke vervolgactie afhankelijk van uitkomst"
+        },
+        {
+          "key": "conditions",
+          "definition": "Hulp en uitvoeringsvoorwaarden"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "materials",
+          "definition": "Benodigd materiaal indien relevant"
+        },
+        {
+          "key": "duration",
+          "definition": "Beoogde tijd indien gespecificeerd"
+        },
+        {
+          "key": "new_check",
+          "definition": "Vervolgvraag of hernieuwde uitvoering indien nodig"
+        }
+      ],
+      "semantic_acceptance": "Het ticket levert informatie over het beoogde doel, niet alleen deelname of zelfvertrouwen; vervolgactie volgt niet automatisch uit één ambigu antwoord.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "misconception",
+      "label": "Misconceptie",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "incorrect_conception",
+          "definition": "Specifieke onjuiste opvatting of relatie"
+        },
+        {
+          "key": "correct_conception",
+          "definition": "Inhoudelijk juiste uitleg"
+        },
+        {
+          "key": "context",
+          "definition": "Waar de opvatting relevant kan zijn"
+        },
+        {
+          "key": "possible_origins",
+          "definition": "Mogelijke verklaringen met onzekerheidsstatus"
+        },
+        {
+          "key": "alternatives",
+          "definition": "Andere verklaringen voor dezelfde respons"
+        },
+        {
+          "key": "discriminating_probe",
+          "definition": "Vraag of taak die verklaringen helpt onderscheiden"
+        },
+        {
+          "key": "provenance_status",
+          "definition": "Bron, ontwerp of synthetische hypothese"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "observations",
+          "definition": "Mogelijke signalen"
+        },
+        {
+          "key": "fix_refs",
+          "definition": "Herstelpatronen en toepassingsvoorwaarden indien beschikbaar"
+        },
+        {
+          "key": "prevalence_evidence",
+          "definition": "Empirisch bewijs wanneer frequentie wordt beweerd"
+        }
+      ],
+      "semantic_acceptance": "Geen verwarring tussen incidentele fout, onjuist antwoord en stabiele misconceptie; geen verzonnen prevalentie of waarneming.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "response_pattern",
+      "label": "Antwoordpatroon",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "task_ref",
+          "definition": "Vraag of taak waarop het patroon betrekking heeft"
+        },
+        {
+          "key": "possible_response",
+          "definition": "Concrete mogelijke respons of uitvoering"
+        },
+        {
+          "key": "criterion_assessment",
+          "definition": "Beoordeling per relevant criterium"
+        },
+        {
+          "key": "interpretation_hypotheses",
+          "definition": "Mogelijke betekenissen en oorzaken"
+        },
+        {
+          "key": "uncertainty",
+          "definition": "Grens van de interpretatie"
+        },
+        {
+          "key": "next_probe",
+          "definition": "Gerichte manier om onzekerheid te verminderen"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "valid_alternative",
+          "definition": "Andere correcte route indien aanwezig"
+        },
+        {
+          "key": "feedback_refs",
+          "definition": "Passende feedback of herstel bij gespecificeerde interpretatie"
+        }
+      ],
+      "semantic_acceptance": "Inhoudelijke juistheid is gescheiden van diagnose, zelfstandigheid en beheersing; alternatieve correcte responsen blijven geldig.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "observation_pattern",
+      "label": "Observatiepatroon",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "observable_feature",
+          "definition": "Wat feitelijk waarneembaar zou zijn"
+        },
+        {
+          "key": "actor",
+          "definition": "Wie het gedrag vertoont"
+        },
+        {
+          "key": "context",
+          "definition": "Omstandigheden van observatie"
+        },
+        {
+          "key": "possible_interpretations",
+          "definition": "Mogelijke verklaringen"
+        },
+        {
+          "key": "counterindications",
+          "definition": "Wat tegen een interpretatie spreekt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "probe_refs",
+          "definition": "Vervolgdiagnostiek indien relevant"
+        },
+        {
+          "key": "signal_refs",
+          "definition": "Koppeling met algemene signalen"
+        }
+      ],
+      "semantic_acceptance": "Beschrijving van mogelijke waarneming, geen fictieve leerlingdata; waarneming en gevolgtrekking apart.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "flag",
+      "label": "Didactisch signaal",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "meaning",
+          "definition": "Zelfstandige definitie in gewone onderwijstaal"
+        },
+        {
+          "key": "signal_kind",
+          "definition": "Waarschuwing, sterkte, toestand of onzekerheid"
+        },
+        {
+          "key": "observable_indicators",
+          "definition": "Waarneembare mogelijke aanleidingen"
+        },
+        {
+          "key": "interpretation_limits",
+          "definition": "Wat niet uit het signaal volgt"
+        },
+        {
+          "key": "followup_inquiry",
+          "definition": "Concrete vervolgcontrole"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "fix_refs",
+          "definition": "Mogelijke herstelpatronen met voorwaarden"
+        },
+        {
+          "key": "historical_alias",
+          "definition": "Historische broncode indien relevant"
+        }
+      ],
+      "semantic_acceptance": "Signaal is geen automatische diagnose of score; sterkte en toestand worden niet als probleem gecodeerd.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "fix",
+      "label": "Herstelpatroon",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "meaning",
+          "definition": "Gewone definitie van de herstelhandeling"
+        },
+        {
+          "key": "goal",
+          "definition": "Welke belemmering of behoefte wordt aangepakt"
+        },
+        {
+          "key": "trigger",
+          "definition": "Mogelijke aanleiding"
+        },
+        {
+          "key": "use_when",
+          "definition": "Voorwaarden waaronder de aanpak passend kan zijn"
+        },
+        {
+          "key": "actor",
+          "definition": "Wie handelt"
+        },
+        {
+          "key": "execution",
+          "definition": "Concrete uitvoerbare herstelhandelingen"
+        },
+        {
+          "key": "avoid_when",
+          "definition": "Contra-indicaties"
+        },
+        {
+          "key": "followup_check",
+          "definition": "Nieuwe observatie of taak die vervolg bepaalt"
+        },
+        {
+          "key": "stop_or_escalate",
+          "definition": "Stopvoorwaarde of reden voor aanvullende professionele afweging"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "signal_refs",
+          "definition": "Verwante signalen"
+        },
+        {
+          "key": "instruction_refs",
+          "definition": "Herbruikbare handelingsinstructies"
+        },
+        {
+          "key": "workform_refs",
+          "definition": "Geschikte werkvormen"
+        },
+        {
+          "key": "context_variants",
+          "definition": "Vakspecifieke varianten"
+        },
+        {
+          "key": "support_boundaries",
+          "definition": "Grenzen van hulpmiddelbijdrage wanneer relevant"
+        }
+      ],
+      "semantic_acceptance": "Herstelpatroon is bruikbaar zonder software of slashcode; inhoud en uitvoering zijn specifiek; vervolgcontrole is geen garantie op herstel.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "command",
+      "label": "Handelingsinstructie",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "intent",
+          "definition": "Didactische bedoeling"
+        },
+        {
+          "key": "instruction",
+          "definition": "Concrete instructie in gewone taal"
+        },
+        {
+          "key": "actor",
+          "definition": "Wie de instructie geeft of uitvoert"
+        },
+        {
+          "key": "target_action",
+          "definition": "Welke menselijke handeling wordt uitgelokt"
+        },
+        {
+          "key": "use_when",
+          "definition": "Passende situaties"
+        },
+        {
+          "key": "avoid_when",
+          "definition": "Niet-passende situaties"
+        },
+        {
+          "key": "expected_observation",
+          "definition": "Wat relevant kan zijn om waar te nemen"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "historical_alias",
+          "definition": "Optionele oorspronkelijke commandcode"
+        },
+        {
+          "key": "support_conditions",
+          "definition": "Hulpvoorwaarden waar relevant"
+        },
+        {
+          "key": "workform_refs",
+          "definition": "Uitwerkingen in werkvormen"
+        }
+      ],
+      "semantic_acceptance": "Geen vereiste commandbibliotheek of applicatie; originele commandbetekenis blijft als bron herleidbaar.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "intervention",
+      "label": "Interventie",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "goal",
+          "definition": "Beoogde didactische verandering"
+        },
+        {
+          "key": "trigger",
+          "definition": "Aanleiding of behoefte"
+        },
+        {
+          "key": "actor",
+          "definition": "Wie uitvoert"
+        },
+        {
+          "key": "action",
+          "definition": "Concrete reactie"
+        },
+        {
+          "key": "conditions",
+          "definition": "Toepassingsvoorwaarden"
+        },
+        {
+          "key": "rationale",
+          "definition": "Waarom de reactie past"
+        },
+        {
+          "key": "followup_check",
+          "definition": "Vervolgcontrole"
+        },
+        {
+          "key": "alternatives",
+          "definition": "Mogelijke andere reactie of afweging"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "fix_ref",
+          "definition": "Algemeen herstelpatroon indien gebruikt"
+        },
+        {
+          "key": "instruction_refs",
+          "definition": "Handelingsinstructies indien relevant"
+        },
+        {
+          "key": "stop_conditions",
+          "definition": "Stop- of escalatievoorwaarden indien relevant"
+        }
+      ],
+      "semantic_acceptance": "Interventie past bij de onderzochte behoefte, zonder effect te beloven; bij ambiguïteit eerst aanvullende informatie.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "support",
+      "label": "Ondersteuning en afbouw",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "target_action",
+          "definition": "Handeling die de leerling moet leren"
+        },
+        {
+          "key": "support_kind",
+          "definition": "Aard en omvang van hulp"
+        },
+        {
+          "key": "remaining_action",
+          "definition": "Wat leerling nog zelf uitvoert"
+        },
+        {
+          "key": "adjustment",
+          "definition": "Mogelijke aanpassing van hulp"
+        },
+        {
+          "key": "fade_condition",
+          "definition": "Informatie die vermindering van hulp rechtvaardigt"
+        },
+        {
+          "key": "followup_task",
+          "definition": "Taak onder nieuwe hulpvoorwaarden"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "alternative_support",
+          "definition": "Andere passende hulpvorm"
+        },
+        {
+          "key": "handover",
+          "definition": "Teruggave van eerder ondersteunde of overgenomen handeling waar relevant"
+        }
+      ],
+      "semantic_acceptance": "Geen generieke vaste afbouwladder; hulp past bij de concrete operatie; uitvoering na afbouw wordt apart onderzocht.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "feedback",
+      "label": "Feedback",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "goal_ref",
+          "definition": "Doel of criterium waarop feedback betrekking heeft"
+        },
+        {
+          "key": "performance_information",
+          "definition": "Concrete informatie over uitvoering"
+        },
+        {
+          "key": "next_action",
+          "definition": "Uitvoerbare vervolghandeling"
+        },
+        {
+          "key": "processing",
+          "definition": "Hoe ontvanger feedback onderzoekt en verwerkt"
+        },
+        {
+          "key": "new_attempt",
+          "definition": "Mogelijkheid om eigen uitvoering opnieuw te tonen"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "feedback_source",
+          "definition": "Wie informatie geeft indien relevant"
+        },
+        {
+          "key": "alternative_feedback",
+          "definition": "Andere geldige reactie indien relevant"
+        }
+      ],
+      "semantic_acceptance": "Feedback is gericht en begrijpelijk; ontvangst of overname is geen bewijs van verwerking.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "workform",
+      "label": "Werkvorm",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "goal",
+          "definition": "Didactische bedoeling"
+        },
+        {
+          "key": "participants",
+          "definition": "Deelnemers en relevante rollen"
+        },
+        {
+          "key": "process_position",
+          "definition": "Passende positie binnen onderwijsactiviteit"
+        },
+        {
+          "key": "materials",
+          "definition": "Benodigdheden of expliciet geen bijzondere middelen"
+        },
+        {
+          "key": "execution",
+          "definition": "Concrete uitvoerbare handelingen"
+        },
+        {
+          "key": "observable_response",
+          "definition": "Wat zichtbaar kan worden"
+        },
+        {
+          "key": "teacher_decision",
+          "definition": "Welke vervolgafweging de docent kan maken"
+        },
+        {
+          "key": "limitations",
+          "definition": "Grenzen en toepassingsvoorwaarden"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "duration",
+          "definition": "Indicatieve tijd indien zinvol"
+        },
+        {
+          "key": "success_criteria",
+          "definition": "Doelgebonden criteria indien uitvoering beoordeeld wordt"
+        },
+        {
+          "key": "followup",
+          "definition": "Concrete vervolgstappen"
+        },
+        {
+          "key": "model_ref",
+          "definition": "Bronmodel indien gekoppeld"
+        }
+      ],
+      "semantic_acceptance": "Werkvorm is uitvoerbaar zonder oorspronkelijke app; geen generieke fasevolgorde; doelen, activiteit, waarneming en beslissing zijn apart.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "didactic_model",
+      "label": "Didactisch model",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "source_ref",
+          "definition": "Oorspronkelijke modelbron"
+        },
+        {
+          "key": "meaning",
+          "definition": "Eigen definitie en doel"
+        },
+        {
+          "key": "components",
+          "definition": "Brongebonden onderdelen en functies"
+        },
+        {
+          "key": "relations",
+          "definition": "Samenhang tussen onderdelen"
+        },
+        {
+          "key": "roles",
+          "definition": "Relevante actoren en bijdragen"
+        },
+        {
+          "key": "decisions",
+          "definition": "Keuzes en beslismomenten"
+        },
+        {
+          "key": "conditions",
+          "definition": "Toepassingsvoorwaarden en beperkingen"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "phases",
+          "definition": "Fasen uitsluitend wanneer het model die kent"
+        },
+        {
+          "key": "transitions",
+          "definition": "Brongebonden overgangen indien van toepassing"
+        },
+        {
+          "key": "variants",
+          "definition": "Afwijkende bronversies"
+        }
+      ],
+      "semantic_acceptance": "Oorspronkelijke modelstructuur blijft herkenbaar; geen opgelegde uniforme fasering of universele effectclaim.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "assessment",
+      "label": "Beoordeling",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "task_ref",
+          "definition": "Taak waarop beoordeling betrekking heeft"
+        },
+        {
+          "key": "criteria",
+          "definition": "Relevante criteria"
+        },
+        {
+          "key": "valid_responses",
+          "definition": "Geldige antwoorden of prestaties"
+        },
+        {
+          "key": "judgment_rules",
+          "definition": "Beoordelingsregels, inclusief punten wanneer van toepassing"
+        },
+        {
+          "key": "conditions",
+          "definition": "Hulp, middelen en uitvoeringsvoorwaarden"
+        },
+        {
+          "key": "limits",
+          "definition": "Wat uit uitkomst niet volgt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "partial_credit",
+          "definition": "Regels voor deelprestatie indien gescoord"
+        },
+        {
+          "key": "source_marking_scheme",
+          "definition": "Correctievoorschrift indien brongebonden"
+        },
+        {
+          "key": "alternative_routes",
+          "definition": "Andere geldige uitvoeringen"
+        }
+      ],
+      "semantic_acceptance": "Geen universele beheersingsscore; beoordelingsbasis volgt taak en criteria; geen inhoudelijk oordeel uit vorm alleen.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "evidence_design",
+      "label": "Bewijsontwerp",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "claim_kind",
+          "definition": "Welke uitspraak onderzocht wordt"
+        },
+        {
+          "key": "required_information",
+          "definition": "Welke informatie daarvoor nodig is"
+        },
+        {
+          "key": "task_ref",
+          "definition": "Taak die informatie kan uitlokken"
+        },
+        {
+          "key": "support_conditions",
+          "definition": "Toegestane hulp en middelen"
+        },
+        {
+          "key": "interpretation_limits",
+          "definition": "Reikwijdte van mogelijke uitspraak"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "delay",
+          "definition": "Vastgelegd interval bij retentie"
+        },
+        {
+          "key": "context_change",
+          "definition": "Relevante veranderde context bij transfer"
+        },
+        {
+          "key": "comparison",
+          "definition": "Gelijkblijvende kenmerken en referentietaak bij hernieuwde uitvoering"
+        }
+      ],
+      "semantic_acceptance": "Een ontworpen taak is geen gerealiseerd bewijs; zelfstandigheid, retentie en transfer worden onderscheiden.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "configuration",
+      "label": "Onderwijsconfiguratie",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "goal_ref",
+          "definition": "Doel van de inrichting"
+        },
+        {
+          "key": "process_position",
+          "definition": "Positie in het onderwijsproces"
+        },
+        {
+          "key": "actors",
+          "definition": "Betrokken rollen"
+        },
+        {
+          "key": "target_action",
+          "definition": "Beoogde menselijke handeling"
+        },
+        {
+          "key": "contributions",
+          "definition": "Beschreven bijdrage van elke actor"
+        },
+        {
+          "key": "boundaries",
+          "definition": "Relevante grenzen"
+        },
+        {
+          "key": "assessment_conditions",
+          "definition": "Voorwaarden om uitvoering te interpreteren"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "tool_contribution",
+          "definition": "Bijdrage van hulpmiddel uitsluitend indien gebruikt"
+        },
+        {
+          "key": "alternatives",
+          "definition": "Andere geldige inrichting"
+        },
+        {
+          "key": "handover",
+          "definition": "Teruggave indien een handeling tijdelijk ondersteund is"
+        }
+      ],
+      "semantic_acceptance": "Volwaardig zonder AI; geen verplichte taakdichtheid, classificatie of voorgeschreven hulpmiddel; beoogde en geobserveerde bijdrage apart.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "definition",
+      "label": "Begripsdefinitie",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "plain_name",
+          "definition": "Begrijpelijke benaming"
+        },
+        {
+          "key": "meaning",
+          "definition": "Precieze definitie"
+        },
+        {
+          "key": "function",
+          "definition": "Waarvoor begrip dient"
+        },
+        {
+          "key": "distinction",
+          "definition": "Afbakening van verwante begrippen"
+        },
+        {
+          "key": "application_conditions",
+          "definition": "Wanneer betekenis geldt"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "synonyms",
+          "definition": "Werkelijke synoniemen indien beschikbaar"
+        },
+        {
+          "key": "related_terms",
+          "definition": "Verwante begrippen"
+        },
+        {
+          "key": "examples",
+          "definition": "Voorbeelden en tegenvoorbeelden indien nodig"
+        },
+        {
+          "key": "historical_aliases",
+          "definition": "Historische termen met bron"
+        }
+      ],
+      "semantic_acceptance": "Zelfstandig begrijpelijk; geen cirkeldefinitie of onverklaarde interne terminologie; geen onterechte gelijkstelling.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "source",
+      "label": "Bron en onderbouwing",
+      "version": "0.3.0-candidate",
+      "required": [
+        {
+          "key": "source_identity",
+          "definition": "Identificeerbare bron"
+        },
+        {
+          "key": "version",
+          "definition": "Versie of datum"
+        },
+        {
+          "key": "locator",
+          "definition": "Exacte passage of relevante vindplaats"
+        },
+        {
+          "key": "rights",
+          "definition": "Rechtenstatus"
+        },
+        {
+          "key": "claim",
+          "definition": "Precieze uitspraak waarop de bron betrekking heeft"
+        },
+        {
+          "key": "scope",
+          "definition": "Reikwijdte van de ondersteuning"
+        },
+        {
+          "key": "limits",
+          "definition": "Beperkingen of onzekerheid"
+        }
+      ],
+      "conditional": [
+        {
+          "key": "method",
+          "definition": "Onderzoeksmethode indien empirische bron"
+        },
+        {
+          "key": "counterevidence",
+          "definition": "Relevant tegenbewijs indien bekend"
+        },
+        {
+          "key": "derivation",
+          "definition": "Afleidingsstap indien indirecte bronkoppeling"
+        }
+      ],
+      "semantic_acceptance": "Bronvermelding alleen is geen bewijs; bron ondersteunt specifiek de uitspraak; claims niet sterker maken dan bron toelaat.",
+      "review_status": "not_reviewed"
+    }
+  ]
+}
