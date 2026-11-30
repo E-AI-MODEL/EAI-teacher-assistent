@@ -1,0 +1,242 @@
+{
+  "version": "0.3.0-candidate",
+  "status": "proposed_not_implemented",
+  "scope": "NL-VO",
+  "master_version": "0.2.0-candidate",
+  "invariants": [
+    "Geen vereiste kennis van een oorspronkelijke applicatie, eigen classificatiemodel, modelprovider of voorgeschreven AI-rol.",
+    "Broninhoud blijft behouden; archiefrecords zijn niet automatisch toegelaten zelfstandige kennis.",
+    "Dezelfde profielversie en inhoudelijke minimumeisen voor alle records van dezelfde batch en vergelijkbare batches.",
+    "Geen willekeurige aantalsquota, geen vervanging van inhoud door generieke tekst, geen stilzwijgende vermindering van velden.",
+    "Menselijke uitvoering, ondersteunde uitvoering, zelfstandig handelen, retentie en transfer blijven onderscheiden waar relevant.",
+    "Geen synthetisch leerlingresultaat of onbewezen effectclaim.",
+    "Onbekende, ontbrekende en niet-toepasselijke inhoud worden afzonderlijk vastgelegd.",
+    "Geen publicatierechten afleiden uit publieke leesbaarheid."
+  ],
+  "layers": {
+    "archive": {
+      "contains": "Originele bronbestanden en historische versies",
+      "counts_as_ready": false
+    },
+    "candidate": {
+      "contains": "Geëxtraheerde, afgeleide of gegenereerde records inclusief onzekerheden",
+      "counts_as_ready": false
+    },
+    "independent_knowledge": {
+      "contains": "Zelfstandige inhoud die het geldende profiel en de toelatingscontroles doorstaat",
+      "depends_on_archive_runtime": false
+    },
+    "contextual_application": {
+      "contains": "Herleidbare specifieke uitwerking en getypeerde relaties",
+      "requires_application_specific_assessment": true
+    }
+  },
+  "batch_manifest_required": [
+    "batch_id",
+    "scope_and_work_inventory",
+    "curriculum_source_versions",
+    "taxonomy_version",
+    "active_type_profile_map",
+    "profile_versions",
+    "applicable_fields",
+    "source_snapshot_ids",
+    "generation_or_extraction_method_version",
+    "reference_set_version",
+    "review_plan",
+    "rights_status",
+    "expected_deliverables",
+    "created_record_ids",
+    "failed_or_unfinished_record_ids",
+    "quality_results",
+    "coverage_delta",
+    "revision_log"
+  ],
+  "steps": [
+    "freeze_scope",
+    "retrieve_existing_knowledge",
+    "decompose",
+    "enrich",
+    "link",
+    "validate",
+    "repair_and_recheck",
+    "admit_and_export"
+  ],
+  "coverage": {
+    "unit": "curriculum_goal_version x applicable_context x knowledge_requirement",
+    "states": [
+      "unknown",
+      "missing",
+      "partial",
+      "present_unreviewed",
+      "reviewed",
+      "not_applicable"
+    ],
+    "not_applicable_requires_reason": true,
+    "denominator": "Werkelijke toepasselijke doelcontexten en kennisvereisten uit versiegebonden inventaris; niet alle theoretische combinaties.",
+    "independent_dimensions": [
+      "presence",
+      "structural_validity",
+      "semantic_review",
+      "source_support",
+      "rights",
+      "portability"
+    ]
+  },
+  "gates": [
+    {
+      "id": "G01",
+      "name": "Bron en bereik",
+      "all_applicable_records": true,
+      "criteria": [
+        "Bron-ID en versie vastgelegd",
+        "Afleiding en oorspronkelijke betekenis herleidbaar",
+        "Geen onverklaard verlies in bronextractie",
+        "Toepasselijke doelcontext bekend"
+      ],
+      "fail_action": "Behoud bron en kandidaat; herstel broninventaris of afleiding."
+    },
+    {
+      "id": "G02",
+      "name": "Inhoudscontract en structuur",
+      "all_applicable_records": true,
+      "criteria": [
+        "Profielversie vastgelegd",
+        "Verplichte velden concreet gevuld",
+        "Voorwaardelijke velden ingevuld of gemotiveerd niet van toepassing",
+        "Unieke identiteit, geldige verwijzingen en classificaties"
+      ],
+      "fail_action": "Niet toelaten; herstel en volledige structurele hercontrole."
+    },
+    {
+      "id": "G03",
+      "name": "Vakinhoud, didactiek en relaties",
+      "all_applicable_records": true,
+      "criteria": [
+        "Profielgebonden betekenisvolle inhoud",
+        "Inhoudelijk juiste referentieprestatie",
+        "Doel, taak, criteria en interpretatie passend",
+        "Relaties en voorwaarden inhoudelijk verdedigbaar",
+        "Afleiding en bewijsgrenzen zichtbaar"
+      ],
+      "fail_action": "Behoud kandidaat; onderzoek en herstel; status van automatische, model- of deskundige beoordeling afzonderlijk."
+    },
+    {
+      "id": "G04",
+      "name": "Onafhankelijkheid en rechten",
+      "all_applicable_records": true,
+      "criteria": [
+        "Gewone definities zonder vereiste interne codes",
+        "Geen verplichte historische rubric, score, command, methode of AI-rol",
+        "Lokale oplossing van vereiste verwijzingen",
+        "Gedocumenteerde rechtenstatus en geen individuele leerlingdata"
+      ],
+      "fail_action": "Niet opnemen in gereed-uitlevering; behoud originele bron in passende verzameling."
+    },
+    {
+      "id": "G05",
+      "name": "Batchkwaliteit en overdracht",
+      "all_applicable_records": false,
+      "criteria": [
+        "Vergelijkbare profielkwaliteit in begin, midden en einde",
+        "Geen onverklaarde verslechtering ten opzichte van beoordeelde referentie",
+        "Controleerbaar manifest, dekkingsdelta en revisies",
+        "Onafhankelijke import- en gebruiksproef voor release"
+      ],
+      "fail_action": "Stop toelating getroffen batch; oorzaak onderzoeken, audit uitbreiden en hercontrole uitvoeren."
+    }
+  ],
+  "review_status_dimensions": [
+    "structure",
+    "source_fidelity",
+    "subject_matter",
+    "didactic_fit",
+    "relationship_validity",
+    "evidence_scope",
+    "rights",
+    "portability"
+  ],
+  "review_status_values": [
+    "not_checked",
+    "machine_checked",
+    "model_reviewed",
+    "human_reviewed",
+    "defect",
+    "unknown",
+    "not_applicable"
+  ],
+  "audit": {
+    "proposal": true,
+    "structural_checks": "all_records",
+    "initial_semantic_sample_fraction": 0.1,
+    "minimum_sample_per_batch": 10,
+    "small_batch": "all_if_less_than_10",
+    "strata": [
+      "profile",
+      "applicable_context",
+      "generation_position"
+    ],
+    "mandatory_extra_review": [
+      "critical_or_uncertain_signals",
+      "reference_answer_errors"
+    ],
+    "sample_not_population_certification": true,
+    "reference_set": "Bevroren inhoudelijk beoordeelde positieve en negatieve referenties; aparte ongeziene controleset.",
+    "metrics": [
+      "applicable_field_completeness",
+      "substantive_field_adequacy",
+      "missing_unknown_not_applicable_counts",
+      "source_and_reference_accuracy",
+      "semantic_defects_by_profile",
+      "relation_defects",
+      "source_meaning_loss",
+      "portability_defects",
+      "repair_status"
+    ],
+    "no_aggregate_quality_score": true,
+    "stop_on": [
+      "critical_subject_error",
+      "unjustified_diagnostic_or_effect_claim",
+      "unexplained_source_loss",
+      "unexplained_quality_degradation",
+      "required_application_dependency"
+    ],
+    "change_control": "Nieuwe modellen, prompts, batchgrootte of profielen toetsen op vaste referentie- en ongeziene set; profielwijziging vereist versie, reden, migratie en hercontrole."
+  },
+  "release": {
+    "required": [
+      "versioned_master_register",
+      "plain_language_definitions",
+      "record_and_relation_profiles",
+      "independent_records",
+      "qualified_relations",
+      "classification_values",
+      "source_identifiers_and_versions",
+      "rights_information",
+      "coverage_register",
+      "quality_statuses",
+      "change_log",
+      "documented_open_format"
+    ],
+    "excluded_as_requirements": [
+      "historical_rubric_scores",
+      "slash_command_runtime",
+      "application_runtime",
+      "AI_provider",
+      "mandatory_AI_configuration",
+      "proprietary_storage"
+    ],
+    "portability_test": [
+      "resolve_required_refs_locally",
+      "find_and_understand_linked_didactic_records_without_original_app",
+      "use_general_knowledge_without_AI",
+      "import_into_independent_storage",
+      "preserve_status_and_provenance"
+    ],
+    "status": "not_executed"
+  },
+  "limitations": [
+    "Profielen zijn kandidaat-definities voor 23 groepen; niet alle recordcategorieën zijn al uitgewerkt.",
+    "Geen landelijke curriculumnoemer, empirische validatie, kwaliteitsbaseline of uitgevoerde overdrachtsproef in dit voorstel.",
+    "Automatische toelatingscontroles moeten nog worden geïmplementeerd in de afzonderlijke technische inrichting."
+  ]
+}

@@ -1,0 +1,1098 @@
+{
+  "batch_id": "pilot-general-001",
+  "status": "candidate",
+  "scope": "Algemene didactische kennis; geen claim op landelijke curriculumdekking.",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate"
+  },
+  "sources": [
+    {
+      "id": "s-commands",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.commands.17.0.0.json",
+      "blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "description": "Historische didactische handelingsinstructies en toepassingsvoorwaarden",
+      "version": "17.0.0",
+      "rights": "Oorspronkelijke bronlicentie blijft gelden."
+    },
+    {
+      "id": "s-fixes",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.fix_routing.17.0.0.json",
+      "blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "description": "Historische herstelpatronen en commandkoppelingen",
+      "version": "17.0.0",
+      "rights": "Oorspronkelijke bronlicentie blijft gelden."
+    },
+    {
+      "id": "s-flags",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.flags_interventions.17.0.0.json",
+      "blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "description": "Historische didactische signalen",
+      "version": "17.0.0",
+      "rights": "Oorspronkelijke bronlicentie blijft gelden."
+    },
+    {
+      "id": "s-formative",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.formative_workforms.17.0.0.json",
+      "blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "description": "Formatieve werkvormen met beslisregels, criteria en vervolgvragen",
+      "version": "17.0.0",
+      "rights": "Oorspronkelijke bronlicentie blijft gelden."
+    },
+    {
+      "id": "s-website",
+      "repository": "E-AI-MODEL/website",
+      "path": "content/workforms.json",
+      "blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "description": "Werkvormenbibliotheek, inclusief feedback en opnieuw uitvoeren",
+      "version": "blob-specific",
+      "rights": "Rechten voor zelfstandige release nog expliciet vast te leggen."
+    }
+  ],
+  "records": [
+    {
+      "id": "DK-000001",
+      "type_id": "F10.P04.C01",
+      "profile_id": "command",
+      "profile_version": "0.3.0-candidate",
+      "label": "Kennis actief uit het geheugen ophalen",
+      "definition_or_ref": "Een korte instructie die de leerling zelf eerder aangeboden kennis laat ophalen voordat een antwoord zichtbaar wordt.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-commands",
+            "selector": "command_library.command_profiles./flits"
+          }
+        ],
+        "derivation": "Bronidee: korte recallvragen en eigen antwoord vóór correctie. Het vaste aantal vijf is een bronvariant, geen algemene eis."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX047",
+          "value": "Oefenen"
+        },
+        {
+          "facet_id": "IX033",
+          "value": "Cognitief"
+        }
+      ],
+      "relation_refs": [
+        "DR-000001",
+        "DR-000002"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Laat de leerling de betekenis van eerder aangeboden vaktermen verwoorden en pas daarna de referentie-uitleg bekijken."
+      ],
+      "content": {
+        "intent": "Beschikbare kennis oefenen en informatie krijgen over welke onderdelen opnieuw aandacht vragen.",
+        "instruction": "Leg het leerdoel en de te gebruiken kennis kort vast. Stel één of enkele korte vragen waarvan de antwoorden eerder geleerd zijn. Laat de leerling eerst zelfstandig antwoorden. Bespreek daarna correctheid en laat een onjuist of ontbrekend antwoord opnieuw ophalen.",
+        "actor": "Docent, leerling of oefenpartner; de leerling haalt de beoogde kennis zelf op.",
+        "target_action": "Reproduceren of reconstrueren van eerder aangeboden kennis zonder inzage in het antwoord.",
+        "use_when": [
+          "De betreffende kennis is eerder aangeboden of geoefend.",
+          "De vragen vragen daadwerkelijke herinnering, niet uitsluitend herkenning."
+        ],
+        "avoid_when": [
+          "De kennis is nog niet aangeboden en het doel is eerste instructie.",
+          "De taak vereist een complexe redenering die door losse recallvragen niet wordt onderzocht."
+        ],
+        "expected_observation": "Eigen antwoorden, eventuele haperingen en correcties; vlotheid en juistheid afzonderlijk.",
+        "historical_alias": {
+          "status": "value",
+          "value": "/flits"
+        },
+        "support_conditions": {
+          "status": "value",
+          "value": "Geen inhoudelijke hints of getoonde antwoorden vóór de eigen ophaalpoging, tenzij de poging expliciet als ondersteund wordt geregistreerd."
+        },
+        "workform_refs": {
+          "status": "value",
+          "value": [
+            "DK-000003"
+          ]
+        }
+      }
+    },
+    {
+      "id": "DK-000002",
+      "type_id": "F10.P03.C01",
+      "profile_id": "fix",
+      "profile_version": "0.3.0-candidate",
+      "label": "Een onvolledige ophaalpoging gericht herstellen",
+      "definition_or_ref": "Herstelpatroon waarbij een ontbrekend of onjuist kenniselement kort wordt gecorrigeerd en opnieuw zelfstandig opgehaald.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-fixes",
+            "selector": "legacy_band_fix_defaults[legacy_rubric_id=K_KennisType,legacy_band_id=K1]"
+          },
+          {
+            "source_id": "s-commands",
+            "selector": "command_library.command_profiles./flits"
+          }
+        ],
+        "derivation": "De oorspronkelijke korte correctie en directe herhaling zijn uitgebreid met onderscheid tussen ontbrekende kennis en mislukte herinnering."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX054",
+          "value": "Herstel"
+        },
+        {
+          "facet_id": "IX047",
+          "value": "Herstellen"
+        }
+      ],
+      "relation_refs": [
+        "DR-000001"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Een leerling geeft een onvolledige definitie. De docent verduidelijkt het ontbrekende onderscheid, neemt de uitleg weg en vraagt de definitie opnieuw."
+      ],
+      "content": {
+        "meaning": "Gerichte correctie gevolgd door een nieuwe poging tot ophalen.",
+        "goal": "Het specifieke kenniselement weer correct kunnen reproduceren of reconstrueren.",
+        "trigger": "Een eerder aangeboden feit, definitie of regel wordt bij een ophaalvraag onjuist of niet gegeven.",
+        "use_when": [
+          "Er is een controleerbaar referentieantwoord.",
+          "De taak vraagt ophalen van eerder aangeboden kennis.",
+          "De docent heeft nagegaan dat de leerling de vraag begrijpt."
+        ],
+        "actor": "Docent of oefenpartner geeft gerichte informatie; leerling voert de nieuwe poging uit.",
+        "execution": [
+          "Vraag eerst of de leerling een deel van het antwoord kan ophalen.",
+          "Benoem of toon alleen het ontbrekende of onjuiste kenniselement met korte betekenisverheldering.",
+          "Verwijder het antwoord uit beeld.",
+          "Laat de leerling het kenniselement opnieuw ophalen en de respons vergelijken met de referentie.",
+          "Kies later een nieuwe ophaalvraag indien behoud van kennis onderzocht moet worden."
+        ],
+        "avoid_when": [
+          "De fout wijst mogelijk op een dieper begripsprobleem dat eerst onderzocht moet worden.",
+          "De leerling heeft het kenniselement nog niet geleerd.",
+          "De taak vraagt toepassing of redenering in plaats van louter ophalen."
+        ],
+        "followup_check": "Laat het kenniselement zonder zichtbare oplossing opnieuw verwoorden. Een goede directe herhaling telt alleen als die nieuwe uitvoering; behoud over tijd vraagt een latere taak.",
+        "stop_or_escalate": "Blijft de leerling vastlopen, onderzoek begrip van de vraag en inhoud en bied zo nodig nieuwe instructie; herhaal niet eindeloos dezelfde vraag.",
+        "signal_refs": {
+          "status": "not_applicable",
+          "reason": "In deze algemene uitwerking is een specifieke signaalclassificatie niet nodig; de aanleiding is in trigger beschreven."
+        },
+        "instruction_refs": {
+          "status": "value",
+          "value": [
+            "DK-000001"
+          ]
+        },
+        "workform_refs": {
+          "status": "not_applicable",
+          "reason": "Geen vaste werkvorm nodig; een individuele of gezamenlijke ophaaloefening kan de uitvoering dragen."
+        },
+        "context_variants": {
+          "status": "value",
+          "value": [
+            "Mondeling antwoord bij talen; schriftelijke reconstructie van een regel; benoemen van een betekenis bij een praktische handeling."
+          ]
+        },
+        "support_boundaries": {
+          "status": "value",
+          "value": "Laat de leerling de nieuwe ophaalpoging zelf uitvoeren; registreer eventuele inhoudelijke hulp."
+        }
+      }
+    },
+    {
+      "id": "DK-000003",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Voorkennis ophalen en ordenen",
+      "definition_or_ref": "Individuele korte activiteit waarin leerlingen bestaande kennis produceren, onzekerheden markeren en de docent informatie voor vervolginstructie verzamelt.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-formative",
+            "selector": "workforms[id=fw_brain_dump]"
+          }
+        ],
+        "derivation": "Bron: brain dump, vaktaal en beslisregels. Aantallen vaktermen, tijd en groepsdrempels zijn contextafhankelijke bronvarianten; geen universele norm."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX048",
+          "value": "Formatief"
+        },
+        {
+          "facet_id": "IX047",
+          "value": "Activeren"
+        }
+      ],
+      "relation_refs": [
+        "DR-000002"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Laat leerlingen op een leeg blad hun voorkennis reconstrueren; bespreek vervolgens één relevante verbinding en één echte onzekerheid."
+      ],
+      "content": {
+        "goal": "Voorafgaande kennis, verbindingen en vragen zichtbaar maken vóór nieuwe instructie of verwerking.",
+        "participants": "Leerlingen werken eerst individueel; docent verzamelt en interpreteert relevante responsen.",
+        "process_position": "Voor nieuwe instructie, of bij een herstart van een eerder behandeld onderwerp.",
+        "materials": "Schrijf- of tekenmateriaal; een duidelijke afgebakende startvraag; passende referentie-informatie voor de docent.",
+        "execution": [
+          "Geef een afgebakend onderwerp en vraag leerlingen zonder voorbeelden in beeld op te schrijven of te tekenen wat zij er nog van weten.",
+          "Laat leerlingen bij hun bijdragen aangeven welke zij zeker weten en waarover zij twijfelen.",
+          "Vraag hen ten minste één inhoudelijk relevante verbinding te verklaren, als het doel begripsrelaties omvat.",
+          "Verzamel enkele responsen en vergelijk deze met de vakinhoudelijke verwachtingen.",
+          "Bepaal of verheldering, gerichte voorkennisactivatie of nieuwe uitleg nodig is."
+        ],
+        "observable_response": "Zelf geproduceerd kenniselement, betekenisvolle verbinding, concrete twijfel of onjuistheid.",
+        "teacher_decision": "Kies het vervolg op grond van de inhoud van responsen; onderscheid een ontbrekend antwoord, een onjuiste relatie en een mogelijk taalprobleem.",
+        "limitations": "Zelfgerapporteerde zekerheid is geen maat voor juistheid; aantal termen of deelname is geen bewijs voor zelfstandig begrip.",
+        "duration": {
+          "status": "value",
+          "value": "Bijvoorbeeld vijf minuten uit de bron; pas aan taak en groep aan."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De bijdrage bevat voor het doel relevante kennis.",
+            "Relaties worden inhoudelijk juist uitgelegd waar gevraagd.",
+            "Twijfel en onjuistheid worden onderzocht, niet bestraft als gebrek aan deelname."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Kies een onderscheidende vraag of korte herinstructie op basis van het waargenomen patroon."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De werkvorm kan binnen verschillende onderwijsmodellen worden gebruikt."
+        }
+      }
+    },
+    {
+      "id": "DK-000004",
+      "type_id": "F09.P04.C01",
+      "profile_id": "observation_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Feedback overnemen zonder zichtbare afweging",
+      "definition_or_ref": "Een mogelijk waarneembaar patroon waarbij een leerling een advies toepast of afwijst zonder te laten zien hoe dat advies aan de taakcriteria is getoetst.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-flags",
+            "selector": "flag_model.meta_flag_definitions.FEEDBACK_LITERACY_RISK"
+          },
+          {
+            "source_id": "s-commands",
+            "selector": "command_library.command_profiles./feedback_keuze"
+          }
+        ],
+        "derivation": "Het historische signaal is ontleed in waarneembaar gedrag en meerdere mogelijke interpretaties."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX033",
+          "value": "Metacognitief"
+        },
+        {
+          "facet_id": "IX047",
+          "value": "Diagnosticeren"
+        }
+      ],
+      "relation_refs": [
+        "DR-000003"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Een leerling verandert een zin na peerfeedback maar zegt alleen: 'Dat moest van mijn klasgenoot.' Onderzoek eerst welke reden de leerling zelf ziet."
+      ],
+      "content": {
+        "observable_feature": "De leerling neemt een wijzigingsvoorstel over of wijst het af en kan in de beschikbare respons nog geen inhoudelijke reden bij een taakcriterium geven.",
+        "actor": "Leerling.",
+        "context": "Er is concrete feedback op eerder eigen werk en minstens één relevant kwaliteitscriterium is beschikbaar.",
+        "possible_interpretations": [
+          "Leerling heeft het criterium onvoldoende begrepen.",
+          "Leerling volgt feedback vanwege vertrouwen in de bron.",
+          "Leerling heeft wel afgewogen maar nog niet verwoord.",
+          "Vraagstelling, tijd of taalvaardigheid verhindert zichtbare uitleg."
+        ],
+        "counterindications": "Een later gegeven inhoudelijke reden die het advies aan het criterium koppelt; ontbreken van een gelegenheid om uitleg te geven; feedback waarvoor de leerling geen keuze hoeft te maken.",
+        "probe_refs": {
+          "status": "value",
+          "value": [
+            "DK-000006"
+          ]
+        },
+        "signal_refs": {
+          "status": "value",
+          "value": [
+            "DK-000005"
+          ]
+        }
+      }
+    },
+    {
+      "id": "DK-000005",
+      "type_id": "F09.P05.C01",
+      "profile_id": "flag",
+      "profile_version": "0.3.0-candidate",
+      "label": "Mogelijk onvoldoende beoordeling van feedback",
+      "definition_or_ref": "Didactisch waarschuwingssignaal voor een situatie waarin niet voldoende zichtbaar is hoe een leerling advies beoordeelt op bruikbaarheid en kwaliteit.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-flags",
+            "selector": "flag_model.meta_flag_definitions.FEEDBACK_LITERACY_RISK"
+          }
+        ],
+        "derivation": "Bronbetekenis behouden; automatische routering vervangen door conditionele vervolgdiagnostiek."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX061",
+          "value": "Waarschuwing"
+        },
+        {
+          "facet_id": "IX047",
+          "value": "Diagnosticeren"
+        }
+      ],
+      "relation_refs": [
+        "DR-000003",
+        "DR-000004"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Een leerling kiest tussen twee adviezen. Vraag welke wijziging het beoogde kwaliteitscriterium daadwerkelijk verbetert."
+      ],
+      "content": {
+        "meaning": "Mogelijke moeite met het kiezen, beoordelen of verwerken van ontvangen feedback.",
+        "signal_kind": "Waarschuwing, geen diagnose.",
+        "observable_indicators": [
+          "Feedback wordt direct overgenomen of verworpen zonder criteriumgerichte reden.",
+          "Tegenstrijdige adviezen worden gevolgd zonder uit te leggen welk criterium de keuze ondersteunt."
+        ],
+        "interpretation_limits": "Een ontbrekende uitleg bewijst geen gebrek aan beoordelingsvermogen. Onderzoek eerst of het criterium, de feedback en de vraag begrepen zijn.",
+        "followup_inquiry": "Laat één feedbackpunt in eigen woorden uitleggen, aan een relevant criterium koppelen en motiveren of het advies wordt overgenomen, aangepast of afgewezen.",
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "DK-000007"
+          ]
+        },
+        "historical_alias": {
+          "status": "value",
+          "value": "FEEDBACK_LITERACY_RISK"
+        }
+      }
+    },
+    {
+      "id": "DK-000006",
+      "type_id": "F10.P04.C07",
+      "profile_id": "command",
+      "profile_version": "0.3.0-candidate",
+      "label": "Feedback beoordelen en een keuze onderbouwen",
+      "definition_or_ref": "Een instructie waarin de ontvanger van feedback zelf de betekenis, bruikbaarheid en keuze ten opzichte van een criterium expliciteert.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-commands",
+            "selector": "command_library.command_profiles./feedback_keuze"
+          },
+          {
+            "source_id": "s-commands",
+            "selector": "command_library.command_profiles./ref"
+          }
+        ],
+        "derivation": "Bronidee van feedbackweging en expliciete rationale; neutraal geformuleerd voor feedback van iedere bron."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX033",
+          "value": "Metacognitief"
+        },
+        {
+          "facet_id": "IX047",
+          "value": "Herstellen"
+        }
+      ],
+      "relation_refs": [
+        "DR-000005",
+        "DR-000006"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Twee feedbackgevers adviseren verschillende wijzigingen. De leerling legt uit welke wijziging bij het criterium past en wat er met het andere advies gebeurt."
+      ],
+      "content": {
+        "intent": "De leerling laten onderzoeken welk advies bruikbaar is en waarom.",
+        "instruction": "Kies één feedbackpunt. Leg in eigen woorden uit wat het advies betekent. Benoem het relevante kwaliteitscriterium. Kies: overnemen, aanpassen of afwijzen. Leg uit waarom deze keuze de prestatie volgens dat criterium wel of niet verbetert. Voer een gekozen wijziging zelf uit.",
+        "actor": "Leerling beoordeelt; docent of medeleerling kan verhelderende vragen stellen.",
+        "target_action": "Feedback interpreteren, criteriumgericht afwegen, beslissen en eigen werk aanpassen.",
+        "use_when": [
+          "Er is concrete feedback en een begrijpelijk kwaliteitscriterium.",
+          "De leerling moet leren feedback zelf te beoordelen of een revisiekeuze te verantwoorden."
+        ],
+        "avoid_when": [
+          "Er is nog geen inhoudelijke feedback beschikbaar.",
+          "Het relevante criterium is nog onduidelijk; verhelder eerst.",
+          "Een urgente veiligheidsinstructie vereist direct handelen, niet een open keuze."
+        ],
+        "expected_observation": "Een eigen, concrete uitleg per gekozen feedbackpunt met verband tussen advies, criterium en voorgenomen wijziging.",
+        "historical_alias": {
+          "status": "value",
+          "value": "/feedback_keuze"
+        },
+        "support_conditions": {
+          "status": "value",
+          "value": "Verhelder feedback of criterium waar nodig, maar vul de afweging niet namens de leerling in wanneer die afweging het doel is."
+        },
+        "workform_refs": {
+          "status": "value",
+          "value": [
+            "DK-000008"
+          ]
+        }
+      }
+    },
+    {
+      "id": "DK-000007",
+      "type_id": "F10.P03.C02",
+      "profile_id": "fix",
+      "profile_version": "0.3.0-candidate",
+      "label": "De reden achter een feedbackbesluit onderzoeken",
+      "definition_or_ref": "Herstelpatroon bij een nog onvoldoende zichtbare onderbouwing van een feedbackkeuze, waarin de leerling de relatie tussen advies, criterium en eigen revisie onderzoekt.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-commands",
+            "selector": "command_library.command_profiles./feedback_keuze"
+          },
+          {
+            "source_id": "s-fixes",
+            "selector": "legacy_band_fix_defaults[legacy_rubric_id=C_CoRegulatie,legacy_band_id=C4]"
+          },
+          {
+            "source_id": "s-flags",
+            "selector": "flag_model.meta_flag_definitions.FEEDBACK_LITERACY_RISK"
+          }
+        ],
+        "derivation": "Bronrelatie tussen feedbackweging, rationale en interventie behouden; uitgebreid met diagnostische grenzen en een nieuwe uitvoering."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX054",
+          "value": "Herstel"
+        },
+        {
+          "facet_id": "IX047",
+          "value": "Herstellen"
+        }
+      ],
+      "relation_refs": [
+        "DR-000004",
+        "DR-000005",
+        "DR-000007"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Bij een revisie vraagt de docent: welk advies heb je gebruikt, welke eis wordt daarmee beter bereikt, en welke andere route had je kunnen nemen?"
+      ],
+      "content": {
+        "meaning": "De leerling reconstrueert een feedbackbesluit in plaats van uitsluitend een gecorrigeerd product te tonen.",
+        "goal": "Zichtbaar krijgen en ondersteunen hoe de leerling feedback criteriumgericht beoordeelt.",
+        "trigger": "Een feedbackbesluit is gemaakt maar de inhoudelijke reden is nog niet zichtbaar.",
+        "use_when": [
+          "Concrete feedback en minstens één criterium beschikbaar.",
+          "De betekenis van de feedback kan met een korte vraag worden opgehelderd.",
+          "Het doel omvat eigen beoordeling of revisie."
+        ],
+        "actor": "Docent of begeleider vraagt gericht door; leerling beoordeelt en reviseert.",
+        "execution": [
+          "Kies één concrete eerdere wijziging of geweigerd advies.",
+          "Laat de leerling uitleggen wat het advies vraagt.",
+          "Vraag welk criterium ermee samenhangt.",
+          "Laat de leerling de keuze opnieuw maken of heroverwegen met een reden.",
+          "Laat een eventuele wijziging zelfstandig uitvoeren en vergelijken met de vorige versie.",
+          "Vraag bij een nieuw feedbackpunt of dezelfde afweging opnieuw lukt."
+        ],
+        "avoid_when": [
+          "De leerling heeft geen mogelijkheid gekregen om de keuze te verwoorden.",
+          "Het criterium of advies is inhoudelijk onjuist of niet begrijpelijk; verhelder of corrigeer eerst.",
+          "De fout vereist eerst vakspecifieke instructie."
+        ],
+        "followup_check": "Beoordeel of de leerling bij een nieuw concreet advies de betekenis, het criterium en de keuze zelf kan verbinden. Beschrijf toegestane hulp.",
+        "stop_or_escalate": "Bij aanhoudende moeite: onderzoek of vakinhoud, taal of criteriumkennis ontbreekt en kies gerichte ondersteuning.",
+        "signal_refs": {
+          "status": "value",
+          "value": [
+            "DK-000005"
+          ]
+        },
+        "instruction_refs": {
+          "status": "value",
+          "value": [
+            "DK-000006"
+          ]
+        },
+        "workform_refs": {
+          "status": "value",
+          "value": [
+            "DK-000008"
+          ]
+        },
+        "context_variants": {
+          "status": "value",
+          "value": [
+            "Schriftelijke revisie, praktische uitvoering opnieuw proberen, een ontwerp aanpassen of een mondelinge argumentatie herzien."
+          ]
+        },
+        "support_boundaries": {
+          "status": "value",
+          "value": "De begeleider kan het criterium verduidelijken maar bepaalt niet namens de leerling welk advies inhoudelijk passend is als dat juist het leerdoel is."
+        }
+      }
+    },
+    {
+      "id": "DK-000008",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Feedback verwerken door een nieuwe poging",
+      "definition_or_ref": "Werkvorm waarin de leerling een beperkt aantal concrete feedbackpunten begrijpt, afweegt en verwerkt in een eigen hernieuwde uitvoering.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-website",
+            "selector": "workforms[slug=feedback-redo]"
+          }
+        ],
+        "derivation": "De oorspronkelijke zes uitvoeringsstappen zijn inhoudelijk behouden in algemene taal; hernieuwde toepassing en bewijsgrens expliciet gemaakt."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX048",
+          "value": "Formatief"
+        },
+        {
+          "facet_id": "IX047",
+          "value": "Herstellen"
+        }
+      ],
+      "relation_refs": [
+        "DR-000006",
+        "DR-000007"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "De leerling krijgt feedback dat een onderbouwing ontbreekt. In plaats van een kant-en-klare revisie te ontvangen, voegt de leerling zelf passend bewijs toe en verklaart de keuze."
+      ],
+      "content": {
+        "goal": "Feedback niet alleen ontvangen maar gebruiken om een eigen prestatie gericht te verbeteren.",
+        "participants": "Leerling en docent of feedbackpartner.",
+        "process_position": "Na een eerste betekenisvolle uitvoering, vóór afronding of verdere toepassing.",
+        "materials": "De eerste uitvoering, relevante criteria en concrete feedback; mogelijkheid om een nieuwe versie of poging vast te leggen.",
+        "execution": [
+          "Selecteer een beperkt aantal relevante feedbackpunten; de bron noemt één of twee als werkbare variant.",
+          "Laat de leerling feedback in eigen woorden weergeven.",
+          "Laat de leerling kiezen welk punt eerst wordt aangepakt en waarom.",
+          "Laat de leerling de wijziging zelf uitvoeren.",
+          "Vergelijk de nieuwe uitvoering met de oorspronkelijke prestatie en het criterium.",
+          "Bied een nieuwe toepassing of variant aan als opnieuw zelfstandig uitvoeren onderzocht moet worden."
+        ],
+        "observable_response": "Eerste prestatie, eigen uitleg van feedback, gemotiveerde keuze, eigen nieuwe uitvoering en vergelijking.",
+        "teacher_decision": "Onderzoek welke onderdelen daadwerkelijk beter aan het criterium voldoen en waar nog ondersteuning nodig is; bepaal of een nieuwe taak passend is.",
+        "limitations": "Een verbeterd product toont niet automatisch zelfstandig begrip of transfer. Een door een ander gemaakte revisie maakt de eigen uitvoering niet zichtbaar.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "De tijd hangt af van de omvang van de te verbeteren prestatie."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "Feedback correct uitgelegd.",
+            "Keuze inhoudelijk aan criterium gekoppeld.",
+            "Revisie daadwerkelijk zelf uitgevoerd binnen vastgelegde hulpvoorwaarden."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat een nieuw vergelijkbaar feedbackpunt beoordelen of een nieuwe vergelijkbare taak uitvoeren."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "Niet gebonden aan één instructiemodel."
+        }
+      }
+    },
+    {
+      "id": "DK-000009",
+      "type_id": "F10.P06.C01",
+      "profile_id": "support",
+      "profile_version": "0.3.0-candidate",
+      "label": "Ondersteuning gericht afbouwen",
+      "definition_or_ref": "Ondersteuning verminderen op een specifiek onderdeel, waarna de leerling die handeling opnieuw uitvoert onder beschreven hulpvoorwaarden.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-commands",
+            "selector": "command_library.command_profiles./fading"
+          }
+        ],
+        "derivation": "Bronidee van terugnemen van ondersteuning en hernieuwde uitvoering; uitgebreid naar docent, materiaal, medeleerling of digitale hulpmiddelen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX054",
+          "value": "Afbouw"
+        },
+        {
+          "facet_id": "IX050",
+          "value": "Hint"
+        }
+      ],
+      "relation_refs": [
+        "DR-000008"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Een eerder gegeven invulstap wordt bij een nieuwe vergelijkbare taak weggelaten. De leerling maakt die stap zelf; andere niet-doelgebonden hulpmiddelen blijven beschikbaar."
+      ],
+      "content": {
+        "target_action": "De eerder ondersteunde kennis- of handelingscomponent zelf uitvoeren.",
+        "support_kind": "Beschrijf concreet welke hint, vraag, tussenstap, voorbeeld of deeluitwerking beschikbaar was.",
+        "remaining_action": "De leerling voert tijdens de ondersteunde poging het nog niet overgenomen onderdeel uit; bij afbouw voert de leerling het vrijgegeven onderdeel zelf uit.",
+        "adjustment": "Verwijder of verklein één betekenisvol onderdeel van hulp, bijvoorbeeld een ingevulde tussenstap; behoud alleen ondersteuning die niet de onderzochte handeling vervangt.",
+        "fade_condition": "De beschikbare uitvoering geeft voldoende aanleiding voor een nieuwe poging met minder hulp; bij onduidelijk begrip eerst gericht onderzoeken.",
+        "followup_task": "Geef een verse vergelijkbare taak waarin de leerling hetzelfde beoogde onderdeel uitvoert zonder de verwijderde hulp; leg resterende hulp vast.",
+        "alternative_support": {
+          "status": "value",
+          "value": "Bij vastlopen kan een minder vervangende hint, verheldering of nieuwe instructie passend zijn."
+        },
+        "handover": {
+          "status": "value",
+          "value": "Beschrijf welke eerder ondersteunde of overgenomen operatie nu weer door de leerling moet worden uitgevoerd."
+        }
+      }
+    },
+    {
+      "id": "DK-000010",
+      "type_id": "F14.P01.C01",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Ondersteunde uitvoering en zelfstandige uitvoering onderscheiden",
+      "definition_or_ref": "Het onderscheid tussen een prestatie waarbij beschreven hulp is gebruikt en een prestatie waarbij de beoogde handeling door de leerling zelf is uitgevoerd onder afgesproken hulpvoorwaarden.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "VO; inzet afhankelijk van doel, kennisvereisten en beschreven voorwaarden. Geen specifieke schoolsoort of curriculumclaim."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "s-commands",
+            "selector": "command_library.command_profiles./fading"
+          },
+          {
+            "source_id": "s-website",
+            "selector": "workforms[slug=feedback-redo]"
+          }
+        ],
+        "derivation": "De oorspronkelijke afbouw- en revisievoorwaarden zijn uitgewerkt als algemene begripsafbakening zonder specifieke AI-voorwaarde."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-11-30"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "classification_refs": [
+        {
+          "facet_id": "IX033",
+          "value": "Cognitief"
+        }
+      ],
+      "relation_refs": [
+        "DR-000008"
+      ],
+      "uncertainty": "Ontwerpkandidaat, niet onafhankelijk didactisch beoordeeld of empirisch onderzocht.",
+      "examples": [
+        "Een voorbeeldoplossing bij de hand maakt de prestatie ondersteund voor de stap die het voorbeeld voor de leerling uitvoert."
+      ],
+      "content": {
+        "plain_name": "Ondersteunde uitvoering en zelfstandige uitvoering",
+        "meaning": "Ondersteunde uitvoering bevat hulp bij de beoogde handeling. Zelfstandige uitvoering betekent dat de leerling de beoogde handeling zelf verricht binnen vooraf beschreven hulpvoorwaarden; hulpmiddelen die niet de beoogde handeling uitvoeren kunnen toegestaan zijn.",
+        "function": "Precies aangeven wat een prestatie over eigen beheersing kan zeggen.",
+        "distinction": "Een correct resultaat na hulp kan waardevol zijn, maar is niet hetzelfde als dezelfde handeling zonder die hulp uitvoeren. Zelfstandige uitvoering betekent niet dat alle hulpmiddelen verboden zijn.",
+        "application_conditions": "De beoogde handeling en toegestane hulp zijn expliciet; de beschreven prestatie is daadwerkelijk geobserveerd of als voorbeeld gemarkeerd.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Ondersteunde en zelfstandige uitvoering zijn onderscheiden begrippen, geen synoniemen."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ondersteuning",
+            "Afbouw",
+            "Eigen uitvoering",
+            "Bewijsvoorwaarden"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling gebruikt een rekenhulpmiddel wanneer het doel de keuze van een oplossingsstrategie is; de zelfstandigheid van de strategiekeuze kan apart worden onderzocht."
+          ]
+        },
+        "historical_aliases": {
+          "status": "not_applicable",
+          "reason": "Geen historische code vereist voor deze definitie."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "DR-000001",
+      "subject_id": "DK-000002",
+      "predicate": "has_command",
+      "object_id": "DK-000001",
+      "rationale": "De herstelhandeling gebruikt een hernieuwde ophaalpoging.",
+      "conditions": "Eerder aangeboden kennis en referentieantwoord beschikbaar.",
+      "context": "Algemene didactische toepassing, doelgebonden.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciet gemotiveerde verbinding tussen de kandidaat-records; geen bewezen effectrelatie."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "DR-000002",
+      "subject_id": "DK-000001",
+      "predicate": "related_to",
+      "object_id": "DK-000003",
+      "rationale": "Beide kunnen relevante voorkennis zichtbaar maken, maar hebben niet automatisch hetzelfde doel.",
+      "conditions": "Bij een afgebakende eerder geleerde inhoud.",
+      "context": "Algemene didactische toepassing, doelgebonden.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciet gemotiveerde verbinding tussen de kandidaat-records; geen bewezen effectrelatie."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "DR-000003",
+      "subject_id": "DK-000004",
+      "predicate": "has_flag",
+      "object_id": "DK-000005",
+      "rationale": "Het observatiepatroon kan op onvoldoende zichtbare afweging wijzen.",
+      "conditions": "Er is een reële gelegenheid geweest om het besluit toe te lichten.",
+      "context": "Algemene didactische toepassing, doelgebonden.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciet gemotiveerde verbinding tussen de kandidaat-records; geen bewezen effectrelatie."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "DR-000004",
+      "subject_id": "DK-000005",
+      "predicate": "has_fix",
+      "object_id": "DK-000007",
+      "rationale": "De herstelhandeling kan passend zijn bij nog onvoldoende zichtbare feedbackweging.",
+      "conditions": "Eerst betekenis van advies en criterium onderzoeken; geen automatische diagnose.",
+      "context": "Algemene didactische toepassing, doelgebonden.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciet gemotiveerde verbinding tussen de kandidaat-records; geen bewezen effectrelatie."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "DR-000005",
+      "subject_id": "DK-000007",
+      "predicate": "has_command",
+      "object_id": "DK-000006",
+      "rationale": "De herstelhandeling kan worden uitgevoerd met de concrete instructie om feedback te beoordelen.",
+      "conditions": "Het doel omvat zelf beoordelen of reviseren.",
+      "context": "Algemene didactische toepassing, doelgebonden.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciet gemotiveerde verbinding tussen de kandidaat-records; geen bewezen effectrelatie."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "DR-000006",
+      "subject_id": "DK-000006",
+      "predicate": "related_to",
+      "object_id": "DK-000008",
+      "rationale": "De werkvorm maakt de handelingsinstructie uitvoerbaar in een revisieactiviteit.",
+      "conditions": "Er is eigen eerder werk met concrete feedback.",
+      "context": "Algemene didactische toepassing, doelgebonden.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciet gemotiveerde verbinding tussen de kandidaat-records; geen bewezen effectrelatie."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "DR-000007",
+      "subject_id": "DK-000007",
+      "predicate": "related_to",
+      "object_id": "DK-000008",
+      "rationale": "De werkvorm kan een passende vorm zijn voor de herstelhandeling.",
+      "conditions": "De leerling kan de revisie zelf uitvoeren of gerichte steun ontvangen.",
+      "context": "Algemene didactische toepassing, doelgebonden.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciet gemotiveerde verbinding tussen de kandidaat-records; geen bewezen effectrelatie."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "DR-000008",
+      "subject_id": "DK-000009",
+      "predicate": "related_to",
+      "object_id": "DK-000010",
+      "rationale": "Afbouw maakt een nieuwe uitvoering met gewijzigde hulpvoorwaarden mogelijk; het onderscheid helpt interpretatie.",
+      "conditions": "De beoogde handeling en gewijzigde hulp zijn vastgelegd.",
+      "context": "Algemene didactische toepassing, doelgebonden.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciet gemotiveerde verbinding tussen de kandidaat-records; geen bewezen effectrelatie."
+      },
+      "review_status": "not_checked"
+    }
+  ],
+  "limitations": [
+    "Eerste gecontroleerde proef, niet de volledige bronextractie.",
+    "De originele bronnen blijven afzonderlijk behouden. De bronlocators dienen herkomst, niet gebruik van de zelfstandige records.",
+    "Nog geen onafhankelijke vakinhoudelijke of didactische goedkeuring; geen vastgestelde landelijke uitleverlicentie."
+  ]
+}
