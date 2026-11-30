@@ -19,3 +19,7 @@ Alle Nederlandse VO-schoolsoorten, leerwegen, leerjaren, vakken, profielen, bero
 De inhoudelijke taxonomie omvat 14 families, 79 parents, 444 children (337 recordcategorieën, 56 facets, 18 relatiecategorieën en 33 veldcategorieën), 66 relatietypen, 82 indexdimensies en 20 historische signaalkandidaten. Dit zijn aantallen ontwerpobjecten, geen aantallen gevulde kennisrecords. Het register is uitbreidbaar en de bronextractie is nog niet afgerond.
 
 De bestaande technische onderzoekslijn en benchmarks van Teacher Assistant blijven onafhankelijk en ongewijzigd. Geen runtimekoppeling, architectuurkeuze of modelproef in deze wijziging.
+
+## Inhoudelijke vulling
+
+[Open de eerste volledige broncollecties](data/README.md). Tien integraal bewaarde JSON-bronnen en 881 geïndexeerde bronrecords. Historische versies zijn afzonderlijk herkenbaar; dit is nog geen volledige VO-dekking.

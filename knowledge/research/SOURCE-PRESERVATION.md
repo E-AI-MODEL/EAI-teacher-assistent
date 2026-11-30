@@ -20,3 +20,7 @@ Eerdere inventarisaties zijn niet gelijk aan een volledige bronextractie. Voor i
 
 ## Vervolg
 Volledige extractie van alle relevante educatieve bronnen; vergelijking met de kandidaat-taxonomie; ontbrekende recordtypen toevoegen; inhoudelijke en semantische review; daarna pas afgebakende generatieproeven en schaalvergroting. De volledige Nederlandse VO-dekking moet worden geregistreerd, niet verondersteld.
+
+## Aanvullende opdracht 30 november 2026
+
+De opdrachtgever heeft expliciet aangegeven dat de eigen onderwijsinhoud volledig mag worden opgenomen en dat geen inhoud op grond van een eigen selectie mag verdwijnen. Dit vervangt de voorlopige terughoudendheid over de hergebruiktoestemming voor eigen kennis. Bewaar complete bronversies en herleidbare verschillen; registreer eventuele bronbeperkingen expliciet. De opdracht verandert geen oorspronkelijke licentie voor derden en omvat geen individuele leerlinggegevens. Zie de [eerste broncollecties](../data/README.md).
