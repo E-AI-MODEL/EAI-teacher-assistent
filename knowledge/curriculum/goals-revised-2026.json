@@ -884,14 +884,14 @@
             "b. herkennen van genrespecifieke kenmerken van taalgebruik;",
             "c. reflecteren op gebruik van genrekenmerken in relatie tot het communicatieve doel."
           ],
-          "actor": "not_classified",
+          "actor": "leerling",
           "goal_type": "not_classified",
           "school_types": [
-            "vmbo",
             "havo",
             "vwo"
           ],
-          "additional_rows": []
+          "additional_rows": [],
+          "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling."
         },
         {
           "id": "NLVO-KD2026-06-D",
@@ -904,14 +904,14 @@
             "c. verkennen van de geloofwaardigheid van de spreker of schrijver;",
             "d. beschrijven hoe gevoelens worden opgeroepen bij het publiek."
           ],
-          "actor": "not_classified",
+          "actor": "leerling",
           "goal_type": "not_classified",
           "school_types": [
-            "vmbo",
             "havo",
             "vwo"
           ],
-          "additional_rows": []
+          "additional_rows": [],
+          "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling."
         }
       ],
       "source_rows": [
@@ -1461,14 +1461,14 @@
             "d. beschrijven van opgedane inzichten over historische tijdvakken;",
             "e. herkennen van literair-culturele sporen in literatuur uit heden en verleden."
           ],
-          "actor": "not_classified",
+          "actor": "leerling",
           "goal_type": "not_classified",
           "school_types": [
-            "vmbo",
             "havo",
             "vwo"
           ],
-          "additional_rows": []
+          "additional_rows": [],
+          "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling."
         }
       ],
       "source_rows": [

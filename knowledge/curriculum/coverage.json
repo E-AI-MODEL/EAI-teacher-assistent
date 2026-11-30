@@ -8,7 +8,6 @@
     "current_old_goals": 39,
     "transition_old_goals": 19,
     "new_goals": 17,
-    "new_base_subgoals": 38,
     "havo_vwo_additional_rows": 10,
     "new_elaboration_paragraphs_including_headings": 213,
     "previous_source_items": {
@@ -24,7 +23,10 @@
       "huidig_ob": 75
     },
     "prior_microsteps": 787,
-    "prior_misconceptions": 226
+    "prior_misconceptions": 226,
+    "new_subgoals_total": 38,
+    "new_common_subgoals": 35,
+    "new_havo_vwo_only_subgoals": 3
   },
   "inventory": [
     {

@@ -303,6 +303,12 @@
   "notes": [
     "HTML-fragmenten en volledige bronrijen behouden; tekstnormalisatie beperkt tot opmaak, entiteiten en witruimte.",
     "Aanvullingen havo/vwo afzonderlijk onder het betreffende subdoel; geen toevoeging aan vmbo.",
-    "Historische verwijzingsproblemen worden niet stilzwijgend hersteld."
+    "Historische verwijzingsproblemen worden niet stilzwijgend hersteld.",
+    "Drie volledig havo/vwo-specifieke subdoelen naast aanvullende rijen zijn uitdrukkelijk afgebakend; oorspronkelijke doelzinnen ongewijzigd."
+  ],
+  "havo_vwo_only_subgoals": [
+    "NLVO-KD2026-06-C",
+    "NLVO-KD2026-06-D",
+    "NLVO-KD2026-09-D"
   ]
 }
