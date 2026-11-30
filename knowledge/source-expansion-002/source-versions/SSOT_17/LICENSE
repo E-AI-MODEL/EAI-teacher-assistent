@@ -1,0 +1,26 @@
+Copyright (c) 2026 EAI-model / Hans Visser. All rights reserved.
+
+Gamma SSOT (Single Source of Truth) 17.0.0 — proprietary and confidential.
+
+This repository and all of its contents (including but not limited to the SSOT
+family manifest, core, modules, schemas, adapters, runtime exports, analytics
+exports, reports, documentation and scripts) are the proprietary property of the
+owner and are provided solely for authorized review and evaluation.
+
+No permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense, or sell any part of this material, in whole or in part, without the
+prior written permission of the owner. Authorized reviewers may read and analyze
+the material for the purpose of the review described in `docs/01_REVIEWER_BRIEF.md`,
+but may not redistribute it or derive products from it without that written
+permission.
+
+This is a release candidate. It is not approved for production use. Production
+release requires formal human approval by the content owner, as recorded in
+`ssot.family.json` (`human_approval_required_before_production`) and
+`modules/ssot.governance.17.0.0.json`.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE OWNER BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE MATERIAL OR ITS USE.

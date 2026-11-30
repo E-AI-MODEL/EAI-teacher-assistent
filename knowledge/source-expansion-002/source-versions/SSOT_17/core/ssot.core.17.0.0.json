@@ -1,0 +1,208 @@
+{
+  "$schema": "urn:ssot:schemas:core:17.0.0",
+  "id": "ssot.core",
+  "version": "17.0.0",
+  "family_id": "gamma-ssot",
+  "status": "owner_approved",
+  "created_at": "2026-05-15T21:19:57+00:00",
+  "canonical_model": {
+    "name": "EAI GAMMA",
+    "model_version": "1.0",
+    "publication_date": "2026-04",
+    "language": "nl",
+    "source": "EAI_GAMMA_Model.md",
+    "book_reference": "Het EAI GAMMA Model, 2026"
+  },
+  "perspectives": {
+    "onderwijs": {
+      "label": "AI-blik op onderwijs",
+      "rubrics": [
+        "P",
+        "TD",
+        "C",
+        "E",
+        "L",
+        "S",
+        "B"
+      ]
+    },
+    "techniek": {
+      "label": "Didactische blik op AI",
+      "rubrics": [
+        "A",
+        "DA",
+        "DBc",
+        "T",
+        "VC",
+        "VM",
+        "VS",
+        "VA",
+        "K",
+        "X",
+        "Ad"
+      ]
+    }
+  },
+  "rubric_registry": [
+    {
+      "id": "P",
+      "name": "Procesfase",
+      "perspective": "onderwijs",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "TD",
+      "name": "Taakdichtheid",
+      "perspective": "onderwijs",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "C",
+      "name": "Co-regulatie",
+      "perspective": "onderwijs",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "E",
+      "name": "Epistemische betrouwbaarheid",
+      "perspective": "onderwijs",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "L",
+      "name": "Leercontinuïteit",
+      "perspective": "onderwijs",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "S",
+      "name": "Sociale dimensie",
+      "perspective": "onderwijs",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "B",
+      "name": "Bias en inclusiviteit",
+      "perspective": "onderwijs",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "A",
+      "name": "Autonomie",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "DA",
+      "name": "Verwerkingsdiepte",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "DBc",
+      "name": "Correctietoezicht",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "T",
+      "name": "Technologische integratie",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "VC",
+      "name": "Cognitieve vaardigheidsondersteuning",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "VM",
+      "name": "Metacognitieve vaardigheidsondersteuning",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "VS",
+      "name": "Sociale vaardigheidsondersteuning",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "VA",
+      "name": "Affectieve vaardigheidsondersteuning",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "K",
+      "name": "Kennistypering",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "X",
+      "name": "Transparantie",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    },
+    {
+      "id": "Ad",
+      "name": "Adaptieve verwerking",
+      "perspective": "techniek",
+      "band_count": 6,
+      "module": "modules/ssot.rubrics.17.0.0.json",
+      "locked": true
+    }
+  ],
+  "semantic_lock_policy": {
+    "canonical_ids_locked": true,
+    "rubric_structure_locked": true,
+    "band_structure_locked": true,
+    "band_order_locked": true,
+    "score_values_locked": true,
+    "trace_contract_locked": true,
+    "adapter_override_semantics_allowed": false
+  },
+  "principles": {
+    "single_source_of_truth": true,
+    "tool_neutral": true,
+    "runtime_exports_are_derived": true,
+    "adapters_may_annotate_not_redefine": true
+  },
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}

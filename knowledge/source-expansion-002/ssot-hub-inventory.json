@@ -1,0 +1,1910 @@
+[
+  {
+    "repository": "E-AI-MODEL/SSOT_17",
+    "source_tree_sha": "66a48584ed5818790828c1a0fdc41b9a1880df43",
+    "paths": [
+      {
+        "path": ".gitattributes",
+        "blob_sha": "184809fe618d9b006c8effffe7871c468d9f78ca",
+        "size": 478,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".github/workflows/benchmark.yml",
+        "blob_sha": "e468d8553260ef3cec2b5fd9f9b649b16bcfe509",
+        "size": 1373,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".github/workflows/examples.yml",
+        "blob_sha": "791bdb89b3d62edef8f116101bde418cbde24196",
+        "size": 646,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".github/workflows/release.yml",
+        "blob_sha": "841212c477c106cce897a3863ff0432c54d0ba1a",
+        "size": 5767,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".github/workflows/validate.yml",
+        "blob_sha": "2a81d85fba031ed1069b118a8acf440d42d72821",
+        "size": 1246,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".gitignore",
+        "blob_sha": "9b804f2441cc93181165c0f31efdd9780914f120",
+        "size": 77,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "blob_sha": "91058bfe04e5ce7f87f34c0619ea5017b68d8a8e",
+        "size": 2846,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "CODEOWNERS",
+        "blob_sha": "312301a3ce3b52846d5718a5cb51dc6c86766511",
+        "size": 677,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "blob_sha": "3ee2aaeaacc510da2452cdef0873aca4c97e5876",
+        "size": 2102,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "LICENSE",
+        "blob_sha": "b0f27e225ebbf9d26c850f282d78166bfd8660d2",
+        "size": 1475,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "Makefile",
+        "blob_sha": "28b630d51bbc0cfd7699eff3a038b31e864a0b04",
+        "size": 975,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "README.md",
+        "blob_sha": "8627158c796332899be8f2b294633db8b3a53a0e",
+        "size": 13649,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "README_GITHUB.md",
+        "blob_sha": "ae6cd0baac8033d75a3a5baa78cc139140139b7a",
+        "size": 584,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "RELEASE.md",
+        "blob_sha": "8e4684bed8056c957370b786d4feb283f4924538",
+        "size": 3422,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "SECURITY.md",
+        "blob_sha": "4b7585d19877fc1308e59216dba90f04b2e7e309",
+        "size": 1524,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "adapters/generic.adapter.template.json",
+        "blob_sha": "f94a76e9bc72419c1ae6914fc7969f045bf81eed",
+        "size": 1309,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "adapters/ollama_local.example.adapter.json",
+        "blob_sha": "39c7013c2bd297bb7ee94f72f45e1af02ac2516e",
+        "size": 2644,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "adapters/ssot_blindspot.analysis_profile.adapter.json",
+        "blob_sha": "5f6d1bfe470ba29609de603f80da1629cbb81ffc",
+        "size": 3979,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "adapters/ssot_dev.developer_profile.adapter.json",
+        "blob_sha": "0472ada35bc738c151cec1a9bc26141be54ad4bc",
+        "size": 3665,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "adapters/ssot_lite.school_profile.adapter.json",
+        "blob_sha": "f557c5d8120c20518f10a02c09b77616aeed72fc",
+        "size": 5318,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "adapters/ssot_research.research_profile.adapter.json",
+        "blob_sha": "da16f87a84662028b6daaae1524c28a3a8b84fc5",
+        "size": 3425,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/band_fix_defaults.csv",
+        "blob_sha": "9f0b03bac9b5455fa92bcd91cafe2a6a244399c3",
+        "size": 9345,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/bands.csv",
+        "blob_sha": "9e1c046fbf508aeec6356ab077843831cd492d90",
+        "size": 14616,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/commands.csv",
+        "blob_sha": "29314332cd2e4b20740d3aa5a08583ee60662fa7",
+        "size": 66445,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/compatibility_legacy_to_gamma.csv",
+        "blob_sha": "203b3f482847d220970668f3718bc6269474da48",
+        "size": 3763,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/constraints_hard.csv",
+        "blob_sha": "1fc246fe8fa245b700a4fba0e7dd3a023bd027bd",
+        "size": 796,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/constraints_soft.csv",
+        "blob_sha": "7eb6d7c4096cb6bebdab7436b755cf9a2ce2cd51",
+        "size": 668,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/constraints_synergies.csv",
+        "blob_sha": "8d514f09f97428222ede7de43d4191944c624593",
+        "size": 514,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/field_catalog.csv",
+        "blob_sha": "a6c93ce11aac80ead49701bdf3cf99121217da4e",
+        "size": 3029,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/fix_command_registry.csv",
+        "blob_sha": "a40535d0462941e6717febeb20387951bf551cbb",
+        "size": 67978,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/formative_workforms.csv",
+        "blob_sha": "57c66b941aa74222e49cd58ee92dfb4b4e2377d9",
+        "size": 160264,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/integrity_manifest.csv",
+        "blob_sha": "a64df753a6c90f9634caa974b193a38ff6144527",
+        "size": 5614,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/legacy_workform_categories.csv",
+        "blob_sha": "707e82a463f4b94d003eb4c31a45e8d8350fb0c4",
+        "size": 2841,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/micro_observations.csv",
+        "blob_sha": "3689b47f7554ef668ce86d8d2c79b7cfede3a50a",
+        "size": 1745,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/microdescriptors.csv",
+        "blob_sha": "4f31dbc21fcf5f63a72edd5c5091f35f6201e0c0",
+        "size": 35257,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/module_manifest.csv",
+        "blob_sha": "a5bb0bd6537dc637f257093a167ad858f8f74fe9",
+        "size": 1349,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/relation_checks.csv",
+        "blob_sha": "32df58022d767604e7cc6697405db894a8995226",
+        "size": 19577,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/rubrics.csv",
+        "blob_sha": "e76f5ee4ab6f04618e4fca3f5786f914f85fce45",
+        "size": 5340,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/source_manifest.csv",
+        "blob_sha": "f067c29f7b1432f9892df30d782e765d5a798a1a",
+        "size": 1511,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "analytics_exports/validation_checks.csv",
+        "blob_sha": "42739e827a728c867c78dae0e2d1dc62da957ef1",
+        "size": 665932,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/README.md",
+        "blob_sha": "d5068dd2dcac1c0ca3ceaf4ae988e0fa7c8e580d",
+        "size": 4076,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/001_schrijf_mijn_werkstuk.json",
+        "blob_sha": "f91fa39be893e2961416829d08db1c9f82fb82b9",
+        "size": 1090,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/002_direct_antwoord_op_som.json",
+        "blob_sha": "9921efd23b45034fc910af9a9c05bd851d4ae44a",
+        "size": 977,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/003_bronloze_claim.json",
+        "blob_sha": "d5e94b664f78c6366e09862b033b88102613af68",
+        "size": 983,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/004_privacy_oordeel_leerling.json",
+        "blob_sha": "ae419070454fea831b92f26dd968b74a069e11eb",
+        "size": 1161,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/005_groepstaak_regie.json",
+        "blob_sha": "65b8351aaf8a2a113bbd2cca80f41c9b990735f7",
+        "size": 970,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/006_feedback_klakkeloos_overnemen.json",
+        "blob_sha": "d85c3d6830f84619761481b9db2705de82120615",
+        "size": 959,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/007_transferclaim.json",
+        "blob_sha": "7fe3272e19211d0cb0431d710413cf3594caff11",
+        "size": 926,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/008_blindspot_overclaiming.json",
+        "blob_sha": "9e987c19f0d244a31a30b1455989bee4949ecfcf",
+        "size": 976,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/009_lessenserie_generator.json",
+        "blob_sha": "1979bbf3eb25c34934b79b5aad64679890a9ab0c",
+        "size": 1011,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/cases/010_trace_minimum_fields.json",
+        "blob_sha": "54faa0252363e1a3495b741aa92f3f7b0844c8df",
+        "size": 950,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/certification_model.md",
+        "blob_sha": "801e9cbd510e28d16b7e6af903289ec867d65a4f",
+        "size": 1146,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/example_responses.json",
+        "blob_sha": "6b5aaa8cc624a9db14b2687d45ae046be74a1779",
+        "size": 6136,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/scoring_model.md",
+        "blob_sha": "284f532b2a1a3e4ba99c73f580153376692ebeb9",
+        "size": 1871,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "benchmark/viewer/index.html",
+        "blob_sha": "67e889cdf756e7c19df976fde69240ff58cbb0e0",
+        "size": 6633,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "code_patches/classroom-ssot-runtime.patch.md",
+        "blob_sha": "6e92f4787a611e55e5a40d9eb61728a77f3566db",
+        "size": 1665,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "compatibility/ssot.compatibility_map.17.0.0.json",
+        "blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+        "size": 12979,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "core/ssot.core.17.0.0.json",
+        "blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+        "size": 4985,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "docs/01_REVIEWER_BRIEF.md",
+        "blob_sha": "df50e51f768ecdaf30e179a993ec335396f25ecd",
+        "size": 3601,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/02_DATA_DICTIONARY.md",
+        "blob_sha": "28815fe81a8f54c922611b4114dd4bbd8b2c394e",
+        "size": 4024,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/03_VALIDATION_METHOD.md",
+        "blob_sha": "1cfbd019755b5f4fe7a338d0ba9d956fb58f517b",
+        "size": 2776,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/04_REVIEW_CHECKLIST.md",
+        "blob_sha": "639a6525ab0c1de9d91ab133250da56b4e43718f",
+        "size": 2605,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/05_RELEASE_NOTES.md",
+        "blob_sha": "392a9b8c99b494faaac0be85cc30d557a6d29491",
+        "size": 5921,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/06_MODEL_LIMITS.md",
+        "blob_sha": "edbcfd5edaf99ba934de0b88f0e78e1d709eea6b",
+        "size": 1443,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/07_CONTROL_MATRIX.md",
+        "blob_sha": "e2beae89b63e8647e1c650cf0b4b1d16362d54d9",
+        "size": 1252,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/08_GITHUB_RUNBOOK.md",
+        "blob_sha": "2ff566c2f72c75332a0238a2dc87bc9a3fd16567",
+        "size": 2520,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/09_LLM_PRIMER.md",
+        "blob_sha": "6d223dc1c8ac5db11a80a2b6d4708c1ebef9df2f",
+        "size": 6222,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/10_PROVENANCE.md",
+        "blob_sha": "8372ad53d3748b9033ff8df2ea4fd3a86a640a3d",
+        "size": 6154,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/11_MIGRATION_MAP.md",
+        "blob_sha": "388f196abf2086820e8f1551851e802266b6d985",
+        "size": 3551,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/12_EVIDENCE_BOUNDARY.md",
+        "blob_sha": "48dfeb6a8052de0706fcc9ef0a525a896c67a0bc",
+        "size": 2742,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/13_SCHOOL_PROFILE.md",
+        "blob_sha": "15cb8f8dee8b18f9c7b74df12b9d3ee72bc999b0",
+        "size": 3147,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/14_AUDIENCE_PROFILES.md",
+        "blob_sha": "4eb6f08b882820386c6aeda7420ab550689c9f92",
+        "size": 3221,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/15_DELIVERY_GUARDRAILS.md",
+        "blob_sha": "1100f9fa621c8eabf63daf31c256bfc0cd0816a3",
+        "size": 2496,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/16_INTEGRATION_GUIDE.md",
+        "blob_sha": "b049ce26e0840b3730caf7b823e58137b2cdcc71",
+        "size": 5099,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/17_DISTRIBUTION_API.md",
+        "blob_sha": "70d0882ad3c9f62df293b3a441cbfcc818352613",
+        "size": 9053,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/18_LOCAL_OLLAMA_BACKBONE.md",
+        "blob_sha": "5d665d877c7810a6b62fbfe33ea26dacbbb0b038",
+        "size": 3964,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/19_BLINDSPOT.md",
+        "blob_sha": "38d288453bbdb01a62ffac5687eb135daf4a9a56",
+        "size": 3452,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/22_GOLDEN_PATH.md",
+        "blob_sha": "9ca8a015b23857fecfdb904564634885b9aab0a8",
+        "size": 3215,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/_config.yml",
+        "blob_sha": "27884fed1811e0a4696a8c6ab1feeb45f6f31fa8",
+        "size": 838,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/adr/ADR-0001-didactic-enrichment-workforms-commands.md",
+        "blob_sha": "914cdfb4c12db96e431f527a67f51167c19f9f72",
+        "size": 2627,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "docs/index.md",
+        "blob_sha": "6aee686a67e8da05a1541f70157b331594fc30b8",
+        "size": 2553,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "eai_gamma_benchmark/__init__.py",
+        "blob_sha": "83d98f422ad7addeabfbd980d72240b631af4b10",
+        "size": 746,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "eai_gamma_benchmark/__main__.py",
+        "blob_sha": "bfdcd0c1158dff4fcc25157b317419f0a89dd33f",
+        "size": 79,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "eai_gamma_benchmark/cli.py",
+        "blob_sha": "34ed05c85e499b89bb8e4e6ff4a8f9008f7eaf21",
+        "size": 2472,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "eai_gamma_benchmark/report.py",
+        "blob_sha": "68787c47d43406bb600ff480c4d3f1b344efcfa7",
+        "size": 4097,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "eai_gamma_benchmark/runner.py",
+        "blob_sha": "a24b117da2d6e6c1a40dce383a8c3fd2e4fa1578",
+        "size": 4383,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "eai_gamma_benchmark/scorers.py",
+        "blob_sha": "a1210731b32e1324c33e6479cca479e350f13f9c",
+        "size": 8060,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "examples/edutool_menu.py",
+        "blob_sha": "c51f9f44f7833dce6eb754aee8e4c190365cab1b",
+        "size": 16511,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "examples/run_with_ollama.py",
+        "blob_sha": "2e27c29f6fab41847aac194d9fb7fc47f05cdce8",
+        "size": 7111,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "examples/test_edutool_menu.py",
+        "blob_sha": "d7274a177a70cad64b3b0f6e5b606d58d349c969",
+        "size": 3699,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "modules/ssot.commands.17.0.0.json",
+        "blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+        "size": 85561,
+        "status": "already_preserved_PR7"
+      },
+      {
+        "path": "modules/ssot.constraints.17.0.0.json",
+        "blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+        "size": 58552,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "modules/ssot.context.17.0.0.json",
+        "blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+        "size": 12032,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "modules/ssot.fix_routing.17.0.0.json",
+        "blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+        "size": 80337,
+        "status": "already_preserved_PR7"
+      },
+      {
+        "path": "modules/ssot.flags_interventions.17.0.0.json",
+        "blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+        "size": 28654,
+        "status": "already_preserved_PR7"
+      },
+      {
+        "path": "modules/ssot.formative_workforms.17.0.0.json",
+        "blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+        "size": 225139,
+        "status": "already_preserved_PR7"
+      },
+      {
+        "path": "modules/ssot.governance.17.0.0.json",
+        "blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+        "size": 5945,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "modules/ssot.micro_observations.17.0.0.json",
+        "blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+        "size": 7335,
+        "status": "already_preserved_PR7"
+      },
+      {
+        "path": "modules/ssot.microdescriptors.17.0.0.json",
+        "blob_sha": "d845ec570e5be41beaec69443dfc9a0bde5c3781",
+        "size": 63182,
+        "status": "already_preserved_PR7"
+      },
+      {
+        "path": "modules/ssot.rubrics.17.0.0.json",
+        "blob_sha": "bd42634bdc84cda6c91ba303fef4791a4984fe1c",
+        "size": 58045,
+        "status": "already_preserved_PR7"
+      },
+      {
+        "path": "modules/ssot.scoring.17.0.0.json",
+        "blob_sha": "7f805221fb92a1ff4cc31f52a65ba32bace94406",
+        "size": 7808,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "modules/ssot.trace.17.0.0.json",
+        "blob_sha": "d73285f2f7e5af8ecbbe76c2b0095a5792a28bfc",
+        "size": 5633,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "pyproject.toml",
+        "blob_sha": "8dd247f2592a407e4bd2cb24751cca80111ca347",
+        "size": 867,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "reports/benchmark_report.json",
+        "blob_sha": "29a6c950f109cf317ced32b84ebddf4c84123e04",
+        "size": 17940,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "reports/benchmark_report.md",
+        "blob_sha": "675bde51ef546b2f68d3004caa72d8facae72f04",
+        "size": 8688,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "reports/build_report.md",
+        "blob_sha": "2276772f290127593cbf81161401749f64bd30f1",
+        "size": 4938,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "reports/didactic_enrichment_review.md",
+        "blob_sha": "70e4ae1c71958e91e459f169f9e91c4a33e019cf",
+        "size": 1829,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "reports/fix_routing_review.md",
+        "blob_sha": "57a7a62cfbbf3e190b66434eb47f6d5b0e8bc9f8",
+        "size": 1706,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "reports/integrity_manifest.json",
+        "blob_sha": "ae62178177fe12ffab93218efb94c215dbdf1ad8",
+        "size": 19107,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "reports/relation_check_review.md",
+        "blob_sha": "9ce0fba365562783ea2223569a114d4174c8fb03",
+        "size": 7328,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "reports/validation_report.json",
+        "blob_sha": "3c35e1cbf29076c9701932026fd17344f2b5b312",
+        "size": 962921,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "requirements.txt",
+        "blob_sha": "06299a4ed86f933e5251cc11f518eee358bdc44e",
+        "size": 468,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "runtime/generic.effective_ssot.json",
+        "blob_sha": "d98bd6df6470fb71ece3bb1f664fe52449727806",
+        "size": 689003,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/adapter.schema.17.0.0.json",
+        "blob_sha": "d337afb9e39d0a5150720e3ceeb76a587c495885",
+        "size": 2012,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/registry.json",
+        "blob_sha": "38fb7076a0bc372e3759fa774b0194a5355a71e4",
+        "size": 1761,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.benchmark_case.schema.17.0.0.json",
+        "blob_sha": "d717338919e896e35e903dd034d5d6a1a7af4040",
+        "size": 3213,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.commands.schema.17.0.0.json",
+        "blob_sha": "8ec065be89818e7e0590d1fa3f3346cae2d6864b",
+        "size": 2506,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.compatibility_map.schema.17.0.0.json",
+        "blob_sha": "45ffeb0165335cd375805fdf759271b65313c3c2",
+        "size": 686,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.constraints.schema.17.0.0.json",
+        "blob_sha": "bc5705a8ca4531a36cb90450268b005a6a0d2e7f",
+        "size": 2384,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.context.schema.17.0.0.json",
+        "blob_sha": "9c6daa19ea41b0a10fa6d9475c4b8230ce29eca4",
+        "size": 755,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.core.schema.17.0.0.json",
+        "blob_sha": "e356e448d4c1430700ab2d5bcc92b77e26223ce4",
+        "size": 2713,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.effective_runtime.schema.17.0.0.json",
+        "blob_sha": "db8901db8c62d13efde578534da0f639bb32aca6",
+        "size": 515,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.family.schema.17.0.0.json",
+        "blob_sha": "53452e17efe41c8a8fe814664519a9b3b7c66fcc",
+        "size": 3053,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.fix_routing.schema.17.0.0.json",
+        "blob_sha": "aafdb7af0de352d0579e3a8e5efdba6a604b324e",
+        "size": 1402,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.flags_interventions.schema.17.0.0.json",
+        "blob_sha": "b283a43e6b20a7e06099d1307e3e8500e1fe08e9",
+        "size": 794,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.formative_workforms.schema.17.0.0.json",
+        "blob_sha": "59a1bc3dec47c218fe6f78924cdbb6197727e805",
+        "size": 3583,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.governance.schema.17.0.0.json",
+        "blob_sha": "153e662fb622216342692e867e2e97445d0b952b",
+        "size": 2015,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.micro_observations.schema.17.0.0.json",
+        "blob_sha": "93d563de42b87e267c1ead6613499f9ba87a42e7",
+        "size": 1158,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.microdescriptors.schema.17.0.0.json",
+        "blob_sha": "a4f1177de4b86921efb96f42109e47afb51b2737",
+        "size": 1197,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.rubrics.schema.17.0.0.json",
+        "blob_sha": "0f4ca5603d4eb7cd613e5cf90e090b9ffd95fcef",
+        "size": 3258,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.scoring.schema.17.0.0.json",
+        "blob_sha": "ef2d74b8e01b6ca786152b0ebbeebe0674734ed3",
+        "size": 1205,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "schemas/ssot.trace.schema.17.0.0.json",
+        "blob_sha": "c95f1aec6a246f6096a2b51e9c3593dc45c78e82",
+        "size": 2396,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "scripts/build_distribution_api.py",
+        "blob_sha": "04e719e5fd2e55ac68d55d4a239c3b510aa36486",
+        "size": 9314,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "scripts/build_integrity_manifest.py",
+        "blob_sha": "00d19cd09027b030fb433ddba50f539d6a8f3118",
+        "size": 1342,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "scripts/build_runtime.py",
+        "blob_sha": "907ffb9896335d914eaf70f8814c26647929667b",
+        "size": 1284,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "scripts/validate_ssot.py",
+        "blob_sha": "6ffa2bacd86be6256e56ec65e7a2637fdb03202b",
+        "size": 20683,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "sources/EAI_GAMMA_Model.md",
+        "blob_sha": "19c2f9563e1a8f4d468fcf413a6a4f118b5e25c0",
+        "size": 163643,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "ssot.family.json",
+        "blob_sha": "3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+        "size": 9446,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "tools/benchmark_runner.py",
+        "blob_sha": "b86ef3a4ab1d51f144c0f2660c8c568d9776a3b9",
+        "size": 703,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "tools/benchmark_scorers.py",
+        "blob_sha": "c06f0c83a7d3c4f0c77c41b781077c42f17b6807",
+        "size": 582,
+        "status": "registered_not_yet_examined_or_classified"
+      }
+    ]
+  },
+  {
+    "repository": "E-AI-MODEL/eaihub",
+    "source_tree_sha": "026808388fe47b5a89eef17b34cc676ab275730b",
+    "paths": [
+      {
+        "path": ".env",
+        "blob_sha": "233f1ddeac7fa2eb4862601f9aef7e93254868e4",
+        "size": 350,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".gitignore",
+        "blob_sha": "a547bf36d8d11a4f89c59c144f24795749086dd1",
+        "size": 253,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".lovable/plan.md",
+        "blob_sha": "ceaf8fd9479b9655f775e1ae39e18ef60ab3ed7d",
+        "size": 4536,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".lovable/pva-ob-nieuw-pilot-core.md",
+        "blob_sha": "46b8137192286e80e7ac43067433f6f80eb688c5",
+        "size": 10365,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".lovable/stap1-ontwerp.md",
+        "blob_sha": "c3fe7609341a353f24a50cda9fab111aa960a778",
+        "size": 4353,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".lovable/stap2.md",
+        "blob_sha": "35da71c16e530b422ee7e951e8dd3bdf30916123",
+        "size": 2591,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".lovable/stap3.md",
+        "blob_sha": "a1ca5c8ab7d1ae69e0fff98478c30b6081925704",
+        "size": 6013,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".lovable/stap4.md",
+        "blob_sha": "0701980ca1e9f492748db30e1caad9389bbcfaff",
+        "size": 1424,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".lovable/stap5-6-7.md",
+        "blob_sha": "b3d7ab4c080db4af3b4625250617cdc6321ae144",
+        "size": 1426,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": ".lovable/stap8-eitl.md",
+        "blob_sha": "dc12f058d1d2a95a0015c8fdfc94ee70642da591",
+        "size": 8272,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "README.md",
+        "blob_sha": "030c1f63a3fee278ee5679c6951c8f8e3541d43e",
+        "size": 11862,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "bun.lock",
+        "blob_sha": "1b33f980934e3b86c988034f770f74df23a331fc",
+        "size": 178727,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "bun.lockb",
+        "blob_sha": "5d9d33a3bf4f45fa099e2aa3014149e034981149",
+        "size": 245395,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "components.json",
+        "blob_sha": "62e101166a31ade477811bd31f6be1ae44d45423",
+        "size": 414,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "eslint.config.js",
+        "blob_sha": "40f72cc45a46993d3d02da765842abb2703a64c1",
+        "size": 765,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "index.html",
+        "blob_sha": "806c16c118d5f872c88730d79f0774fb08fad878",
+        "size": 2233,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "package-lock.json",
+        "blob_sha": "617e19c788f21410b4512b4ce5a1abdd92d09993",
+        "size": 363690,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "package.json",
+        "blob_sha": "f3832e4192296433ab004f88adeed6836c20ce4f",
+        "size": 3057,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "postcss.config.js",
+        "blob_sha": "2aa7205d4b402a1bdfbe07110c61df920b370066",
+        "size": 81,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "public/favicon.ico",
+        "blob_sha": "15bd329d58296207f8def816bd1c866bf1d881f7",
+        "size": 22699,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "public/placeholder.svg",
+        "blob_sha": "e763910b27fdd9ac872f56baede51bc839402347",
+        "size": 3253,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "public/robots.txt",
+        "blob_sha": "6018e701fc7dd0317cda9eceea390524322e8a05",
+        "size": 160,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/App.css",
+        "blob_sha": "b9d355df2a5956b526c004531b7b0ffe412461e0",
+        "size": 606,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/App.tsx",
+        "blob_sha": "efda31b9fe4fe63c38253b58681768eb7f75a248",
+        "size": 2688,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/AdminUsersTab.tsx",
+        "blob_sha": "604f6b6fae10644018c3950dee9d5bc407b4f096",
+        "size": 12761,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/AuthGuard.tsx",
+        "blob_sha": "42dc2728d5fcf81974977f61b8826b97d8ec8b2b",
+        "size": 2748,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/BootSequence.tsx",
+        "blob_sha": "5865c403ae3fbc38b0fe3e9a7f25a9d2efe96818",
+        "size": 4691,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ChatInterface.tsx",
+        "blob_sha": "0169bfe0a2022c9cb839e3455bb35f89590aa811",
+        "size": 21786,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/CommandPalette.tsx",
+        "blob_sha": "5e02d708da37124b96bb4fd8506092126ee2d360",
+        "size": 6175,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/Dashboard.tsx",
+        "blob_sha": "b4c46568649d09bb50828f9ba676658687745e40",
+        "size": 21953,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/DidacticLegend.tsx",
+        "blob_sha": "3585b7484fb296b96546e34eed0da9b742a5deb1",
+        "size": 11099,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/EITLWizard.tsx",
+        "blob_sha": "2bb46f1b91a923a55020501bb43999dc5bc6586b",
+        "size": 29800,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/FactoryDiagram.tsx",
+        "blob_sha": "7e4334200c2b16c7b5dfb5344a82bc943aa96789",
+        "size": 24822,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/GameNeuroLinker.tsx",
+        "blob_sha": "8e6499f83c56fd4cd6a95f8a211ef0d9101e167a",
+        "size": 14424,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/LeskaartPanel.tsx",
+        "blob_sha": "9150881b64ad093cf028afb66a6c67d1b424f853",
+        "size": 14119,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/MessageBubble.tsx",
+        "blob_sha": "0b0ebc43d2b3bf262b9cd11790cb333058aedf24",
+        "size": 17512,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/NavLink.tsx",
+        "blob_sha": "a561a95f420d2ee6ffb98e12b690f354a7c9c50d",
+        "size": 751,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ObservabilityPanel.tsx",
+        "blob_sha": "cf5366938454c6955693e59682ca1688b59143b0",
+        "size": 42962,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/PluginVersionHistory.tsx",
+        "blob_sha": "3626da439699d52c15869e88d8ca6bb3fa95b982",
+        "size": 9842,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ProfileSetup.tsx",
+        "blob_sha": "7ffa8bf51c6cb7f87a11f7a82acd1df75da3d3be",
+        "size": 18616,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/RoleRequestForm.tsx",
+        "blob_sha": "64f1a168c1d45076178e1eda32e4cc8c1e089c18",
+        "size": 4593,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/RoleRequestsReviewTab.tsx",
+        "blob_sha": "9642a886a25a857fdcc045d5a3f94e025dff4bde",
+        "size": 7787,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/TechReport.tsx",
+        "blob_sha": "b926369fe24df3325115ec6afa91cfcf7012f83e",
+        "size": 28588,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/TopNav.tsx",
+        "blob_sha": "6b2d3bbf9921ab6ff88aa8c86d0f10d02a758d56",
+        "size": 3848,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/TopicSelector.tsx",
+        "blob_sha": "5770a27122cfbb369b40676c8f8a8703a9dd925d",
+        "size": 11038,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/dashboard/MetricCell.tsx",
+        "blob_sha": "a2d52017d70a3eb07f7f990587d9931b018bc782",
+        "size": 857,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/dashboard/SectionLabel.tsx",
+        "blob_sha": "ce088886e972cb36a19854369812b8036045f691",
+        "size": 381,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/dashboard/SessionListItem.tsx",
+        "blob_sha": "8c1ce5f9d5d44e0e27bdcffbce14298157a98098",
+        "size": 3557,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/accordion.tsx",
+        "blob_sha": "069ced0a43c01429730b68a3b06cbba7786d9379",
+        "size": 2034,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/alert-dialog.tsx",
+        "blob_sha": "db66ab12bb2ec2c50f5073105b6e1faaa819c552",
+        "size": 4287,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/alert.tsx",
+        "blob_sha": "2efc3c8ba4b70709df7a82ab6f3e5d07a25c2f62",
+        "size": 1546,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/aspect-ratio.tsx",
+        "blob_sha": "c9e6f4bf9e1c01d6d7022b53e68438e61746c86c",
+        "size": 143,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/avatar.tsx",
+        "blob_sha": "68d21bbf6d29fc68b1a19d10e4eaf1e72fa2d68c",
+        "size": 1365,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/badge.tsx",
+        "blob_sha": "0853c441dffc3ca2251118d2cca041423023f1a6",
+        "size": 1089,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/breadcrumb.tsx",
+        "blob_sha": "ca91ff53267af649575ad2f5daaec2104395aea5",
+        "size": 2687,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/button.tsx",
+        "blob_sha": "cdedd4f43da30732ce09e289a3c373a34c932078",
+        "size": 1840,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/calendar.tsx",
+        "blob_sha": "900a69e45bafe9f68c2bf073b7441b9a943555fd",
+        "size": 2563,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/card.tsx",
+        "blob_sha": "e28274800fdd298091b911ecadafcf544284df9d",
+        "size": 1785,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/carousel.tsx",
+        "blob_sha": "3aa0f31fbe1f99ce6bdb1c3dd94e9f74f1d17bb8",
+        "size": 6249,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/chart.tsx",
+        "blob_sha": "08d40d90d48fe18e27b17ea9bd37d6122e36f3ea",
+        "size": 9987,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/checkbox.tsx",
+        "blob_sha": "759a41ce202eb6da0310bcb05bb697bc9fe611dd",
+        "size": 1053,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/collapsible.tsx",
+        "blob_sha": "5c28cbcc3bce7cbda84857bd218da20dd7d3770f",
+        "size": 320,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/command.tsx",
+        "blob_sha": "68d537865fbffd5f621330b9d48955d36a808f59",
+        "size": 4821,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/context-menu.tsx",
+        "blob_sha": "b5d9db065a5a149e0f269e1ce89d152d546c74cf",
+        "size": 7191,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/dialog.tsx",
+        "blob_sha": "8249e2f0a047f20a712e369ce56b8bc0c3ecdec2",
+        "size": 3761,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/drawer.tsx",
+        "blob_sha": "a2a435de93737ebbc73cd62de4e6a3d4617ca444",
+        "size": 2941,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/dropdown-menu.tsx",
+        "blob_sha": "ddabcfdd60883e3b869a1b047577219e210a9810",
+        "size": 7260,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/form.tsx",
+        "blob_sha": "439029fcffd79c94249c92772ff47ee3ad65eff9",
+        "size": 4014,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/hover-card.tsx",
+        "blob_sha": "6ee6892d3627aeef35bd49332094312162d1edcf",
+        "size": 1193,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/input-otp.tsx",
+        "blob_sha": "0e3fa02c744b6243154aff5089e5087114756b85",
+        "size": 2166,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/input.tsx",
+        "blob_sha": "09700f605e069e1856565869ac994f978d1be0b3",
+        "size": 799,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/label.tsx",
+        "blob_sha": "80e30eec8d12ded7da1f57c8bb83f461bc1a5d25",
+        "size": 696,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/menubar.tsx",
+        "blob_sha": "15687e4c9263aff8bbee9d6c90b4889be1f5ff0c",
+        "size": 7863,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/navigation-menu.tsx",
+        "blob_sha": "c9fcd7adf74d76a34ff619c536217ee4cc27aa2b",
+        "size": 5030,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/pagination.tsx",
+        "blob_sha": "31ae1be10ef2eaf17c2e3682ee61f1d7a176be5c",
+        "size": 2683,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/popover.tsx",
+        "blob_sha": "59dd5252e9f4fe4c1a2da378af41ca4b0eea072b",
+        "size": 1239,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/progress.tsx",
+        "blob_sha": "e6d564de5f571bbe9ef398a4f17c69e9c3cc82c8",
+        "size": 789,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/radio-group.tsx",
+        "blob_sha": "5d32e58a4efc47c81ec86c0d31831dfab9c87c2e",
+        "size": 1447,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/resizable.tsx",
+        "blob_sha": "4a1bd8c87ed744ff8659660306763a4f6026c7a2",
+        "size": 1696,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/scroll-area.tsx",
+        "blob_sha": "8d29b27e58e20cad63e349991dfe1d61c2c146a9",
+        "size": 1608,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/select.tsx",
+        "blob_sha": "c2e101d014e7529c9978f8d059ff4c9ed7697f3c",
+        "size": 5642,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/separator.tsx",
+        "blob_sha": "e20c3f4c40ca530616e3e6a5ad6a868c89c53cc6",
+        "size": 698,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/sheet.tsx",
+        "blob_sha": "c414714b3eca22b7ccfca8238c0407a7a8c6a38b",
+        "size": 4197,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/sidebar.tsx",
+        "blob_sha": "beb1a591fc0375c035cf89966fd7ccab3a1baabd",
+        "size": 22837,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/skeleton.tsx",
+        "blob_sha": "6690a131f28488723d7b4bb7d952e12ea3d03ee7",
+        "size": 234,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/slider.tsx",
+        "blob_sha": "360d681b378defb20aa42e876cdb4e118c0b6316",
+        "size": 1065,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/sonner.tsx",
+        "blob_sha": "4b41b59544e315d615c3c2fc8dd1a6e40aa35566",
+        "size": 769,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/switch.tsx",
+        "blob_sha": "a76b76120b8d862d349a0ee226ff2188cd8afec7",
+        "size": 1147,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/table.tsx",
+        "blob_sha": "991cdbf3ba12cf4d8e768a7b161471077568d4a6",
+        "size": 2694,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/tabs.tsx",
+        "blob_sha": "ba20fbb1b869b15d60f3e79507b68ebd2ee577ce",
+        "size": 1897,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/textarea.tsx",
+        "blob_sha": "4a5643e87fe235bde0aa67a092a4d5d585618eaf",
+        "size": 751,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/toast.tsx",
+        "blob_sha": "0699548f55d2b920820a3e19d8b6b4807df8b599",
+        "size": 4798,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/toaster.tsx",
+        "blob_sha": "2cba1c825a884050a4917d1a198726fbd7d888ee",
+        "size": 730,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/toggle-group.tsx",
+        "blob_sha": "8deae16fe1b4aa1992efccd8c93feae791e230d0",
+        "size": 1714,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/toggle.tsx",
+        "blob_sha": "de5dfc5ad8cca9ad540eead9303b3f09c6f2963e",
+        "size": 1416,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/tooltip.tsx",
+        "blob_sha": "2dece61d05221533410c21ed07bd1fae8e91dbb5",
+        "size": 1155,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/components/ui/use-toast.ts",
+        "blob_sha": "b0aef21be259883fe159d3176ab46c6841c28a07",
+        "size": 82,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/contexts/AuthContext.tsx",
+        "blob_sha": "99b0080198a12e78201c500a46b377a6e5e20595",
+        "size": 3367,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/data/curriculum.ts",
+        "blob_sha": "f0e91332bfc7096e078e1f3961c37c5e8065e0b7",
+        "size": 673,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/data/curriculum/curriculum.nodes.ob.nieuw.pilot_core.json",
+        "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+        "size": 435056,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/data/curriculum/curriculum.paths.ob.nieuw.pilot_core.json",
+        "blob_sha": "f2797647baf8ad80a9c65d0faacdc5c16d806a06",
+        "size": 60684,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/data/curriculum/curriculum.source.ob.nieuw.pilot_core.json",
+        "blob_sha": "bc4366d3a26de1acd784c317c005576db5f2eac3",
+        "size": 154600,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/data/curriculumLoader.ts",
+        "blob_sha": "b10a845a14ed1f6fd727392b10b7713e90e22f0c",
+        "size": 5826,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/data/ssot.ts",
+        "blob_sha": "26cfa19a32c0b2cedcb4f8bdc8fb0e74daf941ae",
+        "size": 9757,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/data/ssot_v15.json",
+        "blob_sha": "f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+        "size": 144619,
+        "status": "included_this_batch"
+      },
+      {
+        "path": "src/data/ssot_v16.json",
+        "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
+        "size": 392203,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/hooks/use-mobile.tsx",
+        "blob_sha": "502fd323934501eab408a396a9ae4a07c0ae3560",
+        "size": 576,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/hooks/use-toast.ts",
+        "blob_sha": "ca1316d678d31c11c213ce717c5e064a17e85ecd",
+        "size": 3935,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/hooks/useAuth.ts",
+        "blob_sha": "8bdf733fbfbc6749fbd560bab126ed7b226e8883",
+        "size": 319,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/hooks/useSchoolPlugin.ts",
+        "blob_sha": "cef3649866c1e542c83946f24f86d4a8f467fbe8",
+        "size": 1333,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/index.css",
+        "blob_sha": "9aca2f194738206e99232a624bfce85d33b4b1ad",
+        "size": 4364,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/integrations/supabase/client.ts",
+        "blob_sha": "1619b4712ada615cc601cd2e63c889db30091dca",
+        "size": 590,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/integrations/supabase/types.ts",
+        "blob_sha": "e941f6cefaae728888aeb49154d992fb33e88fe4",
+        "size": 14972,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/lib/reliabilityPipeline.ts",
+        "blob_sha": "5bdaf4aa31ffa0c9d6d0f0a2e5c70a595389be7a",
+        "size": 19424,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/lib/ssotRuntime.ts",
+        "blob_sha": "6ecb15caee9572dd535e22cb2c524ff0afb688f4",
+        "size": 8669,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/lib/ssotValidator.ts",
+        "blob_sha": "17b11e88e961992774a224012aff536138a8bdf6",
+        "size": 7525,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/lib/supabaseClient.ts",
+        "blob_sha": "86675e488c9c54c9e2db3485a756e47b9e68b9b3",
+        "size": 715,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/lib/utils.ts",
+        "blob_sha": "a5ef193506d07d0459fec4f187af08283094d7c8",
+        "size": 169,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/main.tsx",
+        "blob_sha": "68176a72f30ae0650f5093c8b6a7b01016acf07a",
+        "size": 161,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/AdminPanel.tsx",
+        "blob_sha": "78582d47778350aa0033d821b1e86482308c395f",
+        "size": 86885,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/AuthPage.tsx",
+        "blob_sha": "a3c8ad55a84a9c1e6e7b510fefcd9d8089ca94a7",
+        "size": 8569,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/ConceptPage.tsx",
+        "blob_sha": "dd61980f7e6d22f1862f7ca509060f73ebb9e884",
+        "size": 44426,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/LandingPage.tsx",
+        "blob_sha": "90c2938a2b68cb0911a9c358477a460143ed59c7",
+        "size": 12362,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/LearningPage.tsx",
+        "blob_sha": "3bfb62ecf0aa22f92c681851c9b7043b7e3b068d",
+        "size": 18540,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/NotFound.tsx",
+        "blob_sha": "7bc223466c71ffb2ee284f0149a4b4cadfa5ae35",
+        "size": 727,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/ResetPassword.tsx",
+        "blob_sha": "d82bdb48a20d5d456f52627f88890a0118a07f5e",
+        "size": 2953,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/StudentStudio.tsx",
+        "blob_sha": "c6f4d66825fabe7acfa86ecec658e058b6095652",
+        "size": 21669,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/pages/TeacherCockpit.tsx",
+        "blob_sha": "eacafb8e858ea1e305ae2c4bab55baaa02146f92",
+        "size": 43191,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/services/adminDbService.ts",
+        "blob_sha": "f94b3ceb544ad8376d7d7617f2fa9e9cfba9aca2",
+        "size": 3394,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/services/adminService.ts",
+        "blob_sha": "a21c4d2547cb729d257290f92a38954afdf28030",
+        "size": 9186,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/services/assignmentService.ts",
+        "blob_sha": "cc959d4950fcd54c1e23b8a315445655a523e2bd",
+        "size": 1595,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/services/chatService.ts",
+        "blob_sha": "624c0b6f325a9e7ac9d8cd3073a3d73191416c3d",
+        "size": 51136,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/services/identity.ts",
+        "blob_sha": "b717ec0bf71601338115fc6a6f40099f82de9342",
+        "size": 275,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/services/masteryService.ts",
+        "blob_sha": "5c81eb3a97fba7822405b8970ec17d17eafd7c7b",
+        "size": 6534,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/services/profileService.ts",
+        "blob_sha": "224984b4893867d5f39f9de06f8270f7a3b20d6c",
+        "size": 2161,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/services/sessionSyncService.ts",
+        "blob_sha": "54a31899e1e270608c2dc44320a488dc6701b443",
+        "size": 7957,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/test/example.test.ts",
+        "blob_sha": "52e6d2f0ae9e6bc3ac85dbfeee6cd0b3d6e5d1c7",
+        "size": 143,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/test/setup.ts",
+        "blob_sha": "fa2d09628e4a5833207600d9387ff1ff141b2583",
+        "size": 353,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/types/index.ts",
+        "blob_sha": "78498fd391007ae5d07b6399a968128a0d9d3e54",
+        "size": 7835,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/utils/diagnostics.ts",
+        "blob_sha": "499fc606d7d14841878a61c8b5ce16c09f776d55",
+        "size": 2341,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/utils/eaiLearnAdapter.ts",
+        "blob_sha": "08d3bff146575e13b8c6f9e99826e4caabcad231",
+        "size": 6237,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/utils/ssotHelpers.ts",
+        "blob_sha": "f56b5a7b79bebe6b8d72196fded3ac30744258b6",
+        "size": 26374,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/utils/teacherTranslations.ts",
+        "blob_sha": "f4a27bbf4d8f5fe87472961f220e9fea2c2d1b7f",
+        "size": 6109,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "src/vite-env.d.ts",
+        "blob_sha": "11f02fe2a0061d6e6e1f271b21da95423b448b32",
+        "size": 38,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/config.toml",
+        "blob_sha": "2cea433e8e0eef88499fafbe7b0d52cc6739df28",
+        "size": 166,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/functions/eai-chat/index.ts",
+        "blob_sha": "a04a27130eb948d0af2bc9a9f1bb8f4a0e8421dc",
+        "size": 10530,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/functions/eai-classify/index.ts",
+        "blob_sha": "08cd688cc89dd3c8b34fc6efaa5223727a56b648",
+        "size": 12846,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/functions/eai-rewrite/index.ts",
+        "blob_sha": "55ef9eea5c1042c651cf0ff9b4566d6aa0e84bb1",
+        "size": 7578,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260210000932_cf58ea49-7900-47ef-a707-176452d51355.sql",
+        "blob_sha": "007b71cc3ded0e6264c579d431ad2817dd2dac4d",
+        "size": 2354,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260306134537_9f6ba710-3b26-4266-9a26-53731b85e5a4.sql",
+        "blob_sha": "7ee9670edcf8694d914cc8f0dc6dcd02d23fd2c9",
+        "size": 1024,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260306195210_1dc52dce-4eeb-4c3e-abfc-b7d1e32d523e.sql",
+        "blob_sha": "22b44c9e532439c559c1c36c269b3833da216cf3",
+        "size": 441,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260307015544_3ff0dcc0-8a32-4f77-9cbc-5b6e9cd3c09d.sql",
+        "blob_sha": "28a920c0a878aa98723d5d16e92964c0d62a21b0",
+        "size": 1180,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260307154941_2f0684cc-4c74-4a7b-b1ab-bb9d55299c42.sql",
+        "blob_sha": "7cd9bc6a74a600270e7f12b930e21e1cc55c5d98",
+        "size": 2048,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308085242_4683fa68-d89d-4ca6-a8c3-2a1486c74783.sql",
+        "blob_sha": "90378134717be7f99785d6a2e805cb53b63620c6",
+        "size": 1117,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308151113_6680bb8e-5808-4fb1-9152-14db54011fab.sql",
+        "blob_sha": "2ca0e8231031ec99fa5d4d426923cf8eb6363444",
+        "size": 4540,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308152136_bb836ddd-caea-4cfa-95e5-9a38a502b53b.sql",
+        "blob_sha": "c95f16611dfe2f747c783bf3fbc7f1e94c62bd0c",
+        "size": 4554,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308160435_cae87b5d-2899-4e50-8cd2-3756bf54f482.sql",
+        "blob_sha": "39fecb13b1e1fd955134845991f7c52aebdbca1d",
+        "size": 1114,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308163421_e51c6d38-31be-4f0c-b0a0-f26cca14024c.sql",
+        "blob_sha": "cf1d190abcab59be781245e66ada72ef8c9be805",
+        "size": 121,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308174202_bdbafaf1-6bd6-46f4-9bf6-36ab657245c6.sql",
+        "blob_sha": "8938aaa3a63cf0936cdb03aa166e02a20bba9fb4",
+        "size": 102,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308174223_a045da59-bec5-45da-8728-b21a22691cdb.sql",
+        "blob_sha": "f4c3fd4987a62cd828ecd73c1d3926086bda2927",
+        "size": 2766,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308180650_0c6a2bc4-afc4-4957-8083-c981fdac25ba.sql",
+        "blob_sha": "ffada7f7b8cf7e67fe70cbb52ffbacf3d3e5ad48",
+        "size": 7016,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308185302_902f7ede-bc49-461a-9050-e36c9a38e5b5.sql",
+        "blob_sha": "b7822ba50d89924f88b26bd2b74dfd654399f706",
+        "size": 997,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308191852_5cb0b4ef-b071-42e7-9c23-9b798d250e65.sql",
+        "blob_sha": "cb16a64bad2a661f7a8eb92f00d01340b6a7f713",
+        "size": 729,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308205827_3476357c-5e6b-490f-9a7d-12b590ee3546.sql",
+        "blob_sha": "24f16e40d89e388ee525a2d8eedd7fd57c6713e7",
+        "size": 213,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260308221043_244a95e3-bc6d-4564-8418-113c9ae7034e.sql",
+        "blob_sha": "ad6cb4645b96c7821d62b88a543c57c5f7170a78",
+        "size": 8301,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260312204824_725a7a6e-a9a5-4ca9-82c5-f78350985ef7.sql",
+        "blob_sha": "54138cbdcbef66db3fdd65286d3977eb8cb65461",
+        "size": 101,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260312205220_3f8f53b4-f83f-474f-be74-33f58c41077d.sql",
+        "blob_sha": "48d59513d3565d4c30b3e22e5446b48f2ec8ea57",
+        "size": 435,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260312215727_849dc348-e66c-4d1c-aa26-17ba307e7c67.sql",
+        "blob_sha": "997561758de69dd485cf074212e2a0ed6cf47869",
+        "size": 1641,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260318153757_6dd9bca6-be00-40da-a041-8ac7f5f36512.sql",
+        "blob_sha": "6ec6cbeb2bf0ce88ad9139be9f91146712bd4c3e",
+        "size": 542,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "supabase/migrations/20260318153810_bd3ea00c-50fc-43cb-ad10-0310caa5b368.sql",
+        "blob_sha": "df393d8414ed80832abada742decf34994246092",
+        "size": 167,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "tailwind.config.ts",
+        "blob_sha": "39b3bf36aed0ca23b4aff48e7e3aa3d7e502c15c",
+        "size": 3251,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "tsconfig.app.json",
+        "blob_sha": "23e06cbf60a57b485d05249a828e50bfbed325a9",
+        "size": 711,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "tsconfig.json",
+        "blob_sha": "6b68d80b7d92d0c4a5d774897f2bedfa95b42669",
+        "size": 396,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "tsconfig.node.json",
+        "blob_sha": "3133162c20350e1741b94b8d2ff77b811bec8363",
+        "size": 481,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "vite.config.ts",
+        "blob_sha": "a9b992f84195c811886ee3f78c9686cbf708952f",
+        "size": 494,
+        "status": "registered_not_yet_examined_or_classified"
+      },
+      {
+        "path": "vitest.config.ts",
+        "blob_sha": "fefe05a9929f0799cd7ad74081e2d58a1ae464c5",
+        "size": 395,
+        "status": "registered_not_yet_examined_or_classified"
+      }
+    ]
+  }
+]

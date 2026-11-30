@@ -1,0 +1,495 @@
+{
+  "$schema": "urn:ssot:schemas:compatibility_map:17.0.0",
+  "id": "ssot.compatibility_map",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "purpose": "Koppel oude rubricfamilies aan de nieuwe Gamma-rubricstructuur zonder oude betekenissen stilzwijgend te overschrijven.",
+  "legacy_to_gamma_rubrics": [
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "K_KennisType",
+      "legacy_name": "Kennis & Automatisering",
+      "canonical_gamma_ids": [
+        "K"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "C_CoRegulatie",
+      "legacy_name": "Co-regulatie",
+      "canonical_gamma_ids": [
+        "C"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "P_Procesfase",
+      "legacy_name": "Procesfase",
+      "canonical_gamma_ids": [
+        "P"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "TD_Taakdichtheid",
+      "legacy_name": "Taakdichtheid",
+      "canonical_gamma_ids": [
+        "TD"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "V_Vaardigheidspotentieel",
+      "legacy_name": "Vaardigheidspotentieel",
+      "canonical_gamma_ids": [
+        "VC",
+        "VM",
+        "VS",
+        "VA"
+      ],
+      "mapping_type": "split",
+      "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+      "legacy_name": "Epistemische Veiligheid",
+      "canonical_gamma_ids": [
+        "E"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+      "legacy_name": "Tool Awareness",
+      "canonical_gamma_ids": [
+        "T"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "S_SocialeInteractie",
+      "legacy_name": "Sociale Interactie",
+      "canonical_gamma_ids": [
+        "S"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+      "legacy_name": "Leercontinuïteit",
+      "canonical_gamma_ids": [
+        "L"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "16.2",
+      "legacy_rubric_id": "B_BiasCorrectie",
+      "legacy_name": "Bias & Inclusie",
+      "canonical_gamma_ids": [
+        "B"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "C_CoRegulatie",
+      "legacy_name": "Co-regulatie",
+      "canonical_gamma_ids": [
+        "C"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "P_Procesfase",
+      "legacy_name": "Procesfase-specificiteit",
+      "canonical_gamma_ids": [
+        "P"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "TD_Taakdichtheid",
+      "legacy_name": "Taakdichtheid",
+      "canonical_gamma_ids": [
+        "TD"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "V_Vaardigheidspotentieel",
+      "legacy_name": "Vaardigheidspotentieel",
+      "canonical_gamma_ids": [
+        "VC",
+        "VM",
+        "VS",
+        "VA"
+      ],
+      "mapping_type": "split",
+      "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+      "legacy_name": "Technologische Integratie & Zichtbaarheid",
+      "canonical_gamma_ids": [
+        "T"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+      "legacy_name": "Epistemische Betrouwbaarheid",
+      "canonical_gamma_ids": [
+        "E"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "S_SocialeInteractie",
+      "legacy_name": "Sociale Interactie",
+      "canonical_gamma_ids": [
+        "S"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+      "legacy_name": "Leercontinuïteit & Transfer",
+      "canonical_gamma_ids": [
+        "L"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "15.9",
+      "legacy_rubric_id": "B_BiasCorrectie",
+      "legacy_name": "Bias-correctie & Inclusiviteit",
+      "canonical_gamma_ids": [
+        "B"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "C_CoRegulatie",
+      "legacy_name": "Co-regulatie",
+      "canonical_gamma_ids": [
+        "C"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "P_Procesfase",
+      "legacy_name": "Procesfase-specificiteit",
+      "canonical_gamma_ids": [
+        "P"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "TD_Taakdichtheid",
+      "legacy_name": "Taakdichtheid",
+      "canonical_gamma_ids": [
+        "TD"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "V_Vaardigheidspotentieel",
+      "legacy_name": "Vaardigheidspotentieel",
+      "canonical_gamma_ids": [
+        "VC",
+        "VM",
+        "VS",
+        "VA"
+      ],
+      "mapping_type": "split",
+      "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+      "legacy_name": "Technologische Integratie & Zichtbaarheid",
+      "canonical_gamma_ids": [
+        "T"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+      "legacy_name": "Epistemische Betrouwbaarheid",
+      "canonical_gamma_ids": [
+        "E"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "S_SocialeInteractie",
+      "legacy_name": "Sociale Interactie",
+      "canonical_gamma_ids": [
+        "S"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+      "legacy_name": "Leercontinuïteit & Transfer",
+      "canonical_gamma_ids": [
+        "L"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "13.0",
+      "legacy_rubric_id": "B_BiasCorrectie",
+      "legacy_name": "Bias-correctie & Inclusiviteit",
+      "canonical_gamma_ids": [
+        "B"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "C_CoRegulatie",
+      "legacy_name": "Co-regulatie",
+      "canonical_gamma_ids": [
+        "C"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "P_Procesfase",
+      "legacy_name": "Procesfase-specificiteit",
+      "canonical_gamma_ids": [
+        "P"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "TD_Taakdichtheid",
+      "legacy_name": "Taakdichtheid",
+      "canonical_gamma_ids": [
+        "TD"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "V_Vaardigheidspotentieel",
+      "legacy_name": "Vaardigheidspotentieel",
+      "canonical_gamma_ids": [
+        "VC",
+        "VM",
+        "VS",
+        "VA"
+      ],
+      "mapping_type": "split",
+      "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+      "legacy_name": "Technologische Integratie & Zichtbaarheid",
+      "canonical_gamma_ids": [
+        "T"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+      "legacy_name": "Epistemische Betrouwbaarheid",
+      "canonical_gamma_ids": [
+        "E"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "S_SocialeInteractie",
+      "legacy_name": "Sociale Interactie",
+      "canonical_gamma_ids": [
+        "S"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+      "legacy_name": "Leercontinuïteit & Transfer",
+      "canonical_gamma_ids": [
+        "L"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.3",
+      "legacy_rubric_id": "B_BiasCorrectie",
+      "legacy_name": "Bias-correctie & Inclusiviteit",
+      "canonical_gamma_ids": [
+        "B"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "C_CoRegulatie",
+      "legacy_name": "Co-regulatie",
+      "canonical_gamma_ids": [
+        "C"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "P_Procesfase",
+      "legacy_name": "Procesfase-specificiteit",
+      "canonical_gamma_ids": [
+        "P"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "TD_Taakdichtheid",
+      "legacy_name": "Taakdichtheid",
+      "canonical_gamma_ids": [
+        "TD"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "V_Vaardigheidspotentieel",
+      "legacy_name": "Vaardigheidspotentieel",
+      "canonical_gamma_ids": [
+        "VC",
+        "VM",
+        "VS",
+        "VA"
+      ],
+      "mapping_type": "split",
+      "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+      "legacy_name": "Technologische Integratie & Zichtbaarheid",
+      "canonical_gamma_ids": [
+        "T"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+      "legacy_name": "Epistemische Betrouwbaarheid",
+      "canonical_gamma_ids": [
+        "E"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "S_SocialeInteractie",
+      "legacy_name": "Sociale Interactie",
+      "canonical_gamma_ids": [
+        "S"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+      "legacy_name": "Leercontinuïteit & Transfer",
+      "canonical_gamma_ids": [
+        "L"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    },
+    {
+      "source_version": "12.2",
+      "legacy_rubric_id": "B_BiasCorrectie",
+      "legacy_name": "Bias-correctie & Inclusiviteit",
+      "canonical_gamma_ids": [
+        "B"
+      ],
+      "mapping_type": "direct",
+      "notes": null
+    }
+  ],
+  "band_mapping_policy": {
+    "direct_same_band_ids_for_shared_dimensions": true,
+    "legacy_V_split_requires_human_review": true,
+    "legacy_K_four_band_to_gamma_K_six_band_requires_human_review": true
+  },
+  "known_review_points": [
+    "V_Vaardigheidspotentieel is opgesplitst naar VC, VM, VS en VA. Dit vraagt inhoudelijke migratie per toepassing.",
+    "K_KennisType had in 16.2 vier categorieën, Gamma gebruikt zes ordinale banden. Dit vraagt een expliciete mapping.",
+    "Gamma-rubrics bevatten declared_coupling_refs die niet allemaal als zelfstandige relation objects zijn uitgewerkt. De hard/soft constraints en synergieën zijn wel behouden."
+  ],
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}

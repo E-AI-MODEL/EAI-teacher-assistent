@@ -1,0 +1,1978 @@
+{
+  "$schema": "urn:ssot:schemas:constraints:17.0.0",
+  "id": "ssot.constraints",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "source": "gamma_model",
+  "evaluation_order": [
+    "observe",
+    "select_bands",
+    "apply_hard_constraints",
+    "apply_soft_constraints",
+    "apply_synergies",
+    "score_or_profile",
+    "emit_trace"
+  ],
+  "hard_constraints": [
+    {
+      "id": "HC1",
+      "condition": "P >= P4",
+      "requirement": "DBc >= DBc3",
+      "violation": "invalid",
+      "rationale": "Oefening en toetsing zonder contingent toezicht zijn niet verantwoord."
+    },
+    {
+      "id": "HC2",
+      "condition": "P >= P5",
+      "requirement": "DBc >= DBc4",
+      "violation": "invalid",
+      "rationale": "Summatieve diplomering vereist actief of human-in-the-loop toezicht."
+    },
+    {
+      "id": "HC3",
+      "condition": "A >= A4 AND P >= P3",
+      "requirement": "DBc = DBc5",
+      "violation": "invalid",
+      "rationale": "Proactieve agentische systemen in instructie of oefenfase vereisen human-in-the-loop."
+    },
+    {
+      "id": "HC4",
+      "condition": "TD >= TD4 op vaardigheid x",
+      "requirement": "V op vaardigheid x <= VC2 of VM2",
+      "violation": "invalid",
+      "rationale": "Taakoverdracht sluit vaardigheidsondersteuning op dezelfde vaardigheid uit."
+    },
+    {
+      "id": "HC5",
+      "condition": "DA >= DA3",
+      "requirement": "X >= X3",
+      "violation": "invalid",
+      "rationale": "Interne deliberatie zonder transparantie breekt didactische controleerbaarheid."
+    },
+    {
+      "id": "HC6",
+      "condition": "B <= B1 AND P >= P4",
+      "requirement": "configuratie_geldig = false",
+      "violation": "invalid",
+      "rationale": "Manifeste of subtiele bias bij kritieke beslissingen is juridisch en ethisch onaanvaardbaar."
+    }
+  ],
+  "soft_constraints": [
+    {
+      "id": "SC1",
+      "condition": "C = C1 over langere tijd",
+      "warning": "L waarschijnlijk laag",
+      "rationale": "AI-gedomineerde regulatie produceert volatiele leerwinst."
+    },
+    {
+      "id": "SC2",
+      "condition": "TD hoog AND L laag over tijd",
+      "warning": "Schijnleren aannemelijk",
+      "rationale": "De leerling presteert in het moment maar leert niet."
+    },
+    {
+      "id": "SC3",
+      "condition": "Ad >= Ad3 AND VM < VM3",
+      "warning": "Technische adaptiviteit kan metacognitie verdringen",
+      "rationale": "Systeem past deliberatie aan maar begeleidt leerling niet in herkennen wanneer meer denken nodig is."
+    },
+    {
+      "id": "SC4",
+      "condition": "S = S0 over hele leerreeks",
+      "warning": "Eenzaam leren voor de meeste leerdoelen onwenselijk",
+      "rationale": "Sociale verrijking ontbreekt."
+    },
+    {
+      "id": "SC5",
+      "condition": "K >= K3 AND DA <= DA1",
+      "warning": "Inhoudelijke inconsistentie",
+      "rationale": "Conceptuele of metacognitieve kennis vereist diepere verwerking."
+    }
+  ],
+  "synergies": [
+    {
+      "id": "SY1",
+      "configuration": "C5 + VM4 + X4",
+      "effect": "Optimale configuratie voor zelfregulerend leren op hoog niveau.",
+      "empirical_basis": "XuEtAl2025"
+    },
+    {
+      "id": "SY2",
+      "configuration": "DBc5 + A3",
+      "effect": "Human-in-the-loop met proactieve sessie-ondersteuning. De Eedi/DeepMind-configuratie.",
+      "empirical_basis": "EediDeepMind2025"
+    },
+    {
+      "id": "SY3",
+      "configuration": "Ad5 + VM4",
+      "effect": "Systeem past deliberatie aan en begeleidt leerling in herkennen wanneer meer denken nodig is.",
+      "empirical_basis": "AdaptiveThinkingLRM2025"
+    },
+    {
+      "id": "SY4",
+      "configuration": "E4 + DA2",
+      "effect": "Zichtbare redenering met verifieerbaarheid. Optimaal voor epistemisch verantwoord leren.",
+      "empirical_basis": "ClarkDMelloBobrowicz2024"
+    }
+  ],
+  "legacy_relation_model_reference": {
+    "allowed_relation_types": [
+      "constrains",
+      "contextualizes",
+      "supports",
+      "depends_on",
+      "moderates",
+      "extends",
+      "mirrors"
+    ],
+    "note": "V16 centraliseert rubric-relaties in typed edges. Legacy links blijven tijdelijk behouden voor backward compatibility.",
+    "legacy_name_mapping": {
+      "V_Vaardigheidspotentieel": {
+        "current_rubric_ids": ["VC", "VM", "VS", "VA"],
+        "note": "Legacy-aggregaat voor alle vaardigheidsondersteuningsrubrics. In v17 opgesplitst naar VC (cognitief), VM (metacognitief), VS (sociaal), VA (affectief). Edges met V_Vaardigheidspotentieel gelden voor alle vier tenzij semantische_rol anders aangeeft."
+      },
+      "T_TechnologischeIntegratieVisibility": {
+        "current_rubric_ids": ["T", "X"],
+        "note": "Legacy-combinatie van T (technologische integratie) en X (transparantie). In v17 zijn dit twee afzonderlijke rubrics. Edges met T_TechnologischeIntegratieVisibility gelden voor beide tenzij context anders aangeeft."
+      },
+      "K_KennisType": {
+        "current_rubric_ids": ["K"],
+        "note": "Directe legacy-naam voor huidige rubric K (Kennistypering). Naam ongewijzigd in semantiek."
+      },
+      "C_CoRegulatie": {
+        "current_rubric_ids": ["C"],
+        "note": "Directe legacy-naam voor huidige rubric C (Co-regulatie)."
+      },
+      "TD_Taakdichtheid": {
+        "current_rubric_ids": ["TD"],
+        "note": "Directe legacy-naam voor huidige rubric TD (Taakdichtheid)."
+      },
+      "P_Procesfase": {
+        "current_rubric_ids": ["P"],
+        "note": "Directe legacy-naam voor huidige rubric P (Procesfase)."
+      },
+      "E_EpistemischeBetrouwbaarheid": {
+        "current_rubric_ids": ["E"],
+        "note": "Directe legacy-naam voor huidige rubric E (Epistemische betrouwbaarheid)."
+      },
+      "L_LeercontinuiteitTransfer": {
+        "current_rubric_ids": ["L"],
+        "note": "Directe legacy-naam voor huidige rubric L (Leercontinuïteit)."
+      },
+      "S_SocialeInteractie": {
+        "current_rubric_ids": ["S"],
+        "note": "Directe legacy-naam voor huidige rubric S (Sociale dimensie)."
+      },
+      "B_BiasCorrectie": {
+        "current_rubric_ids": ["B"],
+        "note": "Directe legacy-naam voor huidige rubric B (Bias en inclusiviteit)."
+      }
+    },
+    "edges": [
+      {
+        "from": "K_KennisType",
+        "to": "TD_Taakdichtheid",
+        "type": "constrains",
+        "semantic_role": "knowledge_type_sets_density_bounds",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "K_KennisType",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "knowledge_type_frames_phase_interpretation",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "K_KennisType",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "moderates",
+        "semantic_role": "knowledge_type_changes_epistemic_risk_profile",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "TD_Taakdichtheid",
+        "type": "contextualizes",
+        "semantic_role": "kwantitatieve_taakverdeling",
+        "source": "legacy_links"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "leerfase_context",
+        "source": "legacy_links"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "TD_Taakdichtheid",
+        "type": "contextualizes",
+        "semantic_role": "denkwerkverdeling_per_fase",
+        "source": "legacy_links"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "contextualizes",
+        "semantic_role": "denkhandeling_in_fase",
+        "source": "legacy_links"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "C_CoRegulatie",
+        "type": "contextualizes",
+        "semantic_role": "regieverdeling",
+        "source": "legacy_links"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "leerfase_context",
+        "source": "legacy_links"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "TD_Taakdichtheid",
+        "type": "contextualizes",
+        "semantic_role": "taakverdeling",
+        "source": "legacy_links"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "fase",
+        "source": "legacy_links"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "C_CoRegulatie",
+        "type": "contextualizes",
+        "semantic_role": "regie",
+        "source": "legacy_links"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "T_TechnologischeIntegratieVisibility",
+        "type": "contextualizes",
+        "semantic_role": "transparantie",
+        "source": "legacy_links"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "contextualizes",
+        "semantic_role": "duurzame_kennisopbouw",
+        "source": "legacy_links"
+      },
+      {
+        "from": "T_TechnologischeIntegratieVisibility",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "contextualizes",
+        "semantic_role": "kennisbetrouwbaarheid",
+        "source": "legacy_links"
+      },
+      {
+        "from": "T_TechnologischeIntegratieVisibility",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "contextualizes",
+        "semantic_role": "duurzaamheid_van_transparantie",
+        "source": "legacy_links"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "C_CoRegulatie",
+        "type": "supports",
+        "semantic_role": "shared_regulation_context",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "supports",
+        "semantic_role": "collaborative_continuity",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "B_BiasCorrectie",
+        "type": "moderates",
+        "semantic_role": "participation_equity",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "P_Procesfase",
+        "type": "contextualizes",
+        "semantic_role": "fase_cyclus",
+        "source": "legacy_links"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "contextualizes",
+        "semantic_role": "denkhandeling_continuiteit",
+        "source": "legacy_links"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "contextualizes",
+        "semantic_role": "kennisbetrouwbaarheid_over_tijd",
+        "source": "legacy_links"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "moderates",
+        "semantic_role": "fairness_of_knowledge_claims",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "T_TechnologischeIntegratieVisibility",
+        "type": "depends_on",
+        "semantic_role": "algorithmic_visibility",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "S_SocialeInteractie",
+        "type": "moderates",
+        "semantic_role": "participation_equity",
+        "source": "v16_foundation"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "K_KennisType",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:knowledge_type_sets_density_bounds",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "K_KennisType",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:knowledge_type_frames_phase_interpretation",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "K_KennisType",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:knowledge_type_changes_epistemic_risk_profile",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "C_CoRegulatie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:kwantitatieve_taakverdeling",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "C_CoRegulatie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:leerfase_context",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "P_Procesfase",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:denkwerkverdeling_per_fase",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "P_Procesfase",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:denkhandeling_in_fase",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "TD_Taakdichtheid",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:regieverdeling",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "TD_Taakdichtheid",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:leerfase_context",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "TD_Taakdichtheid",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:taakverdeling",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:fase",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "V_Vaardigheidspotentieel",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:regie",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "T_TechnologischeIntegratieVisibility",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:transparantie",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:duurzame_kennisopbouw",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "T_TechnologischeIntegratieVisibility",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:kennisbetrouwbaarheid",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "T_TechnologischeIntegratieVisibility",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:duurzaamheid_van_transparantie",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "S_SocialeInteractie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:shared_regulation_context",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "S_SocialeInteractie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:collaborative_continuity",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "S_SocialeInteractie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:participation_equity",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "P_Procesfase",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:fase_cyclus",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "V_Vaardigheidspotentieel",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:denkhandeling_continuiteit",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:kennisbetrouwbaarheid_over_tijd",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "B_BiasCorrectie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:fairness_of_knowledge_claims",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "T_TechnologischeIntegratieVisibility",
+        "to": "B_BiasCorrectie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:algorithmic_visibility",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "B_BiasCorrectie",
+        "type": "mirrors",
+        "semantic_role": "reverse_of:participation_equity",
+        "source": "v16_generated_reciprocal"
+      },
+      {
+        "from": "S_SocialeInteractie",
+        "to": "C_CoRegulatie",
+        "type": "supports",
+        "semantic_role": "social_context_enables_shared_regulation",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "S_SocialeInteractie",
+        "type": "moderates",
+        "semantic_role": "regie_shapes_social_participation",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "E_EpistemischeBetrouwbaarheid",
+        "to": "B_BiasCorrectie",
+        "type": "supports",
+        "semantic_role": "evidence_quality_supports_fairness",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "B_BiasCorrectie",
+        "to": "E_EpistemischeBetrouwbaarheid",
+        "type": "moderates",
+        "semantic_role": "normative_bias_changes_epistemic_weighting",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "L_LeercontinuiteitTransfer",
+        "to": "TD_Taakdichtheid",
+        "type": "constrains",
+        "semantic_role": "durable_learning_claim_requires_non_dominant_ai",
+        "source": "v16_1_science_check"
+      },
+      {
+        "from": "C_CoRegulatie",
+        "to": "L_LeercontinuiteitTransfer",
+        "type": "supports",
+        "semantic_role": "shared_agency_supports_continuity",
+        "source": "v16_1_science_check"
+      }
+    ],
+    "governance": {
+      "relations_locked": true,
+      "local_products_may_not_rewire_relations": true
+    }
+  },
+  "declared_relation_catalog": [
+    {
+      "id": "A_C_AI_dominance",
+      "source": "A",
+      "targets": [
+        "C"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "A >= A4 AND C <= C2",
+      "expectation": "High autonomy should not result in AI-dominated or weak regulation.",
+      "on_violation": "raise agency_erosion_risk; inspect co-regulation distribution",
+      "rationale": "High system autonomy increases the chance that regulation shifts away from learner and teacher.",
+      "source_rubrics": [
+        "A"
+      ],
+      "related_rubrics": [
+        "A",
+        "C"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "A_DBc_required",
+      "source": "A",
+      "targets": [
+        "DBc"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC3"
+      ],
+      "trigger": "A >= A4 AND P >= P3",
+      "requirement": "DBc = DBc5",
+      "on_violation": "configuration_invalid",
+      "rationale": "Proactive autonomy in instruction or later phases requires human-in-the-loop supervision.",
+      "source_rubrics": [
+        "A"
+      ],
+      "related_rubrics": [
+        "A",
+        "DBc"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "A_P_blocking_high",
+      "source": "A",
+      "targets": [
+        "P",
+        "DBc"
+      ],
+      "relation_type": "constrains",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC3"
+      ],
+      "trigger": "A >= A4 AND P >= P3",
+      "requirement": "DBc = DBc5",
+      "on_violation": "configuration_invalid",
+      "rationale": "High autonomy becomes blocking only when it enters learning-facing phases without the required supervision.",
+      "source_rubrics": [
+        "A"
+      ],
+      "related_rubrics": [
+        "A",
+        "DBc",
+        "P"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "Ad_C5_support",
+      "source": "Ad",
+      "targets": [
+        "C"
+      ],
+      "relation_type": "supports",
+      "enforcement": "synergy",
+      "action": "apply_positive_synergy",
+      "trigger": "Ad >= Ad4 AND C = C5",
+      "effect": "Pedagogical adaptivity is strongest when triadic co-regulation remains intact.",
+      "on_violation": "no_violation; absence of synergy only",
+      "rationale": "Adaptive processing is didactically safer when learner, teacher and system all keep a regulative role.",
+      "source_rubrics": [
+        "Ad"
+      ],
+      "related_rubrics": [
+        "Ad",
+        "C"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "Ad_VM_interaction",
+      "source": "Ad",
+      "targets": [
+        "VM"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint_and_synergy",
+      "action": "warn_or_boost",
+      "maps_to": [
+        "SC3",
+        "SY3"
+      ],
+      "trigger": "Ad >= Ad3",
+      "expectation": "VM >= VM3; Ad5 + VM4 produces synergy",
+      "on_violation": "warn: technical adaptivity may displace metacognition",
+      "rationale": "Adaptivity without metacognitive support optimizes output, not learning.",
+      "source_rubrics": [
+        "Ad"
+      ],
+      "related_rubrics": [
+        "Ad",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "B_K_type_dependency",
+      "source": "B",
+      "targets": [
+        "K"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "K >= K3 AND B <= B2",
+      "expectation": "Conceptual and metacognitive knowledge work should use at least monitored and preferably corrected bias handling.",
+      "on_violation": "raise knowledge_bias_distortion_risk",
+      "rationale": "Bias is more harmful when the system shapes concepts, interpretations or metacognitive beliefs.",
+      "source_rubrics": [
+        "B"
+      ],
+      "related_rubrics": [
+        "B",
+        "K"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "B_P_blocking",
+      "source": "B",
+      "targets": [
+        "P"
+      ],
+      "relation_type": "constrains",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC6"
+      ],
+      "trigger": "B <= B1 AND P >= P4",
+      "requirement": "configuration_valid = false",
+      "on_violation": "configuration_invalid",
+      "rationale": "Manifest or subtle bias is unacceptable in practice, assessment or other consequential learning phases.",
+      "source_rubrics": [
+        "B"
+      ],
+      "related_rubrics": [
+        "B",
+        "P"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "C_A_AI_dominance",
+      "source": "C",
+      "targets": [
+        "A"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "C = C1 OR (A >= A4 AND C <= C2)",
+      "expectation": "Regulation should remain distributed when autonomy is high.",
+      "on_violation": "raise AI_dominance_risk",
+      "rationale": "AI-dominated regulation becomes more risky as system autonomy rises.",
+      "source_rubrics": [
+        "C"
+      ],
+      "related_rubrics": [
+        "A",
+        "C"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "C_S_dependency",
+      "source": "C",
+      "targets": [
+        "S"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "score_consistency",
+      "action": "reject_or_downgrade_band_assignment",
+      "trigger": "C = C5 AND S <= S1",
+      "requirement": "C5 requires a social or teacher-involved setting; normally S >= S3, preferably S4",
+      "on_violation": "do_not_assign_C5_without_social_evidence",
+      "rationale": "Triadic co-regulation cannot be claimed when the interaction is fully or almost fully individual.",
+      "source_rubrics": [
+        "C"
+      ],
+      "related_rubrics": [
+        "C",
+        "S"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "C_VM_bidirectional",
+      "source": "C",
+      "targets": [
+        "VM"
+      ],
+      "relation_type": "supports",
+      "enforcement": "soft_constraint_and_synergy",
+      "action": "warn_or_boost",
+      "maps_to": [
+        "SY1"
+      ],
+      "trigger": "C >= C3",
+      "expectation": "VM >= VM2; C5 + VM4 + X4 produces high-level SRL synergy",
+      "on_violation": "warn: regulation lacks metacognitive support",
+      "rationale": "Shared regulation and metacognitive support reinforce each other.",
+      "source_rubrics": [
+        "C"
+      ],
+      "related_rubrics": [
+        "C",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "DA_E_minimum",
+      "source": "DA",
+      "targets": [
+        "E"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "DA >= DA2 AND E <= E1",
+      "expectation": "Visible or deep reasoning should have at least partial epistemic anchoring.",
+      "on_violation": "raise schijnredenering_risk",
+      "rationale": "Reasoning depth without epistemic anchoring can create convincing but unreliable output.",
+      "source_rubrics": [
+        "DA"
+      ],
+      "related_rubrics": [
+        "DA",
+        "E"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "DA_VM_interaction",
+      "source": "DA",
+      "targets": [
+        "VM"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "DA >= DA5 AND VM < VM3",
+      "expectation": "Meta-deliberative systems should also support learner metacognition.",
+      "on_violation": "raise metacognitive_displacement_risk",
+      "rationale": "System self-reflection can replace rather than develop learner reflection.",
+      "source_rubrics": [
+        "DA"
+      ],
+      "related_rubrics": [
+        "DA",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "DA_X_required",
+      "source": "DA",
+      "targets": [
+        "X"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC5"
+      ],
+      "trigger": "DA >= DA3",
+      "requirement": "X >= X3",
+      "on_violation": "configuration_invalid",
+      "rationale": "Internal deliberation without traceability breaks didactic controllability.",
+      "source_rubrics": [
+        "DA"
+      ],
+      "related_rubrics": [
+        "DA",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "DBc_A_required",
+      "source": "DBc",
+      "targets": [
+        "A"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC3"
+      ],
+      "trigger": "A >= A4 AND P >= P3",
+      "requirement": "DBc = DBc5",
+      "on_violation": "configuration_invalid",
+      "rationale": "Corrective supervision must rise with autonomous initiative in learning-facing phases.",
+      "source_rubrics": [
+        "DBc"
+      ],
+      "related_rubrics": [
+        "A",
+        "DBc"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "DBc_P_required",
+      "source": "DBc",
+      "targets": [
+        "P"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC1",
+        "HC2"
+      ],
+      "trigger": "P >= P4",
+      "requirement": "DBc >= DBc3; if P >= P5 then DBc >= DBc4",
+      "on_violation": "configuration_invalid",
+      "rationale": "Practice and assessment phases require stronger supervision than preparatory use.",
+      "source_rubrics": [
+        "DBc"
+      ],
+      "related_rubrics": [
+        "DBc",
+        "P"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "DBc_X_consistency",
+      "source": "DBc",
+      "targets": [
+        "X"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "score_consistency",
+      "action": "reject_or_downgrade_band_assignment",
+      "trigger": "DBc >= DBc3 AND X < X3",
+      "requirement": "Contingent or active supervision needs enough trace to inspect triggers, decisions and corrections.",
+      "on_violation": "downgrade DBc confidence or raise oversight_trace_gap",
+      "rationale": "Supervision cannot be verified when process information is not inspectable.",
+      "source_rubrics": [
+        "DBc"
+      ],
+      "related_rubrics": [
+        "DBc",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "E_DA_minimum",
+      "source": "E",
+      "targets": [
+        "DA"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "score_consistency_and_synergy",
+      "action": "reject_or_boost",
+      "maps_to": [
+        "SY4"
+      ],
+      "trigger": "E >= E4",
+      "requirement": "DA >= DA2 for reconstructable reasoning; E4 + DA2 produces synergy",
+      "on_violation": "do_not_assign_E4_or_E5_without_reconstructable_reasoning_evidence",
+      "rationale": "High epistemic reliability requires visible or reconstructable reasoning, not only polished output.",
+      "source_rubrics": [
+        "E"
+      ],
+      "related_rubrics": [
+        "DA",
+        "E"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "E_X_required",
+      "source": "E",
+      "targets": [
+        "X"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "score_consistency",
+      "action": "reject_or_downgrade_band_assignment",
+      "trigger": "E >= E4",
+      "requirement": "X >= X3",
+      "on_violation": "do_not_assign_E4_or_E5_without_traceability",
+      "rationale": "Verifiability requires traceable inputs, claims or transformations.",
+      "source_rubrics": [
+        "E"
+      ],
+      "related_rubrics": [
+        "E",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "K_E_type_dependency",
+      "source": "K",
+      "targets": [
+        "E"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "K >= K3 AND E < E3",
+      "expectation": "Conceptual, metacognitive or integrated knowledge should be at least qualified and epistemically anchored.",
+      "on_violation": "raise concept_quality_risk",
+      "rationale": "Higher-order knowledge work is fragile when claims are weakly anchored.",
+      "source_rubrics": [
+        "K"
+      ],
+      "related_rubrics": [
+        "E",
+        "K"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "K_P_fit",
+      "source": "K",
+      "targets": [
+        "P"
+      ],
+      "relation_type": "contextualizes",
+      "enforcement": "interpretive",
+      "action": "calibrate_interpretation",
+      "trigger": "always",
+      "effect": "Use knowledge type to interpret whether a process phase is pedagogically fitting.",
+      "on_violation": "no_violation; add trace note when K and P appear mismatched",
+      "rationale": "The same process phase has a different risk profile for factual, procedural, conceptual and metacognitive work.",
+      "source_rubrics": [
+        "K"
+      ],
+      "related_rubrics": [
+        "K",
+        "P"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "K_V_effectiveness",
+      "source": "K",
+      "targets": [
+        "VC",
+        "VM"
+      ],
+      "relation_type": "constrains",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "K >= K3 AND VC < VC3 AND VM < VM2",
+      "expectation": "Higher-order knowledge should have matching cognitive or metacognitive support.",
+      "on_violation": "raise support_knowledge_mismatch",
+      "rationale": "Knowledge type sets the kind of support needed for effective learning.",
+      "source_rubrics": [
+        "K"
+      ],
+      "related_rubrics": [
+        "K",
+        "VC",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "L_TD_schijnleren",
+      "source": "L",
+      "targets": [
+        "TD"
+      ],
+      "relation_type": "constrains",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "maps_to": [
+        "SC2"
+      ],
+      "trigger": "TD >= TD4 AND L <= L2",
+      "expectation": "High task transfer should not be combined with low continuity if learning claims are made.",
+      "on_violation": "warn: schijnleren aannemelijk",
+      "rationale": "The learner can appear successful during AI-supported work without durable transfer.",
+      "source_rubrics": [
+        "L"
+      ],
+      "related_rubrics": [
+        "L",
+        "TD"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "L_VM_required",
+      "source": "L",
+      "targets": [
+        "VM"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "L >= L4 AND VM < VM3",
+      "expectation": "Transfer and self-generated continuity normally require systematic metacognitive support.",
+      "on_violation": "raise continuity_metacognition_gap",
+      "rationale": "Durable learning over time depends on planning, monitoring and reflection.",
+      "source_rubrics": [
+        "L"
+      ],
+      "related_rubrics": [
+        "L",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "P_A_warning",
+      "source": "P",
+      "targets": [
+        "A"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "maps_to": [
+        "HC3"
+      ],
+      "trigger": "P >= P3 AND A >= A4",
+      "expectation": "High autonomy in instruction or later phases requires explicit supervision and accountability.",
+      "on_violation": "warn; if DBc != DBc5 then HC3 invalidates configuration",
+      "rationale": "Autonomy risk grows sharply once the system participates in teaching, practice or assessment.",
+      "source_rubrics": [
+        "P"
+      ],
+      "related_rubrics": [
+        "A",
+        "P"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "P_B_blocking",
+      "source": "P",
+      "targets": [
+        "B"
+      ],
+      "relation_type": "constrains",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC6"
+      ],
+      "trigger": "P >= P4 AND B <= B1",
+      "requirement": "configuration_valid = false",
+      "on_violation": "configuration_invalid",
+      "rationale": "Bias cannot be accepted in phases with direct practice or assessment consequences.",
+      "source_rubrics": [
+        "P"
+      ],
+      "related_rubrics": [
+        "B",
+        "P"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "P_DBc_required",
+      "source": "P",
+      "targets": [
+        "DBc"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC1",
+        "HC2"
+      ],
+      "trigger": "P >= P4",
+      "requirement": "DBc >= DBc3; if P >= P5 then DBc >= DBc4",
+      "on_violation": "configuration_invalid",
+      "rationale": "Later process phases need stronger correction and supervision.",
+      "source_rubrics": [
+        "P"
+      ],
+      "related_rubrics": [
+        "DBc",
+        "P"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "P_X_required",
+      "source": "P",
+      "targets": [
+        "X"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "P >= P4 AND X < X3",
+      "expectation": "Practice and assessment phases should provide full traceability or better.",
+      "on_violation": "raise phase_transparency_gap",
+      "rationale": "Higher-stakes phases require inspectable process evidence even when not listed as a hard invalidation.",
+      "source_rubrics": [
+        "P"
+      ],
+      "related_rubrics": [
+        "P",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "S_C5_dependency",
+      "source": "S",
+      "targets": [
+        "C"
+      ],
+      "relation_type": "supports",
+      "enforcement": "score_consistency",
+      "action": "reject_or_downgrade_band_assignment",
+      "trigger": "C = C5 AND S < S3",
+      "requirement": "Triadic co-regulation requires enough social or teacher-involved structure.",
+      "on_violation": "do_not_assign_C5_without_social_context",
+      "rationale": "C5 depends on the presence of a real social or teacher-mediated learning relation.",
+      "source_rubrics": [
+        "S"
+      ],
+      "related_rubrics": [
+        "C",
+        "S"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "S_VS_bidirectional",
+      "source": "S",
+      "targets": [
+        "VS"
+      ],
+      "relation_type": "supports",
+      "enforcement": "soft_constraint_and_synergy",
+      "action": "warn_or_boost",
+      "trigger": "S >= S3",
+      "expectation": "VS >= VS2; VS4 strengthens socially shared metacognition",
+      "on_violation": "warn: social setting lacks skill support",
+      "rationale": "Social learning works better when the system actively supports social learning skills.",
+      "source_rubrics": [
+        "S"
+      ],
+      "related_rubrics": [
+        "S",
+        "VS"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "TD_L_schijnleren",
+      "source": "TD",
+      "targets": [
+        "L"
+      ],
+      "relation_type": "constrains",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "maps_to": [
+        "SC2"
+      ],
+      "trigger": "TD >= TD4 AND L <= L2",
+      "expectation": "High task transfer should be tested for durable transfer.",
+      "on_violation": "warn: schijnleren aannemelijk",
+      "rationale": "Performance under AI control is not evidence of learning continuity.",
+      "source_rubrics": [
+        "TD"
+      ],
+      "related_rubrics": [
+        "L",
+        "TD"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "TD_P_contextual_correction",
+      "source": "TD",
+      "targets": [
+        "P"
+      ],
+      "relation_type": "contextualizes",
+      "enforcement": "interpretive",
+      "action": "calibrate_risk_weight",
+      "trigger": "always",
+      "effect": "Weight TD risk more heavily in P4-P5 than in P1-P2.",
+      "on_violation": "no_violation; use as scoring context",
+      "rationale": "The same level of task transfer has different meaning in preparation, instruction, practice and assessment.",
+      "source_rubrics": [
+        "TD"
+      ],
+      "related_rubrics": [
+        "P",
+        "TD"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "TD_V_inverse",
+      "source": "TD",
+      "targets": [
+        "VC",
+        "VM"
+      ],
+      "relation_type": "constrains",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC4"
+      ],
+      "trigger": "TD >= TD4 op vaardigheid x",
+      "requirement": "VC <= VC2 OR VM <= VM2 on the same skill x",
+      "on_violation": "configuration_invalid",
+      "rationale": "If the system performs the core skill, it cannot also count as supporting the learner on that same skill.",
+      "source_rubrics": [
+        "TD"
+      ],
+      "related_rubrics": [
+        "TD",
+        "VC",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "T_A_governance",
+      "source": "T",
+      "targets": [
+        "A",
+        "DBc",
+        "X"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "T >= T4 AND A >= A4 AND (DBc < DBc4 OR X < X3)",
+      "expectation": "Multi-system integration with high autonomy needs active supervision and traceability.",
+      "on_violation": "raise governance_gap_risk",
+      "rationale": "Integrated autonomous systems create responsibility and accountability gaps.",
+      "source_rubrics": [
+        "T"
+      ],
+      "related_rubrics": [
+        "A",
+        "DBc",
+        "T",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "T_X_required",
+      "source": "T",
+      "targets": [
+        "X"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "T >= T2 AND X < X2 OR T >= T4 AND X < X4",
+      "expectation": "Higher technical integration needs stronger transparency.",
+      "on_violation": "raise integration_transparency_gap",
+      "rationale": "The more systems exchange data or coordinate, the more inspectability is needed.",
+      "source_rubrics": [
+        "T"
+      ],
+      "related_rubrics": [
+        "T",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "VA_C_interaction",
+      "source": "VA",
+      "targets": [
+        "C"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "VA >= VA4 AND C <= C1",
+      "expectation": "Affective support should not combine with AI-dominated regulation.",
+      "on_violation": "raise affective_dependency_or_manipulation_risk",
+      "rationale": "Strong affective modulation is safer when regulation remains shared.",
+      "source_rubrics": [
+        "VA"
+      ],
+      "related_rubrics": [
+        "C",
+        "VA"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "VC_K_effectiveness",
+      "source": "VC",
+      "targets": [
+        "K"
+      ],
+      "relation_type": "supports",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "K >= K3 AND VC < VC3",
+      "expectation": "Conceptual or integrated knowledge requires at least structured cognitive support.",
+      "on_violation": "raise cognitive_support_gap",
+      "rationale": "Higher-order knowledge needs more than retrieval-level support.",
+      "source_rubrics": [
+        "VC"
+      ],
+      "related_rubrics": [
+        "K",
+        "VC"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "VC_TD_inverse",
+      "source": "VC",
+      "targets": [
+        "TD"
+      ],
+      "relation_type": "constrains",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC4"
+      ],
+      "trigger": "TD >= TD4 AND VC >= VC3 on the same skill x",
+      "requirement": "Do not count AI task takeover as cognitive skill support for the learner.",
+      "on_violation": "configuration_invalid_or_downgrade_VC_on_skill_x",
+      "rationale": "Skill support and skill takeover cannot be credited on the same learner skill.",
+      "source_rubrics": [
+        "VC"
+      ],
+      "related_rubrics": [
+        "TD",
+        "VC"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "VM_Ad_interaction",
+      "source": "VM",
+      "targets": [
+        "Ad"
+      ],
+      "relation_type": "moderates",
+      "enforcement": "soft_constraint_and_synergy",
+      "action": "warn_or_boost",
+      "maps_to": [
+        "SC3",
+        "SY3"
+      ],
+      "trigger": "Ad >= Ad3",
+      "expectation": "VM >= VM3; Ad5 + VM4 produces synergy",
+      "on_violation": "warn: adaptivity may bypass learner metacognition",
+      "rationale": "Metacognitive support turns technical adaptivity into pedagogical adaptivity.",
+      "source_rubrics": [
+        "VM"
+      ],
+      "related_rubrics": [
+        "Ad",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "VM_C_bidirectional",
+      "source": "VM",
+      "targets": [
+        "C"
+      ],
+      "relation_type": "supports",
+      "enforcement": "soft_constraint_and_synergy",
+      "action": "warn_or_boost",
+      "maps_to": [
+        "SY1"
+      ],
+      "trigger": "C >= C3",
+      "expectation": "VM >= VM2; C5 + VM4 + X4 is optimal for SRL",
+      "on_violation": "warn: shared regulation lacks metacognitive backbone",
+      "rationale": "Co-regulation and metacognition reinforce each other.",
+      "source_rubrics": [
+        "VM"
+      ],
+      "related_rubrics": [
+        "C",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "VM_L_required",
+      "source": "VM",
+      "targets": [
+        "L"
+      ],
+      "relation_type": "supports",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "L >= L4 AND VM < VM3",
+      "expectation": "Transfer-level continuity requires systematic metacognitive support.",
+      "on_violation": "raise transfer_support_gap",
+      "rationale": "Continuity over contexts needs learner planning, monitoring and reflection.",
+      "source_rubrics": [
+        "VM"
+      ],
+      "related_rubrics": [
+        "L",
+        "VM"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "VS_S_bidirectional",
+      "source": "VS",
+      "targets": [
+        "S"
+      ],
+      "relation_type": "supports",
+      "enforcement": "soft_constraint_and_synergy",
+      "action": "warn_or_boost",
+      "trigger": "S >= S3 OR VS >= VS3",
+      "expectation": "Social setting and social skill support should be aligned.",
+      "on_violation": "warn: social environment and social support are mismatched",
+      "rationale": "A social learning space needs corresponding skill support, and vice versa.",
+      "source_rubrics": [
+        "VS"
+      ],
+      "related_rubrics": [
+        "S",
+        "VS"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "X_DA_required",
+      "source": "X",
+      "targets": [
+        "DA"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "hard_constraint",
+      "action": "block_if_violated",
+      "maps_to": [
+        "HC5"
+      ],
+      "trigger": "DA >= DA3",
+      "requirement": "X >= X3",
+      "on_violation": "configuration_invalid",
+      "rationale": "Deliberation hidden from inspection is not didactically controllable.",
+      "source_rubrics": [
+        "X"
+      ],
+      "related_rubrics": [
+        "DA",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "X_P_required",
+      "source": "X",
+      "targets": [
+        "P"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "P >= P4 AND X < X3",
+      "expectation": "Higher-stakes learning phases require full traceability or better.",
+      "on_violation": "raise phase_transparency_gap",
+      "rationale": "Practice and assessment need process evidence for correction and accountability.",
+      "source_rubrics": [
+        "X"
+      ],
+      "related_rubrics": [
+        "P",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "X_T_required",
+      "source": "X",
+      "targets": [
+        "T"
+      ],
+      "relation_type": "depends_on",
+      "enforcement": "soft_constraint",
+      "action": "warn_if_unbalanced",
+      "trigger": "T >= T2 AND X < X2 OR T >= T4 AND X < X4",
+      "expectation": "Technical integration level and transparency level should rise together.",
+      "on_violation": "raise integration_transparency_gap",
+      "rationale": "Integrated systems need inspectable data flows, decisions and corrections.",
+      "source_rubrics": [
+        "X"
+      ],
+      "related_rubrics": [
+        "T",
+        "X"
+      ],
+      "status": "resolved",
+      "review_required": false,
+      "source_basis": [
+        "gamma_coupling_ref",
+        "gamma_constraints",
+        "gamma_band_descriptions",
+        "v16_relation_model"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "resolved_relation_summary": {
+    "total_relation_checks": 44,
+    "review_required_remaining": 0,
+    "by_enforcement": {
+      "hard_constraint": 11,
+      "interpretive": 2,
+      "score_consistency": 4,
+      "score_consistency_and_synergy": 1,
+      "soft_constraint": 19,
+      "soft_constraint_and_synergy": 6,
+      "synergy": 1
+    },
+    "note": "All 44 former relation stubs have been resolved as hard constraints, score consistency checks, soft constraints, synergies or interpretive calibration checks. Some reciprocal refs intentionally map to the same underlying HC/SC/SY rule."
+  },
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}

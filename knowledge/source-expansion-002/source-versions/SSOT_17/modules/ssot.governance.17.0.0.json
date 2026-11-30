@@ -1,0 +1,155 @@
+{
+  "$schema": "urn:ssot:schemas:governance:17.0.0",
+  "id": "ssot.governance",
+  "version": "17.0.0",
+  "status": "owner_approved",
+  "source": "ssot_16_2_generalized",
+  "owner_control": {
+    "write_access": "primary_owner_only",
+    "owner_role": "PRIMARY_OWNER",
+    "runtime_mutation_allowed": false,
+    "version_bump_required_for_core_change": true,
+    "changelog_required": true,
+    "review_mode": "authoritative_edit_then_release"
+  },
+  "immutability_policy": {
+    "base_ssot_read_only_in_products": true,
+    "products_may_cache": true,
+    "products_may_mutate_in_memory": false,
+    "canonical_ids_locked": true,
+    "rubric_structure_locked": true,
+    "band_structure_locked": true,
+    "flag_semantics_locked": true,
+    "intervention_refs_locked": true,
+    "logic_gates_locked": true,
+    "trace_contract_locked": true
+  },
+  "extension_policy": {
+    "mode": "canonical_core_with_safe_product_overlays",
+    "overlay_principle": "product_overrides_may_annotate_or_localize_but_may_not_mutate_canonical_didactic_semantics",
+    "allowed_overlay_surfaces": [
+      "band.label",
+      "band.description",
+      "band.didactic_principle",
+      "band.fix_text",
+      "command.description_copy",
+      "srl_state.label",
+      "srl_state.goal",
+      "logic_gate_annotations",
+      "ui_copy",
+      "product_templates",
+      "prompt_wrappers",
+      "tool_registry_bindings",
+      "tenant_content_packs",
+      "deployment_settings"
+    ],
+    "forbidden_overlay_surfaces": [
+      "rubrics",
+      "bands",
+      "band_ids",
+      "score_ranges",
+      "flags",
+      "flag_semantics",
+      "fix_ref",
+      "command_keys",
+      "command_meanings",
+      "logic_gates",
+      "relation_model",
+      "trace_schema",
+      "srl_model_structure",
+      "web_search_policy",
+      "scoring_semantics"
+    ],
+    "annotation_rule": "lokale producten mogen context, lokalisatie en annotatie toevoegen, maar niet de canonieke didactische betekenislaag herdefiniëren",
+    "effective_ssot_rule": "een effective SSOT in een product mag bestaan als afgeleide runtime-weergave, mits de canonical master intact blijft en herleidbaar is",
+    "fallback_behavior": "if overlay invalid or missing, fall back to canonical ssot without semantic drift"
+  },
+  "adapter_contract": {
+    "purpose": "Laat tools verschillen in UX, workflow en deployment zonder de canonieke didactische betekenis te wijzigen.",
+    "overlay_type": "non_destructive_whitelist_overlay",
+    "default_rule": "Bij conflict wint de canonieke SSOT altijd.",
+    "allowed_overlay_surfaces": [
+      "ui_copy",
+      "workflow_steps",
+      "input_schema",
+      "output_schema",
+      "templates",
+      "visibility_rules",
+      "source_bindings",
+      "deployment_settings",
+      "tenant_content_packs"
+    ],
+    "forbidden_overlay_surfaces": [
+      "rubrics",
+      "bands",
+      "band_ids",
+      "score_ranges",
+      "flags",
+      "flag_semantics",
+      "command_keys",
+      "command_meanings",
+      "constraints",
+      "trace_schema",
+      "scoring_semantics",
+      "relation_model"
+    ],
+    "must_preserve_canonical_ids": true,
+    "must_preserve_flags": true,
+    "must_preserve_trace_contract": true,
+    "must_be_reversible_to_canonical": true
+  },
+  "release_contract": {
+    "required_artifacts": [
+      "master_json",
+      "migration_map",
+      "execution_report"
+    ],
+    "recommended_artifacts": [
+      "spec",
+      "plan",
+      "skill",
+      "compliance_report",
+      "scientific_validation_memo"
+    ],
+    "checksum_or_signature_recommended": true,
+    "consumer_notice_required_on_major_change": true
+  },
+  "human_approval_required_before_canonical_release": true,
+  "human_approval_granted": {
+    "granted": true,
+    "approved_by": "Hans Visser",
+    "role": "PRIMARY_OWNER",
+    "approved_at": "2026-06-23",
+    "note": "Eigenaarsgoedkeuring voor de definitieve canon 17.0.0."
+  },
+  "delivery_guardrails": {
+    "description": "Tool-neutrale outputregels voor elke tool die AI-gegenereerde tekst aan leerlingen of docenten toont. Dit is een deliverycontract: het wijzigt geen rubric-, scoring- of trace-semantiek, maar operationaliseert bestaande compliance- en bias-verplichtingen op outputniveau.",
+    "scope": "ai_generated_output_to_classroom",
+    "binding": "canonical",
+    "rules": [
+      {
+        "id": "privacy_by_design",
+        "rule": "Gegenereerde tekst over een groep of klas bevat geen herleidbare leerlinggegevens. Rapporteer in aggregaten (percentages, aantallen), niet met namen of individueel identificeerbare details.",
+        "rationale": "Toepassing in het onderwijs raakt minderjarigen; herleidbare output is in strijd met AVG en de EU AI Act-eisen voor hoog-risico onderwijs.",
+        "linked_canon": {
+          "scoring_formula": "C_compliance",
+          "rubric": "B",
+          "trace": "geen persoonsgegevens in trace; trace-contract blijft leidend"
+        }
+      },
+      {
+        "id": "non_judgmental_framing",
+        "rule": "Samenvattingen en signaalduidingen voor de docent zijn beschrijvend en niet-veroordelend over leerlingen of de klas. Benoem waarneembare signalen (bijv. '30% wijst op verwarring rond concept X'), geen waardeoordeel ('de klas snapt er niks van').",
+        "rationale": "Niet-oordelende, op bewijs gerichte framing past bij formatief handelen en voorkomt bias en stigmatisering (rubric B).",
+        "linked_canon": {
+          "rubric": "B"
+        }
+      }
+    ],
+    "out_of_scope": [
+      "Opmaakkeuzes zoals emoji-gebruik of een specifiek JSON-uitvoerschema blijven adapter-/tool-niveau en horen niet in de canon."
+    ],
+    "adapter_obligation": "Elke adapter of profiel dat de SSOT gebruikt, moet deze guardrails bevestigen via het veld 'affirms_delivery_guardrails' met alle rule-ids. Bevestiging is een belofte op deliveryniveau; de canonieke betekenis blijft onveranderd."
+  },
+  "review_ready_at": "2026-05-15T21:42:24+00:00"
+}
