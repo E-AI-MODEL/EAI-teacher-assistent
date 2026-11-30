@@ -1,0 +1,116 @@
+{
+  "version": "0.1.0-candidate",
+  "sources": [
+    {
+      "id": "stb-2021-521-bijlage-1",
+      "role": "statutory_baseline",
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2021-521.html",
+      "local_path": "source-versions/stb-2021-521-bijlage-1.html",
+      "status": "retrieved",
+      "rights": "Wettelijke publicatie"
+    },
+    {
+      "id": "stb-2026-198-art-ii",
+      "role": "statutory_revision",
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-198.html",
+      "local_path": "source-versions/stb-2026-198-artikel-II.html",
+      "status": "retrieved",
+      "rights": "Wettelijke publicatie"
+    },
+    {
+      "id": "slo-open-data",
+      "role": "official_data_discovery",
+      "url": "https://opendata.slo.nl/curriculum/",
+      "status": "identified_not_imported",
+      "note": "Huidige en geactualiseerde doelen, examenprogramma's, beroepsgerichte profielen, referentieniveaus en voorbeeldmatige uitwerkingen."
+    },
+    {
+      "id": "slo-api",
+      "role": "official_data_access",
+      "url": "https://opendata.slo.nl/curriculum/api/",
+      "status": "registration_needed_for_programmatic_access",
+      "note": "JSON-toegang vraagt registratie. UUID en opvolgingsrelaties ondersteunen versiebeheer. Geen sleutel opgenomen."
+    },
+    {
+      "id": "slo-new-kerndoelen",
+      "role": "future_and_enacted_curriculum",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/",
+      "status": "identified_not_imported"
+    },
+    {
+      "id": "slo-new-exams",
+      "role": "future_exam_programmes",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/",
+      "status": "identified_not_imported"
+    },
+    {
+      "id": "cvte-2027",
+      "role": "current_exam_programmes_and_syllabi",
+      "url": "https://www.examenblad.nl/2027/onderwerpen/mededelingen-over-eindexamens-2027-vmbo-havo-vwo-septembermededeling-maartaanvulling",
+      "status": "identified_not_imported"
+    },
+    {
+      "id": "slo-pro",
+      "role": "practice_education_context",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/vragen-kerndoelen/%4025703/wegwijzers-praktijkonderwijs-speciaal/",
+      "status": "identified_not_imported"
+    },
+    {
+      "id": "slo-planning",
+      "role": "introduction_planning",
+      "url": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/vragen-kerndoelen/%4025137/het-curriculum-wat-kun-je-verwachten/",
+      "status": "identified_not_imported"
+    },
+    {
+      "id": "prior-2025-source",
+      "role": "historical_own_dataset",
+      "repository": "E-AI-MODEL/eaihub",
+      "source_path": "src/data/curriculum/curriculum.source.ob.nieuw.pilot_core.json",
+      "blob_sha": "bc4366d3a26de1acd784c317c005576db5f2eac3",
+      "local_path": "source-versions/underbouw-2025-source.json",
+      "status": "retrieved_exact_source",
+      "note": "Oorspronkelijke metadata bewaard; formele status en inhoud nog per record verifiëren."
+    },
+    {
+      "id": "prior-2025-paths",
+      "role": "historical_own_dataset",
+      "repository": "E-AI-MODEL/eaihub",
+      "source_path": "src/data/curriculum/curriculum.paths.ob.nieuw.pilot_core.json",
+      "blob_sha": "f2797647baf8ad80a9c65d0faacdc5c16d806a06",
+      "local_path": "source-versions/underbouw-2025-paths.json",
+      "status": "retrieved_exact_source",
+      "note": "Oorspronkelijke metadata bewaard; formele status en inhoud nog per record verifiëren."
+    },
+    {
+      "id": "prior-2025-nodes",
+      "role": "historical_own_dataset",
+      "repository": "E-AI-MODEL/eaihub",
+      "source_path": "src/data/curriculum/curriculum.nodes.ob.nieuw.pilot_core.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+      "local_path": "source-versions/underbouw-2025-nodes.json",
+      "status": "retrieved_exact_source",
+      "note": "Oorspronkelijke metadata bewaard; formele status en inhoud nog per record verifiëren."
+    },
+    {
+      "id": "stb-2026-146",
+      "role": "statutory_commencement_framework",
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-146.html",
+      "status": "verified_source_reference",
+      "note": "Gefaseerde inwerkingtreding wettelijke grondslagen; niet hetzelfde als vaststelling van iedere nieuwe doelset."
+    },
+    {
+      "id": "fries-verordening-2026",
+      "role": "regional_statutory_curriculum",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2026-4446.html",
+      "status": "verified_source_reference_annex_pending",
+      "note": "Bijlage 2 betreft VO; Friese doelen en overgangsrecht afzonderlijk van landelijke doelset."
+    },
+    {
+      "id": "fries-goedkeuring-2026",
+      "role": "regional_approval",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-20008",
+      "status": "publication_metadata_verified_full_decision_pending",
+      "note": "Besluit van 27 mei, gepubliceerd 5 juni 2026; volledige besluittekst nog niet geïmporteerd."
+    }
+  ]
+}

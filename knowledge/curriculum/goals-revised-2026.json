@@ -1,0 +1,3327 @@
+{
+  "version": "0.1.0-candidate",
+  "records": [
+    {
+      "id": "NLVO-KD2026-01",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, overkoepelend, kerndoel 1",
+      "edition": "revised_2026",
+      "number": 1,
+      "learning_area": "Nederlands",
+      "domain": "overkoepelend",
+      "original_statement": "De school stimuleert de taalcompetentie van leerlingen.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-01-A",
+          "source_label": "A.",
+          "original_statement": "De school zorgt voor een rijke taal- en leesomgeving.",
+          "elaboration": [
+            "a. aanbieden van taalactiviteiten in betekenisvolle contexten;",
+            "b. aanbieden van een veelzijdig en actueel aanbod van jeugd- en Young Adult literatuur binnen een vaste leesroutine;",
+            "c. aanbieden van kennis en vaardigheden uit het leergebied Nederlands in onderlinge samenhang;",
+            "d. stimuleren van de leesmotivatie en de durf om te spreken en te schrijven;",
+            "e. ruimte bieden aan verschillende talen en taalvariëteiten van leerlingen."
+          ],
+          "actor": "school",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-01-B",
+          "source_label": "B.",
+          "original_statement": "De school stimuleert de taalontwikkeling van de leerling in alle leergebieden.",
+          "elaboration": [
+            "a. stimuleren van betekenisvolle activiteiten waarin school- en vaktaal en vakspecifieke taalvaardigheden verworven kunnen worden;",
+            "b. stimuleren van het gebruiken van rijke teksten over inhoudelijke thema’s in alle leergebieden;",
+            "c. stimuleren van taalproductie en interactie in alle leergebieden;",
+            "d. stimuleren van aandacht voor taalverzorging en taalgebruik in alle leergebieden;",
+            "e. aanbieden van een schoolbrede set van aanpakken en flexibel inzetbare strategieën bij het ondersteunen van taalactiviteiten in de andere leergebieden."
+          ],
+          "actor": "school",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 1",
+            "paragraphs": [
+              "Kerndoel 1"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De school stimuleert de taalcompetentie van leerlingen.",
+            "paragraphs": [
+              "De school stimuleert de taalcompetentie van leerlingen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De school zorgt voor een rijke taal- en leesomgeving.",
+            "paragraphs": [
+              "De school zorgt voor een rijke taal- en leesomgeving."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. aanbieden van taalactiviteiten in betekenisvolle contexten; b. aanbieden van een veelzijdig en actueel aanbod van jeugd- en Young Adult literatuur binnen een vaste leesroutine; c. aanbieden van kennis en vaardigheden uit het leergebied Nederlands in onderlinge samenhang; d. stimuleren van de leesmotivatie en de durf om te spreken en te schrijven; e. ruimte bieden aan verschillende talen en taalvariëteiten van leerlingen.",
+            "paragraphs": [
+              "a. aanbieden van taalactiviteiten in betekenisvolle contexten;",
+              "b. aanbieden van een veelzijdig en actueel aanbod van jeugd- en Young Adult literatuur binnen een vaste leesroutine;",
+              "c. aanbieden van kennis en vaardigheden uit het leergebied Nederlands in onderlinge samenhang;",
+              "d. stimuleren van de leesmotivatie en de durf om te spreken en te schrijven;",
+              "e. ruimte bieden aan verschillende talen en taalvariëteiten van leerlingen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De school stimuleert de taalontwikkeling van de leerling in alle leergebieden.",
+            "paragraphs": [
+              "De school stimuleert de taalontwikkeling van de leerling in alle leergebieden."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. stimuleren van betekenisvolle activiteiten waarin school- en vaktaal en vakspecifieke taalvaardigheden verworven kunnen worden; b. stimuleren van het gebruiken van rijke teksten over inhoudelijke thema’s in alle leergebieden; c. stimuleren van taalproductie en interactie in alle leergebieden; d. stimuleren van aandacht voor taalverzorging en taalgebruik in alle leergebieden; e. aanbieden van een schoolbrede set van aanpakken en flexibel inzetbare strategieën bij het ondersteunen van taalactiviteiten in de andere leergebieden.",
+            "paragraphs": [
+              "a. stimuleren van betekenisvolle activiteiten waarin school- en vaktaal en vakspecifieke taalvaardigheden verworven kunnen worden;",
+              "b. stimuleren van het gebruiken van rijke teksten over inhoudelijke thema’s in alle leergebieden;",
+              "c. stimuleren van taalproductie en interactie in alle leergebieden;",
+              "d. stimuleren van aandacht voor taalverzorging en taalgebruik in alle leergebieden;",
+              "e. aanbieden van een schoolbrede set van aanpakken en flexibel inzetbare strategieën bij het ondersteunen van taalactiviteiten in de andere leergebieden."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-02",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, communicatie, kerndoel 2",
+      "edition": "revised_2026",
+      "number": 2,
+      "learning_area": "Nederlands",
+      "domain": "communicatie",
+      "original_statement": "De leerling begrijpt teksten.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-02-A",
+          "source_label": "A.",
+          "original_statement": "De leerling toont begrip van zakelijke en literaire teksten.",
+          "elaboration": [
+            "a. aandachtig luisteren, kijken of aandachtig vloeiend lezen;",
+            "b. inzetten en uitbreiden van woordenschat, kennis over taal en kennis van de wereld;",
+            "c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, literaire genres, verteltechnieken;",
+            "d. beschrijven van perspectieven, communicatieve doelen, publiek, context;",
+            "e. in eigen woorden weergeven van de hoofd- en bijzaken, de hoofdgedachte en betekenis van een tekst, passend bij het lees- of luisterdoel;",
+            "f. flexibel toepassen van verschillende aanpakken en begripsverhogende strategieën."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-02-B",
+          "source_label": "B.",
+          "original_statement": "De leerling evalueert en reflecteert op zakelijke en literaire teksten.",
+          "elaboration": [
+            "a. benoemen van inhoudelijke relaties binnen en tussen verschillende teksten;",
+            "b. benoemen van verschillen en overeenkomsten in feiten, meningen, argumentatie en perspectieven;",
+            "c. benoemen van tegenstrijdige en overeenkomstige inhoud en framing binnen en tussen teksten;",
+            "d. evalueren van bruikbaarheid van teksten;",
+            "e. reflecteren op de waarde, inhoud en vorm van teksten."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-02-C",
+          "source_label": "C.",
+          "original_statement": "De leerling verkent de betrouwbaarheid van verschillende bronnen.",
+          "elaboration": [
+            "a. benoemen van kenmerken van aangereikte bronnen: maker, tekstsoort en verschijningsdatum;",
+            "b. benoemen van inhouds- en vormelementen die misleidend zijn of vragen oproepen;",
+            "c. vergelijkend beoordelen en selecteren van bronnen op basis van hun betrouwbaarheid."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 2",
+            "paragraphs": [
+              "Kerndoel 2"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling begrijpt teksten.",
+            "paragraphs": [
+              "De leerling begrijpt teksten."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling toont begrip van zakelijke en literaire teksten.",
+            "paragraphs": [
+              "De leerling toont begrip van zakelijke en literaire teksten."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. aandachtig luisteren, kijken of aandachtig vloeiend lezen; b. inzetten en uitbreiden van woordenschat, kennis over taal en kennis van de wereld; c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, literaire genres, verteltechnieken; d. beschrijven van perspectieven, communicatieve doelen, publiek, context; e. in eigen woorden weergeven van de hoofd- en bijzaken, de hoofdgedachte en betekenis van een tekst, passend bij het lees- of luisterdoel; f. flexibel toepassen van verschillende aanpakken en begripsverhogende strategieën.",
+            "paragraphs": [
+              "a. aandachtig luisteren, kijken of aandachtig vloeiend lezen;",
+              "b. inzetten en uitbreiden van woordenschat, kennis over taal en kennis van de wereld;",
+              "c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, literaire genres, verteltechnieken;",
+              "d. beschrijven van perspectieven, communicatieve doelen, publiek, context;",
+              "e. in eigen woorden weergeven van de hoofd- en bijzaken, de hoofdgedachte en betekenis van een tekst, passend bij het lees- of luisterdoel;",
+              "f. flexibel toepassen van verschillende aanpakken en begripsverhogende strategieën."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling evalueert en reflecteert op zakelijke en literaire teksten.",
+            "paragraphs": [
+              "De leerling evalueert en reflecteert op zakelijke en literaire teksten."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. benoemen van inhoudelijke relaties binnen en tussen verschillende teksten; b. benoemen van verschillen en overeenkomsten in feiten, meningen, argumentatie en perspectieven; c. benoemen van tegenstrijdige en overeenkomstige inhoud en framing binnen en tussen teksten; d. evalueren van bruikbaarheid van teksten; e. reflecteren op de waarde, inhoud en vorm van teksten.",
+            "paragraphs": [
+              "a. benoemen van inhoudelijke relaties binnen en tussen verschillende teksten;",
+              "b. benoemen van verschillen en overeenkomsten in feiten, meningen, argumentatie en perspectieven;",
+              "c. benoemen van tegenstrijdige en overeenkomstige inhoud en framing binnen en tussen teksten;",
+              "d. evalueren van bruikbaarheid van teksten;",
+              "e. reflecteren op de waarde, inhoud en vorm van teksten."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "C.",
+            "paragraphs": [
+              "C."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling verkent de betrouwbaarheid van verschillende bronnen.",
+            "paragraphs": [
+              "De leerling verkent de betrouwbaarheid van verschillende bronnen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. benoemen van kenmerken van aangereikte bronnen: maker, tekstsoort en verschijningsdatum; b. benoemen van inhouds- en vormelementen die misleidend zijn of vragen oproepen; c. vergelijkend beoordelen en selecteren van bronnen op basis van hun betrouwbaarheid.",
+            "paragraphs": [
+              "a. benoemen van kenmerken van aangereikte bronnen: maker, tekstsoort en verschijningsdatum;",
+              "b. benoemen van inhouds- en vormelementen die misleidend zijn of vragen oproepen;",
+              "c. vergelijkend beoordelen en selecteren van bronnen op basis van hun betrouwbaarheid."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-03",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, communicatie, kerndoel 3",
+      "edition": "revised_2026",
+      "number": 3,
+      "learning_area": "Nederlands",
+      "domain": "communicatie",
+      "original_statement": "De leerling produceert teksten.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-03-A",
+          "source_label": "A.",
+          "original_statement": "De leerling spreekt en schrijft afgestemd op doel, publiek en context.",
+          "elaboration": [
+            "a. hanteren van een passende aanpak;",
+            "b. in eigen woorden verwerken van informatie uit verschillende bronnen tot een gestructureerde tekst met bronvermelding;",
+            "c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, verteltechnieken;",
+            "d. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift, en verstaanbaar spreken;",
+            "e. reviseren van de tekst met het oog op doelgerichte communicatie: taalgebruik en taalverzorging."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-03-B",
+          "source_label": "B.",
+          "original_statement": "De leerling gebruikt taal op een creatieve manier.",
+          "elaboration": [
+            "a. verkennen van creatief taalgebruik van anderen in literaire en zakelijke teksten;",
+            "b. verwoorden van eigen gedachten, ervaringen, gevoelens en fantasieën;",
+            "c. experimenteren met klanken, woorden, zinnen, literaire genres, taalregels, taalconventies en visuele vormen;",
+            "d. verkennen van kenmerken van de ontluikende eigen stijl en het talige repertoire;",
+            "e. waarderen van creatief taalgebruik."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-03-C",
+          "source_label": "C.",
+          "original_statement": "De leerling schrijft om tot kennisopbouw of begrip te komen.",
+          "elaboration": [
+            "a. weergeven van hoofd- en bijzaken, indrukken en vragen bij gelezen, bekeken of beluisterde inhoud;",
+            "b. samenvatten van gelezen inhoud;",
+            "c. verwoorden, onderbouwen en ordenen van gedachten, verworven inzichten en kennis in een tekst of schema;",
+            "d. inzetten en uitbreiden van school- en vaktaal;",
+            "e. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 3",
+            "paragraphs": [
+              "Kerndoel 3"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling produceert teksten.",
+            "paragraphs": [
+              "De leerling produceert teksten."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling spreekt en schrijft afgestemd op doel, publiek en context.",
+            "paragraphs": [
+              "De leerling spreekt en schrijft afgestemd op doel, publiek en context."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. hanteren van een passende aanpak; b. in eigen woorden verwerken van informatie uit verschillende bronnen tot een gestructureerde tekst met bronvermelding; c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, verteltechnieken; d. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift, en verstaanbaar spreken; e. reviseren van de tekst met het oog op doelgerichte communicatie: taalgebruik en taalverzorging.",
+            "paragraphs": [
+              "a. hanteren van een passende aanpak;",
+              "b. in eigen woorden verwerken van informatie uit verschillende bronnen tot een gestructureerde tekst met bronvermelding;",
+              "c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, verteltechnieken;",
+              "d. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift, en verstaanbaar spreken;",
+              "e. reviseren van de tekst met het oog op doelgerichte communicatie: taalgebruik en taalverzorging."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling gebruikt taal op een creatieve manier.",
+            "paragraphs": [
+              "De leerling gebruikt taal op een creatieve manier."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. verkennen van creatief taalgebruik van anderen in literaire en zakelijke teksten; b. verwoorden van eigen gedachten, ervaringen, gevoelens en fantasieën; c. experimenteren met klanken, woorden, zinnen, literaire genres, taalregels, taalconventies en visuele vormen; d. verkennen van kenmerken van de ontluikende eigen stijl en het talige repertoire; e. waarderen van creatief taalgebruik.",
+            "paragraphs": [
+              "a. verkennen van creatief taalgebruik van anderen in literaire en zakelijke teksten;",
+              "b. verwoorden van eigen gedachten, ervaringen, gevoelens en fantasieën;",
+              "c. experimenteren met klanken, woorden, zinnen, literaire genres, taalregels, taalconventies en visuele vormen;",
+              "d. verkennen van kenmerken van de ontluikende eigen stijl en het talige repertoire;",
+              "e. waarderen van creatief taalgebruik."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "C.",
+            "paragraphs": [
+              "C."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling schrijft om tot kennisopbouw of begrip te komen.",
+            "paragraphs": [
+              "De leerling schrijft om tot kennisopbouw of begrip te komen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. weergeven van hoofd- en bijzaken, indrukken en vragen bij gelezen, bekeken of beluisterde inhoud; b. samenvatten van gelezen inhoud; c. verwoorden, onderbouwen en ordenen van gedachten, verworven inzichten en kennis in een tekst of schema; d. inzetten en uitbreiden van school- en vaktaal; e. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift.",
+            "paragraphs": [
+              "a. weergeven van hoofd- en bijzaken, indrukken en vragen bij gelezen, bekeken of beluisterde inhoud;",
+              "b. samenvatten van gelezen inhoud;",
+              "c. verwoorden, onderbouwen en ordenen van gedachten, verworven inzichten en kennis in een tekst of schema;",
+              "d. inzetten en uitbreiden van school- en vaktaal;",
+              "e. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-04",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, communicatie, kerndoel 4",
+      "edition": "revised_2026",
+      "number": 4,
+      "learning_area": "Nederlands",
+      "domain": "communicatie",
+      "original_statement": "De leerling voert gesprekken.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-04-A",
+          "source_label": "A.",
+          "original_statement": "De leerling voert gesprekken afgestemd op doel, gesprekspartner(s) en context.",
+          "elaboration": [
+            "a. inzetten en uitbreiden van vaardigheden om gesprekken constructief te laten verlopen: luisteren, herkennen van signalen en passend reageren op de gesprekspartner(s);",
+            "b. actief deelnemen aan gesprekken;",
+            "c. afstemmen van taalgebruik, stemgebruik en non-verbale communicatie op communicatief doel en on- en offline context;",
+            "d. verwerven en gebruiken van informatie afgestemd op kennis, achtergrond, standpunt en perspectief van de gesprekspartner(s);",
+            "e. toepassen van gespreks- en taalconventies, passend bij de gespreksvorm."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-04-B",
+          "source_label": "B.",
+          "original_statement": "De leerling voert gesprekken om tot kennisopbouw, begrip of een aanpak te komen.",
+          "elaboration": [
+            "a. verwoorden van kennis, ideeën en standpunten met onderbouwing;",
+            "b. vragen om toelichting, verklaring of bevestiging;",
+            "c. luisteren naar, doorvragen op en ter discussie stellen van de ideeën en perspectieven van gesprekspartners;",
+            "d. accepteren of verwerpen van andermans ideeën met argumenten;",
+            "e. samenvatten van inzichten, verwoorden van oplossingen of trekken van conclusies."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 4",
+            "paragraphs": [
+              "Kerndoel 4"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling voert gesprekken.",
+            "paragraphs": [
+              "De leerling voert gesprekken."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling voert gesprekken afgestemd op doel, gesprekspartner(s) en context.",
+            "paragraphs": [
+              "De leerling voert gesprekken afgestemd op doel, gesprekspartner(s) en context."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. inzetten en uitbreiden van vaardigheden om gesprekken constructief te laten verlopen: luisteren, herkennen van signalen en passend reageren op de gesprekspartner(s); b. actief deelnemen aan gesprekken; c. afstemmen van taalgebruik, stemgebruik en non-verbale communicatie op communicatief doel en on- en offline context; d. verwerven en gebruiken van informatie afgestemd op kennis, achtergrond, standpunt en perspectief van de gesprekspartner(s); e. toepassen van gespreks- en taalconventies, passend bij de gespreksvorm.",
+            "paragraphs": [
+              "a. inzetten en uitbreiden van vaardigheden om gesprekken constructief te laten verlopen: luisteren, herkennen van signalen en passend reageren op de gesprekspartner(s);",
+              "b. actief deelnemen aan gesprekken;",
+              "c. afstemmen van taalgebruik, stemgebruik en non-verbale communicatie op communicatief doel en on- en offline context;",
+              "d. verwerven en gebruiken van informatie afgestemd op kennis, achtergrond, standpunt en perspectief van de gesprekspartner(s);",
+              "e. toepassen van gespreks- en taalconventies, passend bij de gespreksvorm."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling voert gesprekken om tot kennisopbouw, begrip of een aanpak te komen.",
+            "paragraphs": [
+              "De leerling voert gesprekken om tot kennisopbouw, begrip of een aanpak te komen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. verwoorden van kennis, ideeën en standpunten met onderbouwing; b. vragen om toelichting, verklaring of bevestiging; c. luisteren naar, doorvragen op en ter discussie stellen van de ideeën en perspectieven van gesprekspartners; d. accepteren of verwerpen van andermans ideeën met argumenten; e. samenvatten van inzichten, verwoorden van oplossingen of trekken van conclusies.",
+            "paragraphs": [
+              "a. verwoorden van kennis, ideeën en standpunten met onderbouwing;",
+              "b. vragen om toelichting, verklaring of bevestiging;",
+              "c. luisteren naar, doorvragen op en ter discussie stellen van de ideeën en perspectieven van gesprekspartners;",
+              "d. accepteren of verwerpen van andermans ideeën met argumenten;",
+              "e. samenvatten van inzichten, verwoorden van oplossingen of trekken van conclusies."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-05",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, communicatie, kerndoel 5",
+      "edition": "revised_2026",
+      "number": 5,
+      "learning_area": "Nederlands",
+      "domain": "communicatie",
+      "original_statement": "De leerling ontwikkelt zich als bewuste taalgebruiker.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-05-A",
+          "source_label": "A.",
+          "original_statement": "De leerling reflecteert op het proces en evalueert het product van een taalactiviteit.",
+          "elaboration": [
+            "a. ontvangen en geven van feedback;",
+            "b. reflecteren op het proces: de gemaakte keuzes in aanpak en strategieën tijdens en na de uitvoering van een taalactiviteit;",
+            "c. beoordelen van het product van de taalactiviteit aan de hand van aangereikte criteria;",
+            "d. formuleren van leerdoelen voor proces en product bij toekomstige taalactiviteiten."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 5",
+            "paragraphs": [
+              "Kerndoel 5"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling ontwikkelt zich als bewuste taalgebruiker.",
+            "paragraphs": [
+              "De leerling ontwikkelt zich als bewuste taalgebruiker."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling reflecteert op het proces en evalueert het product van een taalactiviteit.",
+            "paragraphs": [
+              "De leerling reflecteert op het proces en evalueert het product van een taalactiviteit."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. ontvangen en geven van feedback; b. reflecteren op het proces: de gemaakte keuzes in aanpak en strategieën tijdens en na de uitvoering van een taalactiviteit; c. beoordelen van het product van de taalactiviteit aan de hand van aangereikte criteria; d. formuleren van leerdoelen voor proces en product bij toekomstige taalactiviteiten.",
+            "paragraphs": [
+              "a. ontvangen en geven van feedback;",
+              "b. reflecteren op het proces: de gemaakte keuzes in aanpak en strategieën tijdens en na de uitvoering van een taalactiviteit;",
+              "c. beoordelen van het product van de taalactiviteit aan de hand van aangereikte criteria;",
+              "d. formuleren van leerdoelen voor proces en product bij toekomstige taalactiviteiten."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-06",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, taal, kerndoel 6",
+      "edition": "revised_2026",
+      "number": 6,
+      "learning_area": "Nederlands",
+      "domain": "taal",
+      "original_statement": "De leerling toont inzicht in taal als systeem.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-06-A",
+          "source_label": "A.",
+          "original_statement": "De leerling beschouwt de relatie tussen vorm en betekenis van taal.",
+          "elaboration": [
+            "a. verkennen hoe letterklanken, klemtoon, intonatie en ritme samenhangen met de betekenis van taal;",
+            "b. inzicht tonen in de opbouw van complexe woorden om de betekenis af te leiden;",
+            "c. beschrijven hoe de betekenis in complexe zinnen bepaald wordt door de woordvolgorde en de zinsdelen;",
+            "d. verkennen hoe register, stijlmiddelen en opbouw van teksten een relatie hebben met het communicatieve doel;",
+            "e. functioneel gebruiken van taalkundige begrippen en taalbeschouwingsstrategieën bij het redeneren over de spelling en grammatica."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-06-B",
+          "source_label": "B.",
+          "original_statement": "De leerling toont inzicht in regels en procedures voor spelling, formulering en interpunctie.",
+          "elaboration": [
+            "a. correct formuleren op woord-, zins- en tekstniveau;",
+            "b. verbinden van vorm en betekenis om de correcte spelling te achterhalen;",
+            "c. ontwikkelen van spellingbewustzijn en spellinggeweten;",
+            "d. reflecteren op gemaakte keuzes in woorden en zinnen;",
+            "e. inzetten van hulpmiddelen en bronnen om regels en procedures correct toe te passen en teksten te redigeren."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-06-C",
+          "source_label": "C.",
+          "original_statement": "Aanvulling havo en vwo: De leerling toont inzicht in zakelijke genres.",
+          "elaboration": [
+            "Aanvulling havo en vwo:",
+            "a. benoemen van kenmerken met betrekking tot context, doel, inhoud en vorm, passend bij een genre;",
+            "b. herkennen van genrespecifieke kenmerken van taalgebruik;",
+            "c. reflecteren op gebruik van genrekenmerken in relatie tot het communicatieve doel."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [],
+          "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling."
+        },
+        {
+          "id": "NLVO-KD2026-06-D",
+          "source_label": "D.",
+          "original_statement": "Aanvulling havo en vwo: De leerling verkent de overtuigingskracht van teksten.",
+          "elaboration": [
+            "Aanvulling havo en vwo:",
+            "a. herkennen van standpunt en argumenten in teksten;",
+            "b. herkennen van de context waarin de argumentatie plaatsvindt;",
+            "c. verkennen van de geloofwaardigheid van de spreker of schrijver;",
+            "d. beschrijven hoe gevoelens worden opgeroepen bij het publiek."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [],
+          "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling."
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 6",
+            "paragraphs": [
+              "Kerndoel 6"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling toont inzicht in taal als systeem.",
+            "paragraphs": [
+              "De leerling toont inzicht in taal als systeem."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling beschouwt de relatie tussen vorm en betekenis van taal.",
+            "paragraphs": [
+              "De leerling beschouwt de relatie tussen vorm en betekenis van taal."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. verkennen hoe letterklanken, klemtoon, intonatie en ritme samenhangen met de betekenis van taal; b. inzicht tonen in de opbouw van complexe woorden om de betekenis af te leiden; c. beschrijven hoe de betekenis in complexe zinnen bepaald wordt door de woordvolgorde en de zinsdelen; d. verkennen hoe register, stijlmiddelen en opbouw van teksten een relatie hebben met het communicatieve doel; e. functioneel gebruiken van taalkundige begrippen en taalbeschouwingsstrategieën bij het redeneren over de spelling en grammatica.",
+            "paragraphs": [
+              "a. verkennen hoe letterklanken, klemtoon, intonatie en ritme samenhangen met de betekenis van taal;",
+              "b. inzicht tonen in de opbouw van complexe woorden om de betekenis af te leiden;",
+              "c. beschrijven hoe de betekenis in complexe zinnen bepaald wordt door de woordvolgorde en de zinsdelen;",
+              "d. verkennen hoe register, stijlmiddelen en opbouw van teksten een relatie hebben met het communicatieve doel;",
+              "e. functioneel gebruiken van taalkundige begrippen en taalbeschouwingsstrategieën bij het redeneren over de spelling en grammatica."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling toont inzicht in regels en procedures voor spelling, formulering en interpunctie.",
+            "paragraphs": [
+              "De leerling toont inzicht in regels en procedures voor spelling, formulering en interpunctie."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. correct formuleren op woord-, zins- en tekstniveau; b. verbinden van vorm en betekenis om de correcte spelling te achterhalen; c. ontwikkelen van spellingbewustzijn en spellinggeweten; d. reflecteren op gemaakte keuzes in woorden en zinnen; e. inzetten van hulpmiddelen en bronnen om regels en procedures correct toe te passen en teksten te redigeren.",
+            "paragraphs": [
+              "a. correct formuleren op woord-, zins- en tekstniveau;",
+              "b. verbinden van vorm en betekenis om de correcte spelling te achterhalen;",
+              "c. ontwikkelen van spellingbewustzijn en spellinggeweten;",
+              "d. reflecteren op gemaakte keuzes in woorden en zinnen;",
+              "e. inzetten van hulpmiddelen en bronnen om regels en procedures correct toe te passen en teksten te redigeren."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "C.",
+            "paragraphs": [
+              "C."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: De leerling toont inzicht in zakelijke genres.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "De leerling toont inzicht in zakelijke genres."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: a. benoemen van kenmerken met betrekking tot context, doel, inhoud en vorm, passend bij een genre; b. herkennen van genrespecifieke kenmerken van taalgebruik; c. reflecteren op gebruik van genrekenmerken in relatie tot het communicatieve doel.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "a. benoemen van kenmerken met betrekking tot context, doel, inhoud en vorm, passend bij een genre;",
+              "b. herkennen van genrespecifieke kenmerken van taalgebruik;",
+              "c. reflecteren op gebruik van genrekenmerken in relatie tot het communicatieve doel."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "D.",
+            "paragraphs": [
+              "D."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: De leerling verkent de overtuigingskracht van teksten.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "De leerling verkent de overtuigingskracht van teksten."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: a. herkennen van standpunt en argumenten in teksten; b. herkennen van de context waarin de argumentatie plaatsvindt; c. verkennen van de geloofwaardigheid van de spreker of schrijver; d. beschrijven hoe gevoelens worden opgeroepen bij het publiek.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "a. herkennen van standpunt en argumenten in teksten;",
+              "b. herkennen van de context waarin de argumentatie plaatsvindt;",
+              "c. verkennen van de geloofwaardigheid van de spreker of schrijver;",
+              "d. beschrijven hoe gevoelens worden opgeroepen bij het publiek."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-07",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, taal, kerndoel 7",
+      "edition": "revised_2026",
+      "number": 7,
+      "learning_area": "Nederlands",
+      "domain": "taal",
+      "original_statement": "De leerling verkent het gebruik van taal.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-07-A",
+          "source_label": "A.",
+          "original_statement": "De leerling verkent hoe je met taal uiting geeft aan identiteit.",
+          "elaboration": [
+            "a. verkennen van het eigen talige repertoire in relatie tot hoe je wilt overkomen en tot welke groepen je wilt behoren: talen en taalvariëteiten, gebaren, lichaamstaal;",
+            "b. experimenteren met het eigen talige repertoire in relatie tot publiek, doel en context;",
+            "c. reflecteren op hoe je overkomt op anderen op basis van bewuste keuzes in het eigen talige repertoire;",
+            "d. reflecteren op hoe andere mensen hun talige repertoire benutten om uiting te geven aan hun identiteit;",
+            "e. waarderen van het eigen talige repertoire."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-07-B",
+          "source_label": "B.",
+          "original_statement": "De leerling verkent taalvariatie en taalverandering in het Nederlandse taalgebied.",
+          "elaboration": [
+            "a. verkennen van verschillende taalvariëteiten van het Nederlands: school- en vaktaal, groeps- en streektalen en talen in beroepscontexten;",
+            "b. vergelijken van de contexten waarin verschillende talen en taalvariëteiten worden gebruikt;",
+            "c. benoemen van overeenkomsten en verschillen tussen het Nederlands en andere talen en taalvariëteiten op klank-, woord- en zinsniveau;",
+            "d. reflecteren op overtuigingen over verschillende talen en taalvariëteiten;",
+            "e. verkennen van veranderingen in taalgebruik onder invloed van tijd, media en maatschappelijke ontwikkelingen."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 7",
+            "paragraphs": [
+              "Kerndoel 7"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling verkent het gebruik van taal.",
+            "paragraphs": [
+              "De leerling verkent het gebruik van taal."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling verkent hoe je met taal uiting geeft aan identiteit.",
+            "paragraphs": [
+              "De leerling verkent hoe je met taal uiting geeft aan identiteit."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. verkennen van het eigen talige repertoire in relatie tot hoe je wilt overkomen en tot welke groepen je wilt behoren: talen en taalvariëteiten, gebaren, lichaamstaal; b. experimenteren met het eigen talige repertoire in relatie tot publiek, doel en context; c. reflecteren op hoe je overkomt op anderen op basis van bewuste keuzes in het eigen talige repertoire; d. reflecteren op hoe andere mensen hun talige repertoire benutten om uiting te geven aan hun identiteit; e. waarderen van het eigen talige repertoire.",
+            "paragraphs": [
+              "a. verkennen van het eigen talige repertoire in relatie tot hoe je wilt overkomen en tot welke groepen je wilt behoren: talen en taalvariëteiten, gebaren, lichaamstaal;",
+              "b. experimenteren met het eigen talige repertoire in relatie tot publiek, doel en context;",
+              "c. reflecteren op hoe je overkomt op anderen op basis van bewuste keuzes in het eigen talige repertoire;",
+              "d. reflecteren op hoe andere mensen hun talige repertoire benutten om uiting te geven aan hun identiteit;",
+              "e. waarderen van het eigen talige repertoire."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling verkent taalvariatie en taalverandering in het Nederlandse taalgebied.",
+            "paragraphs": [
+              "De leerling verkent taalvariatie en taalverandering in het Nederlandse taalgebied."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. verkennen van verschillende taalvariëteiten van het Nederlands: school- en vaktaal, groeps- en streektalen en talen in beroepscontexten; b. vergelijken van de contexten waarin verschillende talen en taalvariëteiten worden gebruikt; c. benoemen van overeenkomsten en verschillen tussen het Nederlands en andere talen en taalvariëteiten op klank-, woord- en zinsniveau; d. reflecteren op overtuigingen over verschillende talen en taalvariëteiten; e. verkennen van veranderingen in taalgebruik onder invloed van tijd, media en maatschappelijke ontwikkelingen.",
+            "paragraphs": [
+              "a. verkennen van verschillende taalvariëteiten van het Nederlands: school- en vaktaal, groeps- en streektalen en talen in beroepscontexten;",
+              "b. vergelijken van de contexten waarin verschillende talen en taalvariëteiten worden gebruikt;",
+              "c. benoemen van overeenkomsten en verschillen tussen het Nederlands en andere talen en taalvariëteiten op klank-, woord- en zinsniveau;",
+              "d. reflecteren op overtuigingen over verschillende talen en taalvariëteiten;",
+              "e. verkennen van veranderingen in taalgebruik onder invloed van tijd, media en maatschappelijke ontwikkelingen."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-08",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, literatuur, kerndoel 8",
+      "edition": "revised_2026",
+      "number": 8,
+      "learning_area": "Nederlands",
+      "domain": "literatuur",
+      "original_statement": "De leerling doet ervaring op met literatuur.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-08-A",
+          "source_label": "A.",
+          "original_statement": "De leerling ontwikkelt een eigen leesvoorkeur.",
+          "elaboration": [
+            "a. lezen en beluisteren van boeken en teksten, van verschillende schrijvers en literaire genres;",
+            "b. geven van een waardeoordeel over gelezen of beluisterde boeken en teksten op basis van literaire genres, eigen interesse en belevingswereld;",
+            "c. aangaan van nieuwe leesuitdagingen op basis van eerdere lees-, luister- en kijkervaringen;",
+            "d. beargumenteren van persoonlijke voorkeur op basis van reflectie op ervaringen met literatuur."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-08-B",
+          "source_label": "B.",
+          "original_statement": "De leerling verkent de waarde van literatuur.",
+          "elaboration": [
+            "a. verwoorden van persoonlijke leeservaring en -beleving na het lezen van literatuur;",
+            "b. verwoorden van opgedane inzichten en kennis over zichzelf op basis van literatuur;",
+            "c. verwoorden van opgedane inzichten en kennis over anderen op basis van literatuur;",
+            "d. verwoorden van opgedane inzichten en kennis over de wereld en culturen op basis van literatuur."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 8",
+            "paragraphs": [
+              "Kerndoel 8"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling doet ervaring op met literatuur.",
+            "paragraphs": [
+              "De leerling doet ervaring op met literatuur."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling ontwikkelt een eigen leesvoorkeur.",
+            "paragraphs": [
+              "De leerling ontwikkelt een eigen leesvoorkeur."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. lezen en beluisteren van boeken en teksten, van verschillende schrijvers en literaire genres; b. geven van een waardeoordeel over gelezen of beluisterde boeken en teksten op basis van literaire genres, eigen interesse en belevingswereld; c. aangaan van nieuwe leesuitdagingen op basis van eerdere lees-, luister- en kijkervaringen; d. beargumenteren van persoonlijke voorkeur op basis van reflectie op ervaringen met literatuur.",
+            "paragraphs": [
+              "a. lezen en beluisteren van boeken en teksten, van verschillende schrijvers en literaire genres;",
+              "b. geven van een waardeoordeel over gelezen of beluisterde boeken en teksten op basis van literaire genres, eigen interesse en belevingswereld;",
+              "c. aangaan van nieuwe leesuitdagingen op basis van eerdere lees-, luister- en kijkervaringen;",
+              "d. beargumenteren van persoonlijke voorkeur op basis van reflectie op ervaringen met literatuur."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling verkent de waarde van literatuur.",
+            "paragraphs": [
+              "De leerling verkent de waarde van literatuur."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. verwoorden van persoonlijke leeservaring en -beleving na het lezen van literatuur; b. verwoorden van opgedane inzichten en kennis over zichzelf op basis van literatuur; c. verwoorden van opgedane inzichten en kennis over anderen op basis van literatuur; d. verwoorden van opgedane inzichten en kennis over de wereld en culturen op basis van literatuur.",
+            "paragraphs": [
+              "a. verwoorden van persoonlijke leeservaring en -beleving na het lezen van literatuur;",
+              "b. verwoorden van opgedane inzichten en kennis over zichzelf op basis van literatuur;",
+              "c. verwoorden van opgedane inzichten en kennis over anderen op basis van literatuur;",
+              "d. verwoorden van opgedane inzichten en kennis over de wereld en culturen op basis van literatuur."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-09",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Nederlands, literatuur, kerndoel 9",
+      "edition": "revised_2026",
+      "number": 9,
+      "learning_area": "Nederlands",
+      "domain": "literatuur",
+      "original_statement": "De leerling toont inzicht in literatuur.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-09-A",
+          "source_label": "A.",
+          "original_statement": "De leerling toont inzicht in verhalende teksten.",
+          "elaboration": [
+            "a. beschrijven welk probleem of welke wens van een hoofdpersoon de motor van het verhaal is en hoe het verhaal zich ontwikkelt;",
+            "b. beschrijven van de verschillende rollen van personages, hun karakter en ontwikkeling;",
+            "c. beschrijven hoe een schrijver verschillende verteltechnieken gebruikt om bepaalde effecten te bereiken;",
+            "d. beschrijven hoe tijd, plaats en omstandigheden het verhaal beïnvloeden."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-09-B",
+          "source_label": "B.",
+          "original_statement": "De leerling toont inzicht in genrekenmerken van literatuur.",
+          "elaboration": [
+            "a. onderscheiden van poëzie-, proza- en dramateksten op basis van genrekenmerken;",
+            "b. benoemen van het effect op de leesbeleving van verschillende genrekenmerken;",
+            "c. analyseren van kenmerkend taalgebruik in literaire genres: figuurlijk taalgebruik, stijlfiguren, rijm en ritme;",
+            "d. analyseren van kenmerkende visuele elementen in literaire genres: illustraties, vormgeving, typografie."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-09-C",
+          "source_label": "C.",
+          "original_statement": "De leerling verkent literatuur die geschreven is in verschillende periodes en contexten.",
+          "elaboration": [
+            "a. lezen, bekijken of beluisteren van literatuur uit verschillende tijden;",
+            "b. verkennen van de tijd en context waarin het verhaal geschreven is;",
+            "c. verwoorden van verschillen en overeenkomsten tussen historische teksten en de eigen tijd, leef- en belevingswereld;",
+            "d. verwoorden van universele thema’s in literatuur door de tijd heen."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-09-D",
+          "source_label": "D.",
+          "original_statement": "Aanvulling havo en vwo: De leerling legt verbanden tussen de inhoud van literatuur en de periode en context waarin deze is geschreven.",
+          "elaboration": [
+            "Aanvulling havo en vwo:",
+            "a. beschrijven van verschillen en overeenkomsten tussen oudere en hedendaagse literatuur;",
+            "b. beschrijven van verschillen en overeenkomsten tussen versies van literaire teksten;",
+            "c. beschrijven van relaties tussen de periode en context waarin de tekst is geschreven en het wereldbeeld van de schrijver;",
+            "d. beschrijven van opgedane inzichten over historische tijdvakken;",
+            "e. herkennen van literair-culturele sporen in literatuur uit heden en verleden."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [],
+          "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling."
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 9",
+            "paragraphs": [
+              "Kerndoel 9"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling toont inzicht in literatuur.",
+            "paragraphs": [
+              "De leerling toont inzicht in literatuur."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling toont inzicht in verhalende teksten.",
+            "paragraphs": [
+              "De leerling toont inzicht in verhalende teksten."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. beschrijven welk probleem of welke wens van een hoofdpersoon de motor van het verhaal is en hoe het verhaal zich ontwikkelt; b. beschrijven van de verschillende rollen van personages, hun karakter en ontwikkeling; c. beschrijven hoe een schrijver verschillende verteltechnieken gebruikt om bepaalde effecten te bereiken; d. beschrijven hoe tijd, plaats en omstandigheden het verhaal beïnvloeden.",
+            "paragraphs": [
+              "a. beschrijven welk probleem of welke wens van een hoofdpersoon de motor van het verhaal is en hoe het verhaal zich ontwikkelt;",
+              "b. beschrijven van de verschillende rollen van personages, hun karakter en ontwikkeling;",
+              "c. beschrijven hoe een schrijver verschillende verteltechnieken gebruikt om bepaalde effecten te bereiken;",
+              "d. beschrijven hoe tijd, plaats en omstandigheden het verhaal beïnvloeden."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling toont inzicht in genrekenmerken van literatuur.",
+            "paragraphs": [
+              "De leerling toont inzicht in genrekenmerken van literatuur."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. onderscheiden van poëzie-, proza- en dramateksten op basis van genrekenmerken; b. benoemen van het effect op de leesbeleving van verschillende genrekenmerken; c. analyseren van kenmerkend taalgebruik in literaire genres: figuurlijk taalgebruik, stijlfiguren, rijm en ritme; d. analyseren van kenmerkende visuele elementen in literaire genres: illustraties, vormgeving, typografie.",
+            "paragraphs": [
+              "a. onderscheiden van poëzie-, proza- en dramateksten op basis van genrekenmerken;",
+              "b. benoemen van het effect op de leesbeleving van verschillende genrekenmerken;",
+              "c. analyseren van kenmerkend taalgebruik in literaire genres: figuurlijk taalgebruik, stijlfiguren, rijm en ritme;",
+              "d. analyseren van kenmerkende visuele elementen in literaire genres: illustraties, vormgeving, typografie."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "C.",
+            "paragraphs": [
+              "C."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling verkent literatuur die geschreven is in verschillende periodes en contexten.",
+            "paragraphs": [
+              "De leerling verkent literatuur die geschreven is in verschillende periodes en contexten."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. lezen, bekijken of beluisteren van literatuur uit verschillende tijden; b. verkennen van de tijd en context waarin het verhaal geschreven is; c. verwoorden van verschillen en overeenkomsten tussen historische teksten en de eigen tijd, leef- en belevingswereld; d. verwoorden van universele thema’s in literatuur door de tijd heen.",
+            "paragraphs": [
+              "a. lezen, bekijken of beluisteren van literatuur uit verschillende tijden;",
+              "b. verkennen van de tijd en context waarin het verhaal geschreven is;",
+              "c. verwoorden van verschillen en overeenkomsten tussen historische teksten en de eigen tijd, leef- en belevingswereld;",
+              "d. verwoorden van universele thema’s in literatuur door de tijd heen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "D.",
+            "paragraphs": [
+              "D."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: De leerling legt verbanden tussen de inhoud van literatuur en de periode en context waarin deze is geschreven.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "De leerling legt verbanden tussen de inhoud van literatuur en de periode en context waarin deze is geschreven."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: a. beschrijven van verschillen en overeenkomsten tussen oudere en hedendaagse literatuur; b. beschrijven van verschillen en overeenkomsten tussen versies van literaire teksten; c. beschrijven van relaties tussen de periode en context waarin de tekst is geschreven en het wereldbeeld van de schrijver; d. beschrijven van opgedane inzichten over historische tijdvakken; e. herkennen van literair-culturele sporen in literatuur uit heden en verleden.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "a. beschrijven van verschillen en overeenkomsten tussen oudere en hedendaagse literatuur;",
+              "b. beschrijven van verschillen en overeenkomsten tussen versies van literaire teksten;",
+              "c. beschrijven van relaties tussen de periode en context waarin de tekst is geschreven en het wereldbeeld van de schrijver;",
+              "d. beschrijven van opgedane inzichten over historische tijdvakken;",
+              "e. herkennen van literair-culturele sporen in literatuur uit heden en verleden."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-10",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige concepten, kerndoel 10",
+      "edition": "revised_2026",
+      "number": 10,
+      "learning_area": "Rekenen en wiskunde",
+      "domain": "wiskundige concepten",
+      "original_statement": "De leerling redeneert en rekent met getallen, grootheden en vergelijkingen.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-10-A",
+          "source_label": "A.",
+          "original_statement": "De leerling redeneert en rekent met getallen en grootheden.",
+          "elaboration": [
+            "a. optellen, aftrekken, vermenigvuldigen, delen, machtsverheffen en worteltrekken;",
+            "b. wendbaar en met inzicht gebruiken van getallen en hun eigenschappen, en enkelvoudige en samengestelde grootheden en eenheden;",
+            "c. wendbaar en met inzicht gebruiken van en rekenen met verhoudingen;",
+            "d. relaties leggen tussen grootheden en eenheden, tussen grootheden onderling en tussen eenheden onderling;",
+            "e. bepalen van afmetingen en inhoud van meetkundige figuren."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-10-A-HV-1",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": "Aanvulling havo en vwo Algebra: De leerling redeneert en rekent met getallen, grootheden, variabelen en algebraïsche uitdrukkingen.",
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "f. rekenen met standaardprocedures en eigenschappen van bewerkingen;",
+                "g. herleiden van algebraïsche uitdrukkingen;",
+                "h. gebruiken van de wetenschappelijke notatie van grote en kleine getallen;",
+                "i. meten van grootheden en daarbij meet(on)nauwkeurigheid en effecten daarvan bepalen."
+              ],
+              "source_row_index": 4
+            }
+          ]
+        },
+        {
+          "id": "NLVO-KD2026-10-B",
+          "source_label": "B.",
+          "original_statement": "De leerling gebruikt wiskundige vergelijkingen.",
+          "elaboration": [
+            "a. interpreteren van wiskundige vergelijkingen en gevonden oplossingen;",
+            "b. opstellen van vergelijkingen bij situaties;",
+            "c. relaties leggen tussen gegeven vergelijkingen en situaties;",
+            "d. oplossen van lineaire vergelijkingen."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-10-B-HV-2",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": null,
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "e. oplossen van lineaire, kwadratische en machtsvergelijkingen;",
+                "f. oplossen van een stelsel lineaire vergelijkingen;",
+                "g. oplossen van ongelijkheden."
+              ],
+              "source_row_index": 7
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 10",
+            "paragraphs": [
+              "Kerndoel 10"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling redeneert en rekent met getallen, grootheden en vergelijkingen.",
+            "paragraphs": [
+              "De leerling redeneert en rekent met getallen, grootheden en vergelijkingen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 2,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling redeneert en rekent met getallen en grootheden.",
+            "paragraphs": [
+              "De leerling redeneert en rekent met getallen en grootheden."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. optellen, aftrekken, vermenigvuldigen, delen, machtsverheffen en worteltrekken; b. wendbaar en met inzicht gebruiken van getallen en hun eigenschappen, en enkelvoudige en samengestelde grootheden en eenheden; c. wendbaar en met inzicht gebruiken van en rekenen met verhoudingen; d. relaties leggen tussen grootheden en eenheden, tussen grootheden onderling en tussen eenheden onderling; e. bepalen van afmetingen en inhoud van meetkundige figuren.",
+            "paragraphs": [
+              "a. optellen, aftrekken, vermenigvuldigen, delen, machtsverheffen en worteltrekken;",
+              "b. wendbaar en met inzicht gebruiken van getallen en hun eigenschappen, en enkelvoudige en samengestelde grootheden en eenheden;",
+              "c. wendbaar en met inzicht gebruiken van en rekenen met verhoudingen;",
+              "d. relaties leggen tussen grootheden en eenheden, tussen grootheden onderling en tussen eenheden onderling;",
+              "e. bepalen van afmetingen en inhoud van meetkundige figuren."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo Algebra: De leerling redeneert en rekent met getallen, grootheden, variabelen en algebraïsche uitdrukkingen.",
+            "paragraphs": [
+              "Aanvulling havo en vwo",
+              "Algebra:",
+              "De leerling redeneert en rekent met getallen, grootheden, variabelen en algebraïsche uitdrukkingen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: f. rekenen met standaardprocedures en eigenschappen van bewerkingen; g. herleiden van algebraïsche uitdrukkingen; h. gebruiken van de wetenschappelijke notatie van grote en kleine getallen; i. meten van grootheden en daarbij meet(on)nauwkeurigheid en effecten daarvan bepalen.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "f. rekenen met standaardprocedures en eigenschappen van bewerkingen;",
+              "g. herleiden van algebraïsche uitdrukkingen;",
+              "h. gebruiken van de wetenschappelijke notatie van grote en kleine getallen;",
+              "i. meten van grootheden en daarbij meet(on)nauwkeurigheid en effecten daarvan bepalen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling gebruikt wiskundige vergelijkingen.",
+            "paragraphs": [
+              "De leerling gebruikt wiskundige vergelijkingen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. interpreteren van wiskundige vergelijkingen en gevonden oplossingen; b. opstellen van vergelijkingen bij situaties; c. relaties leggen tussen gegeven vergelijkingen en situaties; d. oplossen van lineaire vergelijkingen.",
+            "paragraphs": [
+              "a. interpreteren van wiskundige vergelijkingen en gevonden oplossingen;",
+              "b. opstellen van vergelijkingen bij situaties;",
+              "c. relaties leggen tussen gegeven vergelijkingen en situaties;",
+              "d. oplossen van lineaire vergelijkingen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: e. oplossen van lineaire, kwadratische en machtsvergelijkingen; f. oplossen van een stelsel lineaire vergelijkingen; g. oplossen van ongelijkheden.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "e. oplossen van lineaire, kwadratische en machtsvergelijkingen;",
+              "f. oplossen van een stelsel lineaire vergelijkingen;",
+              "g. oplossen van ongelijkheden."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-11",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige concepten, kerndoel 11",
+      "edition": "revised_2026",
+      "number": 11,
+      "learning_area": "Rekenen en wiskunde",
+      "domain": "wiskundige concepten",
+      "original_statement": "De leerling interpreteert data en kansen.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-11-A",
+          "source_label": "A.",
+          "original_statement": "De leerling interpreteert, representeert en analyseert data.",
+          "elaboration": [
+            "a. opstellen van tabellen bij data;",
+            "b. beredeneerd kiezen, berekenen en interpreteren van gemiddelde, modus en mediaan en berekenen en interpreteren van spreidingsbreedte;",
+            "c. maken van grafische representaties van data en daaruit conclusies trekken;",
+            "d. beredeneerd kiezen van representaties;",
+            "e. interpreteren van grafische representaties en beredeneren of daarbij gepresenteerde conclusies wel, niet of deels kloppen;",
+            "f. grafische representaties: diagrammen, grafieken en infographics."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-11-A-HV-1",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": null,
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "g. analyseren van univariate en bivariate datasets;",
+                "h. beredeneerd kiezen en gebruiken van meetniveaus: nominaal, ordinaal, interval en ratio;",
+                "i. beredeneerd kiezen, berekenen en interpreteren van spreidingsbreedte en interkwartielafstand;",
+                "j. vergelijken van twee datasets;",
+                "k. onderscheiden van correlatie en causaliteit."
+              ],
+              "source_row_index": 5
+            }
+          ]
+        },
+        {
+          "id": "NLVO-KD2026-11-B",
+          "source_label": "B.",
+          "original_statement": "De leerling redeneert en rekent met kansen.",
+          "elaboration": [
+            "a. kansen weergeven als breuk, verhouding, percentage en decimaal getal;",
+            "b. op basis van kansen inschatten hoe waarschijnlijk het is dat gebeurtenissen plaatsvinden;",
+            "c. berekenen van verwachtingswaardes."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-11-B-HV-2",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": "Aanvulling havo en vwo: De leerling berekent kansen.",
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "d. berekenen van kansen met behulp van kansregels en combinatoriek;",
+                "e. interpreteren van empirische en theoretische kansen."
+              ],
+              "source_row_index": 7
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 11",
+            "paragraphs": [
+              "Kerndoel 11"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling interpreteert data en kansen.",
+            "paragraphs": [
+              "De leerling interpreteert data en kansen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling interpreteert, representeert en analyseert data.",
+            "paragraphs": [
+              "De leerling interpreteert, representeert en analyseert data."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. opstellen van tabellen bij data; b. beredeneerd kiezen, berekenen en interpreteren van gemiddelde, modus en mediaan en berekenen en interpreteren van spreidingsbreedte; c. maken van grafische representaties van data en daaruit conclusies trekken; d. beredeneerd kiezen van representaties; e. interpreteren van grafische representaties en beredeneren of daarbij gepresenteerde conclusies wel, niet of deels kloppen; f. grafische representaties: diagrammen, grafieken en infographics.",
+            "paragraphs": [
+              "a. opstellen van tabellen bij data;",
+              "b. beredeneerd kiezen, berekenen en interpreteren van gemiddelde, modus en mediaan en berekenen en interpreteren van spreidingsbreedte;",
+              "c. maken van grafische representaties van data en daaruit conclusies trekken;",
+              "d. beredeneerd kiezen van representaties;",
+              "e. interpreteren van grafische representaties en beredeneren of daarbij gepresenteerde conclusies wel, niet of deels kloppen;",
+              "f. grafische representaties: diagrammen, grafieken en infographics."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: g. analyseren van univariate en bivariate datasets; h. beredeneerd kiezen en gebruiken van meetniveaus: nominaal, ordinaal, interval en ratio; i. beredeneerd kiezen, berekenen en interpreteren van spreidingsbreedte en interkwartielafstand; j. vergelijken van twee datasets; k. onderscheiden van correlatie en causaliteit.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "g. analyseren van univariate en bivariate datasets;",
+              "h. beredeneerd kiezen en gebruiken van meetniveaus: nominaal, ordinaal, interval en ratio;",
+              "i. beredeneerd kiezen, berekenen en interpreteren van spreidingsbreedte en interkwartielafstand;",
+              "j. vergelijken van twee datasets;",
+              "k. onderscheiden van correlatie en causaliteit."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 2,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling redeneert en rekent met kansen.",
+            "paragraphs": [
+              "De leerling redeneert en rekent met kansen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. kansen weergeven als breuk, verhouding, percentage en decimaal getal; b. op basis van kansen inschatten hoe waarschijnlijk het is dat gebeurtenissen plaatsvinden; c. berekenen van verwachtingswaardes.",
+            "paragraphs": [
+              "a. kansen weergeven als breuk, verhouding, percentage en decimaal getal;",
+              "b. op basis van kansen inschatten hoe waarschijnlijk het is dat gebeurtenissen plaatsvinden;",
+              "c. berekenen van verwachtingswaardes."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: De leerling berekent kansen.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "De leerling berekent kansen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: d. berekenen van kansen met behulp van kansregels en combinatoriek; e. interpreteren van empirische en theoretische kansen.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "d. berekenen van kansen met behulp van kansregels en combinatoriek;",
+              "e. interpreteren van empirische en theoretische kansen."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-12",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige concepten, kerndoel 12",
+      "edition": "revised_2026",
+      "number": 12,
+      "learning_area": "Rekenen en wiskunde",
+      "domain": "wiskundige concepten",
+      "original_statement": "De leerling toont inzicht in patronen en verbanden.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-12-A",
+          "source_label": "A.",
+          "original_statement": "De leerling analyseert en redeneert over patronen en verbanden.",
+          "elaboration": [
+            "a. herkennen, beschrijven en voortzetten van patronen in rijen getallen en figuren;",
+            "b. identificeren van patronen en verbanden in datasets;",
+            "c. identificeren en beschrijven van verbanden tussen grootheden;",
+            "d. weergeven van patronen en verbanden in een beschrijving, tabel, grafiek en formule, en deze weergaven in elkaar omzetten;",
+            "e. beschrijven en interpreteren van standaardverbanden in verschillende representaties."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-12-A-HV-1",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": null,
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "f. beschrijven van een patroon in een rij getallen met een formule;",
+                "g. uitleggen wanneer een verband een functie is;",
+                "h. beschrijven van het veranderingsgedrag van een functie;",
+                "i. herkennen en beschrijven van standaardverbanden in verschillende representaties;",
+                "j. gebruiken van de eigenschappen van standaardverbanden."
+              ],
+              "source_row_index": 5
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 12",
+            "paragraphs": [
+              "Kerndoel 12"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling toont inzicht in patronen en verbanden.",
+            "paragraphs": [
+              "De leerling toont inzicht in patronen en verbanden."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling analyseert en redeneert over patronen en verbanden.",
+            "paragraphs": [
+              "De leerling analyseert en redeneert over patronen en verbanden."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. herkennen, beschrijven en voortzetten van patronen in rijen getallen en figuren; b. identificeren van patronen en verbanden in datasets; c. identificeren en beschrijven van verbanden tussen grootheden; d. weergeven van patronen en verbanden in een beschrijving, tabel, grafiek en formule, en deze weergaven in elkaar omzetten; e. beschrijven en interpreteren van standaardverbanden in verschillende representaties.",
+            "paragraphs": [
+              "a. herkennen, beschrijven en voortzetten van patronen in rijen getallen en figuren;",
+              "b. identificeren van patronen en verbanden in datasets;",
+              "c. identificeren en beschrijven van verbanden tussen grootheden;",
+              "d. weergeven van patronen en verbanden in een beschrijving, tabel, grafiek en formule, en deze weergaven in elkaar omzetten;",
+              "e. beschrijven en interpreteren van standaardverbanden in verschillende representaties."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: f. beschrijven van een patroon in een rij getallen met een formule; g. uitleggen wanneer een verband een functie is; h. beschrijven van het veranderingsgedrag van een functie; i. herkennen en beschrijven van standaardverbanden in verschillende representaties; j. gebruiken van de eigenschappen van standaardverbanden.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "f. beschrijven van een patroon in een rij getallen met een formule;",
+              "g. uitleggen wanneer een verband een functie is;",
+              "h. beschrijven van het veranderingsgedrag van een functie;",
+              "i. herkennen en beschrijven van standaardverbanden in verschillende representaties;",
+              "j. gebruiken van de eigenschappen van standaardverbanden."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-13",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige concepten, kerndoel 13",
+      "edition": "revised_2026",
+      "number": 13,
+      "learning_area": "Rekenen en wiskunde",
+      "domain": "wiskundige concepten",
+      "original_statement": "De leerling toont inzicht bij meetkundig handelen.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-13-A",
+          "source_label": "A.",
+          "original_statement": "De leerling analyseert en redeneert over de twee- en driedimensionale ruimte.",
+          "elaboration": [
+            "a. redeneren met en over eigenschappen van meetkundige figuren en begrippen en deze eigenschappen gebruiken in berekeningen en constructies;",
+            "b. redeneren met kijklijnen;",
+            "c. construeren en interpreteren van tweedimensionale representaties van driedimensionale figuren en relaties leggen tussen twee- en driedimensionale representaties van figuren;",
+            "d. meetkundige transformaties: verschuiven, draaien, spiegelen, vergroten en verkleinen van figuren."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-13-A-HV-1",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": null,
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "e. redeneren met hoeken en eigenschappen van hoeken in meetkundige figuren;",
+                "f. berekenen van hoeken en afmetingen van rechthoekige driehoeken met goniometrische verhoudingen."
+              ],
+              "source_row_index": 5
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 13",
+            "paragraphs": [
+              "Kerndoel 13"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling toont inzicht bij meetkundig handelen.",
+            "paragraphs": [
+              "De leerling toont inzicht bij meetkundig handelen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling analyseert en redeneert over de twee- en driedimensionale ruimte.",
+            "paragraphs": [
+              "De leerling analyseert en redeneert over de twee- en driedimensionale ruimte."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. redeneren met en over eigenschappen van meetkundige figuren en begrippen en deze eigenschappen gebruiken in berekeningen en constructies; b. redeneren met kijklijnen; c. construeren en interpreteren van tweedimensionale representaties van driedimensionale figuren en relaties leggen tussen twee- en driedimensionale representaties van figuren; d. meetkundige transformaties: verschuiven, draaien, spiegelen, vergroten en verkleinen van figuren.",
+            "paragraphs": [
+              "a. redeneren met en over eigenschappen van meetkundige figuren en begrippen en deze eigenschappen gebruiken in berekeningen en constructies;",
+              "b. redeneren met kijklijnen;",
+              "c. construeren en interpreteren van tweedimensionale representaties van driedimensionale figuren en relaties leggen tussen twee- en driedimensionale representaties van figuren;",
+              "d. meetkundige transformaties: verschuiven, draaien, spiegelen, vergroten en verkleinen van figuren."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: e. redeneren met hoeken en eigenschappen van hoeken in meetkundige figuren; f. berekenen van hoeken en afmetingen van rechthoekige driehoeken met goniometrische verhoudingen.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "e. redeneren met hoeken en eigenschappen van hoeken in meetkundige figuren;",
+              "f. berekenen van hoeken en afmetingen van rechthoekige driehoeken met goniometrische verhoudingen."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-14",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige denk-werkwijzen, kerndoel 14",
+      "edition": "revised_2026",
+      "number": 14,
+      "learning_area": "Rekenen en wiskunde",
+      "domain": "wiskundige denk-werkwijzen",
+      "original_statement": "De leerling gebruikt wiskundige denk-werkwijzen.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-14-A",
+          "source_label": "A.",
+          "original_statement": "De leerling lost wiskundige problemen en toepassings-problemen op.",
+          "elaboration": [
+            "a. analyseren hoe een probleem met wiskunde kan worden opgelost;",
+            "b. bedenken en uitvoeren van een aanpak voor een niet-routinematig oplosbaar probleem;",
+            "c. gebruiken van heuristieken;",
+            "d. bewerken van de uitkomsten van berekeningen tot een oplossing van een probleem;",
+            "e. reflecteren op aanpak, uitvoering en oplossing."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-14-B",
+          "source_label": "B.",
+          "original_statement": "De leerling maakt en gebruikt wiskundige modellen.",
+          "elaboration": [
+            "a. weergeven van een situatie, ook met gebruik van ICT;",
+            "b. selecteren van relevante kenmerken en weglaten van niet relevante kenmerken;",
+            "c. beredeneerd kiezen van een geschikt model en evalueren van deze keuze;",
+            "d. gebruiken van abstracte modellen om rekenaanpakken te laten zien, situaties te interpreteren en problemen op te lossen."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-14-B-HV-1",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": null,
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "e. wiskundig modelleren volgens een modelleercyclus."
+              ],
+              "source_row_index": 6
+            }
+          ]
+        },
+        {
+          "id": "NLVO-KD2026-14-C",
+          "source_label": "C.",
+          "original_statement": "De leerling toont de juistheid van wiskundige beweringen en redeneringen aan.",
+          "elaboration": [
+            "a. formuleren van vermoedens en beweringen;",
+            "b. gebruiken van logische redeneerprincipes en daarmee conclusies trekken;",
+            "c. gebruiken van wiskundetaal en wiskundige representaties bij het formuleren en onderbouwen van een redenering;",
+            "d. kritisch evalueren van eigen en andermans wiskundige redeneringen."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-14-C-HV-2",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": null,
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "e. wiskundig bewijzen van een bewering;",
+                "f. verantwoorden van een redeneeraanpak in formele stappen."
+              ],
+              "source_row_index": 9
+            }
+          ]
+        },
+        {
+          "id": "NLVO-KD2026-14-D",
+          "source_label": "D.",
+          "original_statement": "De leerling bedenkt en beschrijft algoritmes.",
+          "elaboration": [
+            "a. algoritmes met een beperkt aantal stappen;",
+            "b. beschrijven hoe een algoritme tot een vast resultaat leidt;",
+            "c. beoordelen van het resultaat van een doorlopen algoritme;",
+            "d. bedenken van een algoritme voor de aanpak van een probleem;",
+            "e. beschrijven van mogelijkheden en beperkingen in de bruikbaarheid van algoritmes."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-14-D-HV-3",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": null,
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "f. verbeteren van een algoritme door een aanpassing te bedenken;",
+                "g. schematisch beschrijven van een algoritme."
+              ],
+              "source_row_index": 12
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 14",
+            "paragraphs": [
+              "Kerndoel 14"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling gebruikt wiskundige denk-werkwijzen.",
+            "paragraphs": [
+              "De leerling gebruikt wiskundige denk-werkwijzen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling lost wiskundige problemen en toepassings-problemen op.",
+            "paragraphs": [
+              "De leerling lost wiskundige problemen en toepassings-problemen op."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. analyseren hoe een probleem met wiskunde kan worden opgelost; b. bedenken en uitvoeren van een aanpak voor een niet-routinematig oplosbaar probleem; c. gebruiken van heuristieken; d. bewerken van de uitkomsten van berekeningen tot een oplossing van een probleem; e. reflecteren op aanpak, uitvoering en oplossing.",
+            "paragraphs": [
+              "a. analyseren hoe een probleem met wiskunde kan worden opgelost;",
+              "b. bedenken en uitvoeren van een aanpak voor een niet-routinematig oplosbaar probleem;",
+              "c. gebruiken van heuristieken;",
+              "d. bewerken van de uitkomsten van berekeningen tot een oplossing van een probleem;",
+              "e. reflecteren op aanpak, uitvoering en oplossing."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling maakt en gebruikt wiskundige modellen.",
+            "paragraphs": [
+              "De leerling maakt en gebruikt wiskundige modellen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. weergeven van een situatie, ook met gebruik van ICT; b. selecteren van relevante kenmerken en weglaten van niet relevante kenmerken; c. beredeneerd kiezen van een geschikt model en evalueren van deze keuze; d. gebruiken van abstracte modellen om rekenaanpakken te laten zien, situaties te interpreteren en problemen op te lossen.",
+            "paragraphs": [
+              "a. weergeven van een situatie, ook met gebruik van ICT;",
+              "b. selecteren van relevante kenmerken en weglaten van niet relevante kenmerken;",
+              "c. beredeneerd kiezen van een geschikt model en evalueren van deze keuze;",
+              "d. gebruiken van abstracte modellen om rekenaanpakken te laten zien, situaties te interpreteren en problemen op te lossen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: e. wiskundig modelleren volgens een modelleercyclus.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "e. wiskundig modelleren volgens een modelleercyclus."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "C.",
+            "paragraphs": [
+              "C."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling toont de juistheid van wiskundige beweringen en redeneringen aan.",
+            "paragraphs": [
+              "De leerling toont de juistheid van wiskundige beweringen en redeneringen aan."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. formuleren van vermoedens en beweringen; b. gebruiken van logische redeneerprincipes en daarmee conclusies trekken; c. gebruiken van wiskundetaal en wiskundige representaties bij het formuleren en onderbouwen van een redenering; d. kritisch evalueren van eigen en andermans wiskundige redeneringen.",
+            "paragraphs": [
+              "a. formuleren van vermoedens en beweringen;",
+              "b. gebruiken van logische redeneerprincipes en daarmee conclusies trekken;",
+              "c. gebruiken van wiskundetaal en wiskundige representaties bij het formuleren en onderbouwen van een redenering;",
+              "d. kritisch evalueren van eigen en andermans wiskundige redeneringen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: e. wiskundig bewijzen van een bewering; f. verantwoorden van een redeneeraanpak in formele stappen.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "e. wiskundig bewijzen van een bewering;",
+              "f. verantwoorden van een redeneeraanpak in formele stappen."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "D.",
+            "paragraphs": [
+              "D."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling bedenkt en beschrijft algoritmes.",
+            "paragraphs": [
+              "De leerling bedenkt en beschrijft algoritmes."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. algoritmes met een beperkt aantal stappen; b. beschrijven hoe een algoritme tot een vast resultaat leidt; c. beoordelen van het resultaat van een doorlopen algoritme; d. bedenken van een algoritme voor de aanpak van een probleem; e. beschrijven van mogelijkheden en beperkingen in de bruikbaarheid van algoritmes.",
+            "paragraphs": [
+              "a. algoritmes met een beperkt aantal stappen;",
+              "b. beschrijven hoe een algoritme tot een vast resultaat leidt;",
+              "c. beoordelen van het resultaat van een doorlopen algoritme;",
+              "d. bedenken van een algoritme voor de aanpak van een probleem;",
+              "e. beschrijven van mogelijkheden en beperkingen in de bruikbaarheid van algoritmes."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: f. verbeteren van een algoritme door een aanpassing te bedenken; g. schematisch beschrijven van een algoritme.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "f. verbeteren van een algoritme door een aanpassing te bedenken;",
+              "g. schematisch beschrijven van een algoritme."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-15",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige denk-werkwijzen, kerndoel 15",
+      "edition": "revised_2026",
+      "number": 15,
+      "learning_area": "Rekenen en wiskunde",
+      "domain": "wiskundige denk-werkwijzen",
+      "original_statement": "De leerling gebruikt wiskundetaal en wiskundig gereedschap.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-15-A",
+          "source_label": "A.",
+          "original_statement": "De leerling gebruikt wiskundetaal en wiskundige representaties.",
+          "elaboration": [
+            "a. gebruiken van wiskundige symbolen, notaties en begrippen;",
+            "b. leesbaar weergeven van berekeningen en probleemaanpakken;",
+            "c. kiezen en bedenken van representaties om berekeningen en wiskundige redeneringen weer te geven en uit te wisselen;",
+            "d. kritisch beoordelen van een representatie;",
+            "e. relaties leggen tussen verschillende representaties van een wiskundig concept."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-15-B",
+          "source_label": "B.",
+          "original_statement": "De leerling gebruikt meetinstrumenten en andere wiskundige instrumenten.",
+          "elaboration": [
+            "a. beredeneerd kiezen voor gebruik van een instrument op basis van de mogelijkheden, beperkingen en meetnauwkeurigheid;",
+            "b. vooraf schatten van meetresultaten en uitkomsten;",
+            "c. gebruiken van een instrument en de bijbehorende wiskundetaal;",
+            "d. bepalen, interpreteren en beoordelen van het resultaat."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": [
+            {
+              "id": "NLVO-KD2026-15-B-HV-1",
+              "school_types": [
+                "havo",
+                "vwo"
+              ],
+              "source_statement": null,
+              "elaboration": [
+                "Aanvulling havo en vwo:",
+                "e. uitvoeren van berekeningen met een digitaal instrument, en aangeven van de mate van nauwkeurigheid van de verkregen uitkomst."
+              ],
+              "source_row_index": 6
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 15",
+            "paragraphs": [
+              "Kerndoel 15"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling gebruikt wiskundetaal en wiskundig gereedschap.",
+            "paragraphs": [
+              "De leerling gebruikt wiskundetaal en wiskundig gereedschap."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling gebruikt wiskundetaal en wiskundige representaties.",
+            "paragraphs": [
+              "De leerling gebruikt wiskundetaal en wiskundige representaties."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. gebruiken van wiskundige symbolen, notaties en begrippen; b. leesbaar weergeven van berekeningen en probleemaanpakken; c. kiezen en bedenken van representaties om berekeningen en wiskundige redeneringen weer te geven en uit te wisselen; d. kritisch beoordelen van een representatie; e. relaties leggen tussen verschillende representaties van een wiskundig concept.",
+            "paragraphs": [
+              "a. gebruiken van wiskundige symbolen, notaties en begrippen;",
+              "b. leesbaar weergeven van berekeningen en probleemaanpakken;",
+              "c. kiezen en bedenken van representaties om berekeningen en wiskundige redeneringen weer te geven en uit te wisselen;",
+              "d. kritisch beoordelen van een representatie;",
+              "e. relaties leggen tussen verschillende representaties van een wiskundig concept."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling gebruikt meetinstrumenten en andere wiskundige instrumenten.",
+            "paragraphs": [
+              "De leerling gebruikt meetinstrumenten en andere wiskundige instrumenten."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. beredeneerd kiezen voor gebruik van een instrument op basis van de mogelijkheden, beperkingen en meetnauwkeurigheid; b. vooraf schatten van meetresultaten en uitkomsten; c. gebruiken van een instrument en de bijbehorende wiskundetaal; d. bepalen, interpreteren en beoordelen van het resultaat.",
+            "paragraphs": [
+              "a. beredeneerd kiezen voor gebruik van een instrument op basis van de mogelijkheden, beperkingen en meetnauwkeurigheid;",
+              "b. vooraf schatten van meetresultaten en uitkomsten;",
+              "c. gebruiken van een instrument en de bijbehorende wiskundetaal;",
+              "d. bepalen, interpreteren en beoordelen van het resultaat."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "",
+            "paragraphs": []
+          },
+          {
+            "rowspan": 1,
+            "text": "Aanvulling havo en vwo: e. uitvoeren van berekeningen met een digitaal instrument, en aangeven van de mate van nauwkeurigheid van de verkregen uitkomst.",
+            "paragraphs": [
+              "Aanvulling havo en vwo:",
+              "e. uitvoeren van berekeningen met een digitaal instrument, en aangeven van de mate van nauwkeurigheid van de verkregen uitkomst."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-16",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskunde en de wereld, kerndoel 16",
+      "edition": "revised_2026",
+      "number": 16,
+      "learning_area": "Rekenen en wiskunde",
+      "domain": "wiskunde en de wereld",
+      "original_statement": "De leerling ontwikkelt een wiskundige attitude.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-16-A",
+          "source_label": "A.",
+          "original_statement": "De school stimuleert de ontwikkeling van een wiskundige attitude bij leerlingen.",
+          "elaboration": [
+            "a. laten zien van het nut en de kracht van wiskunde in uiteenlopende toepassingen;",
+            "b. stimuleren van een onderzoekende en kritische houding ten aanzien van getallen en andere wiskundige informatie;",
+            "c. laten reflecteren op eigen en andermans rekenwijze en overig wiskundig handelen;",
+            "d. inzicht bieden in hoe leerlingen wiskunde kunnen inzetten in de bovenbouw en het verdere leven."
+          ],
+          "actor": "school",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 16",
+            "paragraphs": [
+              "Kerndoel 16"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling ontwikkelt een wiskundige attitude.",
+            "paragraphs": [
+              "De leerling ontwikkelt een wiskundige attitude."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De school stimuleert de ontwikkeling van een wiskundige attitude bij leerlingen.",
+            "paragraphs": [
+              "De school stimuleert de ontwikkeling van een wiskundige attitude bij leerlingen."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. laten zien van het nut en de kracht van wiskunde in uiteenlopende toepassingen; b. stimuleren van een onderzoekende en kritische houding ten aanzien van getallen en andere wiskundige informatie; c. laten reflecteren op eigen en andermans rekenwijze en overig wiskundig handelen; d. inzicht bieden in hoe leerlingen wiskunde kunnen inzetten in de bovenbouw en het verdere leven.",
+            "paragraphs": [
+              "a. laten zien van het nut en de kracht van wiskunde in uiteenlopende toepassingen;",
+              "b. stimuleren van een onderzoekende en kritische houding ten aanzien van getallen en andere wiskundige informatie;",
+              "c. laten reflecteren op eigen en andermans rekenwijze en overig wiskundig handelen;",
+              "d. inzicht bieden in hoe leerlingen wiskunde kunnen inzetten in de bovenbouw en het verdere leven."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    },
+    {
+      "id": "NLVO-KD2026-17",
+      "source_id": "stb-2026-198-art-ii",
+      "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskunde en de wereld, kerndoel 17",
+      "edition": "revised_2026",
+      "number": 17,
+      "learning_area": "Rekenen en wiskunde",
+      "domain": "wiskunde en de wereld",
+      "original_statement": "De leerling past wiskunde toe in bekende en nieuwe situaties.",
+      "subgoals": [
+        {
+          "id": "NLVO-KD2026-17-A",
+          "source_label": "A.",
+          "original_statement": "De leerling herkent en gebruikt wiskunde in alledaagse, maatschappelijke en beroepsmatige situaties.",
+          "elaboration": [
+            "a. gebruiken van getallen en andere wiskundige concepten in concrete, voor de leerling relevante dagelijkse en beroepsmatige situaties;",
+            "b. gebruiken van wiskundige instrumenten bij meten en andere praktische handelingen;",
+            "c. wiskunde gebruiken bij het nemen van beslissingen en het oplossen van problemen;",
+            "d. herkennen en beschrijven dat met grafische representaties een bepaalde boodschap wordt overgebracht of benadrukt;",
+            "e. gebruiken en beoordelen van wiskundige informatie uit de samenleving en de media bij het vormen van een mening;",
+            "f. herkennen en beschrijven hoe wiskunde in allerlei beroepen op uiteenlopende manieren een rol speelt."
+          ],
+          "actor": "leerling",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        },
+        {
+          "id": "NLVO-KD2026-17-B",
+          "source_label": "B.",
+          "original_statement": "De school ondersteunt het gebruik van wiskunde in verschillende leergebieden.",
+          "elaboration": [
+            "a. aanbieden van wiskundige concepten en denk-werkwijzen in onderlinge samenhang;",
+            "b. laten zien hoe verschillende leergebieden wiskundetaal en wiskundige representaties gebruiken;",
+            "c. afstemmen hoe rekenaanpakken en andere wiskundige aanpakken bij verschillende leergebieden worden uitgevoerd;",
+            "d. laten gebruiken van wiskundige modellen, wiskundige instrumenten, algoritmes en formules in verschillende leergebieden."
+          ],
+          "actor": "school",
+          "goal_type": "not_classified",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "additional_rows": []
+        }
+      ],
+      "source_rows": [
+        [
+          {
+            "rowspan": 1,
+            "text": "Kerndoel 17",
+            "paragraphs": [
+              "Kerndoel 17"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "De leerling past wiskunde toe in bekende en nieuwe situaties.",
+            "paragraphs": [
+              "De leerling past wiskunde toe in bekende en nieuwe situaties."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "Doelzin:",
+            "paragraphs": [
+              "Doelzin:"
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "Het gaat hierbij om:",
+            "paragraphs": [
+              "Het gaat hierbij om:"
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "A.",
+            "paragraphs": [
+              "A."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De leerling herkent en gebruikt wiskunde in alledaagse, maatschappelijke en beroepsmatige situaties.",
+            "paragraphs": [
+              "De leerling herkent en gebruikt wiskunde in alledaagse, maatschappelijke en beroepsmatige situaties."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. gebruiken van getallen en andere wiskundige concepten in concrete, voor de leerling relevante dagelijkse en beroepsmatige situaties; b. gebruiken van wiskundige instrumenten bij meten en andere praktische handelingen; c. wiskunde gebruiken bij het nemen van beslissingen en het oplossen van problemen; d. herkennen en beschrijven dat met grafische representaties een bepaalde boodschap wordt overgebracht of benadrukt; e. gebruiken en beoordelen van wiskundige informatie uit de samenleving en de media bij het vormen van een mening; f. herkennen en beschrijven hoe wiskunde in allerlei beroepen op uiteenlopende manieren een rol speelt.",
+            "paragraphs": [
+              "a. gebruiken van getallen en andere wiskundige concepten in concrete, voor de leerling relevante dagelijkse en beroepsmatige situaties;",
+              "b. gebruiken van wiskundige instrumenten bij meten en andere praktische handelingen;",
+              "c. wiskunde gebruiken bij het nemen van beslissingen en het oplossen van problemen;",
+              "d. herkennen en beschrijven dat met grafische representaties een bepaalde boodschap wordt overgebracht of benadrukt;",
+              "e. gebruiken en beoordelen van wiskundige informatie uit de samenleving en de media bij het vormen van een mening;",
+              "f. herkennen en beschrijven hoe wiskunde in allerlei beroepen op uiteenlopende manieren een rol speelt."
+            ]
+          }
+        ],
+        [
+          {
+            "rowspan": 1,
+            "text": "B.",
+            "paragraphs": [
+              "B."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "De school ondersteunt het gebruik van wiskunde in verschillende leergebieden.",
+            "paragraphs": [
+              "De school ondersteunt het gebruik van wiskunde in verschillende leergebieden."
+            ]
+          },
+          {
+            "rowspan": 1,
+            "text": "a. aanbieden van wiskundige concepten en denk-werkwijzen in onderlinge samenhang; b. laten zien hoe verschillende leergebieden wiskundetaal en wiskundige representaties gebruiken; c. afstemmen hoe rekenaanpakken en andere wiskundige aanpakken bij verschillende leergebieden worden uitgevoerd; d. laten gebruiken van wiskundige modellen, wiskundige instrumenten, algoritmes en formules in verschillende leergebieden.",
+            "paragraphs": [
+              "a. aanbieden van wiskundige concepten en denk-werkwijzen in onderlinge samenhang;",
+              "b. laten zien hoe verschillende leergebieden wiskundetaal en wiskundige representaties gebruiken;",
+              "c. afstemmen hoe rekenaanpakken en andere wiskundige aanpakken bij verschillende leergebieden worden uitgevoerd;",
+              "d. laten gebruiken van wiskundige modellen, wiskundige instrumenten, algoritmes en formules in verschillende leergebieden."
+            ]
+          }
+        ]
+      ],
+      "context": {
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "phase": "onderbouw",
+        "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+      },
+      "legal_status_as_of_2026_11_30": "current_law",
+      "in_force_from": "2026-08-01",
+      "transition_period_end": "2031-08-01",
+      "school_adoption": "unknown_not_assumed",
+      "legal_basis": "Stb. 2026, 198 art. II F en overgangsrecht art. II C"
+    }
+  ]
+}

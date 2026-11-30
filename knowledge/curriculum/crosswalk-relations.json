@@ -1,0 +1,82 @@
+{
+  "version": "0.1.0-candidate",
+  "relationship_layer": "curriculum_version_comparison",
+  "labels": [
+    {
+      "id": "partial_content_overlap",
+      "meaning": "Afgebakende overlap tussen elementen van twee doelen. Geen volledige afdekking of gelijkwaardigheid."
+    },
+    {
+      "id": "equivalent_within_scope",
+      "meaning": "Gelijke betekenis voor expliciet vastgelegde inhoud, handeling, actor, niveau en voorwaarden; vereist afzonderlijke beoordeling."
+    },
+    {
+      "id": "source_narrower_than_target",
+      "meaning": "Het vergeleken bronelement is beperkter dan het vergeleken doelelement."
+    },
+    {
+      "id": "source_broader_than_target",
+      "meaning": "Het vergeleken bronelement omvat meer dan het vergeleken doelelement."
+    },
+    {
+      "id": "context_related_actor_distinct",
+      "meaning": "Verwante onderwijsinhoud met verschillende verantwoordelijke actor; geen gelijkwaardige prestatie."
+    },
+    {
+      "id": "no_correspondence_established",
+      "meaning": "Geen relatie vastgesteld in de beschreven vergelijking; geen claim van afwezigheid."
+    }
+  ],
+  "group_changes": [
+    {
+      "id": "retained",
+      "meaning": "Vergeleken inhoud blijft herkenbaar in beide edities."
+    },
+    {
+      "id": "deepened",
+      "meaning": "Nieuwe uitwerking vraagt aantoonbaar meer diepgang."
+    },
+    {
+      "id": "extended",
+      "meaning": "Nieuwe uitwerking voegt inhoud of handelingen toe."
+    },
+    {
+      "id": "relocated",
+      "meaning": "Een vergeleken element komt op een andere plaats terug."
+    },
+    {
+      "id": "split",
+      "meaning": "Een oude eenheid is inhoudelijk over meerdere nieuwe eenheden verdeeld."
+    },
+    {
+      "id": "merged",
+      "meaning": "Meerdere oude eenheden komen in een nieuwe eenheid samen."
+    },
+    {
+      "id": "newly_explicit",
+      "meaning": "Een element wordt in de nieuwe tekst expliciet genoemd; eerdere impliciete aanwezigheid is niet uitgesloten."
+    },
+    {
+      "id": "not_established",
+      "meaning": "Veranderingstype nog niet vastgesteld."
+    }
+  ],
+  "mandatory_relation_fields": [
+    "id",
+    "source_goal_id",
+    "target_goal_id",
+    "relation_type",
+    "direction",
+    "scope",
+    "overlap",
+    "residual_to_review",
+    "evidence",
+    "review_status",
+    "reuse_status"
+  ],
+  "notes": [
+    "Groepsverandering is een afzonderlijk n-air record na vergelijking van alle betrokken onderdelen; het aantal verbindingen bewijst geen splitsing of samenvoeging.",
+    "Kandidaatrelaties niet gebruiken als bewijs of automatische overdracht.",
+    "De bestaande algemene relatietypen in het masterregister blijven ongewijzigd. Deze aanvullende vergelijkingslaag krijgt later expliciete koppeling aan dat register."
+  ]
+}

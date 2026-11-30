@@ -1,0 +1,118 @@
+{
+  "version": "0.1.0-candidate",
+  "as_of": "2026-11-30",
+  "inventory_status": "partial",
+  "national_denominator": null,
+  "counts": {
+    "old_goals": 58,
+    "current_old_goals": 39,
+    "transition_old_goals": 19,
+    "new_goals": 17,
+    "havo_vwo_additional_rows": 10,
+    "new_elaboration_paragraphs_including_headings": 213,
+    "previous_source_items": {
+      "huidig_ob": 58,
+      "nieuw_ob": 116
+    },
+    "previous_paths": {
+      "nieuw_ob": 35,
+      "huidig_ob": 20
+    },
+    "previous_nodes": {
+      "nieuw_ob": 95,
+      "huidig_ob": 75
+    },
+    "prior_microsteps": 787,
+    "prior_misconceptions": 226,
+    "new_subgoals_total": 38,
+    "new_common_subgoals": 35,
+    "new_havo_vwo_only_subgoals": 3,
+    "old_goals_with_continuation_repaired": 3,
+    "old_territorial_variants": 5,
+    "candidate_curriculum_relations": 42,
+    "old_goals_with_candidate_relation": 19,
+    "new_subgoals_with_candidate_relation": 21,
+    "new_subgoals_without_candidate_relation": 17
+  },
+  "inventory": [
+    {
+      "scope": "Onderbouw oude kerndoelen",
+      "view": "as-is",
+      "status": "source_text_extracted",
+      "sources": [
+        "stb-2021-521-bijlage-1",
+        "stb-2026-198-art-ii"
+      ]
+    },
+    {
+      "scope": "Onderbouw vernieuwde Nederlands en rekenen/wiskunde",
+      "view": "as-is + to-be",
+      "status": "source_text_extracted",
+      "sources": [
+        "stb-2026-198-art-ii"
+      ]
+    },
+    {
+      "scope": "Overige vernieuwde leergebieden en aanvullende doelen",
+      "view": "to-be",
+      "status": "historical_own_data_available_current_verification_pending",
+      "sources": [
+        "slo-new-kerndoelen",
+        "prior-2025-source"
+      ]
+    },
+    {
+      "scope": "Bovenbouw vmbo BB/KB/GL/TL, havo en vwo, inclusief SE-only en CE",
+      "view": "as-is",
+      "status": "source_identified_not_imported",
+      "sources": [
+        "slo-open-data",
+        "cvte-2027"
+      ]
+    },
+    {
+      "scope": "Vernieuwde examenprogramma's per vak en cohort",
+      "view": "to-be",
+      "status": "source_identified_not_imported",
+      "sources": [
+        "slo-new-exams",
+        "slo-planning"
+      ]
+    },
+    {
+      "scope": "Beroepsgerichte profiel- en keuzevakken, praktijkgerichte programma's vmbo/havo",
+      "view": "as-is + to-be",
+      "status": "inventory_pending",
+      "sources": [
+        "slo-open-data"
+      ]
+    },
+    {
+      "scope": "Praktijkonderwijs en relevante functionele doelen",
+      "view": "as-is + to-be",
+      "status": "source_identified_not_imported",
+      "sources": [
+        "slo-pro"
+      ]
+    },
+    {
+      "scope": "Fries, Nederlandse Gebarentaal, referentieniveaus, ERK en Caribisch Nederland",
+      "view": "as-is + to-be",
+      "status": "inventory_pending",
+      "sources": [
+        "slo-open-data",
+        "slo-new-kerndoelen"
+      ]
+    }
+  ],
+  "limitations": [
+    "Geen volledige landelijke noemer.",
+    "Geen actuele wettelijke verificatie van alle 2025 bronitems.",
+    "Geen inhoudelijke equivalentie tussen oude en nieuwe doelen afgeleid.",
+    "Geen onafhankelijke inhoudelijke validatie."
+  ],
+  "notes": [
+    "Geen optelling van as-is en to-be als landelijke dekking; nieuwe wettelijke doelen kunnen in beide weergaven voorkomen.",
+    "Friese wettelijke bronnen geïdentificeerd; bijlage 2 en oudere doelset nog te importeren."
+  ]
+}

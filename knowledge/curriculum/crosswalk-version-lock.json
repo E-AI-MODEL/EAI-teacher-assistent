@@ -1,0 +1,4651 @@
+{
+  "version": "0.1.0-candidate",
+  "as_of": "2026-11-30",
+  "status": "author_candidate_not_independently_reviewed",
+  "source_blobs": {
+    "goals-baseline-2006.json": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
+    "goals-revised-2026.json": "88a48c28a458a8424c929332166eb3784f32b503",
+    "crosswalk-2006-2026.json": "292084c7cad086b4ba444051ad9506e4b4f22c89",
+    "applicability-contract.json": "04a5318b0146f41d9a81b14dc883875efe999b3e"
+  },
+  "comparison_inputs": {
+    "applicability": {
+      "area_registry": [
+        {
+          "id": "NL",
+          "label": "Nederlands",
+          "new_area": "Nederlands",
+          "old_domain": "Nederlands",
+          "rule": "transition"
+        },
+        {
+          "id": "RW",
+          "label": "Rekenen en wiskunde",
+          "new_area": "Rekenen en wiskunde",
+          "old_domain": "rekenen en wiskunde",
+          "rule": "transition"
+        },
+        {
+          "id": "EN",
+          "label": "Engels",
+          "old_domain": "Engels",
+          "rule": "baseline_pending_further_revisions"
+        },
+        {
+          "id": "MN",
+          "label": "mens en natuur",
+          "old_domain": "mens en natuur",
+          "rule": "baseline_pending_further_revisions"
+        },
+        {
+          "id": "MM",
+          "label": "mens en maatschappij",
+          "old_domain": "mens en maatschappij",
+          "rule": "baseline_pending_further_revisions"
+        },
+        {
+          "id": "KC",
+          "label": "kunst en cultuur",
+          "old_domain": "kunst en cultuur",
+          "rule": "baseline_pending_further_revisions"
+        },
+        {
+          "id": "BS",
+          "label": "bewegen en sport",
+          "old_domain": "bewegen en sport",
+          "rule": "baseline_pending_further_revisions"
+        }
+      ],
+      "as_of": "2026-11-30",
+      "knowledge_reuse_contract": {
+        "constraints": [
+          "Een doelrelatie kan zoekkandidaten opleveren, geen goedgekeurde kennisoverdracht.",
+          "Vakspecifieke aanpassing krijgt eigen record of revisie; gedeelde algemene kennis blijft één record.",
+          "Geen automatische migratie bij een bronupdate; markeer afhankelijke koppelingen voor hercontrole.",
+          "Ook dekkingsstatus per doelcontext blijft afzonderlijk."
+        ],
+        "decisions": [
+          "candidate_reuse",
+          "approved_for_explicit_scope",
+          "requires_adaptation",
+          "not_applicable",
+          "unknown"
+        ],
+        "default": "candidate_reuse",
+        "required": [
+          "knowledge_record_id",
+          "knowledge_record_revision",
+          "target_goal_id",
+          "target_goal_version",
+          "target_context",
+          "relationship_basis",
+          "comparison_of_content_action_and_criteria",
+          "support_conditions",
+          "review_status",
+          "decision"
+        ]
+      },
+      "transition_rule": {
+        "after_transition": "old_edition_not_allowed_under_this_rule; require_source_refresh_for_future_actual_status",
+        "choice_unit": "school_learning_area",
+        "effective_from": "2026-08-01",
+        "known_choice": "select_only_explicitly_chosen_edition_within_applicable_area",
+        "new_edition": "revised_2026",
+        "old_edition": "baseline_2006",
+        "transition_until_exclusive": "2031-08-01",
+        "unknown_choice": "show_available_sets_separately; do_not_merge_as_actual"
+      },
+      "version": "0.1.0-candidate"
+    },
+    "baseline": [
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-01",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 1",
+        "source_paragraphs": [
+          "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-02",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert zich te houden aan conventies (spelling, grammaticaal correcte zinnen, woordgebruik) en leert het belang van die conventies te zien.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 2",
+        "source_paragraphs": [
+          "De leerling leert zich te houden aan conventies (spelling, grammaticaal correcte zinnen, woordgebruik) en leert het belang van die conventies te zien."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-03",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert strategieën te gebruiken voor het uitbreiden van zijn woordenschat.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 3",
+        "source_paragraphs": [
+          "De leerling leert strategieën te gebruiken voor het uitbreiden van zijn woordenschat."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-04",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert strategieën te gebruiken bij het verwerven van informatie uit gesproken en geschreven teksten.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 4",
+        "source_paragraphs": [
+          "De leerling leert strategieën te gebruiken bij het verwerven van informatie uit gesproken en geschreven teksten."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-05",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert in schriftelijke en digitale bronnen informatie te zoeken, te ordenen en te beoordelen op waarde voor hemzelf en anderen.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 5",
+        "source_paragraphs": [
+          "De leerling leert in schriftelijke en digitale bronnen informatie te zoeken, te ordenen en te beoordelen op waarde voor hemzelf en anderen."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-06",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert deel te nemen aan overleg, planning, discussie in een groep.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 6",
+        "source_paragraphs": [
+          "De leerling leert deel te nemen aan overleg, planning, discussie in een groep."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-07",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert een mondelinge presentatie te geven.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 7",
+        "source_paragraphs": [
+          "De leerling leert een mondelinge presentatie te geven."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-08",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert verhalen, gedichten en informatieve teksten te lezen die aan zijn belangstelling tegemoet komen en zijn belevingswereld uitbreiden.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 8",
+        "source_paragraphs": [
+          "De leerling leert verhalen, gedichten en informatieve teksten te lezen die aan zijn belangstelling tegemoet komen en zijn belevingswereld uitbreiden."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-09",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert taalactiviteiten (spreken, luisteren, schrijven en lezen) planmatig voor te bereiden en uit te voeren.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 9",
+        "source_paragraphs": [
+          "De leerling leert taalactiviteiten (spreken, luisteren, schrijven en lezen) planmatig voor te bereiden en uit te voeren."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "Nederlands",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-10",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert te reflecteren op de manier waarop hij zijn taalactiviteiten uitvoert en leert, op grond daarvan en van reacties van anderen, conclusies te trekken voor het uitvoeren van nieuwe taalactiviteiten.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 10",
+        "source_paragraphs": [
+          "De leerling leert te reflecteren op de manier waarop hij zijn taalactiviteiten uitvoert en leert, op grond daarvan en van reacties van anderen, conclusies te trekken voor het uitvoeren van nieuwe taalactiviteiten."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-19",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert passende wiskundetaal te gebruiken voor het ordenen van het eigen denken en voor uitleg aan anderen, en leert de wiskundetaal van anderen te begrijpen.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 19",
+        "source_paragraphs": [
+          "De leerling leert passende wiskundetaal te gebruiken voor het ordenen van het eigen denken en voor uitleg aan anderen, en leert de wiskundetaal van anderen te begrijpen."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-20",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert alleen en in samenwerking met anderen in praktische situaties wiskunde te herkennen en te gebruiken om problemen op te lossen.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 20",
+        "source_paragraphs": [
+          "De leerling leert alleen en in samenwerking met anderen in praktische situaties wiskunde te herkennen en te gebruiken om problemen op te lossen."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-21",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert een wiskundige argumentatie op te zetten en te onderscheiden van meningen en beweringen, en leert daarbij met respect voor ieders denkwijze wiskundige kritiek te geven en te krijgen.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 21",
+        "source_paragraphs": [
+          "De leerling leert een wiskundige argumentatie op te zetten en te onderscheiden van meningen en beweringen, en leert daarbij met respect voor ieders denkwijze wiskundige kritiek te geven en te krijgen."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-22",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 22",
+        "source_paragraphs": [
+          "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-23",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert exact en schattend rekenen en redeneren op basis van inzicht in nauwkeurigheid, orde van grootte en marges die in een gegeven situatie passend zijn.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 23",
+        "source_paragraphs": [
+          "De leerling leert exact en schattend rekenen en redeneren op basis van inzicht in nauwkeurigheid, orde van grootte en marges die in een gegeven situatie passend zijn."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-24",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert meten, leert structuur en samenhang doorzien van het metrieke stelsel, en leert rekenen met maten voor grootheden die gangbaar zijn in relevante toepassingen.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 24",
+        "source_paragraphs": [
+          "De leerling leert meten, leert structuur en samenhang doorzien van het metrieke stelsel, en leert rekenen met maten voor grootheden die gangbaar zijn in relevante toepassingen."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-25",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert informele notaties, schematische voorstellingen, tabellen, grafieken en formules te gebruiken om greep te krijgen op verbanden tussen grootheden en variabelen.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 25",
+        "source_paragraphs": [
+          "De leerling leert informele notaties, schematische voorstellingen, tabellen, grafieken en formules te gebruiken om greep te krijgen op verbanden tussen grootheden en variabelen."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-26",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert te werken met platte en ruimtelijke vormen en structuren, leert daarvan afbeeldingen te maken en deze te interpreteren, en leert met hun eigenschappen en afmetingen te rekenen en te redeneren.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 26",
+        "source_paragraphs": [
+          "De leerling leert te werken met platte en ruimtelijke vormen en structuren, leert daarvan afbeeldingen te maken en deze te interpreteren, en leert met hun eigenschappen en afmetingen te rekenen en te redeneren."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      },
+      {
+        "actor": "leerling",
+        "context": {
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie.",
+          "jurisdiction": "NL-Europees",
+          "phase": "eerste twee leerjaren",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid"
+        },
+        "domain": "rekenen en wiskunde",
+        "edition": "baseline_2006",
+        "goal_type": "not_classified",
+        "id": "NLVO-KD2006-27",
+        "legal_status": "transition_allowed",
+        "original_statement": "De leerling leert gegevens systematisch te beschrijven, ordenen en visualiseren, en leert gegevens, representaties en conclusies kritisch te beoordelen.",
+        "source_id": "stb-2021-521-bijlage-1",
+        "source_locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 27",
+        "source_paragraphs": [
+          "De leerling leert gegevens systematisch te beschrijven, ordenen en visualiseren, en leert gegevens, representaties en conclusies kritisch te beoordelen."
+        ],
+        "source_snapshot_blob": "8374992708a31531a536e3871ea36905df6ec880",
+        "source_text_revision": 1,
+        "transition_until_exclusive": "2031-08-01"
+      }
+    ],
+    "new_assessment": [
+      {
+        "actor": "school",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-01-A",
+        "note": "Schoolverplichting afzonderlijk uitwerken; niet omzetten naar leerlingbeheersing.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "school_offer_not_learner_equivalence"
+      },
+      {
+        "actor": "school",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-01-B",
+        "note": "Schoolverplichting afzonderlijk uitwerken; niet omzetten naar leerlingbeheersing.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "school_offer_not_learner_equivalence"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-007",
+          "CW-2006-2026-009",
+          "CW-2006-2026-018",
+          "CW-2006-2026-020"
+        ],
+        "goal_id": "NLVO-KD2026-02-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-010"
+        ],
+        "goal_id": "NLVO-KD2026-02-B",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-011"
+        ],
+        "goal_id": "NLVO-KD2026-02-C",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-001",
+          "CW-2006-2026-003",
+          "CW-2006-2026-012",
+          "CW-2006-2026-015",
+          "CW-2006-2026-019"
+        ],
+        "goal_id": "NLVO-KD2026-03-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-03-B",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-03-C",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-002",
+          "CW-2006-2026-006",
+          "CW-2006-2026-013"
+        ],
+        "goal_id": "NLVO-KD2026-04-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-014"
+        ],
+        "goal_id": "NLVO-KD2026-04-B",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-021",
+          "CW-2006-2026-022"
+        ],
+        "goal_id": "NLVO-KD2026-05-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-004",
+          "CW-2006-2026-008"
+        ],
+        "goal_id": "NLVO-KD2026-06-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-005"
+        ],
+        "goal_id": "NLVO-KD2026-06-B",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-06-C",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-06-D",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-07-A",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-07-B",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-016"
+        ],
+        "goal_id": "NLVO-KD2026-08-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-017"
+        ],
+        "goal_id": "NLVO-KD2026-08-B",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-09-A",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-09-B",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-09-C",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-09-D",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-029",
+          "CW-2006-2026-032",
+          "CW-2006-2026-033",
+          "CW-2006-2026-039"
+        ],
+        "goal_id": "NLVO-KD2026-10-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-10-B",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-040"
+        ],
+        "goal_id": "NLVO-KD2026-11-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-11-B",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-036"
+        ],
+        "goal_id": "NLVO-KD2026-12-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-038"
+        ],
+        "goal_id": "NLVO-KD2026-13-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-025"
+        ],
+        "goal_id": "NLVO-KD2026-14-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-027"
+        ],
+        "goal_id": "NLVO-KD2026-14-B",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-024",
+          "CW-2006-2026-028"
+        ],
+        "goal_id": "NLVO-KD2026-14-C",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-14-D",
+        "note": "Geen uitspraak dat dit volledig nieuw is; nog te vergelijken met oude doelen, andere vakken en eerdere uitwerkingen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "no_candidate_link_in_this_comparison"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-023",
+          "CW-2006-2026-037",
+          "CW-2006-2026-042"
+        ],
+        "goal_id": "NLVO-KD2026-15-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-031",
+          "CW-2006-2026-034"
+        ],
+        "goal_id": "NLVO-KD2026-15-B",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "school",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-16-A",
+        "note": "Schoolverplichting afzonderlijk uitwerken; niet omzetten naar leerlingbeheersing.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "school_offer_not_learner_equivalence"
+      },
+      {
+        "actor": "leerling",
+        "candidate_relation_ids": [
+          "CW-2006-2026-026",
+          "CW-2006-2026-030",
+          "CW-2006-2026-035",
+          "CW-2006-2026-041"
+        ],
+        "goal_id": "NLVO-KD2026-17-A",
+        "note": "Aanvullende elementen en volledige betekenis nog beoordelen.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "partial_candidate_links"
+      },
+      {
+        "actor": "school",
+        "candidate_relation_ids": [],
+        "goal_id": "NLVO-KD2026-17-B",
+        "note": "Schoolverplichting afzonderlijk uitwerken; niet omzetten naar leerlingbeheersing.",
+        "school_types": [
+          "vmbo",
+          "havo",
+          "vwo"
+        ],
+        "status": "school_offer_not_learner_equivalence"
+      }
+    ],
+    "old_assessment": [
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-001",
+          "CW-2006-2026-002"
+        ],
+        "goal_id": "NLVO-KD2006-01",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-003",
+          "CW-2006-2026-004",
+          "CW-2006-2026-005",
+          "CW-2006-2026-006"
+        ],
+        "goal_id": "NLVO-KD2006-02",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-007",
+          "CW-2006-2026-008"
+        ],
+        "goal_id": "NLVO-KD2006-03",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-009"
+        ],
+        "goal_id": "NLVO-KD2006-04",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-010",
+          "CW-2006-2026-011",
+          "CW-2006-2026-012"
+        ],
+        "goal_id": "NLVO-KD2006-05",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-013",
+          "CW-2006-2026-014"
+        ],
+        "goal_id": "NLVO-KD2006-06",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-015"
+        ],
+        "goal_id": "NLVO-KD2006-07",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-016",
+          "CW-2006-2026-017",
+          "CW-2006-2026-018"
+        ],
+        "goal_id": "NLVO-KD2006-08",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-019",
+          "CW-2006-2026-020",
+          "CW-2006-2026-021"
+        ],
+        "goal_id": "NLVO-KD2006-09",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-022"
+        ],
+        "goal_id": "NLVO-KD2006-10",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-023",
+          "CW-2006-2026-024"
+        ],
+        "goal_id": "NLVO-KD2006-19",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-025",
+          "CW-2006-2026-026",
+          "CW-2006-2026-027"
+        ],
+        "goal_id": "NLVO-KD2006-20",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-028"
+        ],
+        "goal_id": "NLVO-KD2006-21",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-029",
+          "CW-2006-2026-030"
+        ],
+        "goal_id": "NLVO-KD2006-22",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-031",
+          "CW-2006-2026-032"
+        ],
+        "goal_id": "NLVO-KD2006-23",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-033",
+          "CW-2006-2026-034",
+          "CW-2006-2026-035"
+        ],
+        "goal_id": "NLVO-KD2006-24",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-036",
+          "CW-2006-2026-037"
+        ],
+        "goal_id": "NLVO-KD2006-25",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-038",
+          "CW-2006-2026-039"
+        ],
+        "goal_id": "NLVO-KD2006-26",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      },
+      {
+        "candidate_relation_ids": [
+          "CW-2006-2026-040",
+          "CW-2006-2026-041",
+          "CW-2006-2026-042"
+        ],
+        "goal_id": "NLVO-KD2006-27",
+        "status": "candidate_partial_comparison",
+        "unresolved": "Volledige afdekking van het oude doel en alle bestaande kennisrecords nog niet beoordeeld."
+      }
+    ],
+    "relations": [
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 1",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-03-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-03-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-03-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-001",
+        "no_equivalence_claim": true,
+        "overlap": "Begrijpelijk spreken en schrijven blijft herkenbaar in verstaanbaarheid, leesbaarheid en doelgerichte communicatie.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "De nieuwe eisen voor doel, publiek, context en revisie zijn niet automatisch gedekt.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-01",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-03-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 1",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-04-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-04-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-002",
+        "no_equivalence_claim": true,
+        "overlap": "Mondelinge uitdrukking in gesprekken sluit aan op begrijpelijk spreken.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Gespreksvaardigheid omvat interactie en afstemming; dat is meer dan begrijpelijk formuleren.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-01",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-04-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 2",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-03-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-003",
+        "no_equivalence_claim": true,
+        "overlap": "Taalverzorging bij revisie overlapt met het toepassen van taalconventies.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Revisie voor communicatief doel vraagt een aanvullende uitwerking.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-02",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-03-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 2",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-06-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-004",
+        "no_equivalence_claim": true,
+        "overlap": "Redeneren over spelling en grammatica sluit aan bij taalconventies.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Functioneel gebruik van taalkundige begrippen is niet aangetoond door het oude doel alleen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-02",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-06-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 2",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-06-B / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-06-B / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-06-B / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-06-B / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-06-B / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-005",
+        "no_equivalence_claim": true,
+        "overlap": "Spelling en formulering blijven herkenbaar in regels en procedures.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Nieuwe eisen aan interpunctie, spellingbewustzijn en hulpmiddelen afzonderlijk uitwerken.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-02",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-06-B"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 2",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-04-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-006",
+        "no_equivalence_claim": true,
+        "overlap": "Gespreks- en taalconventies raken het eerdere doel over taalconventies.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "De specifieke eisen van een gespreksvorm vragen aparte beoordeling.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-02",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-04-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 3",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-02-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "f",
+              "index": 5,
+              "locator": "NLVO-KD2026-02-A / f",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-007",
+        "no_equivalence_claim": true,
+        "overlap": "Woordenschat uitbreiden en strategieën gebruiken komen terug bij tekstbegrip.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Woordenschatverwerving buiten de tekstcontext en nieuwe eisen aan tekstbegrip blijven afzonderlijk.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-03",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-02-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 3",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-06-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-008",
+        "no_equivalence_claim": true,
+        "overlap": "Betekenis afleiden uit complexe woorden is een concrete woordenschatstrategie.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Niet alle woordenschatstrategieën vallen samen met woordopbouw.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-03",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-06-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 4",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-02-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-02-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "f",
+              "index": 5,
+              "locator": "NLVO-KD2026-02-A / f",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-009",
+        "no_equivalence_claim": true,
+        "overlap": "Informatie uit gesproken en geschreven teksten verwerven sluit aan op begrip en begripsstrategieën.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Tekstvorm, perspectief, publiek en aanvullende kennisvereisten moeten apart worden uitgewerkt.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-04",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-02-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 5",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-02-B / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-02-B / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-02-B / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-010",
+        "no_equivalence_claim": true,
+        "overlap": "Informatie beoordelen en ordenen raakt bruikbaarheid en relaties tussen teksten.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "De nieuwe eisen aan vergelijking en reflectie zijn niet volledig afgedekt.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-05",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-02-B"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 5",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-02-C / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-02-C / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-02-C / c",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-011",
+        "no_equivalence_claim": true,
+        "overlap": "Bronnen beoordelen sluit aan op betrouwbaarheid en selectie.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Bronkenmerken, misleiding en vergelijking zijn concreter; zoeken is niet hetzelfde als beoordelen van aangereikte bronnen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-05",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-02-C"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 5",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-03-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-012",
+        "no_equivalence_claim": true,
+        "overlap": "Informatie ordenen kan bijdragen aan verwerking van verschillende bronnen.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Zelf een gestructureerde tekst maken met bronvermelding is een aanvullende prestatie.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-05",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-03-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 6",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-04-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-04-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-04-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-04-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-013",
+        "no_equivalence_claim": true,
+        "overlap": "Deelnemen aan overleg en discussie komt terug in constructieve gespreksvoering.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Context, luistervaardigheid en conventies vragen nieuwe criteria.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-06",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-04-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 6",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-04-B / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-04-B / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-04-B / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-04-B / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-04-B / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-014",
+        "no_equivalence_claim": true,
+        "overlap": "Overleg en discussie kunnen kennisopbouw en gezamenlijke aanpak dragen.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Onderbouwing, doorvragen en argumentatief wegen zijn expliciete aanvullende eisen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-06",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-04-B"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 7",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-03-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-03-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-015",
+        "no_equivalence_claim": true,
+        "overlap": "Een mondelinge presentatie vraagt een passende aanpak en verstaanbaar spreken.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Niet iedere spreektaak is een presentatie; presentatiespecifieke criteria behouden.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-07",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-03-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 8",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-08-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-08-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-08-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-08-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-016",
+        "no_equivalence_claim": true,
+        "overlap": "Lezen naar belangstelling en belevingswereld sluit aan op leesvoorkeur en nieuwe leesuitdagingen.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Beluisteren, genrekeuze en onderbouwde voorkeur gaan verder; informatieve teksten blijven elders relevant.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-08",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-08-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 8",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-08-B / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-08-B / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-08-B / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-08-B / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-017",
+        "no_equivalence_claim": true,
+        "overlap": "Uitbreiden van de belevingswereld raakt persoonlijke ervaringen en inzichten uit literatuur.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "De expliciete reflectie op zichzelf, anderen en wereld vraagt aparte uitwerking.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-08",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-08-B"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 8",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-02-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-02-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-018",
+        "no_equivalence_claim": true,
+        "overlap": "Lezen van literaire en informatieve teksten is een gedeelde inhoudelijke context.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Tekstbegrip en literaire analyse mogen niet worden afgeleid uit alleen leeservaring.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-08",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-02-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 9",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-03-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-019",
+        "no_equivalence_claim": true,
+        "overlap": "Planmatige voorbereiding en uitvoering van spreken en schrijven sluit aan op passende aanpak.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Planning voor lezen en luisteren wordt hiermee niet afgedekt.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-09",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-03-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 9",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "f",
+              "index": 5,
+              "locator": "NLVO-KD2026-02-A / f",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-020",
+        "no_equivalence_claim": true,
+        "overlap": "Strategieën bij lezen en luisteren kunnen deel uitmaken van planmatige uitvoering.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Flexibele strategie-inzet is geen volledige planning of uitvoering.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-09",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-02-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 9",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-05-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-05-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-021",
+        "no_equivalence_claim": true,
+        "overlap": "Keuzes in aanpak en doelen voor toekomstige activiteiten raken planmatig handelen.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Reflecteren na uitvoering is niet hetzelfde als vooraf plannen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-09",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-05-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel A: Nederlands, kerndoel 10",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-05-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-05-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-05-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-05-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-022",
+        "no_equivalence_claim": true,
+        "overlap": "Reflectie, reacties van anderen en conclusies voor nieuwe taalactiviteiten sluiten rechtstreeks aan op procesreflectie en evaluatie.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Nieuwe concrete eisen aan criteria, feedback geven en formuleren van leerdoelen moeten apart worden ingevuld.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-10",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-05-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 19",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-15-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-15-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-15-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-15-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-15-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-023",
+        "no_equivalence_claim": true,
+        "overlap": "Wiskundetaal gebruiken en begrijpen komt terug bij symbolen, weergave en uitwisseling.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "De nieuwe eisen aan kiezen en kritisch beoordelen van representaties zijn specifieker.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-19",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-15-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 19",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-14-C / c",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-024",
+        "no_equivalence_claim": true,
+        "overlap": "Wiskundetaal gebruiken bij onderbouwing sluit aan op uitleg aan anderen.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Bewijs en logische redenering zijn aanvullende prestaties.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-19",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-14-C"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 20",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-14-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-14-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-14-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-14-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-14-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-025",
+        "no_equivalence_claim": true,
+        "overlap": "Wiskundige problemen in praktische situaties oplossen blijft herkenbaar in probleemaanpak.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Niet-routinematige problemen, heuristieken en reflectie zijn concretere eisen; samenwerking niet automatisch afgedekt.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-20",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-14-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 20",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-17-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-17-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-17-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-026",
+        "no_equivalence_claim": true,
+        "overlap": "Wiskunde herkennen en gebruiken in praktische situaties komt expliciet terug.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Beroepscontext en beslissingen vragen contextspecifieke uitwerkingen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-20",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-17-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 20",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-14-B / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-14-B / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-14-B / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-14-B / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-027",
+        "no_equivalence_claim": true,
+        "overlap": "Wiskundig modelleren kan praktisch probleemoplossen ondersteunen.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Een model kiezen, vereenvoudigen en evalueren is een aparte handeling; het oude doel bewijst die niet.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-20",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-14-B"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 21",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-14-C / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-14-C / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-14-C / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-14-C / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-028",
+        "no_equivalence_claim": true,
+        "overlap": "Wiskundig argumenteren, onderscheiden van beweringen en kritiek geven sluit aan op onderbouwen en evalueren van redeneringen.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Logische principes en bewijsvereisten zijn explicieter; respectvolle omgang blijft afzonderlijk relevant.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-21",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-14-C"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 22",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-10-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-10-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-10-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-10-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-029",
+        "no_equivalence_claim": true,
+        "overlap": "Getalsoorten, eigenschappen en verhoudingen komen terug bij getallen en grootheden.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Machtsverheffen, worteltrekken en samengestelde eenheden zijn specifieke eisen die apart onderzocht moeten worden.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-22",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-10-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 22",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-17-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-030",
+        "no_equivalence_claim": true,
+        "overlap": "Rekenen in zinvolle praktische situaties blijft herkenbaar.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Concrete beroepssituaties zijn niet zonder meer afgedekt.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-22",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-17-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 23",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-15-B / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-15-B / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-15-B / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-031",
+        "no_equivalence_claim": true,
+        "overlap": "Schattend rekenen en passend omgaan met nauwkeurigheid raakt instrumentkeuze, schatting en beoordeling.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Exact rekenen, marges en orde van grootte blijven afzonderlijk te beoordelen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-23",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-15-B"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 23",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-10-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-10-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-032",
+        "no_equivalence_claim": true,
+        "overlap": "Exact rekenen en inzicht in getallen overlapt met rekenbewerkingen.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Nauwkeurigheid en schatten zijn niet volledig in deze deelrelatie gedekt.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-23",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-10-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 24",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-10-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-10-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-10-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-033",
+        "no_equivalence_claim": true,
+        "overlap": "Rekenen met maten en grootheden, relaties tussen eenheden en afmetingen komen terug.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Het metrieke stelsel en relevante toepassingen expliciet blijven uitwerken.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-24",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-10-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 24",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-15-B / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-15-B / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-15-B / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-034",
+        "no_equivalence_claim": true,
+        "overlap": "Meten en omgaan met meetinstrumenten sluiten inhoudelijk aan.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Instrumentkeuze en nauwkeurigheidsbeoordeling zijn zelfstandige vereisten.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-24",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-15-B"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 24",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "b",
+              "index": 1,
+              "locator": "NLVO-KD2026-17-A / b",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-035",
+        "no_equivalence_claim": true,
+        "overlap": "Praktisch meten komt terug in toepassingssituaties.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Dit dekt niet automatisch meten in alle beroepen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-24",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-17-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 25",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-12-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-12-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-12-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-12-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-036",
+        "no_equivalence_claim": true,
+        "overlap": "Verbanden tussen grootheden en variabelen en omzetting van tabellen, grafieken en formules sluiten aan.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Patronen en standaardverbanden vragen extra uitwerkingen; informele notatie behouden.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-25",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-12-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 25",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-15-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-15-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-15-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-037",
+        "no_equivalence_claim": true,
+        "overlap": "Notaties en representaties gebruiken en verbinden sluiten aan.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Kritische beoordeling en keuze van representatie zijn aanvullende eisen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-25",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-15-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 26",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-13-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-13-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-13-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-038",
+        "no_equivalence_claim": true,
+        "overlap": "Ruimtelijke en platte vormen, eigenschappen en representaties komen terug.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Kijklijnen, constructies en transformaties zijn specifieke uitwerkingen.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-26",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-13-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 26",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-10-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-039",
+        "no_equivalence_claim": true,
+        "overlap": "Berekeningen met afmetingen en inhoud van figuren zijn verwant.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Niet iedere meetkundige redenering is een berekening van afmetingen of inhoud.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-26",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-10-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 27",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "a",
+              "index": 0,
+              "locator": "NLVO-KD2026-11-A / a",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "c",
+              "index": 2,
+              "locator": "NLVO-KD2026-11-A / c",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-11-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-11-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "f",
+              "index": 5,
+              "locator": "NLVO-KD2026-11-A / f",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-040",
+        "no_equivalence_claim": true,
+        "overlap": "Gegevens beschrijven, ordenen, visualiseren en kritisch beoordelen sluiten aan op datarepresentatie.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Centrum- en spreidingsmaten en andere expliciete analyseeisen moeten apart worden uitgewerkt.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-27",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-11-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 27",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-17-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            },
+            {
+              "clause": "e",
+              "index": 4,
+              "locator": "NLVO-KD2026-17-A / e",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-041",
+        "no_equivalence_claim": true,
+        "overlap": "Grafische boodschappen en maatschappelijke data beoordelen raken de eerdere kritische beoordeling.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "Mening vormen in maatschappelijke context is een aanvullende toepassing.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-27",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-17-A"
+      },
+      {
+        "direction": "baseline_to_revised",
+        "evidence": {
+          "source": {
+            "field": "source_paragraphs",
+            "locator": "Bijlage 1, Onderdeel C: rekenen en wiskunde, kerndoel 27",
+            "source_id": "stb-2021-521-bijlage-1"
+          },
+          "target": [
+            {
+              "clause": "d",
+              "index": 3,
+              "locator": "NLVO-KD2026-15-A / d",
+              "source_id": "stb-2026-198-art-ii"
+            }
+          ]
+        },
+        "id": "CW-2006-2026-042",
+        "no_equivalence_claim": true,
+        "overlap": "Kritisch beoordelen van representaties blijft herkenbaar.",
+        "relation_type": "partial_content_overlap",
+        "residual_to_review": "De relatie geldt voor datarepresentaties en dekt niet alle wiskundige representaties.",
+        "reuse_status": "not_authorized_for_automatic_migration",
+        "review_status": "author_candidate_not_independently_reviewed",
+        "scope": {
+          "actor": "leerling",
+          "jurisdiction": "NL-Europees",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ]
+        },
+        "source_extent": "partial_or_not_fully_established",
+        "source_goal_id": "NLVO-KD2006-27",
+        "target_extent": "partial_or_not_fully_established",
+        "target_goal_id": "NLVO-KD2026-15-A"
+      }
+    ],
+    "revised": [
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "overkoepelend",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-01",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De school stimuleert de taalcompetentie van leerlingen.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, overkoepelend, kerndoel 1",
+        "subgoals": [
+          {
+            "actor": "school",
+            "additional_rows": [],
+            "elaboration": [
+              "a. aanbieden van taalactiviteiten in betekenisvolle contexten;",
+              "b. aanbieden van een veelzijdig en actueel aanbod van jeugd- en Young Adult literatuur binnen een vaste leesroutine;",
+              "c. aanbieden van kennis en vaardigheden uit het leergebied Nederlands in onderlinge samenhang;",
+              "d. stimuleren van de leesmotivatie en de durf om te spreken en te schrijven;",
+              "e. ruimte bieden aan verschillende talen en taalvariëteiten van leerlingen."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-01-A",
+            "original_statement": "De school zorgt voor een rijke taal- en leesomgeving.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "school",
+            "additional_rows": [],
+            "elaboration": [
+              "a. stimuleren van betekenisvolle activiteiten waarin school- en vaktaal en vakspecifieke taalvaardigheden verworven kunnen worden;",
+              "b. stimuleren van het gebruiken van rijke teksten over inhoudelijke thema’s in alle leergebieden;",
+              "c. stimuleren van taalproductie en interactie in alle leergebieden;",
+              "d. stimuleren van aandacht voor taalverzorging en taalgebruik in alle leergebieden;",
+              "e. aanbieden van een schoolbrede set van aanpakken en flexibel inzetbare strategieën bij het ondersteunen van taalactiviteiten in de andere leergebieden."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-01-B",
+            "original_statement": "De school stimuleert de taalontwikkeling van de leerling in alle leergebieden.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "communicatie",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-02",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De leerling begrijpt teksten.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, communicatie, kerndoel 2",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. aandachtig luisteren, kijken of aandachtig vloeiend lezen;",
+              "b. inzetten en uitbreiden van woordenschat, kennis over taal en kennis van de wereld;",
+              "c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, literaire genres, verteltechnieken;",
+              "d. beschrijven van perspectieven, communicatieve doelen, publiek, context;",
+              "e. in eigen woorden weergeven van de hoofd- en bijzaken, de hoofdgedachte en betekenis van een tekst, passend bij het lees- of luisterdoel;",
+              "f. flexibel toepassen van verschillende aanpakken en begripsverhogende strategieën."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-02-A",
+            "original_statement": "De leerling toont begrip van zakelijke en literaire teksten.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. benoemen van inhoudelijke relaties binnen en tussen verschillende teksten;",
+              "b. benoemen van verschillen en overeenkomsten in feiten, meningen, argumentatie en perspectieven;",
+              "c. benoemen van tegenstrijdige en overeenkomstige inhoud en framing binnen en tussen teksten;",
+              "d. evalueren van bruikbaarheid van teksten;",
+              "e. reflecteren op de waarde, inhoud en vorm van teksten."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-02-B",
+            "original_statement": "De leerling evalueert en reflecteert op zakelijke en literaire teksten.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. benoemen van kenmerken van aangereikte bronnen: maker, tekstsoort en verschijningsdatum;",
+              "b. benoemen van inhouds- en vormelementen die misleidend zijn of vragen oproepen;",
+              "c. vergelijkend beoordelen en selecteren van bronnen op basis van hun betrouwbaarheid."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-02-C",
+            "original_statement": "De leerling verkent de betrouwbaarheid van verschillende bronnen.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "C."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "communicatie",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-03",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De leerling produceert teksten.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, communicatie, kerndoel 3",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. hanteren van een passende aanpak;",
+              "b. in eigen woorden verwerken van informatie uit verschillende bronnen tot een gestructureerde tekst met bronvermelding;",
+              "c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, verteltechnieken;",
+              "d. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift, en verstaanbaar spreken;",
+              "e. reviseren van de tekst met het oog op doelgerichte communicatie: taalgebruik en taalverzorging."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-03-A",
+            "original_statement": "De leerling spreekt en schrijft afgestemd op doel, publiek en context.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. verkennen van creatief taalgebruik van anderen in literaire en zakelijke teksten;",
+              "b. verwoorden van eigen gedachten, ervaringen, gevoelens en fantasieën;",
+              "c. experimenteren met klanken, woorden, zinnen, literaire genres, taalregels, taalconventies en visuele vormen;",
+              "d. verkennen van kenmerken van de ontluikende eigen stijl en het talige repertoire;",
+              "e. waarderen van creatief taalgebruik."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-03-B",
+            "original_statement": "De leerling gebruikt taal op een creatieve manier.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. weergeven van hoofd- en bijzaken, indrukken en vragen bij gelezen, bekeken of beluisterde inhoud;",
+              "b. samenvatten van gelezen inhoud;",
+              "c. verwoorden, onderbouwen en ordenen van gedachten, verworven inzichten en kennis in een tekst of schema;",
+              "d. inzetten en uitbreiden van school- en vaktaal;",
+              "e. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-03-C",
+            "original_statement": "De leerling schrijft om tot kennisopbouw of begrip te komen.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "C."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "communicatie",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-04",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De leerling voert gesprekken.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, communicatie, kerndoel 4",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. inzetten en uitbreiden van vaardigheden om gesprekken constructief te laten verlopen: luisteren, herkennen van signalen en passend reageren op de gesprekspartner(s);",
+              "b. actief deelnemen aan gesprekken;",
+              "c. afstemmen van taalgebruik, stemgebruik en non-verbale communicatie op communicatief doel en on- en offline context;",
+              "d. verwerven en gebruiken van informatie afgestemd op kennis, achtergrond, standpunt en perspectief van de gesprekspartner(s);",
+              "e. toepassen van gespreks- en taalconventies, passend bij de gespreksvorm."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-04-A",
+            "original_statement": "De leerling voert gesprekken afgestemd op doel, gesprekspartner(s) en context.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. verwoorden van kennis, ideeën en standpunten met onderbouwing;",
+              "b. vragen om toelichting, verklaring of bevestiging;",
+              "c. luisteren naar, doorvragen op en ter discussie stellen van de ideeën en perspectieven van gesprekspartners;",
+              "d. accepteren of verwerpen van andermans ideeën met argumenten;",
+              "e. samenvatten van inzichten, verwoorden van oplossingen of trekken van conclusies."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-04-B",
+            "original_statement": "De leerling voert gesprekken om tot kennisopbouw, begrip of een aanpak te komen.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "communicatie",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-05",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De leerling ontwikkelt zich als bewuste taalgebruiker.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, communicatie, kerndoel 5",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. ontvangen en geven van feedback;",
+              "b. reflecteren op het proces: de gemaakte keuzes in aanpak en strategieën tijdens en na de uitvoering van een taalactiviteit;",
+              "c. beoordelen van het product van de taalactiviteit aan de hand van aangereikte criteria;",
+              "d. formuleren van leerdoelen voor proces en product bij toekomstige taalactiviteiten."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-05-A",
+            "original_statement": "De leerling reflecteert op het proces en evalueert het product van een taalactiviteit.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "taal",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-06",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De leerling toont inzicht in taal als systeem.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, taal, kerndoel 6",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. verkennen hoe letterklanken, klemtoon, intonatie en ritme samenhangen met de betekenis van taal;",
+              "b. inzicht tonen in de opbouw van complexe woorden om de betekenis af te leiden;",
+              "c. beschrijven hoe de betekenis in complexe zinnen bepaald wordt door de woordvolgorde en de zinsdelen;",
+              "d. verkennen hoe register, stijlmiddelen en opbouw van teksten een relatie hebben met het communicatieve doel;",
+              "e. functioneel gebruiken van taalkundige begrippen en taalbeschouwingsstrategieën bij het redeneren over de spelling en grammatica."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-06-A",
+            "original_statement": "De leerling beschouwt de relatie tussen vorm en betekenis van taal.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. correct formuleren op woord-, zins- en tekstniveau;",
+              "b. verbinden van vorm en betekenis om de correcte spelling te achterhalen;",
+              "c. ontwikkelen van spellingbewustzijn en spellinggeweten;",
+              "d. reflecteren op gemaakte keuzes in woorden en zinnen;",
+              "e. inzetten van hulpmiddelen en bronnen om regels en procedures correct toe te passen en teksten te redigeren."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-06-B",
+            "original_statement": "De leerling toont inzicht in regels en procedures voor spelling, formulering en interpunctie.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "Aanvulling havo en vwo:",
+              "a. benoemen van kenmerken met betrekking tot context, doel, inhoud en vorm, passend bij een genre;",
+              "b. herkennen van genrespecifieke kenmerken van taalgebruik;",
+              "c. reflecteren op gebruik van genrekenmerken in relatie tot het communicatieve doel."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-06-C",
+            "original_statement": "Aanvulling havo en vwo: De leerling toont inzicht in zakelijke genres.",
+            "school_types": [
+              "havo",
+              "vwo"
+            ],
+            "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling.",
+            "source_label": "C."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "Aanvulling havo en vwo:",
+              "a. herkennen van standpunt en argumenten in teksten;",
+              "b. herkennen van de context waarin de argumentatie plaatsvindt;",
+              "c. verkennen van de geloofwaardigheid van de spreker of schrijver;",
+              "d. beschrijven hoe gevoelens worden opgeroepen bij het publiek."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-06-D",
+            "original_statement": "Aanvulling havo en vwo: De leerling verkent de overtuigingskracht van teksten.",
+            "school_types": [
+              "havo",
+              "vwo"
+            ],
+            "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling.",
+            "source_label": "D."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "taal",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-07",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De leerling verkent het gebruik van taal.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, taal, kerndoel 7",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. verkennen van het eigen talige repertoire in relatie tot hoe je wilt overkomen en tot welke groepen je wilt behoren: talen en taalvariëteiten, gebaren, lichaamstaal;",
+              "b. experimenteren met het eigen talige repertoire in relatie tot publiek, doel en context;",
+              "c. reflecteren op hoe je overkomt op anderen op basis van bewuste keuzes in het eigen talige repertoire;",
+              "d. reflecteren op hoe andere mensen hun talige repertoire benutten om uiting te geven aan hun identiteit;",
+              "e. waarderen van het eigen talige repertoire."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-07-A",
+            "original_statement": "De leerling verkent hoe je met taal uiting geeft aan identiteit.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. verkennen van verschillende taalvariëteiten van het Nederlands: school- en vaktaal, groeps- en streektalen en talen in beroepscontexten;",
+              "b. vergelijken van de contexten waarin verschillende talen en taalvariëteiten worden gebruikt;",
+              "c. benoemen van overeenkomsten en verschillen tussen het Nederlands en andere talen en taalvariëteiten op klank-, woord- en zinsniveau;",
+              "d. reflecteren op overtuigingen over verschillende talen en taalvariëteiten;",
+              "e. verkennen van veranderingen in taalgebruik onder invloed van tijd, media en maatschappelijke ontwikkelingen."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-07-B",
+            "original_statement": "De leerling verkent taalvariatie en taalverandering in het Nederlandse taalgebied.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "literatuur",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-08",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De leerling doet ervaring op met literatuur.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, literatuur, kerndoel 8",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. lezen en beluisteren van boeken en teksten, van verschillende schrijvers en literaire genres;",
+              "b. geven van een waardeoordeel over gelezen of beluisterde boeken en teksten op basis van literaire genres, eigen interesse en belevingswereld;",
+              "c. aangaan van nieuwe leesuitdagingen op basis van eerdere lees-, luister- en kijkervaringen;",
+              "d. beargumenteren van persoonlijke voorkeur op basis van reflectie op ervaringen met literatuur."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-08-A",
+            "original_statement": "De leerling ontwikkelt een eigen leesvoorkeur.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. verwoorden van persoonlijke leeservaring en -beleving na het lezen van literatuur;",
+              "b. verwoorden van opgedane inzichten en kennis over zichzelf op basis van literatuur;",
+              "c. verwoorden van opgedane inzichten en kennis over anderen op basis van literatuur;",
+              "d. verwoorden van opgedane inzichten en kennis over de wereld en culturen op basis van literatuur."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-08-B",
+            "original_statement": "De leerling verkent de waarde van literatuur.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "literatuur",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-09",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Nederlands",
+        "legal_status": "current_law",
+        "original_statement": "De leerling toont inzicht in literatuur.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Nederlands, literatuur, kerndoel 9",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. beschrijven welk probleem of welke wens van een hoofdpersoon de motor van het verhaal is en hoe het verhaal zich ontwikkelt;",
+              "b. beschrijven van de verschillende rollen van personages, hun karakter en ontwikkeling;",
+              "c. beschrijven hoe een schrijver verschillende verteltechnieken gebruikt om bepaalde effecten te bereiken;",
+              "d. beschrijven hoe tijd, plaats en omstandigheden het verhaal beïnvloeden."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-09-A",
+            "original_statement": "De leerling toont inzicht in verhalende teksten.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. onderscheiden van poëzie-, proza- en dramateksten op basis van genrekenmerken;",
+              "b. benoemen van het effect op de leesbeleving van verschillende genrekenmerken;",
+              "c. analyseren van kenmerkend taalgebruik in literaire genres: figuurlijk taalgebruik, stijlfiguren, rijm en ritme;",
+              "d. analyseren van kenmerkende visuele elementen in literaire genres: illustraties, vormgeving, typografie."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-09-B",
+            "original_statement": "De leerling toont inzicht in genrekenmerken van literatuur.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. lezen, bekijken of beluisteren van literatuur uit verschillende tijden;",
+              "b. verkennen van de tijd en context waarin het verhaal geschreven is;",
+              "c. verwoorden van verschillen en overeenkomsten tussen historische teksten en de eigen tijd, leef- en belevingswereld;",
+              "d. verwoorden van universele thema’s in literatuur door de tijd heen."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-09-C",
+            "original_statement": "De leerling verkent literatuur die geschreven is in verschillende periodes en contexten.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "C."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "Aanvulling havo en vwo:",
+              "a. beschrijven van verschillen en overeenkomsten tussen oudere en hedendaagse literatuur;",
+              "b. beschrijven van verschillen en overeenkomsten tussen versies van literaire teksten;",
+              "c. beschrijven van relaties tussen de periode en context waarin de tekst is geschreven en het wereldbeeld van de schrijver;",
+              "d. beschrijven van opgedane inzichten over historische tijdvakken;",
+              "e. herkennen van literair-culturele sporen in literatuur uit heden en verleden."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-09-D",
+            "original_statement": "Aanvulling havo en vwo: De leerling legt verbanden tussen de inhoud van literatuur en de periode en context waarin deze is geschreven.",
+            "school_types": [
+              "havo",
+              "vwo"
+            ],
+            "scope_basis": "Expliciet in de oorspronkelijke doelzin vermelde aanvulling.",
+            "source_label": "D."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "wiskundige concepten",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-10",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Rekenen en wiskunde",
+        "legal_status": "current_law",
+        "original_statement": "De leerling redeneert en rekent met getallen, grootheden en vergelijkingen.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige concepten, kerndoel 10",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "f. rekenen met standaardprocedures en eigenschappen van bewerkingen;",
+                  "g. herleiden van algebraïsche uitdrukkingen;",
+                  "h. gebruiken van de wetenschappelijke notatie van grote en kleine getallen;",
+                  "i. meten van grootheden en daarbij meet(on)nauwkeurigheid en effecten daarvan bepalen."
+                ],
+                "id": "NLVO-KD2026-10-A-HV-1",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 4,
+                "source_statement": "Aanvulling havo en vwo Algebra: De leerling redeneert en rekent met getallen, grootheden, variabelen en algebraïsche uitdrukkingen."
+              }
+            ],
+            "elaboration": [
+              "a. optellen, aftrekken, vermenigvuldigen, delen, machtsverheffen en worteltrekken;",
+              "b. wendbaar en met inzicht gebruiken van getallen en hun eigenschappen, en enkelvoudige en samengestelde grootheden en eenheden;",
+              "c. wendbaar en met inzicht gebruiken van en rekenen met verhoudingen;",
+              "d. relaties leggen tussen grootheden en eenheden, tussen grootheden onderling en tussen eenheden onderling;",
+              "e. bepalen van afmetingen en inhoud van meetkundige figuren."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-10-A",
+            "original_statement": "De leerling redeneert en rekent met getallen en grootheden.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "e. oplossen van lineaire, kwadratische en machtsvergelijkingen;",
+                  "f. oplossen van een stelsel lineaire vergelijkingen;",
+                  "g. oplossen van ongelijkheden."
+                ],
+                "id": "NLVO-KD2026-10-B-HV-2",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 7,
+                "source_statement": null
+              }
+            ],
+            "elaboration": [
+              "a. interpreteren van wiskundige vergelijkingen en gevonden oplossingen;",
+              "b. opstellen van vergelijkingen bij situaties;",
+              "c. relaties leggen tussen gegeven vergelijkingen en situaties;",
+              "d. oplossen van lineaire vergelijkingen."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-10-B",
+            "original_statement": "De leerling gebruikt wiskundige vergelijkingen.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "wiskundige concepten",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-11",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Rekenen en wiskunde",
+        "legal_status": "current_law",
+        "original_statement": "De leerling interpreteert data en kansen.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige concepten, kerndoel 11",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "g. analyseren van univariate en bivariate datasets;",
+                  "h. beredeneerd kiezen en gebruiken van meetniveaus: nominaal, ordinaal, interval en ratio;",
+                  "i. beredeneerd kiezen, berekenen en interpreteren van spreidingsbreedte en interkwartielafstand;",
+                  "j. vergelijken van twee datasets;",
+                  "k. onderscheiden van correlatie en causaliteit."
+                ],
+                "id": "NLVO-KD2026-11-A-HV-1",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 5,
+                "source_statement": null
+              }
+            ],
+            "elaboration": [
+              "a. opstellen van tabellen bij data;",
+              "b. beredeneerd kiezen, berekenen en interpreteren van gemiddelde, modus en mediaan en berekenen en interpreteren van spreidingsbreedte;",
+              "c. maken van grafische representaties van data en daaruit conclusies trekken;",
+              "d. beredeneerd kiezen van representaties;",
+              "e. interpreteren van grafische representaties en beredeneren of daarbij gepresenteerde conclusies wel, niet of deels kloppen;",
+              "f. grafische representaties: diagrammen, grafieken en infographics."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-11-A",
+            "original_statement": "De leerling interpreteert, representeert en analyseert data.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "d. berekenen van kansen met behulp van kansregels en combinatoriek;",
+                  "e. interpreteren van empirische en theoretische kansen."
+                ],
+                "id": "NLVO-KD2026-11-B-HV-2",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 7,
+                "source_statement": "Aanvulling havo en vwo: De leerling berekent kansen."
+              }
+            ],
+            "elaboration": [
+              "a. kansen weergeven als breuk, verhouding, percentage en decimaal getal;",
+              "b. op basis van kansen inschatten hoe waarschijnlijk het is dat gebeurtenissen plaatsvinden;",
+              "c. berekenen van verwachtingswaardes."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-11-B",
+            "original_statement": "De leerling redeneert en rekent met kansen.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "wiskundige concepten",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-12",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Rekenen en wiskunde",
+        "legal_status": "current_law",
+        "original_statement": "De leerling toont inzicht in patronen en verbanden.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige concepten, kerndoel 12",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "f. beschrijven van een patroon in een rij getallen met een formule;",
+                  "g. uitleggen wanneer een verband een functie is;",
+                  "h. beschrijven van het veranderingsgedrag van een functie;",
+                  "i. herkennen en beschrijven van standaardverbanden in verschillende representaties;",
+                  "j. gebruiken van de eigenschappen van standaardverbanden."
+                ],
+                "id": "NLVO-KD2026-12-A-HV-1",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 5,
+                "source_statement": null
+              }
+            ],
+            "elaboration": [
+              "a. herkennen, beschrijven en voortzetten van patronen in rijen getallen en figuren;",
+              "b. identificeren van patronen en verbanden in datasets;",
+              "c. identificeren en beschrijven van verbanden tussen grootheden;",
+              "d. weergeven van patronen en verbanden in een beschrijving, tabel, grafiek en formule, en deze weergaven in elkaar omzetten;",
+              "e. beschrijven en interpreteren van standaardverbanden in verschillende representaties."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-12-A",
+            "original_statement": "De leerling analyseert en redeneert over patronen en verbanden.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "wiskundige concepten",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-13",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Rekenen en wiskunde",
+        "legal_status": "current_law",
+        "original_statement": "De leerling toont inzicht bij meetkundig handelen.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige concepten, kerndoel 13",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "e. redeneren met hoeken en eigenschappen van hoeken in meetkundige figuren;",
+                  "f. berekenen van hoeken en afmetingen van rechthoekige driehoeken met goniometrische verhoudingen."
+                ],
+                "id": "NLVO-KD2026-13-A-HV-1",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 5,
+                "source_statement": null
+              }
+            ],
+            "elaboration": [
+              "a. redeneren met en over eigenschappen van meetkundige figuren en begrippen en deze eigenschappen gebruiken in berekeningen en constructies;",
+              "b. redeneren met kijklijnen;",
+              "c. construeren en interpreteren van tweedimensionale representaties van driedimensionale figuren en relaties leggen tussen twee- en driedimensionale representaties van figuren;",
+              "d. meetkundige transformaties: verschuiven, draaien, spiegelen, vergroten en verkleinen van figuren."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-13-A",
+            "original_statement": "De leerling analyseert en redeneert over de twee- en driedimensionale ruimte.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "wiskundige denk-werkwijzen",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-14",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Rekenen en wiskunde",
+        "legal_status": "current_law",
+        "original_statement": "De leerling gebruikt wiskundige denk-werkwijzen.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige denk-werkwijzen, kerndoel 14",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. analyseren hoe een probleem met wiskunde kan worden opgelost;",
+              "b. bedenken en uitvoeren van een aanpak voor een niet-routinematig oplosbaar probleem;",
+              "c. gebruiken van heuristieken;",
+              "d. bewerken van de uitkomsten van berekeningen tot een oplossing van een probleem;",
+              "e. reflecteren op aanpak, uitvoering en oplossing."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-14-A",
+            "original_statement": "De leerling lost wiskundige problemen en toepassings-problemen op.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "e. wiskundig modelleren volgens een modelleercyclus."
+                ],
+                "id": "NLVO-KD2026-14-B-HV-1",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 6,
+                "source_statement": null
+              }
+            ],
+            "elaboration": [
+              "a. weergeven van een situatie, ook met gebruik van ICT;",
+              "b. selecteren van relevante kenmerken en weglaten van niet relevante kenmerken;",
+              "c. beredeneerd kiezen van een geschikt model en evalueren van deze keuze;",
+              "d. gebruiken van abstracte modellen om rekenaanpakken te laten zien, situaties te interpreteren en problemen op te lossen."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-14-B",
+            "original_statement": "De leerling maakt en gebruikt wiskundige modellen.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "e. wiskundig bewijzen van een bewering;",
+                  "f. verantwoorden van een redeneeraanpak in formele stappen."
+                ],
+                "id": "NLVO-KD2026-14-C-HV-2",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 9,
+                "source_statement": null
+              }
+            ],
+            "elaboration": [
+              "a. formuleren van vermoedens en beweringen;",
+              "b. gebruiken van logische redeneerprincipes en daarmee conclusies trekken;",
+              "c. gebruiken van wiskundetaal en wiskundige representaties bij het formuleren en onderbouwen van een redenering;",
+              "d. kritisch evalueren van eigen en andermans wiskundige redeneringen."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-14-C",
+            "original_statement": "De leerling toont de juistheid van wiskundige beweringen en redeneringen aan.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "C."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "f. verbeteren van een algoritme door een aanpassing te bedenken;",
+                  "g. schematisch beschrijven van een algoritme."
+                ],
+                "id": "NLVO-KD2026-14-D-HV-3",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 12,
+                "source_statement": null
+              }
+            ],
+            "elaboration": [
+              "a. algoritmes met een beperkt aantal stappen;",
+              "b. beschrijven hoe een algoritme tot een vast resultaat leidt;",
+              "c. beoordelen van het resultaat van een doorlopen algoritme;",
+              "d. bedenken van een algoritme voor de aanpak van een probleem;",
+              "e. beschrijven van mogelijkheden en beperkingen in de bruikbaarheid van algoritmes."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-14-D",
+            "original_statement": "De leerling bedenkt en beschrijft algoritmes.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "D."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "wiskundige denk-werkwijzen",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-15",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Rekenen en wiskunde",
+        "legal_status": "current_law",
+        "original_statement": "De leerling gebruikt wiskundetaal en wiskundig gereedschap.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskundige denk-werkwijzen, kerndoel 15",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. gebruiken van wiskundige symbolen, notaties en begrippen;",
+              "b. leesbaar weergeven van berekeningen en probleemaanpakken;",
+              "c. kiezen en bedenken van representaties om berekeningen en wiskundige redeneringen weer te geven en uit te wisselen;",
+              "d. kritisch beoordelen van een representatie;",
+              "e. relaties leggen tussen verschillende representaties van een wiskundig concept."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-15-A",
+            "original_statement": "De leerling gebruikt wiskundetaal en wiskundige representaties.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "leerling",
+            "additional_rows": [
+              {
+                "elaboration": [
+                  "Aanvulling havo en vwo:",
+                  "e. uitvoeren van berekeningen met een digitaal instrument, en aangeven van de mate van nauwkeurigheid van de verkregen uitkomst."
+                ],
+                "id": "NLVO-KD2026-15-B-HV-1",
+                "school_types": [
+                  "havo",
+                  "vwo"
+                ],
+                "source_row_index": 6,
+                "source_statement": null
+              }
+            ],
+            "elaboration": [
+              "a. beredeneerd kiezen voor gebruik van een instrument op basis van de mogelijkheden, beperkingen en meetnauwkeurigheid;",
+              "b. vooraf schatten van meetresultaten en uitkomsten;",
+              "c. gebruiken van een instrument en de bijbehorende wiskundetaal;",
+              "d. bepalen, interpreteren en beoordelen van het resultaat."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-15-B",
+            "original_statement": "De leerling gebruikt meetinstrumenten en andere wiskundige instrumenten.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "wiskunde en de wereld",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-16",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Rekenen en wiskunde",
+        "legal_status": "current_law",
+        "original_statement": "De leerling ontwikkelt een wiskundige attitude.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskunde en de wereld, kerndoel 16",
+        "subgoals": [
+          {
+            "actor": "school",
+            "additional_rows": [],
+            "elaboration": [
+              "a. laten zien van het nut en de kracht van wiskunde in uiteenlopende toepassingen;",
+              "b. stimuleren van een onderzoekende en kritische houding ten aanzien van getallen en andere wiskundige informatie;",
+              "c. laten reflecteren op eigen en andermans rekenwijze en overig wiskundig handelen;",
+              "d. inzicht bieden in hoe leerlingen wiskunde kunnen inzetten in de bovenbouw en het verdere leven."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-16-A",
+            "original_statement": "De school stimuleert de ontwikkeling van een wiskundige attitude bij leerlingen.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      },
+      {
+        "context": {
+          "phase": "onderbouw",
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "domain": "wiskunde en de wereld",
+        "edition": "revised_2026",
+        "id": "NLVO-KD2026-17",
+        "in_force_from": "2026-08-01",
+        "learning_area": "Rekenen en wiskunde",
+        "legal_status": "current_law",
+        "original_statement": "De leerling past wiskunde toe in bekende en nieuwe situaties.",
+        "source_id": "stb-2026-198-art-ii",
+        "source_locator": "Artikel II F, bijlage 1, Rekenen en wiskunde, wiskunde en de wereld, kerndoel 17",
+        "subgoals": [
+          {
+            "actor": "leerling",
+            "additional_rows": [],
+            "elaboration": [
+              "a. gebruiken van getallen en andere wiskundige concepten in concrete, voor de leerling relevante dagelijkse en beroepsmatige situaties;",
+              "b. gebruiken van wiskundige instrumenten bij meten en andere praktische handelingen;",
+              "c. wiskunde gebruiken bij het nemen van beslissingen en het oplossen van problemen;",
+              "d. herkennen en beschrijven dat met grafische representaties een bepaalde boodschap wordt overgebracht of benadrukt;",
+              "e. gebruiken en beoordelen van wiskundige informatie uit de samenleving en de media bij het vormen van een mening;",
+              "f. herkennen en beschrijven hoe wiskunde in allerlei beroepen op uiteenlopende manieren een rol speelt."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-17-A",
+            "original_statement": "De leerling herkent en gebruikt wiskunde in alledaagse, maatschappelijke en beroepsmatige situaties.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "A."
+          },
+          {
+            "actor": "school",
+            "additional_rows": [],
+            "elaboration": [
+              "a. aanbieden van wiskundige concepten en denk-werkwijzen in onderlinge samenhang;",
+              "b. laten zien hoe verschillende leergebieden wiskundetaal en wiskundige representaties gebruiken;",
+              "c. afstemmen hoe rekenaanpakken en andere wiskundige aanpakken bij verschillende leergebieden worden uitgevoerd;",
+              "d. laten gebruiken van wiskundige modellen, wiskundige instrumenten, algoritmes en formules in verschillende leergebieden."
+            ],
+            "goal_type": "not_classified",
+            "id": "NLVO-KD2026-17-B",
+            "original_statement": "De school ondersteunt het gebruik van wiskunde in verschillende leergebieden.",
+            "school_types": [
+              "vmbo",
+              "havo",
+              "vwo"
+            ],
+            "source_label": "B."
+          }
+        ],
+        "transition_period_end": "2031-08-01"
+      }
+    ]
+  },
+  "policy": "Bij een gewijzigde doeltekst, scope, actor, bronversie, relatie, vergelijkingsstatus of toepassingsregel is de vergelijking verouderd. Ook ongewijzigde kandidaten blijven ongeschikt voor automatische migratie. De oorspronkelijke vergelijking blijft als historie bewaard."
+}

@@ -1,0 +1,2045 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "fase": "1",
+    "scope": "inhoudelijke paden voor onderbouw vo 2025 hoofdbundel",
+    "layers": [
+      "huidig_ob",
+      "nieuw_ob"
+    ],
+    "description": "EAIHUB curriculum paths — Fase 1 OB-only. Trajectlaag: inhoudelijke bundels van nodes.",
+    "dataset": "curriculum.paths.fase1.eindproduct",
+    "notes": [
+      "Paths met alleen schooldoelen of aanvullende publicatie-items zijn verwijderd uit de hoofdbundel."
+    ]
+  },
+  "paths": [
+    {
+      "id": "PATH-NIEUW_OB-BEWEGEN_EN-43",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "BEWEGE",
+      "subject": "Bewegen en sport",
+      "title": "Bewegen en sport — Ontwikkelt zich in het bewegen",
+      "source_refs": [
+        "OB/NIEUW/BEWEGE/43_A",
+        "OB/NIEUW/BEWEGE/43_B",
+        "OB/NIEUW/BEWEGE/43_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_BEWEGE_43_A-01",
+        "NODE-OB_NIEUW_BEWEGE_43_B-01",
+        "NODE-OB_NIEUW_BEWEGE_43_C-01"
+      ],
+      "end_goal": "De leerling ontwikkelt zich in het bewegen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Bewegen en sport",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-BEWEGEN_EN-44",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "BEWEGE",
+      "subject": "Bewegen en sport",
+      "title": "Bewegen en sport — Beweegt samen met anderen",
+      "source_refs": [
+        "OB/NIEUW/BEWEGE/44_A",
+        "OB/NIEUW/BEWEGE/44_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_BEWEGE_44_A-01",
+        "NODE-OB_NIEUW_BEWEGE_44_B-01"
+      ],
+      "end_goal": "De leerling beweegt samen met anderen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Bewegen en sport",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-BEWEGEN_EN-45",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "BEWEGE",
+      "subject": "Bewegen en sport",
+      "title": "Bewegen en sport — Geeft betekenis aan bewegen",
+      "source_refs": [
+        "OB/NIEUW/BEWEGE/45_A",
+        "OB/NIEUW/BEWEGE/45_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_BEWEGE_45_A-01",
+        "NODE-OB_NIEUW_BEWEGE_45_B-01"
+      ],
+      "end_goal": "De leerling geeft betekenis aan bewegen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Bewegen en sport",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-BURGERSCHA-19",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "BURGER",
+      "subject": "Burgerschap",
+      "title": "Burgerschap — Leert over samenleven in een democratische rechtsstaat",
+      "source_refs": [
+        "OB/NIEUW/BURGER/19_A",
+        "OB/NIEUW/BURGER/19_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_BURGER_19_A-01",
+        "NODE-OB_NIEUW_BURGER_19_B-01"
+      ],
+      "end_goal": "De leerling leert over samenleven in een democratische rechtsstaat.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Burgerschap",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-BURGERSCHA-20",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "BURGER",
+      "subject": "Burgerschap",
+      "title": "Burgerschap — Doet ervaringen op met democratische en maatschappelijke betrokkenheid",
+      "source_refs": [
+        "OB/NIEUW/BURGER/20_A",
+        "OB/NIEUW/BURGER/20_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_BURGER_20_A-01",
+        "NODE-OB_NIEUW_BURGER_20_B-01"
+      ],
+      "end_goal": "De leerling doet ervaringen op met democratische en maatschappelijke betrokkenheid.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Burgerschap",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-DIGITALE_G-21",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "DIGITA",
+      "subject": "Digitale geletterdheid",
+      "title": "Digitale geletterdheid — Zet digitale technologie en digitale media kundig in",
+      "source_refs": [
+        "OB/NIEUW/DIGITA/21_A",
+        "OB/NIEUW/DIGITA/21_B",
+        "OB/NIEUW/DIGITA/21_C",
+        "OB/NIEUW/DIGITA/21_D"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_DIGITA_21_A-01",
+        "NODE-OB_NIEUW_DIGITA_21_B-01",
+        "NODE-OB_NIEUW_DIGITA_21_C-01",
+        "NODE-OB_NIEUW_DIGITA_21_D-01"
+      ],
+      "end_goal": "De leerling zet digitale technologie en digitale media kundig in.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Digitale geletterdheid",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-DIGITALE_G-22",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "DIGITA",
+      "subject": "Digitale geletterdheid",
+      "title": "Digitale geletterdheid — Creëert digitale producten",
+      "source_refs": [
+        "OB/NIEUW/DIGITA/22_A",
+        "OB/NIEUW/DIGITA/22_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_DIGITA_22_A-01",
+        "NODE-OB_NIEUW_DIGITA_22_B-01"
+      ],
+      "end_goal": "De leerling creëert digitale producten.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Digitale geletterdheid",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-DIGITALE_G-23",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "DIGITA",
+      "subject": "Digitale geletterdheid",
+      "title": "Digitale geletterdheid — Participeert in de gedigitaliseerde wereld",
+      "source_refs": [
+        "OB/NIEUW/DIGITA/23_A",
+        "OB/NIEUW/DIGITA/23_B",
+        "OB/NIEUW/DIGITA/23_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_DIGITA_23_A-01",
+        "NODE-OB_NIEUW_DIGITA_23_B-01",
+        "NODE-OB_NIEUW_DIGITA_23_C-01"
+      ],
+      "end_goal": "De leerling participeert in de gedigitaliseerde wereld.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Digitale geletterdheid",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-DUITS-37",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "DUITS",
+      "subject": "Duits",
+      "title": "Duits — Gebruikt de […..] taal in rijke en betekenisvolle contexten",
+      "source_refs": [
+        "OB/NIEUW/DUITS/37_A",
+        "OB/NIEUW/DUITS/37_B",
+        "OB/NIEUW/DUITS/37_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_DUITS_37_A-01",
+        "NODE-OB_NIEUW_DUITS_37_B-01",
+        "NODE-OB_NIEUW_DUITS_37_C-01"
+      ],
+      "end_goal": "De leerling gebruikt de […..] taal in rijke en betekenisvolle contexten.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Moderne vreemde talen",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-DUITS-38",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "DUITS",
+      "subject": "Duits",
+      "title": "Duits — Communiceert in de [….] taal",
+      "source_refs": [
+        "OB/NIEUW/DUITS/38_A",
+        "OB/NIEUW/DUITS/38_B",
+        "OB/NIEUW/DUITS/38_C",
+        "OB/NIEUW/DUITS/38_D"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_DUITS_38_A-01",
+        "NODE-OB_NIEUW_DUITS_38_B-01",
+        "NODE-OB_NIEUW_DUITS_38_C-01",
+        "NODE-OB_NIEUW_DUITS_38_D-01"
+      ],
+      "end_goal": "De leerling communiceert in de [….] taal.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Moderne vreemde talen",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-DUITS-39",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "DUITS",
+      "subject": "Duits",
+      "title": "Duits — Ontwikkelt zich als taal- en cultuurbewuste gebruiker van de [….] taal",
+      "source_refs": [
+        "OB/NIEUW/DUITS/39_A",
+        "OB/NIEUW/DUITS/39_B",
+        "OB/NIEUW/DUITS/39_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_DUITS_39_A-01",
+        "NODE-OB_NIEUW_DUITS_39_B-01",
+        "NODE-OB_NIEUW_DUITS_39_C-01"
+      ],
+      "end_goal": "De leerling ontwikkelt zich als taal- en cultuurbewuste gebruiker van de [….] taal",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Moderne vreemde talen",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-ENGELS-34",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "ENGELS",
+      "subject": "Engels",
+      "title": "Engels — Gebruikt de Engelse taal in rijke en betekenisvolle contexten",
+      "source_refs": [
+        "OB/NIEUW/ENGELS/34_34A",
+        "OB/NIEUW/ENGELS/34_34B",
+        "OB/NIEUW/ENGELS/34_34C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_ENGELS_34_34A-01",
+        "NODE-OB_NIEUW_ENGELS_34_34B-01",
+        "NODE-OB_NIEUW_ENGELS_34_34C-01"
+      ],
+      "end_goal": "De leerling gebruikt de Engelse taal in rijke en betekenisvolle contexten.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Moderne vreemde talen",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-ENGELS-35",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "ENGELS",
+      "subject": "Engels",
+      "title": "Engels — Communiceert in het Engels",
+      "source_refs": [
+        "OB/NIEUW/ENGELS/35_35A",
+        "OB/NIEUW/ENGELS/35_35B",
+        "OB/NIEUW/ENGELS/35_35C",
+        "OB/NIEUW/ENGELS/35_35D"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_ENGELS_35_35A-01",
+        "NODE-OB_NIEUW_ENGELS_35_35B-01",
+        "NODE-OB_NIEUW_ENGELS_35_35C-01",
+        "NODE-OB_NIEUW_ENGELS_35_35D-01"
+      ],
+      "end_goal": "De leerling communiceert in het Engels.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Moderne vreemde talen",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-ENGELS-36",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "ENGELS",
+      "subject": "Engels",
+      "title": "Engels — Ontwikkelt zich als taal- en cultuurbewuste gebruiker van de Engelse taal",
+      "source_refs": [
+        "OB/NIEUW/ENGELS/36_36A",
+        "OB/NIEUW/ENGELS/36_36B",
+        "OB/NIEUW/ENGELS/36_36C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_ENGELS_36_36A-01",
+        "NODE-OB_NIEUW_ENGELS_36_36B-01",
+        "NODE-OB_NIEUW_ENGELS_36_36C-01"
+      ],
+      "end_goal": "De leerling ontwikkelt zich als taal- en cultuurbewuste gebruiker van de Engelse taal.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Moderne vreemde talen",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-KUNST_EN_C-40",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "KUNST",
+      "subject": "Kunst en cultuur",
+      "title": "Kunst en cultuur — Ontwikkelt artistiek creatief vermogen",
+      "source_refs": [
+        "OB/NIEUW/KUNST/40_A",
+        "OB/NIEUW/KUNST/40_B",
+        "OB/NIEUW/KUNST/40_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_KUNST_40_A-01",
+        "NODE-OB_NIEUW_KUNST_40_B-01",
+        "NODE-OB_NIEUW_KUNST_40_C-01"
+      ],
+      "end_goal": "De leerling ontwikkelt artistiek creatief vermogen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Kunst en cultuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-KUNST_EN_C-41",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "KUNST",
+      "subject": "Kunst en cultuur",
+      "title": "Kunst en cultuur — Maakt kunstzinnige uitingen",
+      "source_refs": [
+        "OB/NIEUW/KUNST/41_A",
+        "OB/NIEUW/KUNST/41_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_KUNST_41_A-01",
+        "NODE-OB_NIEUW_KUNST_41_B-01"
+      ],
+      "end_goal": "De leerling maakt kunstzinnige uitingen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Kunst en cultuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-KUNST_EN_C-42",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "KUNST",
+      "subject": "Kunst en cultuur",
+      "title": "Kunst en cultuur — Maakt kunst en cultuur mee",
+      "source_refs": [
+        "OB/NIEUW/KUNST/42_A",
+        "OB/NIEUW/KUNST/42_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_KUNST_42_A-01",
+        "NODE-OB_NIEUW_KUNST_42_B-01"
+      ],
+      "end_goal": "De leerling maakt kunst en cultuur mee.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Kunst en cultuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_MA-24",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en maatschappij",
+      "title": "Mens en maatschappij — Onderzoekt vraagstukken over mens en samenleving",
+      "source_refs": [
+        "OB/NIEUW/MENSE/24_A",
+        "OB/NIEUW/MENSE/24_B",
+        "OB/NIEUW/MENSE/24_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_24_A-01",
+        "NODE-OB_NIEUW_MENSE_24_B-01",
+        "NODE-OB_NIEUW_MENSE_24_C-01"
+      ],
+      "end_goal": "De leerling onderzoekt vraagstukken over mens en samenleving",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en maatschappij",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_MA-25",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en maatschappij",
+      "title": "Mens en maatschappij — Onderzoekt geografische verschijnselen",
+      "source_refs": [
+        "OB/NIEUW/MENSE/25_A",
+        "OB/NIEUW/MENSE/25_B",
+        "OB/NIEUW/MENSE/25_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_25_A-01",
+        "NODE-OB_NIEUW_MENSE_25_B-01",
+        "NODE-OB_NIEUW_MENSE_25_C-01"
+      ],
+      "end_goal": "De leerling onderzoekt geografische verschijnselen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en maatschappij",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_MA-26",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en maatschappij",
+      "title": "Mens en maatschappij — Onderzoekt historische verschijnselen",
+      "source_refs": [
+        "OB/NIEUW/MENSE/26_A",
+        "OB/NIEUW/MENSE/26_B",
+        "OB/NIEUW/MENSE/26_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_26_A-01",
+        "NODE-OB_NIEUW_MENSE_26_B-01",
+        "NODE-OB_NIEUW_MENSE_26_C-01"
+      ],
+      "end_goal": "De leerling onderzoekt historische verschijnselen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en maatschappij",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_MA-27",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en maatschappij",
+      "title": "Mens en maatschappij — Onderzoekt economische verschijnselen",
+      "source_refs": [
+        "OB/NIEUW/MENSE/27_A",
+        "OB/NIEUW/MENSE/27_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_27_A-01",
+        "NODE-OB_NIEUW_MENSE_27_B-01"
+      ],
+      "end_goal": "De leerling onderzoekt economische verschijnselen",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en maatschappij",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_MA-28",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en maatschappij",
+      "title": "Mens en maatschappij — Onderzoekt hoe mensen met elkaar samenleven",
+      "source_refs": [
+        "OB/NIEUW/MENSE/28_A",
+        "OB/NIEUW/MENSE/28_B",
+        "OB/NIEUW/MENSE/28_C",
+        "OB/NIEUW/MENSE/28_D"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_28_A-01",
+        "NODE-OB_NIEUW_MENSE_28_B-01",
+        "NODE-OB_NIEUW_MENSE_28_C-01"
+      ],
+      "end_goal": "De leerling onderzoekt hoe mensen met elkaar samenleven.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en maatschappij",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_NA-29",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en natuur",
+      "title": "Mens en natuur — Verkent en verklaart de wereld vanuit natuurwetenschappelijk en technologisch perspectief",
+      "source_refs": [
+        "OB/NIEUW/MENSE/29_A",
+        "OB/NIEUW/MENSE/29_B",
+        "OB/NIEUW/MENSE/29_C",
+        "OB/NIEUW/MENSE/29_D",
+        "OB/NIEUW/MENSE/29_E"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_29_A-01",
+        "NODE-OB_NIEUW_MENSE_29_B-01",
+        "NODE-OB_NIEUW_MENSE_29_C-01",
+        "NODE-OB_NIEUW_MENSE_29_D-01",
+        "NODE-OB_NIEUW_MENSE_29_E-01"
+      ],
+      "end_goal": "De leerling verkent en verklaart de wereld vanuit natuurwetenschappelijk en technologisch perspectief.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en natuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_NA-30",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en natuur",
+      "title": "Mens en natuur — Inzicht in en experimenteert met natuurkundige verschijnselen en technische systemen",
+      "source_refs": [
+        "OB/NIEUW/MENSE/30_A",
+        "OB/NIEUW/MENSE/30_B",
+        "OB/NIEUW/MENSE/30_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_30_A-01",
+        "NODE-OB_NIEUW_MENSE_30_B-01",
+        "NODE-OB_NIEUW_MENSE_30_C-01"
+      ],
+      "end_goal": "De leerling toont inzicht in en experimenteert met natuurkundige verschijnselen en technische systemen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en natuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_NA-31",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en natuur",
+      "title": "Mens en natuur — Inzicht in en experimenteert met materie, processen en circulaire productie",
+      "source_refs": [
+        "OB/NIEUW/MENSE/31_A",
+        "OB/NIEUW/MENSE/31_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_31_A-01",
+        "NODE-OB_NIEUW_MENSE_31_B-01"
+      ],
+      "end_goal": "De leerling toont inzicht in en experimenteert met materie, processen en circulaire productie.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en natuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_NA-32",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en natuur",
+      "title": "Mens en natuur — Inzicht in organismen en hun gezondheid",
+      "source_refs": [
+        "OB/NIEUW/MENSE/32_A",
+        "OB/NIEUW/MENSE/32_B",
+        "OB/NIEUW/MENSE/32_C",
+        "OB/NIEUW/MENSE/32_D"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_32_A-01",
+        "NODE-OB_NIEUW_MENSE_32_B-01",
+        "NODE-OB_NIEUW_MENSE_32_C-01",
+        "NODE-OB_NIEUW_MENSE_32_D-01"
+      ],
+      "end_goal": "De leerling toont inzicht in organismen en hun gezondheid.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en natuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-MENS_EN_NA-33",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "MENSE",
+      "subject": "Mens en natuur",
+      "title": "Mens en natuur — Inzicht in en verkent systeem aarde",
+      "source_refs": [
+        "OB/NIEUW/MENSE/33_33C",
+        "OB/NIEUW/MENSE/33_A",
+        "OB/NIEUW/MENSE/33_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_MENSE_33_33C-01",
+        "NODE-OB_NIEUW_MENSE_33_A-01",
+        "NODE-OB_NIEUW_MENSE_33_B-01"
+      ],
+      "end_goal": "De leerling toont inzicht in en verkent systeem aarde.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en natuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-NEDERLANDS-9",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "NEDERL",
+      "subject": "Nederlands",
+      "title": "Nederlands — Inzicht in literatuur",
+      "source_refs": [
+        "OB/NIEUW/NEDERL/9_A",
+        "OB/NIEUW/NEDERL/9_B",
+        "OB/NIEUW/NEDERL/9_C"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_NEDERL_9_A-01",
+        "NODE-OB_NIEUW_NEDERL_9_B-01",
+        "NODE-OB_NIEUW_NEDERL_9_C-01"
+      ],
+      "end_goal": "De leerling toont inzicht in literatuur.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Nederlands",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-REKENEN_EN-10",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "REKENE",
+      "subject": "Rekenen en wiskunde",
+      "title": "Rekenen en wiskunde — Redeneren en rekenen met getallen, grootheden en vergelijkingen",
+      "source_refs": [
+        "OB/NIEUW/REKENE/10_A",
+        "OB/NIEUW/REKENE/10_A_1",
+        "OB/NIEUW/REKENE/10_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_REKENE_10_A-01",
+        "NODE-OB_NIEUW_REKENE_10_A_1-01",
+        "NODE-OB_NIEUW_REKENE_10_B-01"
+      ],
+      "end_goal": "De leerling redeneert en rekent met getallen, grootheden en vergelijkingen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-REKENEN_EN-11",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "REKENE",
+      "subject": "Rekenen en wiskunde",
+      "title": "Rekenen en wiskunde — Interpreteert data en kansen",
+      "source_refs": [
+        "OB/NIEUW/REKENE/11_A",
+        "OB/NIEUW/REKENE/11_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_REKENE_11_A-01",
+        "NODE-OB_NIEUW_REKENE_11_B-01"
+      ],
+      "end_goal": "De leerling interpreteert data en kansen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-REKENEN_EN-12",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "REKENE",
+      "subject": "Rekenen en wiskunde",
+      "title": "Rekenen en wiskunde — Inzicht in patronen en verbanden",
+      "source_refs": [
+        "OB/NIEUW/REKENE/12_A"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_REKENE_12_A-01"
+      ],
+      "end_goal": "De leerling toont inzicht in patronen en verbanden.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-REKENEN_EN-13",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "REKENE",
+      "subject": "Rekenen en wiskunde",
+      "title": "Rekenen en wiskunde — Toont inzicht bij meetkundig handelen",
+      "source_refs": [
+        "OB/NIEUW/REKENE/13_A"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_REKENE_13_A-01"
+      ],
+      "end_goal": "De leerling toont inzicht bij meetkundig handelen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-REKENEN_EN-14",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "REKENE",
+      "subject": "Rekenen en wiskunde",
+      "title": "Rekenen en wiskunde — Gebruikt wiskundige denk-werkwijzen",
+      "source_refs": [
+        "OB/NIEUW/REKENE/14_A",
+        "OB/NIEUW/REKENE/14_B",
+        "OB/NIEUW/REKENE/14_C",
+        "OB/NIEUW/REKENE/14_D"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_REKENE_14_A-01",
+        "NODE-OB_NIEUW_REKENE_14_B-01",
+        "NODE-OB_NIEUW_REKENE_14_C-01",
+        "NODE-OB_NIEUW_REKENE_14_D-01"
+      ],
+      "end_goal": "De leerling gebruikt wiskundige denk-werkwijzen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-REKENEN_EN-15",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "REKENE",
+      "subject": "Rekenen en wiskunde",
+      "title": "Rekenen en wiskunde — Gebruikt wiksunde taal en wiskundig gereedschap",
+      "source_refs": [
+        "OB/NIEUW/REKENE/15_A",
+        "OB/NIEUW/REKENE/15_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_REKENE_15_A-01",
+        "NODE-OB_NIEUW_REKENE_15_B-01"
+      ],
+      "end_goal": "De leerling gebruikt wiksunde taal en wiskundig gereedschap.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-NIEUW_OB-REKENEN_EN-17",
+      "curriculum_layer": "nieuw_ob",
+      "build": "OB",
+      "subject_code": "REKENE",
+      "subject": "Rekenen en wiskunde",
+      "title": "Rekenen en wiskunde — Past wiskunde toe in bekende en nieuwe situaties",
+      "source_refs": [
+        "OB/NIEUW/REKENE/17_A",
+        "OB/NIEUW/REKENE/17_B"
+      ],
+      "node_ids": [
+        "NODE-OB_NIEUW_REKENE_17_A-01"
+      ],
+      "end_goal": "De leerling past wiskunde toe in bekende en nieuwe situaties.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-NL-SCHRIJVEN-SPREKEN",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "NL",
+      "subject": "Nederlands",
+      "title": "Nederlands — mondeling en schriftelijk uitdrukken, overleg en discussie",
+      "source_refs": [
+        "OB/HUIDIG/NL/KD01",
+        "OB/HUIDIG/NL/KD02",
+        "OB/HUIDIG/NL/KD07",
+        "OB/HUIDIG/NL/KD06"
+      ],
+      "node_ids": [
+        "NODE-OB-NL-KD01-SPREKEN",
+        "NODE-OB-NL-KD01-SCHRIJVEN",
+        "NODE-OB-NL-KD02-SPELLING",
+        "NODE-OB-NL-KD02-GRAMMATICA",
+        "NODE-OB-NL-KD07-PRESENTEREN",
+        "NODE-OB-NL-KD06-OVERLEG",
+        "NODE-OB-NL-KD06-DISCUSSIE"
+      ],
+      "end_goal": "De leerling drukt zich mondeling en schriftelijk begrijpelijk uit, past taalconventies toe, presenteert en neemt constructief deel aan overleg en discussie.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Nederlands",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-NL-LEZEN-LUISTEREN",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "NL",
+      "subject": "Nederlands",
+      "title": "Nederlands — lezen, luisteren en woordenschat",
+      "source_refs": [
+        "OB/HUIDIG/NL/KD03",
+        "OB/HUIDIG/NL/KD04",
+        "OB/HUIDIG/NL/KD08"
+      ],
+      "node_ids": [
+        "NODE-OB-NL-KD03-WOORDVERWERVING",
+        "NODE-OB-NL-KD04-LEZEN",
+        "NODE-OB-NL-KD04-LUISTEREN",
+        "NODE-OB-NL-KD08-FICTIE",
+        "NODE-OB-NL-KD08-NONFICTIE"
+      ],
+      "end_goal": "De leerling gebruikt strategieën bij lezen en luisteren, bouwt woordenschat uit en onderscheidt fictie van non-fictie.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Nederlands",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-NL-BRONNEN-INFO",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "NL",
+      "subject": "Nederlands",
+      "title": "Nederlands — informatie zoeken, beoordelen en ordenen",
+      "source_refs": [
+        "OB/HUIDIG/NL/KD05"
+      ],
+      "node_ids": [
+        "NODE-OB-NL-KD05-ZOEKEN",
+        "NODE-OB-NL-KD05-BEOORDELEN"
+      ],
+      "end_goal": "De leerling zoekt gericht informatie in digitale en schriftelijke bronnen, beoordeelt die op betrouwbaarheid en ordent de gevonden informatie.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Nederlands",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-NL-REFLECTIE",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "NL",
+      "subject": "Nederlands",
+      "title": "Nederlands — planmatig werken en reflecteren",
+      "source_refs": [
+        "OB/HUIDIG/NL/KD09",
+        "OB/HUIDIG/NL/KD10"
+      ],
+      "node_ids": [
+        "NODE-OB-NL-KD09-PLANMATIG",
+        "NODE-OB-NL-KD10-REFLECTIE"
+      ],
+      "end_goal": "De leerling pakt taalactiviteiten planmatig aan en reflecteert op het eigen taalgebruik om zich verder te ontwikkelen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Nederlands",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-EN-RECEPTIEF",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "EN",
+      "subject": "Engels",
+      "title": "Engels — begrijpen en lezen",
+      "source_refs": [
+        "OB/HUIDIG/EN/KD11",
+        "OB/HUIDIG/EN/KD12",
+        "OB/HUIDIG/EN/KD13",
+        "OB/HUIDIG/EN/KD14"
+      ],
+      "node_ids": [
+        "NODE-OB-EN-KD11-LUISTEREN",
+        "NODE-OB-EN-KD12-WOORDVERWERVING",
+        "NODE-OB-EN-KD13-LEZEN",
+        "NODE-OB-EN-KD14-BRONNEN"
+      ],
+      "end_goal": "De leerling begrijpt Engelstalige gesproken en geschreven teksten, bouwt woordenschat uit en beoordeelt Engelstalige bronnen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Moderne vreemde talen",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-EN-PRODUCTIEF",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "EN",
+      "subject": "Engels",
+      "title": "Engels — spreken, schrijven, digitaal contact en taalbewustzijn",
+      "source_refs": [
+        "OB/HUIDIG/EN/KD15",
+        "OB/HUIDIG/EN/KD16",
+        "OB/HUIDIG/EN/KD17",
+        "OB/HUIDIG/EN/KD18"
+      ],
+      "node_ids": [
+        "NODE-OB-EN-KD15-INFORMEEL",
+        "NODE-OB-EN-KD16-TRANSACTIONEEL",
+        "NODE-OB-EN-KD17-DIGITAAL",
+        "NODE-OB-EN-KD18-WERELDTAAL"
+      ],
+      "end_goal": "De leerling voert informele en transactionele gesprekken in het Engels, onderhoudt digitaal Engelstalig contact en reflecteert op de rol van Engels als wereldtaal.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Moderne vreemde talen",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-WI-TAAL-REDENEREN",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "WI",
+      "subject": "Rekenen en wiskunde",
+      "title": "Wiskunde — taal, redeneren en praktijk",
+      "source_refs": [
+        "OB/HUIDIG/WI/KD19",
+        "OB/HUIDIG/WI/KD20",
+        "OB/HUIDIG/WI/KD21"
+      ],
+      "node_ids": [
+        "NODE-OB-WI-KD19-WISKUNDETAAL",
+        "NODE-OB-WI-KD20-PRAKTIJK",
+        "NODE-OB-WI-KD21-REDENEREN"
+      ],
+      "end_goal": "De leerling gebruikt wiskundetaal correct, past wiskunde toe in praktische situaties en bouwt wiskundige argumentaties op.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-WI-GETALLEN",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "WI",
+      "subject": "Rekenen en wiskunde",
+      "title": "Wiskunde — getallen, meten en schatten",
+      "source_refs": [
+        "OB/HUIDIG/WI/KD22",
+        "OB/HUIDIG/WI/KD23",
+        "OB/HUIDIG/WI/KD24"
+      ],
+      "node_ids": [
+        "NODE-OB-WI-KD22-BREUKEN",
+        "NODE-OB-WI-KD22-NEGATIEF",
+        "NODE-OB-WI-KD23-SCHATTEN",
+        "NODE-OB-WI-KD24-METEN"
+      ],
+      "end_goal": "De leerling doortziet de samenhang van getallen, rekent exact en schattend en meet correct met metrieke eenheden.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-WI-VERBANDEN-MEETKUNDE",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "WI",
+      "subject": "Rekenen en wiskunde",
+      "title": "Wiskunde — verbanden, grafieken, formules en meetkunde",
+      "source_refs": [
+        "OB/HUIDIG/WI/KD25",
+        "OB/HUIDIG/WI/KD26"
+      ],
+      "node_ids": [
+        "NODE-OB-WI-KD25-REPRESENTEREN",
+        "NODE-OB-WI-KD25-FORMALISEREN",
+        "NODE-OB-WI-KD26-2D",
+        "NODE-OB-WI-KD26-3D"
+      ],
+      "end_goal": "De leerling geeft verbanden weer in tabellen, grafieken en formules, en berekent eigenschappen van twee- en driedimensionale vormen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-MN-ONDERZOEK",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "MN",
+      "subject": "Mens en natuur",
+      "title": "Mens en natuur — onderzoeken en modelleren",
+      "source_refs": [
+        "OB/HUIDIG/MN/KD28",
+        "OB/HUIDIG/MN/KD31",
+        "OB/HUIDIG/MN/KD32"
+      ],
+      "node_ids": [
+        "NODE-OB-MN-KD28-VRAAG",
+        "NODE-OB-MN-KD28-UITVOEREN",
+        "NODE-OB-MN-KD31-PROCESSEN",
+        "NODE-OB-MN-KD32-MODELLEN"
+      ],
+      "end_goal": "De leerling kan onderzoek opzetten en uitvoeren, processen beschrijven via praktisch werk en werkt met wetenschappelijke modellen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en natuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-MN-NATUUR-LEVEN",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "MN",
+      "subject": "Mens en natuur",
+      "title": "Mens en natuur — leven, ecosystemen en techniek",
+      "source_refs": [
+        "OB/HUIDIG/MN/KD29",
+        "OB/HUIDIG/MN/KD30",
+        "OB/HUIDIG/MN/KD33"
+      ],
+      "node_ids": [
+        "NODE-OB-MN-KD29-BEGRIPPEN",
+        "NODE-OB-MN-KD30-ECOSYSTEEM",
+        "NODE-OB-MN-KD30-MILIEU",
+        "NODE-OB-MN-KD33-ANALYSEREN",
+        "NODE-OB-MN-KD33-ONTWERPEN"
+      ],
+      "end_goal": "De leerling begrijpt sleutelbegrippen uit de natuur- en levenswetenschappen, analyseert ecosystemen en werkt met technische systemen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en natuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-MN-MENS-GEZONDHEID",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "MN",
+      "subject": "Mens en natuur",
+      "title": "Mens en natuur — lichaam, gezondheid en veiligheid",
+      "source_refs": [
+        "OB/HUIDIG/MN/KD34",
+        "OB/HUIDIG/MN/KD35"
+      ],
+      "node_ids": [
+        "NODE-OB-MN-KD34-LICHAAM",
+        "NODE-OB-MN-KD34-GEZONDHEID",
+        "NODE-OB-MN-KD35-VEILIGHEID"
+      ],
+      "end_goal": "De leerling begrijpt de bouw en werking van het menselijk lichaam, analyseert gezondheid en leefstijl en handelt veilig en zorgzaam.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en natuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-MM-GESCHIEDENIS",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "MM",
+      "subject": "Mens en maatschappij",
+      "title": "Mens en maatschappij — geschiedenis en bronnen",
+      "source_refs": [
+        "OB/HUIDIG/MM/KD37",
+        "OB/HUIDIG/MM/KD40"
+      ],
+      "node_ids": [
+        "NODE-OB-MM-KD37-PLAATSEN",
+        "NODE-OB-MM-KD37-PERIODISERING",
+        "NODE-OB-MM-KD40-BRONNEN"
+      ],
+      "end_goal": "De leerling gebruikt het tijdvakkenkader om historische gebeurtenissen te plaatsen en analyseert historische bronnen kritisch.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en maatschappij",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-MM-AARDRIJKSKUNDE",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "MM",
+      "subject": "Mens en maatschappij",
+      "title": "Mens en maatschappij — geografie en mondiale processen",
+      "source_refs": [
+        "OB/HUIDIG/MM/KD38",
+        "OB/HUIDIG/MM/KD41",
+        "OB/HUIDIG/MM/KD42",
+        "OB/HUIDIG/MM/KD46"
+      ],
+      "node_ids": [
+        "NODE-OB-MM-KD38-GEOGRAFIE",
+        "NODE-OB-MM-KD41-KAARTEN",
+        "NODE-OB-MM-KD42-OMGEVING",
+        "NODE-OB-MM-KD46-ARMENRIJK"
+      ],
+      "end_goal": "De leerling bouwt geografische kennis op, leest kaarten, herkent mondiale processen in de eigen omgeving en analyseert mondiale ongelijkheid.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en maatschappij",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-MM-BURGERSCHAP",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "MM",
+      "subject": "Mens en maatschappij",
+      "title": "Mens en maatschappij — burgerschap, politiek en samenleving",
+      "source_refs": [
+        "OB/HUIDIG/MM/KD36",
+        "OB/HUIDIG/MM/KD39",
+        "OB/HUIDIG/MM/KD43",
+        "OB/HUIDIG/MM/KD44",
+        "OB/HUIDIG/MM/KD45",
+        "OB/HUIDIG/MM/KD47"
+      ],
+      "node_ids": [
+        "NODE-OB-MM-KD36-MENINGVORMING",
+        "NODE-OB-MM-KD39-ONDERZOEK",
+        "NODE-OB-MM-KD43-CULTUUR",
+        "NODE-OB-MM-KD44-POLITIEK",
+        "NODE-OB-MM-KD45-EUROPA",
+        "NODE-OB-MM-KD47-CONFLICT"
+      ],
+      "end_goal": "De leerling neemt beargumenteerde standpunten in over maatschappelijke kwesties, begrijpt het democratische bestel en Europese samenwerking, kan maatschappelijk onderzoek doen en analyseert internationale conflicten vanuit mensenrechtenperspectief.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Mens en maatschappij",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-KK-MAKEN-PRESENTEREN",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "KK",
+      "subject": "Kunst en cultuur",
+      "title": "Kunst en cultuur — maken, presenteren en reflecteren",
+      "source_refs": [
+        "OB/HUIDIG/KK/KD48",
+        "OB/HUIDIG/KK/KD49",
+        "OB/HUIDIG/KK/KD52"
+      ],
+      "node_ids": [
+        "NODE-OB-KK-KD48-MAKEN",
+        "NODE-OB-KK-KD49-PRESENTEREN",
+        "NODE-OB-KK-KD52-PEERFEEDBACK",
+        "NODE-OB-KK-KD52-ZELFREFLECTIE"
+      ],
+      "end_goal": "De leerling maakt kunstzinnig werk met bewuste keuzes, presenteert het voor publiek en reflecteert op eigen en andermans werk.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Kunst en cultuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-KK-BESCHOUWEN",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "KK",
+      "subject": "Kunst en cultuur",
+      "title": "Kunst en cultuur — beschouwen en verslag doen",
+      "source_refs": [
+        "OB/HUIDIG/KK/KD50",
+        "OB/HUIDIG/KK/KD51"
+      ],
+      "node_ids": [
+        "NODE-OB-KK-KD50-BESCHOUWEN",
+        "NODE-OB-KK-KD51-VERSLAG"
+      ],
+      "end_goal": "De leerling beschouwt en interpreteert kunst met achtergrondkennis en doet verslag van kunstzinnige ervaringen.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Kunst en cultuur",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-BS-LEREN-BEWEGEN",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "BS",
+      "subject": "Bewegen en sport",
+      "title": "Bewegen en sport — leren bewegen en principes toepassen",
+      "source_refs": [
+        "OB/HUIDIG/BS/KD53",
+        "OB/HUIDIG/BS/KD54",
+        "OB/HUIDIG/BS/KD55"
+      ],
+      "node_ids": [
+        "NODE-OB-BS-KD53-ORIENTEREN",
+        "NODE-OB-BS-KD54-LEREN",
+        "NODE-OB-BS-KD55-PRINCIPES"
+      ],
+      "end_goal": "De leerling oriënteert zich op bewegingsactiviteiten, leert nieuwe technieken aan en past bewegingsprincipes bewust toe.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Bewegen en sport",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-BS-SOCIAAL-GEZOND",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "BS",
+      "subject": "Bewegen en sport",
+      "title": "Bewegen en sport — sportiviteit, organiseren en gezond bewegen",
+      "source_refs": [
+        "OB/HUIDIG/BS/KD56",
+        "OB/HUIDIG/BS/KD57",
+        "OB/HUIDIG/BS/KD58"
+      ],
+      "node_ids": [
+        "NODE-OB-BS-KD56-SPORTIVITEIT",
+        "NODE-OB-BS-KD57-ORGANISEREN",
+        "NODE-OB-BS-KD58-INZICHT",
+        "NODE-OB-BS-KD58-PLAN"
+      ],
+      "end_goal": "De leerling gedraagt zich sportief, regelt bewegingsactiviteiten en ziet de waarde in van een actieve leefstijl.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Bewegen en sport",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    },
+    {
+      "id": "PATH-OB-WI-STATISTIEK",
+      "curriculum_layer": "huidig_ob",
+      "build": "OB",
+      "subject_code": "WI",
+      "subject": "Rekenen en wiskunde",
+      "title": "Wiskunde — gegevens ordenen, visualiseren en analyseren",
+      "source_refs": [
+        "OB/HUIDIG/WI/KD27"
+      ],
+      "node_ids": [
+        "NODE-OB-WI-KD27-ORDENEN",
+        "NODE-OB-WI-KD27-VISUALISEREN"
+      ],
+      "end_goal": "De leerling verzamelt en ordent gegevens, berekent statistische maten en visualiseert data in passende diagrammen waaruit een onderbouwde conclusie wordt getrokken.",
+      "level_scope": [
+        "vmbo",
+        "havo",
+        "vwo"
+      ],
+      "learning_area": "Rekenen en wiskunde",
+      "is_havo_vwo_extension": false,
+      "legal_bundle": "vo-onderbouw-2025-hoofdbundel"
+    }
+  ],
+  "relations": [
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_BEWEGE_43_A-01",
+      "to": "NODE-OB_NIEUW_BEWEGE_43_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_BEWEGE_43_B-01",
+      "to": "NODE-OB_NIEUW_BEWEGE_43_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_BEWEGE_44_A-01",
+      "to": "NODE-OB_NIEUW_BEWEGE_44_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_BEWEGE_45_A-01",
+      "to": "NODE-OB_NIEUW_BEWEGE_45_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_BURGER_19_A-01",
+      "to": "NODE-OB_NIEUW_BURGER_19_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_BURGER_20_A-01",
+      "to": "NODE-OB_NIEUW_BURGER_20_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DIGITA_21_A-01",
+      "to": "NODE-OB_NIEUW_DIGITA_21_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DIGITA_21_B-01",
+      "to": "NODE-OB_NIEUW_DIGITA_21_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DIGITA_21_C-01",
+      "to": "NODE-OB_NIEUW_DIGITA_21_D-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DIGITA_22_A-01",
+      "to": "NODE-OB_NIEUW_DIGITA_22_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DIGITA_23_A-01",
+      "to": "NODE-OB_NIEUW_DIGITA_23_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DIGITA_23_B-01",
+      "to": "NODE-OB_NIEUW_DIGITA_23_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DUITS_37_A-01",
+      "to": "NODE-OB_NIEUW_DUITS_37_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DUITS_37_B-01",
+      "to": "NODE-OB_NIEUW_DUITS_37_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DUITS_38_A-01",
+      "to": "NODE-OB_NIEUW_DUITS_38_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DUITS_38_B-01",
+      "to": "NODE-OB_NIEUW_DUITS_38_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DUITS_38_C-01",
+      "to": "NODE-OB_NIEUW_DUITS_38_D-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DUITS_39_A-01",
+      "to": "NODE-OB_NIEUW_DUITS_39_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_DUITS_39_B-01",
+      "to": "NODE-OB_NIEUW_DUITS_39_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_ENGELS_34_34A-01",
+      "to": "NODE-OB_NIEUW_ENGELS_34_34B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_ENGELS_34_34B-01",
+      "to": "NODE-OB_NIEUW_ENGELS_34_34C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_ENGELS_35_35A-01",
+      "to": "NODE-OB_NIEUW_ENGELS_35_35B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_ENGELS_35_35B-01",
+      "to": "NODE-OB_NIEUW_ENGELS_35_35C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_ENGELS_35_35C-01",
+      "to": "NODE-OB_NIEUW_ENGELS_35_35D-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_ENGELS_36_36A-01",
+      "to": "NODE-OB_NIEUW_ENGELS_36_36B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_ENGELS_36_36B-01",
+      "to": "NODE-OB_NIEUW_ENGELS_36_36C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_KUNST_40_A-01",
+      "to": "NODE-OB_NIEUW_KUNST_40_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_KUNST_40_B-01",
+      "to": "NODE-OB_NIEUW_KUNST_40_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_KUNST_41_A-01",
+      "to": "NODE-OB_NIEUW_KUNST_41_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_KUNST_42_A-01",
+      "to": "NODE-OB_NIEUW_KUNST_42_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_24_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_24_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_24_B-01",
+      "to": "NODE-OB_NIEUW_MENSE_24_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_25_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_25_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_25_B-01",
+      "to": "NODE-OB_NIEUW_MENSE_25_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_26_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_26_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_26_B-01",
+      "to": "NODE-OB_NIEUW_MENSE_26_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_27_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_27_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_28_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_28_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_28_B-01",
+      "to": "NODE-OB_NIEUW_MENSE_28_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_29_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_29_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_29_B-01",
+      "to": "NODE-OB_NIEUW_MENSE_29_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_29_C-01",
+      "to": "NODE-OB_NIEUW_MENSE_29_D-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_29_D-01",
+      "to": "NODE-OB_NIEUW_MENSE_29_E-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_30_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_30_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_30_B-01",
+      "to": "NODE-OB_NIEUW_MENSE_30_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_31_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_31_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_32_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_32_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_32_B-01",
+      "to": "NODE-OB_NIEUW_MENSE_32_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_32_C-01",
+      "to": "NODE-OB_NIEUW_MENSE_32_D-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_33_33C-01",
+      "to": "NODE-OB_NIEUW_MENSE_33_A-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_MENSE_33_A-01",
+      "to": "NODE-OB_NIEUW_MENSE_33_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_NEDERL_9_A-01",
+      "to": "NODE-OB_NIEUW_NEDERL_9_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_NEDERL_9_B-01",
+      "to": "NODE-OB_NIEUW_NEDERL_9_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_REKENE_10_A-01",
+      "to": "NODE-OB_NIEUW_REKENE_10_A_1-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_REKENE_10_A_1-01",
+      "to": "NODE-OB_NIEUW_REKENE_10_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_REKENE_11_A-01",
+      "to": "NODE-OB_NIEUW_REKENE_11_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_REKENE_14_A-01",
+      "to": "NODE-OB_NIEUW_REKENE_14_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_REKENE_14_B-01",
+      "to": "NODE-OB_NIEUW_REKENE_14_C-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_REKENE_14_C-01",
+      "to": "NODE-OB_NIEUW_REKENE_14_D-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB_NIEUW_REKENE_15_A-01",
+      "to": "NODE-OB_NIEUW_REKENE_15_B-01"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD01-SPREKEN",
+      "to": "NODE-OB-NL-KD01-SCHRIJVEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD01-SCHRIJVEN",
+      "to": "NODE-OB-NL-KD02-SPELLING"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD02-SPELLING",
+      "to": "NODE-OB-NL-KD02-GRAMMATICA"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD02-GRAMMATICA",
+      "to": "NODE-OB-NL-KD07-PRESENTEREN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD03-WOORDVERWERVING",
+      "to": "NODE-OB-NL-KD04-LEZEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD04-LEZEN",
+      "to": "NODE-OB-NL-KD04-LUISTEREN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD04-LUISTEREN",
+      "to": "NODE-OB-NL-KD08-FICTIE"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD08-FICTIE",
+      "to": "NODE-OB-NL-KD08-NONFICTIE"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD05-ZOEKEN",
+      "to": "NODE-OB-NL-KD05-BEOORDELEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD09-PLANMATIG",
+      "to": "NODE-OB-NL-KD10-REFLECTIE"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-EN-KD11-LUISTEREN",
+      "to": "NODE-OB-EN-KD12-WOORDVERWERVING"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-EN-KD12-WOORDVERWERVING",
+      "to": "NODE-OB-EN-KD13-LEZEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-EN-KD13-LEZEN",
+      "to": "NODE-OB-EN-KD14-BRONNEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-EN-KD15-INFORMEEL",
+      "to": "NODE-OB-EN-KD16-TRANSACTIONEEL"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-EN-KD16-TRANSACTIONEEL",
+      "to": "NODE-OB-EN-KD17-DIGITAAL"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-EN-KD17-DIGITAAL",
+      "to": "NODE-OB-EN-KD18-WERELDTAAL"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD19-WISKUNDETAAL",
+      "to": "NODE-OB-WI-KD20-PRAKTIJK"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD20-PRAKTIJK",
+      "to": "NODE-OB-WI-KD21-REDENEREN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD22-BREUKEN",
+      "to": "NODE-OB-WI-KD22-NEGATIEF"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD22-NEGATIEF",
+      "to": "NODE-OB-WI-KD23-SCHATTEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD23-SCHATTEN",
+      "to": "NODE-OB-WI-KD24-METEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD25-REPRESENTEREN",
+      "to": "NODE-OB-WI-KD25-FORMALISEREN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD25-FORMALISEREN",
+      "to": "NODE-OB-WI-KD26-2D"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD26-2D",
+      "to": "NODE-OB-WI-KD26-3D"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MN-KD28-VRAAG",
+      "to": "NODE-OB-MN-KD28-UITVOEREN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MN-KD28-UITVOEREN",
+      "to": "NODE-OB-MN-KD31-PROCESSEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MN-KD31-PROCESSEN",
+      "to": "NODE-OB-MN-KD32-MODELLEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MN-KD29-BEGRIPPEN",
+      "to": "NODE-OB-MN-KD30-ECOSYSTEEM"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MN-KD30-ECOSYSTEEM",
+      "to": "NODE-OB-MN-KD30-MILIEU"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MN-KD34-LICHAAM",
+      "to": "NODE-OB-MN-KD34-GEZONDHEID"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MN-KD34-GEZONDHEID",
+      "to": "NODE-OB-MN-KD35-VEILIGHEID"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MM-KD38-GEOGRAFIE",
+      "to": "NODE-OB-MM-KD41-KAARTEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MM-KD41-KAARTEN",
+      "to": "NODE-OB-MM-KD42-OMGEVING"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MM-KD42-OMGEVING",
+      "to": "NODE-OB-MM-KD46-ARMENRIJK"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MM-KD36-MENINGVORMING",
+      "to": "NODE-OB-MM-KD39-ONDERZOEK"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MM-KD39-ONDERZOEK",
+      "to": "NODE-OB-MM-KD43-CULTUUR"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MM-KD43-CULTUUR",
+      "to": "NODE-OB-MM-KD44-POLITIEK"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MM-KD44-POLITIEK",
+      "to": "NODE-OB-MM-KD45-EUROPA"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-KK-KD48-MAKEN",
+      "to": "NODE-OB-KK-KD49-PRESENTEREN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-KK-KD50-BESCHOUWEN",
+      "to": "NODE-OB-KK-KD51-VERSLAG"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-BS-KD53-ORIENTEREN",
+      "to": "NODE-OB-BS-KD54-LEREN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-BS-KD54-LEREN",
+      "to": "NODE-OB-BS-KD55-PRINCIPES"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-BS-KD56-SPORTIVITEIT",
+      "to": "NODE-OB-BS-KD57-ORGANISEREN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-NL-KD06-OVERLEG",
+      "to": "NODE-OB-NL-KD06-DISCUSSIE"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MM-KD37-PLAATSEN",
+      "to": "NODE-OB-MM-KD37-PERIODISERING"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-MN-KD33-ANALYSEREN",
+      "to": "NODE-OB-MN-KD33-ONTWERPEN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-KK-KD52-PEERFEEDBACK",
+      "to": "NODE-OB-KK-KD52-ZELFREFLECTIE"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-BS-KD58-INZICHT",
+      "to": "NODE-OB-BS-KD58-PLAN"
+    },
+    {
+      "type": "precedes",
+      "from": "NODE-OB-WI-KD27-ORDENEN",
+      "to": "NODE-OB-WI-KD27-VISUALISEREN"
+    }
+  ]
+}

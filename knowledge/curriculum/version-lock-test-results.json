@@ -1,0 +1,72 @@
+{
+  "passed": 14,
+  "total": 14,
+  "tests": [
+    {
+      "name": "locked inputs match",
+      "passed": true
+    },
+    {
+      "name": "matching version does not approve reuse",
+      "passed": true
+    },
+    {
+      "name": "baseline text drift",
+      "passed": true
+    },
+    {
+      "name": "baseline revision drift",
+      "passed": true
+    },
+    {
+      "name": "revised clause drift with same letter",
+      "passed": true
+    },
+    {
+      "name": "revised actor drift",
+      "passed": true
+    },
+    {
+      "name": "revised school scope drift",
+      "passed": true
+    },
+    {
+      "name": "havo-vwo addition drift",
+      "passed": true
+    },
+    {
+      "name": "unmapped target drift",
+      "passed": true
+    },
+    {
+      "name": "transition date drift",
+      "passed": true
+    },
+    {
+      "name": "relation rationale drift",
+      "passed": true
+    },
+    {
+      "name": "assessment drift",
+      "passed": true
+    },
+    {
+      "name": "premature reuse status",
+      "passed": true
+    },
+    {
+      "name": "absent lock fails closed",
+      "passed": true
+    }
+  ],
+  "scope": "Exacte vergelijking van de relevante broninhoud, context, relaties en toepassingsregels; geen inhoudelijke goedkeuring.",
+  "date": "2026-11-30",
+  "input_blobs": {
+    "goals-baseline-2006.json": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
+    "goals-revised-2026.json": "88a48c28a458a8424c929332166eb3784f32b503",
+    "crosswalk-2006-2026.json": "292084c7cad086b4ba444051ad9506e4b4f22c89",
+    "applicability-contract.json": "04a5318b0146f41d9a81b14dc883875efe999b3e"
+  },
+  "execution": "Functies uitgevoerd in de connectoromgeving tegen teruggelezen data; Node CLI en extra Git-blobcontrole van CLI nog niet afzonderlijk uitgevoerd.",
+  "status": "pass"
+}

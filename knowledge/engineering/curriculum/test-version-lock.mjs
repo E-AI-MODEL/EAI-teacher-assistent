@@ -1,0 +1,13 @@
+import {readFileSync} from "node:fs";
+import {createHash} from "node:crypto";
+import {runVersionTests,checkVersionLock} from "./version-lock.mjs";
+const dir=new URL("../../curriculum/",import.meta.url);
+const bytes=name=>readFileSync(new URL(name,dir));
+const load=name=>JSON.parse(bytes(name).toString("utf8"));
+const lock=load("crosswalk-version-lock.json");
+const data={old:load("goals-baseline-2006.json"),neu:load("goals-revised-2026.json"),crosswalk:load("crosswalk-2006-2026.json"),contract:load("applicability-contract.json")};
+const gitBlobHash=b=>createHash("sha1").update(Buffer.from("blob "+b.length+"\0")).update(b).digest("hex");
+const blob_mismatches=Object.entries(lock.source_blobs).filter(([name,sha])=>gitBlobHash(bytes(name))!==sha).map(([name])=>name);
+const r=runVersionTests(data,lock);
+console.log(JSON.stringify({...r,blob_mismatches,lock:checkVersionLock(data,lock)},null,2));
+if(r.passed!==r.total||blob_mismatches.length)process.exitCode=1;
