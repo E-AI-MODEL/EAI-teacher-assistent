@@ -16,7 +16,7 @@ Onafhankelijk onderzoeks- en ontwikkelproject voor het voortgezet onderwijs. Het
 
 Een digitale assistent heeft meer nodig dan een vraag en een correct antwoord. Bij een rekenfout kan de verklaring bijvoorbeeld liggen in een verkeerd gekozen referentiehoeveelheid, maar ook in het lezen of rekenen. Dat verschil bepaalt welke vervolgvraag of ondersteuning passend is. Het framework maakt het mogelijk deze kennis, handelingen, doelen, taken en mogelijke reacties afzonderlijk vast te leggen en met elkaar te verbinden.
 
-De [uitgewerkte voorbeelden](knowledge/candidates/production-pilot-002/README.md) bevatten twee afgebakende bundels over breuken, procenten en verhoudingen, en doelgericht schrijven. Samen omvatten ze 93 nieuwe kandidaat-records en 109 relaties. De eerdere algemene proef bevat tien records. Alle gegevens zijn terug te voeren op hun broncontext en ontwerpafbakening.
+De [uitgewerkte voorbeelden](knowledge/candidates/production-pilot-002/README.md) bevatten twee afgebakende bundels over breuken, procenten en verhoudingen, en doelgericht schrijven. Samen omvatten ze 93 kandidaat-records en 109 relaties. De [eerste vakinhoudelijke proef](knowledge/candidates/production-001/README.md) bevat 61 records, waaronder bronverwerking bij schrijven. De algemene didactische proef bevat tien records. De twee vakinhoudelijke proeven overlappen deels; de [vergelijking](knowledge/candidates/COMPARISON.md) houdt die overlap zichtbaar. Alle gegevens zijn terug te voeren op hun broncontext en ontwerpafbakening.
 
 ## Stand van zaken
 
