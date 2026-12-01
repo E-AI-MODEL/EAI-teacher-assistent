@@ -1,0 +1,213 @@
+{
+  "version": "1.0-candidate",
+  "as_of": "2026-12-01",
+  "base_commit": "f9f722f40fbd6c6b16b829a289cadaa2f40ece55",
+  "status": "historical_reconstruction_and_reference_candidates_not_reviewed",
+  "source_evidence": [
+    {
+      "kind": "historical_source",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-source.json",
+      "blob_sha": "bc4366d3a26de1acd784c317c005576db5f2eac3",
+      "selector": "/items",
+      "count": 174,
+      "claim": "Bewaarde bronlaag; historische juridische status niet automatisch actueel."
+    },
+    {
+      "kind": "historical_path",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-paths.json",
+      "blob_sha": "f2797647baf8ad80a9c65d0faacdc5c16d806a06",
+      "counts": {
+        "paths": 55,
+        "relations": 109
+      },
+      "claim": "Bewaarde padbundels en relatievoorstellen, geen bewezen vereisten."
+    },
+    {
+      "kind": "historical_node",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+      "selector": "/nodes",
+      "count": 170,
+      "claim": "Metadata beschrijft semantische verrijking huidig_ob en afleiding uit FoUitwerking/FoIllustratie voor nieuw_ob. Productieprompt niet gevonden."
+    },
+    {
+      "kind": "historical_implementation_plan",
+      "repository": "E-AI-MODEL/eaihub",
+      "ref": "026808388fe47b5a89eef17b34cc676ab275730b",
+      "path": ".lovable/pva-ob-nieuw-pilot-core.md",
+      "blob_sha": "46b8137192286e80e7ac43067433f6f80eb688c5",
+      "claim": "Source/nodes/paths gescheiden van runtime en SSOT."
+    },
+    {
+      "kind": "historical_loader",
+      "repository": "E-AI-MODEL/eaihub",
+      "ref": "026808388fe47b5a89eef17b34cc676ab275730b",
+      "path": "src/data/curriculumLoader.ts",
+      "blob_sha": "b10a845a14ed1f6fd727392b10b7713e90e22f0c",
+      "claim": "Mapt bestaande nodevelden; geen productie van leerknopen."
+    },
+    {
+      "kind": "lesson_prep_prompt",
+      "repository": "E-AI-MODEL/eai-classroom",
+      "ref": "dbb9adf2bdf5605c98f1c7e079a4d4fa2411e4c1",
+      "path": "supabase/functions/lesson-prep-ai/index.ts",
+      "blob_sha": "424bb721628d387e6a6c61edd1c6e4a4b6ca669b",
+      "selector": "SYSTEM_PROMPT, userPrompt, generate_lesson_prep",
+      "claim": "Gestructureerd lesconcept uit doelcontext, bestaande microstappen en misconcepties; toen SSOT16.2. Geen bewijs van uitvoering/kwaliteit of oorspronkelijke nodegeneratie."
+    },
+    {
+      "kind": "lesson_prep_caller",
+      "repository": "E-AI-MODEL/eai-classroom",
+      "ref": "dbb9adf2bdf5605c98f1c7e079a4d4fa2411e4c1",
+      "path": "src/components/classroom/SessionSetupForm.tsx",
+      "blob_sha": "653bce586f9bfdd19bba5e7ac04a79efd90e7d91",
+      "selector": "regels 99–124",
+      "claim": "Eerste tien microstappen/misconcepties per vak, eerste pad als fallback; niet noodzakelijk doelgebonden."
+    },
+    {
+      "kind": "lesson_prep_versioning_plan",
+      "repository": "E-AI-MODEL/eai-classroom",
+      "ref": "dbb9adf2bdf5605c98f1c7e079a4d4fa2411e4c1",
+      "path": ".lovable/plan/lesvoorbereiding-invoer-concept-startmoment-en-wijzigingen-t-2026-09-17.md",
+      "blob_sha": "9e531a98f25413265aa31d4e2e7069c9a20586e5",
+      "claim": "Concept, docentbewerking, startversie, werkversie en deterministische opschoning onderscheiden."
+    }
+  ],
+  "historical_counts": {
+    "method": "Som van arraylengtes per curriculum_layer in teruggelezen nodes; geen inhoudelijke kwaliteitsbeoordeling.",
+    "huidig_ob": {
+      "nodes": 75,
+      "microsteps": 303,
+      "misconceptions": 226,
+      "prerequisite_ids": 57,
+      "mastery_can_demonstrate": 213,
+      "illustrations": 225,
+      "empty_misconception_arrays": 0,
+      "empty_prerequisite_arrays": 22
+    },
+    "nieuw_ob": {
+      "nodes": 95,
+      "microsteps": 484,
+      "misconceptions": 0,
+      "prerequisite_ids": 0,
+      "mastery_can_demonstrate": 95,
+      "illustrations": 373,
+      "empty_misconception_arrays": 95,
+      "empty_prerequisite_arrays": 95
+    }
+  },
+  "reference_candidates": [
+    {
+      "id": "REF-WI-01",
+      "status": "candidate_not_reviewed",
+      "focus": "Breuken, decimalen, procenten en verhoudingen",
+      "source": {
+        "path": "knowledge/curriculum/goals-baseline-2006.json",
+        "selector": "/records/21",
+        "id": "NLVO-KD2006-22"
+      },
+      "historical": {
+        "selector": "/nodes/120",
+        "id": "NODE-OB-WI-KD22-BREUKEN"
+      },
+      "compare_current": {
+        "path": "knowledge/curriculum/goals-revised-2026.json",
+        "selector": "/records/9/subgoals/0",
+        "id": "NLVO-KD2026-10-A"
+      },
+      "scope_note": "Geen automatische gelijkwaardigheid of cohortkeuze; historische node is deeluitwerking.",
+      "positive_requirement": "Scheid gelijkwaardige notatie, grootte, referentiehoeveelheid, verhouding en bewerking; geldige omzettingen, correcte uitwerkingen en diagnostische vraag.",
+      "negative_test": "Verwerp onvoorwaardelijke ontkenning dat een breuk een deling kan aanduiden, of dat grotere noemer zonder gelijkblijvende teller altijd grotere/kleinere breuk maakt. Verwerp contextgebonden procent zonder relevante referentiehoeveelheid."
+    },
+    {
+      "id": "REF-NL-01",
+      "status": "candidate_not_reviewed",
+      "focus": "Doelgericht schrijven, publiek, tekstvorm, revisie",
+      "source": {
+        "path": "knowledge/curriculum/goals-baseline-2006.json",
+        "selector": "/records/0",
+        "id": "NLVO-KD2006-01"
+      },
+      "historical": {
+        "selector": "/nodes/96",
+        "id": "NODE-OB-NL-KD01-SCHRIJVEN"
+      },
+      "compare_current": {
+        "path": "knowledge/curriculum/goals-revised-2026.json",
+        "selector": "/records/2/subgoals/0",
+        "id": "NLVO-KD2026-03-A"
+      },
+      "scope_note": "Schrijven is deelbereik; niet automatisch alle spreek- en schrijfdoelen afgedekt.",
+      "positive_requirement": "Scheid doel/publiek kiezen, structureren, formuleren, reviseren en kwaliteitscriteria; meerdere passende teksten.",
+      "negative_test": "Verwerp één verplicht modelantwoord voor open schrijven of spreken als onvoorwaardelijk noodzakelijke voorkennis."
+    },
+    {
+      "id": "REF-KU-01",
+      "status": "candidate_not_reviewed",
+      "focus": "Artistieke intentie, materiaalkeuze, zeggingskracht",
+      "source": {
+        "path": "knowledge/curriculum/goals-baseline-2006.json",
+        "selector": "/records/47",
+        "id": "NLVO-KD2006-48"
+      },
+      "historical": {
+        "selector": "/nodes/149",
+        "id": "NODE-OB-KK-KD48-MAKEN"
+      },
+      "scope_note": "Historisch vernieuwde node /nodes/38 slechts vergelijking, geen geverifieerde actuele wettelijke bron.",
+      "positive_requirement": "Meerdere geldige artistieke routes, proces- en productcriteria passend bij intentie.",
+      "negative_test": "Verwerp kwaliteit gelijkstellen aan realisme/schoonheid of beoordeling uitsluitend aan eindproduct."
+    },
+    {
+      "id": "REF-BS-01",
+      "status": "candidate_not_reviewed",
+      "focus": "Motorische uitvoering en aanpassen van beweeguitdaging",
+      "source": {
+        "path": "knowledge/curriculum/goals-baseline-2006.json",
+        "selector": "/records/53",
+        "id": "NLVO-KD2006-54"
+      },
+      "historical": {
+        "selector": "/nodes/70",
+        "id": "NODE-OB_NIEUW_BEWEGE_43_B-01"
+      },
+      "scope_note": "Geen automatische equivalentie oude/nieuwe doeltekst; eerst actuele bronpassage voor TO-BE.",
+      "positive_requirement": "Fysieke uitvoering, veilige randvoorwaarden, passende uitdaging en observeerbare progressie.",
+      "negative_test": "Verwerp correcte mondelinge uitleg als voldoende bewijs van motorische uitvoering of vaste rangorde voor alle leerlingen."
+    },
+    {
+      "id": "REF-SCHOOL-01",
+      "status": "candidate_not_reviewed",
+      "focus": "Rijke taal- en leesomgeving",
+      "source": {
+        "path": "knowledge/curriculum/goals-revised-2026.json",
+        "selector": "/records/0/subgoals/0",
+        "id": "NLVO-KD2026-01-A"
+      },
+      "scope_note": "Schoolactor; geen leerlingbeheersing afleiden.",
+      "positive_requirement": "Aanbod, schoolhandeling en afzonderlijke mogelijke observatie van uitvoering.",
+      "negative_test": "Verwerp leerlingbeheersingsscore of fictief bewijs van leerlingleren als directe uitvoering van schooldoel."
+    },
+    {
+      "id": "REF-BB-01",
+      "status": "candidate_not_reviewed",
+      "focus": "Vernieuwd vmbo GL/TL rekenen en afronden",
+      "source": {
+        "path": "knowledge/curriculum/upper-secondary/revised-vmbo-math-endterms.json",
+        "selector": "/records/0",
+        "id": "NLVO-EXAM-2027-WIS-GLTL-01"
+      },
+      "scope_note": "revised_2027, adopted_not_yet_effective; cohorttoepassing vereist beoordeling; bron bevat ϖ, niet stilzwijgend corrigeren.",
+      "positive_requirement": "Wettelijke uitwerking behouden; wiskundig en situationeel afronden onderscheiden, vooraf schatten en representaties toetsen.",
+      "negative_test": "Verwerp claim huidige CE-toepassing zonder overgangstoets; verwerp stille broncorrectie."
+    }
+  ],
+  "historical_selector_base": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+  "reference_policy": "Publieke ontwikkelcases, geen ongeziene controleset of inhoudelijk goedgekeurde baseline. Aanvullende cases praktijkonderwijs en beroepsgerichte keuzevakken na vastlegging exacte toepasselijke doelen en broncontext; overige families en vakken niet uitgesloten.",
+  "remaining": [
+    "Oorspronkelijke generatieprompt/code voor 170 nodes niet gevonden.",
+    "Geen onafhankelijke semantische review of echte generatierun.",
+    "Geen productieopname, geen juridische actualiteitscontrole buiten bestaande snapshots.",
+    "731 locatorroutes, 449 blobpaden en 42 curriculumrelaties blijven open."
+  ]
+}
