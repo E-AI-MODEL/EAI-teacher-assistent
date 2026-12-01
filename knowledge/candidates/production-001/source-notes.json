@@ -1,0 +1,27 @@
+{
+  "version": "1.0-candidate",
+  "retrieved": "2026-12-01",
+  "status": "bibliographic_design_notes_not_full_publication",
+  "entries": [
+    {
+      "id": "wwc-fractions",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/15",
+      "title": "Developing Effective Fractions Instruction for Kindergarten Through 8th Grade",
+      "edition": "2010-09",
+      "locator": "Recommendations 2–4",
+      "notes": "De gids adviseert breuken als getallen te behandelen en de betekenis achter rekenprocedures te onderwijzen (beide moderate evidence); conceptueel verhoudingsredeneren vóór kruisvermenigvuldiging (minimal evidence).",
+      "limits": "Amerikaanse K–8-context; aanbevelingen zijn geen validatie van de nieuwe Nederlandse taken of interventies. Alleen HTML-samenvatting geraadpleegd; geen volledige literatuurreview.",
+      "rights": "Bibliografische verwijzing en eigen parafrase; geen publicatierechten voor volledige gids geclaimd."
+    },
+    {
+      "id": "wwc-writing",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/22",
+      "title": "Teaching Secondary Students to Write Effectively",
+      "edition": "2016-11; revised 2019-12",
+      "locator": "Recommendation 1",
+      "notes": "De gids adviseert expliciete instructie in schrijfstrategieën met voordoen, oefenen en reflecteren (strong evidence volgens de gids).",
+      "limits": "Amerikaanse grades 6–12; geen bewijs voor effectiviteit van dit specifieke ontwerp of verplichte fasering. Alleen HTML-samenvatting geraadpleegd.",
+      "rights": "Bibliografische verwijzing en eigen parafrase; geen publicatierechten voor volledige gids geclaimd."
+    }
+  ]
+}
