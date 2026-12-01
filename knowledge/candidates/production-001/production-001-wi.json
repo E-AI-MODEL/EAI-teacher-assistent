@@ -920,7 +920,7 @@
       "profile_id": "criterion",
       "profile_version": "0.3.0-candidate",
       "label": "Referentie en procentberekening",
-      "definition_or_ref": "De juiste referentie en factor worden gebruikt; korting wordt van de beginprijs afgetrokken; uitkomst en eenheid kloppen.",
+      "definition_or_ref": "De juiste referentie en factor worden gebruikt; de richting (korting of stijging) klopt; eindwaarde en eenheid kloppen.",
       "applicability": {
         "scope": "contextual_application",
         "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
@@ -964,13 +964,13 @@
       ],
       "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
       "content": {
-        "observable_performance": "De leerling noemt 100%, rekent de verandering uit en geeft de gevraagde eindwaarde.",
-        "quality_condition": "De juiste referentie en factor worden gebruikt; korting wordt van de beginprijs afgetrokken; uitkomst en eenheid kloppen.",
+        "observable_performance": "De leerling noemt 100%, berekent de procentuele verandering en geeft de gevraagde eindwaarde.",
+        "quality_condition": "De juiste referentie en factor worden gebruikt; de richting (korting of stijging) klopt; eindwaarde en eenheid kloppen.",
         "goal_ref": "WI-GOAL",
         "acceptable_variants": [
-          "25% = 1/4",
-          "factor 0,75 voor eindprijs",
-          "via 1%"
+          "Bij 25% korting: 1/4 aftrekken of factor 0,75",
+          "Bij 12,5% stijging: 1/8 optellen of factor 1,125",
+          "Via 1% rekenen"
         ],
         "support_conditions": "Papier en pen; geen vooraf ingevulde verhoudingstabel.",
         "assessment_ref": {
@@ -981,7 +981,8 @@
           "status": "value",
           "value": [
             "€20 is de korting, niet de betaalprijs.",
-            "€60 zonder uitleg toont niet noodzakelijk juiste referentie-identificatie."
+            "€60 zonder uitleg toont niet noodzakelijk juiste referentie-identificatie.",
+            "€6 is bij een stijging van 12,5% op €48 alleen de stijging, niet de eindprijs."
           ]
         }
       }
@@ -2417,9 +2418,9 @@
     {
       "id": "WI-REL-008",
       "subject_id": "WI-EQUIV",
-      "predicate": "part_of",
+      "predicate": "related_to",
       "object_id": "WI-FRACTION",
-      "rationale": "Gelijkwaardige representaties werken breukwaarde uit.",
+      "rationale": "Gelijkwaardige notaties representeren dezelfde breukwaarde; een notatie is geen bestanddeel van het getal zelf.",
       "conditions": "Bij gelijke waarde.",
       "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
       "provenance": {
