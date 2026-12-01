@@ -30,11 +30,12 @@ Bronbestanden blijven in hun oorspronkelijke versie beschikbaar. De index maakt 
 | Proef | Kandidaat-records | Relaties |
 | --- | ---: | ---: |
 | [Algemene didactische kennis](candidates/pilot-general-001.json) | 10 | 8 |
-| [Breuken, decimalen, procenten en verhoudingen](candidates/production-pilot-002/README.md) | 47 | 53 |
-| [Doelgericht schrijven en reviseren](candidates/production-pilot-002/README.md) | 46 | 56 |
-| Totaal | 103 | 117 |
+| [Productieproef 001: rekenen en schrijven](candidates/production-001/README.md) | 61 | 56 |
+| [Productieproef 002: rekenen](candidates/production-pilot-002/README.md) | 47 | 53 |
+| [Productieproef 002: schrijven](candidates/production-pilot-002/README.md) | 46 | 56 |
+| Opgeslagen kandidaten, inclusief overlap | 164 | 173 |
 
-Dit zijn afzonderlijke kandidaat-records en relatievoorstellen, geen telling van unieke of gevalideerde kennis. De tweede proef omvat twee begrensde onderwerpen en gebruikt alle 14 families. Er zijn nog geen definitief toegelaten records.
+Dit zijn afzonderlijke kandidaat-records en relatievoorstellen, geen telling van unieke of gevalideerde kennis. Beide vakinhoudelijke proeven omvatten twee begrensde onderwerpen en gebruiken alle 14 families. Ze zijn deels overlappend; zie de [vergelijking](candidates/COMPARISON.md). Er zijn nog geen definitief toegelaten records.
 
 [Proefbundels, manifesten en controles](candidates/README.md)
 
