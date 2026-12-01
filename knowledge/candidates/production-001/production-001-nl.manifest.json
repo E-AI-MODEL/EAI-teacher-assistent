@@ -1,0 +1,859 @@
+{
+  "batch_id": "production-001-nl",
+  "base_commit": "6367ca66cdc3b655334a679e3a196106f1a64f38",
+  "scope_and_work_inventory": {
+    "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+    "family_inventory": [
+      {
+        "family": "F01",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-ASIS",
+          "NL-TOBE"
+        ],
+        "remaining": "Mondelinge uitdrukking en alle overige doelen blijven buiten deze afgebakende proef, niet verwijderd."
+      },
+      {
+        "family": "F02",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-PURPOSE",
+          "NL-AUDIENCE",
+          "NL-STRUCTURE",
+          "NL-SOURCE",
+          "NL-REVISION"
+        ],
+        "remaining": "Tekstsoorten, verteltechnieken en uitgebreidere bronverwerking verder uitwerken."
+      },
+      {
+        "family": "F03",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-ACTION",
+          "NL-CHOOSE",
+          "NL-REVISE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F04",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-GOAL",
+          "NL-C1",
+          "NL-C2"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F05",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-ROUTE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F06",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-PRINCIPLE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F07",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-EXAMPLE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F08",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-APPLY",
+          "NL-DIAG",
+          "NL-CHECK"
+        ],
+        "remaining": "Vervolg met bronvarianten, uitgestelde retentie en wezenlijk nieuwe transfercontext."
+      },
+      {
+        "family": "F09",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-M1",
+          "NL-M2",
+          "NL-PATTERN"
+        ],
+        "remaining": "Historische spreek-schrijfmisconceptie en ongegronde voorkennis apart beoordelen."
+      },
+      {
+        "family": "F10",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-FEEDBACK",
+          "NL-REPAIR",
+          "NL-REPAIR2",
+          "NL-FADE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F11",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-ASSESS",
+          "NL-EVIDENCE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F12",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-MONITOR"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F13",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-CONFIG"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F14",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "NL-LIMIT"
+        ],
+        "remaining": "Volledige onderliggende literatuurreview en rechtencontrole ontbreken."
+      }
+    ],
+    "source_inventory": [
+      {
+        "source_id": "old",
+        "selector": "/records/0",
+        "state": "partial",
+        "covered": "Schriftelijk begrijpelijk uitdrukken.",
+        "remaining": "Mondeling uitdrukken."
+      },
+      {
+        "source_id": "new",
+        "selector": "/records/2/subgoals/0",
+        "state": "partial",
+        "covered": "a passende aanpak, b twee bronnen en herkomst, c functionele tekststructuur, d leesbaarheid, e revisie; telkens afgebakend geschreven uitvoering.",
+        "remaining": "Andere genres, verteltechnieken, handschrift/typschrift op detailniveau, spreken en overige subdoelen."
+      },
+      {
+        "source_id": "historical",
+        "selector": "/nodes/96",
+        "state": "partial",
+        "covered": "Doel/publiek, structuur, stijl en revisie, twee misconcepties en vergelijking van functionele teksten.",
+        "remaining": "Nieuwsbericht voor jonger publiek, peer review en onvoorwaardelijke spreekvoorkennis nog apart uitwerken; niet gepromoveerd."
+      }
+    ],
+    "remaining_scope": [
+      "Onderzoek spreken-schrijfrelatie zonder onvoorwaardelijke voorkenniseis.",
+      "Maak genrespecifieke en toegankelijkheidsvarianten; retentie en transfer apart uitwerken."
+    ]
+  },
+  "curriculum_source_versions": [
+    {
+      "id": "NLVO-KD2006-01",
+      "edition": "baseline_2006",
+      "selector": "/records/0",
+      "source_id": "old"
+    },
+    {
+      "id": "NLVO-KD2026-03-A",
+      "edition": "revised_2026",
+      "selector": "/records/2/subgoals/0",
+      "source_id": "new"
+    }
+  ],
+  "taxonomy_version": "0.2.0-candidate",
+  "active_type_profile_map": {
+    "path": "knowledge/register/type-profile-candidates.json",
+    "blob_sha": "ee8a8fce73dbc15bec35bf6b79dd7a527c25578d",
+    "version": "0.7.0-candidate"
+  },
+  "profile_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "applicable_fields": [
+    {
+      "record_id": "NL-ASIS",
+      "type_id": "F01.P03.C01",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "source_goal_ref",
+        "original_statement",
+        "clarified_statement",
+        "context",
+        "goal_kind",
+        "scope",
+        "source_edition",
+        "actor_status",
+        "legal_applicability",
+        "target_knowledge",
+        "target_action",
+        "success_criteria",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "NL-TOBE",
+      "type_id": "F01.P03.C03",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "source_goal_ref",
+        "original_statement",
+        "clarified_statement",
+        "context",
+        "goal_kind",
+        "scope",
+        "parent_goal_ref",
+        "actor_status",
+        "legal_applicability",
+        "target_knowledge",
+        "target_action",
+        "success_criteria",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "NL-GOAL",
+      "type_id": "F04.P01.C02",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "source_goal_ref",
+        "original_statement",
+        "clarified_statement",
+        "context",
+        "goal_kind",
+        "scope",
+        "goal_origin",
+        "target_knowledge",
+        "target_action",
+        "success_criteria",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "NL-PURPOSE",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "NL-AUDIENCE",
+      "type_id": "F02.P03.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "larger_knowledge_ref",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "NL-STRUCTURE",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "NL-SOURCE",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "NL-REVISION",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "NL-ACTION",
+      "type_id": "F03.P03.C04",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "fields": [
+        "operation",
+        "actor",
+        "purpose",
+        "conditions",
+        "observable_execution",
+        "quality_boundaries",
+        "required_knowledge",
+        "decision_points",
+        "variants",
+        "parent_action_ref"
+      ]
+    },
+    {
+      "record_id": "NL-CHOOSE",
+      "type_id": "F03.P07.C02",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "operation",
+        "actor",
+        "parent_action_ref",
+        "position",
+        "observable_execution",
+        "required_knowledge",
+        "decisions",
+        "order_constraints",
+        "alternative_routes"
+      ]
+    },
+    {
+      "record_id": "NL-REVISE",
+      "type_id": "F03.P07.C01",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "operation",
+        "actor",
+        "parent_action_ref",
+        "position",
+        "observable_execution",
+        "required_knowledge",
+        "decisions",
+        "order_constraints",
+        "alternative_routes"
+      ]
+    },
+    {
+      "record_id": "NL-C1",
+      "type_id": "F04.P03.C05",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "observable_performance",
+        "quality_condition",
+        "goal_ref",
+        "acceptable_variants",
+        "support_conditions",
+        "assessment_ref",
+        "boundary_examples"
+      ]
+    },
+    {
+      "record_id": "NL-C2",
+      "type_id": "F04.P03.C05",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "observable_performance",
+        "quality_condition",
+        "goal_ref",
+        "acceptable_variants",
+        "support_conditions",
+        "assessment_ref",
+        "boundary_examples"
+      ]
+    },
+    {
+      "record_id": "NL-PRINCIPLE",
+      "type_id": "F06.P04.C03",
+      "profile_id": "didactic_principle",
+      "profile_version": "0.1.0-candidate",
+      "fields": [
+        "principle_statement",
+        "target_process",
+        "application_conditions",
+        "mechanism_rationale",
+        "evidence_scope",
+        "limitations",
+        "application_examples",
+        "counterindications",
+        "followup_checks"
+      ]
+    },
+    {
+      "record_id": "NL-EXAMPLE",
+      "type_id": "F07.P02.C01",
+      "profile_id": "worked_example",
+      "profile_version": "0.1.0-candidate",
+      "fields": [
+        "example_case",
+        "worked_content",
+        "target_ref",
+        "rationale",
+        "scope",
+        "learner_task_boundary",
+        "decision_annotations",
+        "comparison_ref",
+        "alternative_solution"
+      ]
+    },
+    {
+      "record_id": "NL-APPLY",
+      "type_id": "F08.P02.C06",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "task_text",
+        "requested_performance",
+        "target_refs",
+        "reference_response",
+        "conditions",
+        "function",
+        "materials",
+        "solution_routes",
+        "response_patterns",
+        "scoring"
+      ]
+    },
+    {
+      "record_id": "NL-DIAG",
+      "type_id": "F08.P01.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "task_text",
+        "requested_performance",
+        "target_refs",
+        "reference_response",
+        "conditions",
+        "function",
+        "materials",
+        "solution_routes",
+        "response_patterns",
+        "scoring",
+        "diagnostic_purpose"
+      ]
+    },
+    {
+      "record_id": "NL-CHECK",
+      "type_id": "F08.P04.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "task_text",
+        "requested_performance",
+        "target_refs",
+        "reference_response",
+        "conditions",
+        "function",
+        "materials",
+        "solution_routes",
+        "response_patterns",
+        "scoring",
+        "comparison_basis"
+      ]
+    },
+    {
+      "record_id": "NL-M1",
+      "type_id": "F09.P01.C02",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "incorrect_conception",
+        "correct_conception",
+        "context",
+        "possible_origins",
+        "alternatives",
+        "discriminating_probe",
+        "provenance_status",
+        "observations",
+        "fix_refs",
+        "prevalence_evidence"
+      ]
+    },
+    {
+      "record_id": "NL-M2",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "incorrect_conception",
+        "correct_conception",
+        "context",
+        "possible_origins",
+        "alternatives",
+        "discriminating_probe",
+        "provenance_status",
+        "observations",
+        "fix_refs",
+        "prevalence_evidence"
+      ]
+    },
+    {
+      "record_id": "NL-PATTERN",
+      "type_id": "F09.P03.C02",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "task_ref",
+        "possible_response",
+        "criterion_assessment",
+        "interpretation_hypotheses",
+        "uncertainty",
+        "next_probe",
+        "valid_alternative",
+        "feedback_refs"
+      ]
+    },
+    {
+      "record_id": "NL-FEEDBACK",
+      "type_id": "F10.P01.C02",
+      "profile_id": "feedback",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "goal_ref",
+        "performance_information",
+        "next_action",
+        "processing",
+        "new_attempt",
+        "feedback_source",
+        "alternative_feedback"
+      ]
+    },
+    {
+      "record_id": "NL-REPAIR",
+      "type_id": "F10.P02.C03",
+      "profile_id": "intervention",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "goal",
+        "trigger",
+        "actor",
+        "action",
+        "conditions",
+        "rationale",
+        "followup_check",
+        "alternatives",
+        "fix_ref",
+        "instruction_refs",
+        "stop_conditions"
+      ]
+    },
+    {
+      "record_id": "NL-REPAIR2",
+      "type_id": "F10.P02.C03",
+      "profile_id": "intervention",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "goal",
+        "trigger",
+        "actor",
+        "action",
+        "conditions",
+        "rationale",
+        "followup_check",
+        "alternatives",
+        "fix_ref",
+        "instruction_refs",
+        "stop_conditions"
+      ]
+    },
+    {
+      "record_id": "NL-FADE",
+      "type_id": "F10.P06.C01",
+      "profile_id": "support",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "target_action",
+        "support_kind",
+        "remaining_action",
+        "adjustment",
+        "fade_condition",
+        "followup_task",
+        "alternative_support",
+        "handover"
+      ]
+    },
+    {
+      "record_id": "NL-ASSESS",
+      "type_id": "F11.P02.C01",
+      "profile_id": "assessment_structure",
+      "profile_version": "0.4.0-candidate",
+      "fields": [
+        "assessment_scope",
+        "criteria_or_rules",
+        "valid_variants",
+        "conditions",
+        "interpretation_limits",
+        "score_scale",
+        "quality_levels",
+        "source_marking_scheme",
+        "assessment_ref"
+      ]
+    },
+    {
+      "record_id": "NL-EVIDENCE",
+      "type_id": "F11.P03.C03",
+      "profile_id": "evidence_design",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "claim_kind",
+        "required_information",
+        "task_ref",
+        "support_conditions",
+        "interpretation_limits",
+        "delay",
+        "context_change",
+        "comparison"
+      ]
+    },
+    {
+      "record_id": "NL-ROUTE",
+      "type_id": "F05.P03.C01",
+      "profile_id": "learning_route",
+      "profile_version": "0.2.0-candidate",
+      "fields": [
+        "route_purpose",
+        "scope",
+        "component_refs",
+        "connection_rationale",
+        "entry_conditions",
+        "exit_conditions",
+        "limitations",
+        "alternative_routes",
+        "dependency_refs",
+        "diagnostic_checks"
+      ]
+    },
+    {
+      "record_id": "NL-MONITOR",
+      "type_id": "F12.P01.C03",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "fields": [
+        "operation",
+        "actor",
+        "purpose",
+        "conditions",
+        "observable_execution",
+        "quality_boundaries",
+        "required_knowledge",
+        "decision_points",
+        "variants",
+        "parent_action_ref",
+        "regulation_target"
+      ]
+    },
+    {
+      "record_id": "NL-CONFIG",
+      "type_id": "F13.P06.C01",
+      "profile_id": "configuration",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "goal_ref",
+        "process_position",
+        "actors",
+        "target_action",
+        "contributions",
+        "boundaries",
+        "assessment_conditions",
+        "tool_contribution",
+        "alternatives",
+        "handover"
+      ]
+    },
+    {
+      "record_id": "NL-LIMIT",
+      "type_id": "F14.P03.C06",
+      "profile_id": "source",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "source_identity",
+        "version",
+        "locator",
+        "rights",
+        "claim",
+        "scope",
+        "limits",
+        "method",
+        "counterevidence",
+        "derivation"
+      ]
+    }
+  ],
+  "source_snapshot_ids": [
+    {
+      "id": "old",
+      "path": "knowledge/curriculum/goals-baseline-2006.json",
+      "blob_sha": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8"
+    },
+    {
+      "id": "new",
+      "path": "knowledge/curriculum/goals-revised-2026.json",
+      "blob_sha": "88a48c28a458a8424c929332166eb3784f32b503"
+    },
+    {
+      "id": "historical",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849"
+    },
+    {
+      "id": "literature",
+      "path": "knowledge/candidates/production-001/source-notes.json",
+      "blob_sha": "6140661c8da33e79a61fa582c0c3c3e0b36643b0"
+    }
+  ],
+  "generation_or_extraction_method_version": {
+    "version": "1.0-candidate",
+    "path": "knowledge/research/PRODUCTION-INSTRUCTIONS.md",
+    "blob_sha": "51bb829eced67da98d61107bb4d3eb51a89e0a05",
+    "method": "Auteurontwerp met taalmodel; direct genormaliseerde output; geen aparte oorspronkelijke model-output of reproduceerbare modelseed geregistreerd."
+  },
+  "reference_set_version": {
+    "path": "knowledge/research/historical-method-evidence.json",
+    "blob_sha": "4afa982f8ad3fdbd69566d9e531df3e723eece0b",
+    "reference_id": "REF-NL-01",
+    "status": "candidate_not_reviewed",
+    "comparison": "Historische node heeft vier brede microstappen, drie mastery-items en drie veronderstelde misconcepties. Nieuwe records scheiden doel, kennis, handeling, criterium, taak, respons en herstel. Spreken niet als universeel noodzakelijke voorkennis overgenomen."
+  },
+  "review_plan": {
+    "author_check": "Bronvergelijking, referentieantwoorden, hypothesegrenzen en lokale relaties door maker nagelopen; geen onafhankelijke beoordeling.",
+    "structural": "Bestaande extended validator in CI; resultaat niet vooraf geclaimd.",
+    "independent": "Vakdocent beoordeelt alle records en relaties; afzonderlijke ongeziene controlecases en overdrachtsproef blijven vereist."
+  },
+  "rights_status": "Kandidaat; projecttoevoeging, geen definitieve externe uitleverlicentie.",
+  "expected_deliverables": [
+    "production-001-nl.json",
+    "production-001-nl.manifest.json",
+    "source-notes.json",
+    "README.md",
+    "../../engineering/validation/test_production_001.py"
+  ],
+  "created_record_ids": [
+    "NL-ASIS",
+    "NL-TOBE",
+    "NL-GOAL",
+    "NL-PURPOSE",
+    "NL-AUDIENCE",
+    "NL-STRUCTURE",
+    "NL-SOURCE",
+    "NL-REVISION",
+    "NL-ACTION",
+    "NL-CHOOSE",
+    "NL-REVISE",
+    "NL-C1",
+    "NL-C2",
+    "NL-PRINCIPLE",
+    "NL-EXAMPLE",
+    "NL-APPLY",
+    "NL-DIAG",
+    "NL-CHECK",
+    "NL-M1",
+    "NL-M2",
+    "NL-PATTERN",
+    "NL-FEEDBACK",
+    "NL-REPAIR",
+    "NL-REPAIR2",
+    "NL-FADE",
+    "NL-ASSESS",
+    "NL-EVIDENCE",
+    "NL-ROUTE",
+    "NL-MONITOR",
+    "NL-CONFIG",
+    "NL-LIMIT"
+  ],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "structure": "pending_ci",
+    "source_fidelity": "author_checked_not_independent",
+    "subject_matter": "author_checked_not_independent",
+    "didactic_fit": "not_checked_independently",
+    "relationship_validity": "not_checked_independently",
+    "evidence_scope": "author_checked_not_independent",
+    "rights": "not_cleared",
+    "portability": "not_executed",
+    "gates": {
+      "G01": "partial",
+      "G02": "pending_ci",
+      "G03": "not_admitted",
+      "G04": "not_admitted",
+      "G05": "not_admitted"
+    }
+  },
+  "coverage_delta": {
+    "state": "present_unreviewed",
+    "new_candidate_records": 31,
+    "new_candidate_relations": 28,
+    "admitted_records": 0,
+    "full_goal_coverage": false,
+    "global_coverage_register_changed": false
+  },
+  "revision_log": [
+    {
+      "version": 1,
+      "date": "2026-12-01",
+      "change": "Eerste nieuwe afgebakende proefbundel. Bronvarianten behouden, eigen afleiding als kandidaat."
+    },
+    {
+      "version": 1,
+      "date": "2026-12-01",
+      "change": "Makercontrole: criterium C2 afgestemd op geldige gemotiveerde behoudskeuze; geen cosmetische revisie afgedwongen."
+    },
+    {
+      "version": 1,
+      "date": "2026-12-01",
+      "change": "Makercontrole op samenhang: Lengteargument als gedeeltelijk correct antwoordpatroon geregistreerd. C1 en C2 sluiten beter aan op de opdrachten; onnodige vraag naar al gegeven informatie verwijderd; fictief mailadres toegevoegd aan voorbeeld."
+    }
+  ]
+}
