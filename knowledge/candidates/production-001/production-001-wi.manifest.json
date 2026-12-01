@@ -1,0 +1,841 @@
+{
+  "batch_id": "production-001-wi",
+  "base_commit": "6367ca66cdc3b655334a679e3a196106f1a64f38",
+  "scope_and_work_inventory": {
+    "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+    "family_inventory": [
+      {
+        "family": "F01",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-ASIS",
+          "WI-TOBE"
+        ],
+        "remaining": "Alle overige onderdelen van KD22 en KD10A/HV zijn apart bewaard; geen gehele doelclaim."
+      },
+      {
+        "family": "F02",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-FRACTION",
+          "WI-EQUIV",
+          "WI-PERCENT",
+          "WI-RATIO"
+        ],
+        "remaining": "Negatieve waarden, repeterende decimale omzettingen en volledige bewerkingsleer verder uitwerken."
+      },
+      {
+        "family": "F03",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-ACTION",
+          "WI-BASE",
+          "WI-CONVERT"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F04",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-GOAL",
+          "WI-C1",
+          "WI-C2"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F05",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-ROUTE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F06",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-PRINCIPLE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F07",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-EXAMPLE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F08",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-DIAG",
+          "WI-APPLY",
+          "WI-CHECK"
+        ],
+        "remaining": "Nog geen uitgestelde retentie- of wezenlijk nieuwe transferopdracht."
+      },
+      {
+        "family": "F09",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-M1",
+          "WI-M2",
+          "WI-PATTERN"
+        ],
+        "remaining": "Geen losse foutfrequentie, geen empirische diagnose."
+      },
+      {
+        "family": "F10",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-FEEDBACK",
+          "WI-REPAIR",
+          "WI-REPAIR2",
+          "WI-FADE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F11",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-ASSESS",
+          "WI-EVIDENCE"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F12",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-MONITOR"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F13",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-CONFIG"
+        ],
+        "remaining": "Geen volledigheid geclaimd; verdere typegebonden verrijking en inhoudsreview nodig."
+      },
+      {
+        "family": "F14",
+        "state": "present_unreviewed",
+        "record_ids": [
+          "WI-LIMIT"
+        ],
+        "remaining": "Volledige onderliggende literatuurreview en rechtencontrole ontbreken."
+      }
+    ],
+    "source_inventory": [
+      {
+        "source_id": "old",
+        "selector": "/records/21",
+        "state": "partial",
+        "covered": "Breuken, decimalen, procenten, verhoudingen; eenvoudige praktische situaties",
+        "remaining": "Positieve en negatieve getallen breder, overige bewerkingen en contexten."
+      },
+      {
+        "source_id": "new",
+        "selector": "/records/9/subgoals/0",
+        "state": "partial",
+        "covered": "a deels, b deels, c deels; verhoudingen en eenvoudige bewerkingen",
+        "remaining": "d/e, overige a/b/c, aanvullende havo/vwo-rijen en andere subdoelen."
+      },
+      {
+        "source_id": "historical",
+        "selector": "/nodes/120",
+        "state": "partial",
+        "covered": "Vier historische microstappen, betekenisvolle aanscherping eerste twee misconcepties, korting en recept als eigen taken.",
+        "remaining": "Infographic-variant en derde ambigue misconceptie niet gepromoveerd; laatste wordt als bronambiguïteit bewaard. Geen uitspraak dat breuk nooit deling is."
+      }
+    ],
+    "remaining_scope": [
+      "Onderzoek verdere bewerkingen, infographic en andere notatiekeuzes.",
+      "Maak aparte retentie- en transfertaak, met vastgelegde voorwaarden."
+    ]
+  },
+  "curriculum_source_versions": [
+    {
+      "id": "NLVO-KD2006-22",
+      "edition": "baseline_2006",
+      "selector": "/records/21",
+      "source_id": "old"
+    },
+    {
+      "id": "NLVO-KD2026-10-A",
+      "edition": "revised_2026",
+      "selector": "/records/9/subgoals/0",
+      "source_id": "new"
+    }
+  ],
+  "taxonomy_version": "0.2.0-candidate",
+  "active_type_profile_map": {
+    "path": "knowledge/register/type-profile-candidates.json",
+    "blob_sha": "ee8a8fce73dbc15bec35bf6b79dd7a527c25578d",
+    "version": "0.7.0-candidate"
+  },
+  "profile_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "applicable_fields": [
+    {
+      "record_id": "WI-ASIS",
+      "type_id": "F01.P03.C01",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "source_goal_ref",
+        "original_statement",
+        "clarified_statement",
+        "context",
+        "goal_kind",
+        "scope",
+        "source_edition",
+        "actor_status",
+        "legal_applicability",
+        "target_knowledge",
+        "target_action",
+        "success_criteria",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "WI-TOBE",
+      "type_id": "F01.P03.C03",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "source_goal_ref",
+        "original_statement",
+        "clarified_statement",
+        "context",
+        "goal_kind",
+        "scope",
+        "parent_goal_ref",
+        "actor_status",
+        "legal_applicability",
+        "target_knowledge",
+        "target_action",
+        "success_criteria",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "WI-GOAL",
+      "type_id": "F04.P01.C02",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "source_goal_ref",
+        "original_statement",
+        "clarified_statement",
+        "context",
+        "goal_kind",
+        "scope",
+        "goal_origin",
+        "target_knowledge",
+        "target_action",
+        "success_criteria",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "WI-FRACTION",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "WI-EQUIV",
+      "type_id": "F02.P03.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "larger_knowledge_ref",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "WI-PERCENT",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "WI-RATIO",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "statement",
+        "scope",
+        "related_knowledge",
+        "assumptions",
+        "examples",
+        "counterexamples",
+        "representation",
+        "derivation"
+      ]
+    },
+    {
+      "record_id": "WI-ACTION",
+      "type_id": "F03.P01.C04",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "fields": [
+        "operation",
+        "actor",
+        "purpose",
+        "conditions",
+        "observable_execution",
+        "quality_boundaries",
+        "required_knowledge",
+        "decision_points",
+        "variants",
+        "parent_action_ref"
+      ]
+    },
+    {
+      "record_id": "WI-BASE",
+      "type_id": "F03.P07.C02",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "operation",
+        "actor",
+        "parent_action_ref",
+        "position",
+        "observable_execution",
+        "required_knowledge",
+        "decisions",
+        "order_constraints",
+        "alternative_routes"
+      ]
+    },
+    {
+      "record_id": "WI-CONVERT",
+      "type_id": "F03.P07.C01",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "operation",
+        "actor",
+        "parent_action_ref",
+        "position",
+        "observable_execution",
+        "required_knowledge",
+        "decisions",
+        "order_constraints",
+        "alternative_routes"
+      ]
+    },
+    {
+      "record_id": "WI-C1",
+      "type_id": "F04.P03.C02",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "observable_performance",
+        "quality_condition",
+        "goal_ref",
+        "acceptable_variants",
+        "support_conditions",
+        "assessment_ref",
+        "boundary_examples"
+      ]
+    },
+    {
+      "record_id": "WI-C2",
+      "type_id": "F04.P03.C03",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "observable_performance",
+        "quality_condition",
+        "goal_ref",
+        "acceptable_variants",
+        "support_conditions",
+        "assessment_ref",
+        "boundary_examples"
+      ]
+    },
+    {
+      "record_id": "WI-PRINCIPLE",
+      "type_id": "F06.P04.C03",
+      "profile_id": "didactic_principle",
+      "profile_version": "0.1.0-candidate",
+      "fields": [
+        "principle_statement",
+        "target_process",
+        "application_conditions",
+        "mechanism_rationale",
+        "evidence_scope",
+        "limitations",
+        "application_examples",
+        "counterindications",
+        "followup_checks"
+      ]
+    },
+    {
+      "record_id": "WI-EXAMPLE",
+      "type_id": "F07.P02.C01",
+      "profile_id": "worked_example",
+      "profile_version": "0.1.0-candidate",
+      "fields": [
+        "example_case",
+        "worked_content",
+        "target_ref",
+        "rationale",
+        "scope",
+        "learner_task_boundary",
+        "decision_annotations",
+        "comparison_ref",
+        "alternative_solution"
+      ]
+    },
+    {
+      "record_id": "WI-DIAG",
+      "type_id": "F08.P01.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "task_text",
+        "requested_performance",
+        "target_refs",
+        "reference_response",
+        "conditions",
+        "function",
+        "materials",
+        "solution_routes",
+        "response_patterns",
+        "scoring",
+        "diagnostic_purpose"
+      ]
+    },
+    {
+      "record_id": "WI-APPLY",
+      "type_id": "F08.P02.C06",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "task_text",
+        "requested_performance",
+        "target_refs",
+        "reference_response",
+        "conditions",
+        "function",
+        "materials",
+        "solution_routes",
+        "response_patterns",
+        "scoring"
+      ]
+    },
+    {
+      "record_id": "WI-CHECK",
+      "type_id": "F08.P04.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "task_text",
+        "requested_performance",
+        "target_refs",
+        "reference_response",
+        "conditions",
+        "function",
+        "materials",
+        "solution_routes",
+        "response_patterns",
+        "scoring",
+        "comparison_basis"
+      ]
+    },
+    {
+      "record_id": "WI-M1",
+      "type_id": "F09.P01.C02",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "incorrect_conception",
+        "correct_conception",
+        "context",
+        "possible_origins",
+        "alternatives",
+        "discriminating_probe",
+        "provenance_status",
+        "observations",
+        "fix_refs",
+        "prevalence_evidence"
+      ]
+    },
+    {
+      "record_id": "WI-M2",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "incorrect_conception",
+        "correct_conception",
+        "context",
+        "possible_origins",
+        "alternatives",
+        "discriminating_probe",
+        "provenance_status",
+        "observations",
+        "fix_refs",
+        "prevalence_evidence"
+      ]
+    },
+    {
+      "record_id": "WI-PATTERN",
+      "type_id": "F09.P03.C03",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "task_ref",
+        "possible_response",
+        "criterion_assessment",
+        "interpretation_hypotheses",
+        "uncertainty",
+        "next_probe",
+        "valid_alternative",
+        "feedback_refs"
+      ]
+    },
+    {
+      "record_id": "WI-FEEDBACK",
+      "type_id": "F10.P01.C02",
+      "profile_id": "feedback",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "goal_ref",
+        "performance_information",
+        "next_action",
+        "processing",
+        "new_attempt",
+        "feedback_source",
+        "alternative_feedback"
+      ]
+    },
+    {
+      "record_id": "WI-REPAIR",
+      "type_id": "F10.P02.C03",
+      "profile_id": "intervention",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "goal",
+        "trigger",
+        "actor",
+        "action",
+        "conditions",
+        "rationale",
+        "followup_check",
+        "alternatives",
+        "fix_ref",
+        "instruction_refs",
+        "stop_conditions"
+      ]
+    },
+    {
+      "record_id": "WI-REPAIR2",
+      "type_id": "F10.P02.C03",
+      "profile_id": "intervention",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "goal",
+        "trigger",
+        "actor",
+        "action",
+        "conditions",
+        "rationale",
+        "followup_check",
+        "alternatives",
+        "fix_ref",
+        "instruction_refs",
+        "stop_conditions"
+      ]
+    },
+    {
+      "record_id": "WI-FADE",
+      "type_id": "F10.P06.C01",
+      "profile_id": "support",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "target_action",
+        "support_kind",
+        "remaining_action",
+        "adjustment",
+        "fade_condition",
+        "followup_task",
+        "alternative_support",
+        "handover"
+      ]
+    },
+    {
+      "record_id": "WI-ASSESS",
+      "type_id": "F11.P02.C01",
+      "profile_id": "assessment_structure",
+      "profile_version": "0.4.0-candidate",
+      "fields": [
+        "assessment_scope",
+        "criteria_or_rules",
+        "valid_variants",
+        "conditions",
+        "interpretation_limits",
+        "score_scale",
+        "quality_levels",
+        "source_marking_scheme",
+        "assessment_ref"
+      ]
+    },
+    {
+      "record_id": "WI-EVIDENCE",
+      "type_id": "F11.P03.C03",
+      "profile_id": "evidence_design",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "claim_kind",
+        "required_information",
+        "task_ref",
+        "support_conditions",
+        "interpretation_limits",
+        "delay",
+        "context_change",
+        "comparison"
+      ]
+    },
+    {
+      "record_id": "WI-ROUTE",
+      "type_id": "F05.P03.C01",
+      "profile_id": "learning_route",
+      "profile_version": "0.2.0-candidate",
+      "fields": [
+        "route_purpose",
+        "scope",
+        "component_refs",
+        "connection_rationale",
+        "entry_conditions",
+        "exit_conditions",
+        "limitations",
+        "alternative_routes",
+        "dependency_refs",
+        "diagnostic_checks"
+      ]
+    },
+    {
+      "record_id": "WI-MONITOR",
+      "type_id": "F12.P01.C03",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "fields": [
+        "operation",
+        "actor",
+        "purpose",
+        "conditions",
+        "observable_execution",
+        "quality_boundaries",
+        "required_knowledge",
+        "decision_points",
+        "variants",
+        "parent_action_ref",
+        "regulation_target"
+      ]
+    },
+    {
+      "record_id": "WI-CONFIG",
+      "type_id": "F13.P06.C01",
+      "profile_id": "configuration",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "goal_ref",
+        "process_position",
+        "actors",
+        "target_action",
+        "contributions",
+        "boundaries",
+        "assessment_conditions",
+        "tool_contribution",
+        "alternatives",
+        "handover"
+      ]
+    },
+    {
+      "record_id": "WI-LIMIT",
+      "type_id": "F14.P03.C06",
+      "profile_id": "source",
+      "profile_version": "0.3.0-candidate",
+      "fields": [
+        "source_identity",
+        "version",
+        "locator",
+        "rights",
+        "claim",
+        "scope",
+        "limits",
+        "method",
+        "counterevidence",
+        "derivation"
+      ]
+    }
+  ],
+  "source_snapshot_ids": [
+    {
+      "id": "old",
+      "path": "knowledge/curriculum/goals-baseline-2006.json",
+      "blob_sha": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8"
+    },
+    {
+      "id": "new",
+      "path": "knowledge/curriculum/goals-revised-2026.json",
+      "blob_sha": "88a48c28a458a8424c929332166eb3784f32b503"
+    },
+    {
+      "id": "historical",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849"
+    },
+    {
+      "id": "literature",
+      "path": "knowledge/candidates/production-001/source-notes.json",
+      "blob_sha": "6140661c8da33e79a61fa582c0c3c3e0b36643b0"
+    }
+  ],
+  "generation_or_extraction_method_version": {
+    "version": "1.0-candidate",
+    "path": "knowledge/research/PRODUCTION-INSTRUCTIONS.md",
+    "blob_sha": "51bb829eced67da98d61107bb4d3eb51a89e0a05",
+    "method": "Auteurontwerp met taalmodel; direct genormaliseerde output; geen aparte oorspronkelijke model-output of reproduceerbare modelseed geregistreerd."
+  },
+  "reference_set_version": {
+    "path": "knowledge/research/historical-method-evidence.json",
+    "blob_sha": "4afa982f8ad3fdbd69566d9e531df3e723eece0b",
+    "reference_id": "REF-WI-01",
+    "status": "candidate_not_reviewed",
+    "comparison": "Historische node noemt omrekenen en context zonder afzonderlijke criteria, referentie en diagnostische onderbouwing; nieuwe records scheiden deze. De oude formulering 'breuk en deling zijn hetzelfde' is op zichzelf onvoldoende specifiek en niet als onjuiste opvatting gepromoveerd."
+  },
+  "review_plan": {
+    "author_check": "Bronvergelijking, referentieantwoorden, hypothesegrenzen en lokale relaties door maker nagelopen; geen onafhankelijke beoordeling.",
+    "structural": "Bestaande extended validator in CI; resultaat niet vooraf geclaimd.",
+    "independent": "Vakdocent beoordeelt alle records en relaties; afzonderlijke ongeziene controlecases en overdrachtsproef blijven vereist."
+  },
+  "rights_status": "Kandidaat; projecttoevoeging, geen definitieve externe uitleverlicentie.",
+  "expected_deliverables": [
+    "production-001-wi.json",
+    "production-001-wi.manifest.json",
+    "source-notes.json",
+    "README.md",
+    "../../engineering/validation/test_production_001.py"
+  ],
+  "created_record_ids": [
+    "WI-ASIS",
+    "WI-TOBE",
+    "WI-GOAL",
+    "WI-FRACTION",
+    "WI-EQUIV",
+    "WI-PERCENT",
+    "WI-RATIO",
+    "WI-ACTION",
+    "WI-BASE",
+    "WI-CONVERT",
+    "WI-C1",
+    "WI-C2",
+    "WI-PRINCIPLE",
+    "WI-EXAMPLE",
+    "WI-DIAG",
+    "WI-APPLY",
+    "WI-CHECK",
+    "WI-M1",
+    "WI-M2",
+    "WI-PATTERN",
+    "WI-FEEDBACK",
+    "WI-REPAIR",
+    "WI-REPAIR2",
+    "WI-FADE",
+    "WI-ASSESS",
+    "WI-EVIDENCE",
+    "WI-ROUTE",
+    "WI-MONITOR",
+    "WI-CONFIG",
+    "WI-LIMIT"
+  ],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "structure": "pending_ci",
+    "source_fidelity": "author_checked_not_independent",
+    "subject_matter": "author_checked_not_independent",
+    "didactic_fit": "not_checked_independently",
+    "relationship_validity": "not_checked_independently",
+    "evidence_scope": "author_checked_not_independent",
+    "rights": "not_cleared",
+    "portability": "not_executed",
+    "gates": {
+      "G01": "partial",
+      "G02": "pending_ci",
+      "G03": "not_admitted",
+      "G04": "not_admitted",
+      "G05": "not_admitted"
+    }
+  },
+  "coverage_delta": {
+    "state": "present_unreviewed",
+    "new_candidate_records": 30,
+    "new_candidate_relations": 28,
+    "admitted_records": 0,
+    "full_goal_coverage": false,
+    "global_coverage_register_changed": false
+  },
+  "revision_log": [
+    {
+      "version": 1,
+      "date": "2026-12-01",
+      "change": "Eerste nieuwe afgebakende proefbundel. Bronvarianten behouden, eigen afleiding als kandidaat."
+    },
+    {
+      "version": 1,
+      "date": "2026-12-01",
+      "change": "Makercontrole vóór eerste commit: antwoordcue uit CHECK verwijderd; noemer-voorbeeld in REPAIR verduidelijkt; voorbeeldrelatie verzwakt tot related_to."
+    },
+    {
+      "version": 1,
+      "date": "2026-12-01",
+      "change": "Makercontrole op samenhang: C2 omvat beide richtingen van verandering; relatie gelijkwaardige notatie afgezwakt tot related_to."
+    }
+  ]
+}
