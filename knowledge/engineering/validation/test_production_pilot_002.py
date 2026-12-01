@@ -91,7 +91,10 @@ class ProductionPilotTests(unittest.TestCase):
         overview = ET.parse(REPO / 'docs/illustraties/project-overzicht.svg').getroot()
         overview_text = ' '.join(overview.itertext())
         general = load(ROOT / 'candidates/pilot-general-001.json')
-        total = sum(len(load(PILOT / f'{t}.json')['records']) for t in ('wi', 'nl')) + len(general['records'])
+        first = ROOT / 'candidates' / 'production-001'
+        total = (sum(len(load(PILOT / f'{t}.json')['records']) for t in ('wi', 'nl'))
+                 + sum(len(load(first / f'production-001-{t}.json')['records']) for t in ('wi', 'nl'))
+                 + len(general['records']))
         self.assertIn(f'{total} kandidaat-records', overview_text)
 
     def test_public_reading_routes(self):
@@ -99,7 +102,9 @@ class ProductionPilotTests(unittest.TestCase):
             'README.md', 'docs/TECHNICAL-RESEARCH.md', 'knowledge/README.md',
             'knowledge/framework/README.md', 'knowledge/framework/USAGE.md',
             'knowledge/framework/VALIDATION.md', 'knowledge/engineering/README.md',
-            'knowledge/candidates/README.md', 'knowledge/candidates/production-pilot-002/README.md',
+            'knowledge/candidates/README.md', 'knowledge/candidates/COMPARISON.md',
+            'knowledge/candidates/production-001/README.md', 'docs/illustraties/PROJECTDIAGRAMMEN.md',
+            'knowledge/candidates/production-pilot-002/README.md',
             'knowledge/candidates/production-pilot-002/REVIEW.md',
             'knowledge/curriculum/README.md', 'knowledge/data/README.md',
             'docs/illustraties/atlas/README.md',
