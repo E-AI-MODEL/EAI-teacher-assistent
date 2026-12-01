@@ -542,7 +542,7 @@
     },
     {
       "record_id": "NL-PATTERN",
-      "type_id": "F09.P03.C03",
+      "type_id": "F09.P03.C02",
       "profile_id": "response_pattern",
       "profile_version": "0.3.0-candidate",
       "fields": [
@@ -849,6 +849,11 @@
       "version": 1,
       "date": "2026-12-01",
       "change": "Makercontrole: criterium C2 afgestemd op geldige gemotiveerde behoudskeuze; geen cosmetische revisie afgedwongen."
+    },
+    {
+      "version": 1,
+      "date": "2026-12-01",
+      "change": "Makercontrole op samenhang: Lengteargument als gedeeltelijk correct antwoordpatroon geregistreerd. C1 en C2 sluiten beter aan op de opdrachten; onnodige vraag naar al gegeven informatie verwijderd; fictief mailadres toegevoegd aan voorbeeld."
     }
   ]
 }
