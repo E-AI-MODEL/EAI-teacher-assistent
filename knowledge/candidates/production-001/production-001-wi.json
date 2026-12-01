@@ -1,0 +1,2718 @@
+{
+  "batch_id": "production-001-wi",
+  "status": "candidate",
+  "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "sources": [
+    {
+      "id": "old",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/goals-baseline-2006.json",
+      "blob_sha": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
+      "description": "Officiële doeltekst, overgenomen in het bestaande bronregister",
+      "version": "baseline_2006",
+      "rights": "Bronrechten blijven afzonderlijk gelden; externe uitleverlicentie niet vastgesteld."
+    },
+    {
+      "id": "new",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/goals-revised-2026.json",
+      "blob_sha": "88a48c28a458a8424c929332166eb3784f32b503",
+      "description": "Officiële vernieuwde doeltekst en uitwerkingen, bestaande bronregister",
+      "version": "revised_2026",
+      "rights": "Bronrechten blijven afzonderlijk gelden; externe uitleverlicentie niet vastgesteld."
+    },
+    {
+      "id": "historical",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+      "description": "Bewaarde historische ontwerpuitwerking; geen actuele wettelijke bron of empirisch bewijs",
+      "version": "underbouw-2025",
+      "rights": "Bronrechten blijven afzonderlijk gelden; externe uitleverlicentie niet vastgesteld."
+    },
+    {
+      "id": "literature",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/candidates/production-001/source-notes.json",
+      "blob_sha": "6140661c8da33e79a61fa582c0c3c3e0b36643b0",
+      "description": "Eigen bibliografische bronnotities bij geraadpleegde WWC-aanbevelingen",
+      "version": "1.0-candidate",
+      "rights": "Bronrechten blijven afzonderlijk gelden; externe uitleverlicentie niet vastgesteld."
+    }
+  ],
+  "records": [
+    {
+      "id": "WI-ASIS",
+      "type_id": "F01.P03.C01",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Kerndoel 22 (2006)",
+      "definition_or_ref": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          }
+        ],
+        "derivation": "Broncontext letterlijk behouden; geen automatische adoptie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-001"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2006-22",
+        "original_statement": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+        "clarified_statement": "Volledige oorspronkelijke doelzin; de proef behandelt slechts het hierna gespecificeerde deel.",
+        "context": {
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "phase": "eerste twee leerjaren",
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid",
+          "jurisdiction": "NL-Europees",
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie."
+        },
+        "goal_kind": "Bron niet nader geclassificeerd",
+        "scope": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+        "source_edition": "baseline_2006",
+        "actor_status": "leerling",
+        "legal_applicability": "NL-Europees; opgeslagen bronstatus transition_allowed per 30-11-2026, tot 01-08-2031 exclusief; geen cohorttoewijzing of nieuwe juridische verificatie.",
+        "target_knowledge": {
+          "status": "not_applicable",
+          "reason": "Bronbreed doel; afzonderlijke kennisuitwerking beperkt tot deeldoel in deze batch."
+        },
+        "target_action": {
+          "status": "value",
+          "value": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties."
+        },
+        "success_criteria": {
+          "status": "not_applicable",
+          "reason": "De officiële doeltekst bevat geen uitgewerkt beoordelingscriterium."
+        },
+        "derivation": {
+          "status": "not_applicable",
+          "reason": "Dit record verwijst rechtstreeks naar de officiële bronzin."
+        }
+      }
+    },
+    {
+      "id": "WI-TOBE",
+      "type_id": "F01.P03.C03",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Kerndoel 10A (2026)",
+      "definition_or_ref": "De leerling redeneert en rekent met getallen en grootheden.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Rechtstreekse referentie, inclusief alle subdoeluitwerkingen; aanvullende bovenliggende bronregels blijven bewaard."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-002"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2026-10-A",
+        "original_statement": "De leerling redeneert en rekent met getallen en grootheden.",
+        "clarified_statement": "De leerling redeneert en rekent met getallen en grootheden.",
+        "context": {
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "phase": "onderbouw",
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "goal_kind": "Bron niet nader geclassificeerd",
+        "scope": [
+          "a. optellen, aftrekken, vermenigvuldigen, delen, machtsverheffen en worteltrekken;",
+          "b. wendbaar en met inzicht gebruiken van getallen en hun eigenschappen, en enkelvoudige en samengestelde grootheden en eenheden;",
+          "c. wendbaar en met inzicht gebruiken van en rekenen met verhoudingen;",
+          "d. relaties leggen tussen grootheden en eenheden, tussen grootheden onderling en tussen eenheden onderling;",
+          "e. bepalen van afmetingen en inhoud van meetkundige figuren."
+        ],
+        "parent_goal_ref": "NLVO-KD2026-10",
+        "actor_status": "leerling",
+        "legal_applicability": "NL-Europees; opgeslagen bronstatus current_law per 30-11-2026; in werking 01-08-2026, overgang tot 01-08-2031. Schooladoptie onbekend. Geen nieuwe juridische verificatie.",
+        "target_knowledge": {
+          "status": "not_applicable",
+          "reason": "De volledige bronuitwerking blijft in scope; geen volledige kennisdecompositie in deze proef."
+        },
+        "target_action": {
+          "status": "value",
+          "value": "De leerling redeneert en rekent met getallen en grootheden."
+        },
+        "success_criteria": {
+          "status": "not_applicable",
+          "reason": "Bronuitwerkingen zijn geen zelfstandig uitgewerkt antwoordmodel."
+        },
+        "derivation": {
+          "status": "not_applicable",
+          "reason": "Rechtstreekse bronreferentie naar subdoel A."
+        }
+      }
+    },
+    {
+      "id": "WI-GOAL",
+      "type_id": "F04.P01.C02",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Afgeleid deeldoel",
+      "definition_or_ref": "De leerling vergelijkt en verbindt breuken, decimalen en procenten, kiest een passende notatie en berekent een eenvoudige verandering of verhouding met benoemde referentiehoeveelheid.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Selectie van een controleerbaar deelbereik; geen volledige dekking of equivalentie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-001",
+        "WI-REL-002",
+        "WI-REL-003",
+        "WI-REL-004",
+        "WI-REL-005",
+        "WI-REL-006",
+        "WI-REL-007",
+        "WI-REL-011",
+        "WI-REL-012"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2006-22",
+        "original_statement": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+        "clarified_statement": "De leerling vergelijkt en verbindt breuken, decimalen en procenten, kiest een passende notatie en berekent een eenvoudige verandering of verhouding met benoemde referentiehoeveelheid.",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+        "goal_kind": "Afgeleid deeldoel; geen officieel nieuw kerndoel",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+        "goal_origin": "Eigen afleiding uit de bewaarde doelzin 2006; afzonderlijke vergelijking met 2026.",
+        "target_knowledge": {
+          "status": "value",
+          "value": "Breukwaarde, gelijkwaardige notatie, percentage en referentiehoeveelheid, evenredig schalen."
+        },
+        "target_action": {
+          "status": "value",
+          "value": "De leerling vergelijkt en verbindt breuken, decimalen en procenten, kiest een passende notatie en berekent een eenvoudige verandering of verhouding met benoemde referentiehoeveelheid."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": "Gelijke waarde juist aantonen; juiste referentie kiezen, bewerking uitleggen en uitkomst controleren."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "De geselecteerde operatie concretiseert een deel van het oude doel; de nieuwe bron is apart opgenomen voor beoordeling van inhoudelijke aansluiting."
+        }
+      }
+    },
+    {
+      "id": "WI-FRACTION",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Breuk als getal",
+      "definition_or_ref": "a/b is het quotiënt a gedeeld door b (b niet nul). Bij positieve gehele b geeft 1/b een eenheidsdeel; a/b is a maal dat deel.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Delen van a door b geeft dezelfde waarde als a maal 1/b."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-003",
+        "WI-REL-008"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "a/b is het quotiënt a gedeeld door b (b niet nul). Bij positieve gehele b geeft 1/b een eenheidsdeel; a/b is a maal dat deel.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+        "related_knowledge": "Decimale en procentnotatie kunnen hetzelfde getal weergeven.",
+        "assumptions": {
+          "status": "value",
+          "value": "Noemer positief geheel in deelvoorbeelden; noemer nooit nul."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "3/4 = 0,75",
+            "5/4 = 1,25"
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "3/0 heeft geen getalswaarde in deze rekencontext.",
+            "3/4 en 3/8 zijn niet gelijk."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Getallenlijn met 0, 1 en 2; 3/4 ligt tussen 0 en 1, 5/4 tussen 1 en 2."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Delen van a door b geeft dezelfde waarde als a maal 1/b."
+        }
+      }
+    },
+    {
+      "id": "WI-EQUIV",
+      "type_id": "F02.P03.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Gelijkwaardige notaties",
+      "definition_or_ref": "Vermenigvuldig teller en noemer met hetzelfde niet-nulgetal zonder de breukwaarde te veranderen; een decimaal of percentage kan diezelfde waarde exact of afgerond weergeven.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "(ka)/(kb)=a/b voor b en k niet nul; p% betekent p/100."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-004",
+        "WI-REL-008"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "Vermenigvuldig teller en noemer met hetzelfde niet-nulgetal zonder de breukwaarde te veranderen; een decimaal of percentage kan diezelfde waarde exact of afgerond weergeven.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+        "related_knowledge": "Breukwaarde en gekozen notatie moeten onderscheiden blijven.",
+        "larger_knowledge_ref": "WI-FRACTION",
+        "assumptions": {
+          "status": "value",
+          "value": "Exactheid van decimaal/procent vermelden; afgeronde waarde met ≈ aanduiden."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "3/4 = 75/100 = 0,75 = 75%",
+            "1/3 = 0,333… = 33⅓%"
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "3/4 ≠ 6/4",
+            "1/3 ≠ 0,33 exact"
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Eén positie op een getallenlijn, drie labels."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "(ka)/(kb)=a/b voor b en k niet nul; p% betekent p/100."
+        }
+      }
+    },
+    {
+      "id": "WI-PERCENT",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Percentage en referentiehoeveelheid",
+      "definition_or_ref": "p% betekent p per honderd. p% van B is (p/100)×B. Bij verandering is B de gekozen begin- of vergelijkingswaarde.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Deel van referentie = factor × referentie; percentage berekenen door deel/referentie × 100% als referentie niet nul."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-005"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "p% betekent p per honderd. p% van B is (p/100)×B. Bij verandering is B de gekozen begin- of vergelijkingswaarde.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+        "related_knowledge": "Een verhouding zonder eenheid, toegepast op een benoemde referentie.",
+        "assumptions": {
+          "status": "value",
+          "value": "Bij vergelijking als percentage moet de referentie niet nul zijn; bedragen worden pas waar nodig afgerond."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "125% van 80 = 100",
+            "25% korting op €80 = €20 korting, €60 betalen"
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "25% van €80 is niet €25.",
+            "Bij een andere referentie betekent hetzelfde percentage een andere absolute hoeveelheid."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Dubbele getallenlijn: 0%, 100%, 125% corresponderen met 0, 80, 100."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Deel van referentie = factor × referentie; percentage berekenen door deel/referentie × 100% als referentie niet nul."
+        }
+      }
+    },
+    {
+      "id": "WI-RATIO",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Evenredig schalen",
+      "definition_or_ref": "Bij een evenredig verband worden beide hoeveelheden met dezelfde factor vermenigvuldigd; hun verhouding blijft gelijk zolang de referentie niet nul is.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "300/4 = 75 g per persoon, 6×75 = 450 g."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-006"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "Bij een evenredig verband worden beide hoeveelheden met dezelfde factor vermenigvuldigd; hun verhouding blijft gelijk zolang de referentie niet nul is.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+        "related_knowledge": "Verhoudingen en procentfactoren zijn multiplicatieve relaties.",
+        "assumptions": {
+          "status": "value",
+          "value": "Gelijke porties en lineair schaalbare ingrediënten in dit voorbeeld."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Recept voor 4 personen: 300 g; voor 6 personen 450 g (factor 1,5)."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Bij 2 extra personen niet automatisch 2 gram extra.",
+            "Vaste startkosten maken een totale prijs niet evenredig."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Verhoudingstabel personen 4→6, gram 300→450."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "300/4 = 75 g per persoon, 6×75 = 450 g."
+        }
+      }
+    },
+    {
+      "id": "WI-ACTION",
+      "type_id": "F03.P01.C04",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Getalsrelaties gebruiken",
+      "definition_or_ref": "Vergelijk de grootte van rationele waarden en redeneer vanuit dezelfde eenheid of referentie naar een correcte uitkomst.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen operationalisering van een afgebakende leerlinghandeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-007",
+        "WI-REL-009",
+        "WI-REL-010",
+        "WI-REL-023",
+        "WI-REL-026",
+        "WI-REL-027"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "operation": "Vergelijk de grootte van rationele waarden en redeneer vanuit dezelfde eenheid of referentie naar een correcte uitkomst.",
+        "actor": "leerling",
+        "purpose": "Kies een geldige representatie of multiplicatieve bewerking.",
+        "conditions": "Gegeven breuken, percentages of een korte praktische situatie; voldoende leesbare gegevens.",
+        "observable_execution": "Eigen berekening met benoemde referentie en uitleg waarom de uitkomst past.",
+        "quality_boundaries": "Eenheid en referentie kloppen; gelijkwaardigheid of gekozen factor is juist; afronding niet als exacte gelijkheid presenteren.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "Breukwaarde",
+            "Delen en vermenigvuldigen",
+            "Procentfactor"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": "Kies gelijknamig maken, decimale notatie, getallenlijn of factor naar gelang gegevens."
+        },
+        "variants": {
+          "status": "value",
+          "value": "Verhoudingstabel, mentale decompositie of formule met onderbouwing."
+        },
+        "parent_action_ref": {
+          "status": "not_applicable",
+          "reason": "De beschreven handeling is de hoofdhandeling van deze proefbundel."
+        }
+      }
+    },
+    {
+      "id": "WI-BASE",
+      "type_id": "F03.P07.C02",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Referentie kiezen",
+      "definition_or_ref": "Bepaal welke hoeveelheid in deze vraag 100% voorstelt.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Afzonderlijke menselijke operatie, niet gelijkgesteld aan een kenniselement."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-009",
+        "WI-REL-022"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "operation": "Bepaal welke hoeveelheid in deze vraag 100% voorstelt.",
+        "actor": "leerling",
+        "parent_action_ref": "WI-ACTION",
+        "position": "Vóór berekening van een percentage van een hoeveelheid of relatieve verandering.",
+        "observable_execution": "Onderstreept of noemt de beginwaarde en onderscheidt die van de uitkomst.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "Percentage als verhouding"
+          ]
+        },
+        "decisions": {
+          "status": "value",
+          "value": [
+            "Bij korting: oorspronkelijke prijs; bij relatieve verandering: expliciete vergelijkingsbasis; bij doelbereik: het doel."
+          ]
+        },
+        "order_constraints": {
+          "status": "value",
+          "value": "Referentie moet bekend zijn voordat een procentverandering correct berekend kan worden."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": "Dubbele getallenlijn, verhoudingstabel of zin '100% is ...'."
+        }
+      }
+    },
+    {
+      "id": "WI-CONVERT",
+      "type_id": "F03.P07.C01",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Gelijkwaardige waarde maken",
+      "definition_or_ref": "Zet een breuk om naar een andere notatie met behoud van waarde.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Afzonderlijke menselijke operatie, niet gelijkgesteld aan een kenniselement."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-010"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "operation": "Zet een breuk om naar een andere notatie met behoud van waarde.",
+        "actor": "leerling",
+        "parent_action_ref": "WI-ACTION",
+        "position": "Bij vergelijken of omrekenen.",
+        "observable_execution": "Toont bijvoorbeeld 3/4 = 75/100 = 75% met geldige bewerking.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "Breuk als quotiënt",
+            "Plaatswaarde"
+          ]
+        },
+        "decisions": {
+          "status": "not_applicable",
+          "reason": "De operatie is omzetting; representatiekeuze staat afzonderlijk in de hoofdhandeling."
+        },
+        "order_constraints": {
+          "status": "value",
+          "value": "Behoud waarde vóór vergelijking."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": "Teller delen door noemer, gelijkwaardig maken of bekende equivalentie verantwoord gebruiken."
+        }
+      }
+    },
+    {
+      "id": "WI-C1",
+      "type_id": "F04.P03.C02",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Waarde en vergelijking",
+      "definition_or_ref": "De vergelijking is juist en de uitleg gebruikt gelijke referentie en relevante getalswaarde, niet uitsluitend tellers of noemers.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen observeerbaar criterium; geen claim over beheersing buiten de taak."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-011",
+        "WI-REL-013"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "observable_performance": "Vergelijking met uitleg waarom de ene breuk groter is.",
+        "quality_condition": "De vergelijking is juist en de uitleg gebruikt gelijke referentie en relevante getalswaarde, niet uitsluitend tellers of noemers.",
+        "goal_ref": "WI-GOAL",
+        "acceptable_variants": [
+          "Gemeenschappelijke noemer",
+          "getallenlijn",
+          "exacte decimale vergelijking"
+        ],
+        "support_conditions": "Zonder getoonde oplossing of inhoudelijke hint.",
+        "assessment_ref": {
+          "status": "value",
+          "value": "WI-DIAG"
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": [
+            "3/5 > 3/8 omdat vijfden groter zijn dan achtsten bij hetzelfde geheel; alleen '5 is kleiner' is onvolledig."
+          ]
+        }
+      }
+    },
+    {
+      "id": "WI-C2",
+      "type_id": "F04.P03.C03",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Referentie en procentberekening",
+      "definition_or_ref": "De juiste referentie en factor worden gebruikt; korting wordt van de beginprijs afgetrokken; uitkomst en eenheid kloppen.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen observeerbaar criterium; geen claim over beheersing buiten de taak."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-012",
+        "WI-REL-014",
+        "WI-REL-025"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "observable_performance": "De leerling noemt 100%, rekent de verandering uit en geeft de gevraagde eindwaarde.",
+        "quality_condition": "De juiste referentie en factor worden gebruikt; korting wordt van de beginprijs afgetrokken; uitkomst en eenheid kloppen.",
+        "goal_ref": "WI-GOAL",
+        "acceptable_variants": [
+          "25% = 1/4",
+          "factor 0,75 voor eindprijs",
+          "via 1%"
+        ],
+        "support_conditions": "Papier en pen; geen vooraf ingevulde verhoudingstabel.",
+        "assessment_ref": {
+          "status": "value",
+          "value": "WI-APPLY"
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": [
+            "€20 is de korting, niet de betaalprijs.",
+            "€60 zonder uitleg toont niet noodzakelijk juiste referentie-identificatie."
+          ]
+        }
+      }
+    },
+    {
+      "id": "WI-PRINCIPLE",
+      "type_id": "F06.P04.C03",
+      "profile_id": "didactic_principle",
+      "profile_version": "0.1.0-candidate",
+      "label": "Vergelijk breuken als getallen",
+      "definition_or_ref": "Laat twee gelijkwaardige notaties of twee breuken met vaste teller op dezelfde schaal vergelijken en de reden verwoorden.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "literature",
+            "selector": "/entries/0"
+          },
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          }
+        ],
+        "derivation": "Algemene inspiratie uit de gids; specifieke uitvoering zelf ontworpen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-021",
+        "WI-REL-028"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "principle_statement": "Laat twee gelijkwaardige notaties of twee breuken met vaste teller op dezelfde schaal vergelijken en de reden verwoorden.",
+        "target_process": "Betekenis van breukgrootte.",
+        "application_conditions": "De leerling begrijpt de eenheid en kan posities op een getallenlijn lezen.",
+        "mechanism_rationale": "De vaste eenheid maakt zichtbaar dat meer gelijke delen kleinere eenheidsdelen geven.",
+        "evidence_scope": "De gids adviseert breuken als getallen te behandelen en de betekenis achter rekenprocedures te onderwijzen (beide moderate evidence); conceptueel verhoudingsredeneren vóór kruisvermenigvuldiging (minimal evidence). Amerikaanse K–8-context; aanbevelingen zijn geen validatie van de nieuwe Nederlandse taken of interventies. Alleen HTML-samenvatting geraadpleegd; geen volledige literatuurreview.",
+        "limitations": "Deze specifieke vergelijking is eigen ontwerp; het gebruik ervan bewijst geen leren.",
+        "application_examples": {
+          "status": "value",
+          "value": "Plaats 3/5 en 3/8 op dezelfde lijn van 0 tot 1."
+        },
+        "counterindications": {
+          "status": "value",
+          "value": "Verschillende gehele eenheden gebruiken zonder dit expliciet te maken."
+        },
+        "followup_checks": {
+          "status": "value",
+          "value": "Vraag een nieuwe vergelijking zonder ingevulde lijn."
+        }
+      }
+    },
+    {
+      "id": "WI-EXAMPLE",
+      "type_id": "F07.P02.C01",
+      "profile_id": "worked_example",
+      "profile_version": "0.1.0-candidate",
+      "label": "Korting berekenen",
+      "definition_or_ref": "Een jas kost €80. De winkel geeft 25% korting. Wat betaal je?",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Nieuw uitgewerkt voorbeeld, geen waargenomen prestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-021"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "example_case": "Een jas kost €80. De winkel geeft 25% korting. Wat betaal je?",
+        "worked_content": "100% = €80. 25% = 1/4. Korting = €80/4 = €20. Betaalprijs = €80−€20 = €60. Controle: 75% blijft over, 0,75×80 = 60.",
+        "target_ref": "WI-ACTION",
+        "rationale": "De referentie blijft €80; korting en eindbedrag zijn verschillende grootheden.",
+        "scope": "Eén korting, geen extra kosten.",
+        "learner_task_boundary": "Dit is een getoonde oplossing; de leerling toont eigen uitvoering in een nieuwe opgave.",
+        "decision_annotations": {
+          "status": "value",
+          "value": "Kies de kwart-route omdat 25% = 1/4; andere percentages kunnen een factor handiger maken."
+        },
+        "comparison_ref": {
+          "status": "not_applicable",
+          "reason": "Dit is een volledig uitgewerkt voorbeeld; contrast is afzonderlijk in de uitleg of diagnostiek opgenomen."
+        },
+        "alternative_solution": {
+          "status": "value",
+          "value": "Bereken direct 0,75×€80."
+        }
+      }
+    },
+    {
+      "id": "WI-DIAG",
+      "type_id": "F08.P01.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Vergelijk gelijke tellers",
+      "definition_or_ref": "Welke breuk is groter, 3/5 of 3/8? Leg uit. Vergelijk daarna 2/5 en 5/8. Gebruik desgewenst een zelfgetekende getallenlijn.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen opgave en beoordelingsbasis; geen empirische prestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-013",
+        "WI-REL-015",
+        "WI-REL-017"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "task_text": "Welke breuk is groter, 3/5 of 3/8? Leg uit. Vergelijk daarna 2/5 en 5/8. Gebruik desgewenst een zelfgetekende getallenlijn.",
+        "requested_performance": "Twee vergelijkingen met reden.",
+        "target_refs": [
+          "WI-C1",
+          "WI-ACTION"
+        ],
+        "reference_response": "3/5 > 3/8 omdat bij gelijke positieve teller en hetzelfde geheel vijfden groter zijn. 2/5 < 5/8 (0,4 < 0,625).",
+        "conditions": "Geen voorbeeldantwoord, calculator of inhoudelijke hint; zelf tekenen mag.",
+        "function": "Diagnostiek van een onjuiste noemerregel.",
+        "materials": {
+          "status": "value",
+          "value": "Papier en pen."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Gelijknamig: 24/40 > 15/40; 16/40 < 25/40",
+            "Getallenlijn of exacte decimalen"
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "3/8 > 3/5 omdat 8 groter is",
+            "Juist eerste paar maar onjuiste veralgemening naar tweede"
+          ]
+        },
+        "scoring": {
+          "status": "value",
+          "value": "Beoordeel vergelijking en redenering apart; geen totaalscore."
+        },
+        "diagnostic_purpose": "Onderscheid een regel gebaseerd op de losse noemer van een geldige vergelijking; tweede paar ontkracht de omgekeerde universele noemerregel."
+      }
+    },
+    {
+      "id": "WI-APPLY",
+      "type_id": "F08.P02.C06",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Nieuwe korting en schaalvraag",
+      "definition_or_ref": "Een rugzak kost €64. Je krijgt 25% korting. Noem de waarde van 100%, bereken de korting en de betaalprijs. Een recept voor 4 personen vraagt 300 g rijst; hoeveel voor 6 personen bij gelijke porties?",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen opgave en beoordelingsbasis; geen empirische prestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-014"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "task_text": "Een rugzak kost €64. Je krijgt 25% korting. Noem de waarde van 100%, bereken de korting en de betaalprijs. Een recept voor 4 personen vraagt 300 g rijst; hoeveel voor 6 personen bij gelijke porties?",
+        "requested_performance": "Referentie, berekeningen, eindbedragen en reden.",
+        "target_refs": [
+          "WI-C2",
+          "WI-ACTION"
+        ],
+        "reference_response": "100%=€64; korting €16; betaalprijs €48. Schaalfactor 6/4=1,5; 300×1,5=450 g.",
+        "conditions": "Zelfstandig; papier en pen; geen ingevuld schema.",
+        "function": "Oefenen van referentiekeuze en evenredigheid in twee situaties.",
+        "materials": {
+          "status": "value",
+          "value": "Alle gegevens in taaktekst."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "€64/4",
+            "0,75×64",
+            "75 g per persoon×6"
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "€25 korting",
+            "€16 als betaalprijs",
+            "302 g door additief schalen"
+          ]
+        },
+        "scoring": {
+          "status": "value",
+          "value": "Controleer referentie, bewerking, resultaat en eenheid per deel."
+        }
+      }
+    },
+    {
+      "id": "WI-CHECK",
+      "type_id": "F08.P04.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Nieuwe zelfstandige poging",
+      "definition_or_ref": "Een boek kost €48. Het wordt 12,5% duurder. Benoem 100%, bereken de prijsstijging en de nieuwe prijs. Schrijf vooraf een schatting en controleer daarna je antwoord.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen opgave en beoordelingsbasis; geen empirische prestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-023",
+        "WI-REL-024"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "task_text": "Een boek kost €48. Het wordt 12,5% duurder. Benoem 100%, bereken de prijsstijging en de nieuwe prijs. Schrijf vooraf een schatting en controleer daarna je antwoord.",
+        "requested_performance": "Eigen referentie, factor of geldige route en controle.",
+        "target_refs": [
+          "WI-C2",
+          "WI-ACTION"
+        ],
+        "reference_response": "100%=€48; 12,5%=1/8; stijging €6; nieuwe prijs €54; dit is iets meer dan €48 en minder dan €60 (25% erbij).",
+        "conditions": "Verwijder uitgewerkt voorbeeld, geen inhoudelijke hulp; laat de leerling de uitkomst zelf bepalen.",
+        "function": "Vergelijkbare nieuwe uitvoering bij procentuele stijging.",
+        "materials": {
+          "status": "value",
+          "value": "Papier en pen."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "48/8+48",
+            "1,125×48"
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "€6 als eindbedrag",
+            "€42 door aftrekken"
+          ]
+        },
+        "scoring": {
+          "status": "value",
+          "value": "Beoordeel de referentie en richting van verandering, niet alleen het eindbedrag."
+        },
+        "comparison_basis": "APPLY betrof korting van 25%; deze taak vraagt dezelfde referentiekeuze, maar stijging van 12,5% met gewijzigde richting."
+      }
+    },
+    {
+      "id": "WI-M1",
+      "type_id": "F09.P01.C02",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Losse noemer bepaalt grootte",
+      "definition_or_ref": "Bij positieve breuken maakt een grotere noemer de breuk altijd groter.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "historical",
+            "selector": "/nodes/120/misconceptions/1"
+          },
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          }
+        ],
+        "derivation": "Historische formulering getoetst aan een inhoudelijk tegenvoorbeeld; geen diagnose."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-016",
+        "WI-REL-017",
+        "WI-REL-018"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "incorrect_conception": "Bij positieve breuken maakt een grotere noemer de breuk altijd groter.",
+        "correct_conception": "Bij gelijke positieve teller en hetzelfde geheel geeft een grotere positieve noemer een kleinere waarde; met verschillende tellers is de noemer alleen onvoldoende.",
+        "context": "Breukvergelijking met gelijke en verschillende tellers.",
+        "possible_origins": "Mogelijk vergelijking van natuurlijke getallen afzonderlijk.",
+        "alternatives": [
+          "Leesfout",
+          "Verwarring tussen teller en noemer",
+          "Onzorgvuldig teken"
+        ],
+        "discriminating_probe": "Laat 3/5 en 3/8 verklaren, en daarna 2/5 en 5/8 op dezelfde schaal vergelijken.",
+        "provenance_status": "Historische ontwerpveronderstelling, inhoudelijk aangescherpt; frequentie niet vastgesteld.",
+        "observations": {
+          "status": "value",
+          "value": [
+            "3/8 > 3/5 met uitleg '8 is groter'."
+          ]
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "WI-REPAIR"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen prevalentiebewering; deze hypothese is niet in leerlingdata onderzocht."
+        }
+      }
+    },
+    {
+      "id": "WI-M2",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Procenten boven honderd zijn onmogelijk",
+      "definition_or_ref": "Een percentage kan nooit boven 100% liggen.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "historical",
+            "selector": "/nodes/120/misconceptions/0"
+          },
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          }
+        ],
+        "derivation": "Historische formulering getoetst aan een inhoudelijk tegenvoorbeeld; geen diagnose."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-019"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "incorrect_conception": "Een percentage kan nooit boven 100% liggen.",
+        "correct_conception": "125% betekent 1,25 maal de referentie. Bij een deel van een vast geheel zonder overlap is het aandeel maximaal 100%, maar vergelijking of groei kan boven 100% liggen.",
+        "context": "Verhouding ten opzichte van een referentie.",
+        "possible_origins": "Mogelijk veralgemening van deel-geheelvoorbeelden.",
+        "alternatives": [
+          "Context verondersteld waarin aandeel begrensd is",
+          "Verwarring tussen percentage en procentpunt"
+        ],
+        "discriminating_probe": "Vraag 100% en 125% van 80 te vergelijken en leg het verschil uit met 125% van één begrensd geheel.",
+        "provenance_status": "Historische ontwerpveronderstelling, inhoudelijk aangescherpt; frequentie niet vastgesteld.",
+        "observations": {
+          "status": "value",
+          "value": [
+            "125% wordt afgewezen als onmogelijk."
+          ]
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "WI-REPAIR2"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen prevalentiebewering; deze hypothese is niet in leerlingdata onderzocht."
+        }
+      }
+    },
+    {
+      "id": "WI-PATTERN",
+      "type_id": "F09.P03.C03",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Onjuist antwoord op noemervraag",
+      "definition_or_ref": "3/8 is groter dan 3/5 want acht is groter dan vijf.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Synthetisch antwoordpatroon, geen individuele waarneming."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-015",
+        "WI-REL-016",
+        "WI-REL-020"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "task_ref": "WI-DIAG",
+        "possible_response": "3/8 is groter dan 3/5 want acht is groter dan vijf.",
+        "criterion_assessment": "C1 niet gehaald: verkeerde orde en ongeldige reden.",
+        "interpretation_hypotheses": [
+          "Losse-noemerhypothese",
+          "Teller/noemer verwisseld",
+          "Vergelijkingsteken verkeerd gebruikt"
+        ],
+        "uncertainty": "Eén antwoord bevestigt geen duurzame opvatting.",
+        "next_probe": "Laat beide breuken tekenen met even grote gehelen en vraag welke delen groter zijn.",
+        "valid_alternative": {
+          "status": "not_applicable",
+          "reason": "Deze respons is niet alternatief correct."
+        },
+        "feedback_refs": {
+          "status": "value",
+          "value": [
+            "WI-FEEDBACK"
+          ]
+        }
+      }
+    },
+    {
+      "id": "WI-FEEDBACK",
+      "type_id": "F10.P01.C02",
+      "profile_id": "feedback",
+      "profile_version": "0.3.0-candidate",
+      "label": "Feedback op onjuiste noemervergelijking",
+      "definition_or_ref": "Je vergelijkt de noemers, maar 3/5 en 3/8 hebben hetzelfde aantal delen van verschillende grootte.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Voorwaardelijk ontworpen feedback; geen vastgestelde werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-020"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "goal_ref": "WI-GOAL",
+        "performance_information": "Je vergelijkt de noemers, maar 3/5 en 3/8 hebben hetzelfde aantal delen van verschillende grootte.",
+        "next_action": "Teken twee even lange stroken, verdeel in 5 en 8 gelijke delen en kleur drie delen.",
+        "processing": "Laat de leerling zelf verwoorden welk eenheidsdeel groter is.",
+        "new_attempt": "Vergelijk daarna zelfstandig 4/7 en 4/9, met uitleg.",
+        "feedback_source": {
+          "status": "value",
+          "value": "Docent op basis van daadwerkelijk getoonde uitvoering, indien patroon voorkomt."
+        },
+        "alternative_feedback": {
+          "status": "value",
+          "value": "Laat de leerling eerst zelf het relevante criterium en de afwijking benoemen."
+        }
+      }
+    },
+    {
+      "id": "WI-REPAIR",
+      "type_id": "F10.P02.C03",
+      "profile_id": "intervention",
+      "profile_version": "0.3.0-candidate",
+      "label": "Breukgrootte herstellen",
+      "definition_or_ref": "Maak de grootte van het eenheidsdeel bij gelijke referentie zichtbaar.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Ontwerp van begripsherstel na onderscheidende diagnose; geen bewezen effect."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-018"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "goal": "Maak de grootte van het eenheidsdeel bij gelijke referentie zichtbaar.",
+        "trigger": "Na aanwijzingen voor losse-noemerredenering.",
+        "actor": "Docent ondersteunt, leerling voert de beoogde handeling uit.",
+        "action": "Laat leerling twee gelijke eenheden verdelen in 5 en 8 gelijke delen; wijs pas indien nodig op vaste lengte; laat leerling drie delen en de verhouding verklaren.",
+        "conditions": "Eerst taakbegrip en betekenis van teller/noemer onderzoeken.",
+        "rationale": "Contrasterende eenheidsdelen richten aandacht op waarde in plaats van losse natuurlijke getallen.",
+        "followup_check": "Nieuwe vergelijking 4/7 > 4/9 met reden; vervolgens 2/7 en 5/9 (2/7 < 5/9).",
+        "alternatives": "Gebruik gemeenschappelijke noemer 40 voor 3/5 en 3/8, wanneer de leerling deze procedure begrijpt.",
+        "fix_ref": {
+          "status": "not_applicable",
+          "reason": "Concrete herstelhandeling is volledig in dit record beschreven; geen los algemeen herstelpatroon vereist."
+        },
+        "instruction_refs": {
+          "status": "not_applicable",
+          "reason": "De gewone instructietekst staat in action; geen afzonderlijke handelingsinstructie nodig."
+        },
+        "stop_conditions": {
+          "status": "value",
+          "value": "Blijft de leerling teller/noemer verwisselen, onderzoek die begrippen eerst."
+        }
+      }
+    },
+    {
+      "id": "WI-REPAIR2",
+      "type_id": "F10.P02.C03",
+      "profile_id": "intervention",
+      "profile_version": "0.3.0-candidate",
+      "label": "Percentage boven 100% begrijpen",
+      "definition_or_ref": "Onderscheid aandeel in een begrensd geheel van vergelijking met een basis.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Ontwerp van begripsherstel na onderscheidende diagnose; geen bewezen effect."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-019"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "goal": "Onderscheid aandeel in een begrensd geheel van vergelijking met een basis.",
+        "trigger": "Na aanwijzingen dat 125% categorisch onmogelijk wordt geacht.",
+        "actor": "Docent ondersteunt, leerling voert de beoogde handeling uit.",
+        "action": "Teken lijn met 100%=80; laat leerling 25%=20 en 125%=100 zelf vinden. Vergelijk met vraag over aandeel van een vaste klas.",
+        "conditions": "De referentiehoeveelheid is positief en expliciet.",
+        "rationale": "Het onderscheid in context verklaart wanneer 100% een bovengrens is.",
+        "followup_check": "Vraag 150% van 60 en of 150% van één klas als aandeel zonder dubbeltelling mogelijk is.",
+        "alternatives": "Gebruik factor 1,5 of herhaald optellen.",
+        "fix_ref": {
+          "status": "not_applicable",
+          "reason": "Concrete herstelhandeling is volledig in dit record beschreven; geen los algemeen herstelpatroon vereist."
+        },
+        "instruction_refs": {
+          "status": "not_applicable",
+          "reason": "De gewone instructietekst staat in action; geen afzonderlijke handelingsinstructie nodig."
+        },
+        "stop_conditions": {
+          "status": "value",
+          "value": "Bij onbegrepen procentfactor eerst 10% en 100% verduidelijken."
+        }
+      }
+    },
+    {
+      "id": "WI-FADE",
+      "type_id": "F10.P06.C01",
+      "profile_id": "support",
+      "profile_version": "0.3.0-candidate",
+      "label": "Referentiehulp afbouwen",
+      "definition_or_ref": "Een leeg schema met alleen de vraag 'wat is 100%?'.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Voorwaardelijk afbouwontwerp, geen vaste leerroute."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-022"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "target_action": "Zelf 100% identificeren en juiste bewerking kiezen.",
+        "support_kind": "Een leeg schema met alleen de vraag 'wat is 100%?'.",
+        "remaining_action": "Leerling bepaalt referentie en berekent verandering zelf.",
+        "adjustment": "Verwijder eerst schema en daarna de expliciete referentievraag.",
+        "fade_condition": "Leerling identificeert de beginhoeveelheid en kan uitleggen waarom die de basis is in twee passende nieuwe situaties.",
+        "followup_task": "Laat de leerling bij een prijsstijging van 12,5% op €48 zonder schema rekenen.",
+        "alternative_support": {
+          "status": "value",
+          "value": "Bij breuken een zelfgetekende getallenlijn toestaan als dat de beoogde operatie niet overneemt."
+        },
+        "handover": {
+          "status": "value",
+          "value": "Docent geeft geen factor of eindwaarde; hulp registreren."
+        }
+      }
+    },
+    {
+      "id": "WI-ASSESS",
+      "type_id": "F11.P02.C01",
+      "profile_id": "assessment_structure",
+      "profile_version": "0.4.0-candidate",
+      "label": "Antwoordmodel voor de toepassingsopdracht",
+      "definition_or_ref": "Benoemt €64 als 100%.; Geeft €16 korting en €48 betaalprijs met geldige route.; Geeft 450 g en onderbouwt factor 1,5 of 75 g per persoon.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen criteriumgerichte beoordelingsbasis."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-025"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "assessment_scope": "Beoordeling van WI-APPLY",
+        "criteria_or_rules": [
+          "Benoemt €64 als 100%.",
+          "Geeft €16 korting en €48 betaalprijs met geldige route.",
+          "Geeft 450 g en onderbouwt factor 1,5 of 75 g per persoon."
+        ],
+        "valid_variants": [
+          "Kwart-route, 1%-route, directe factor",
+          "Eenheidsprijs of verhoudingstabel"
+        ],
+        "conditions": "Geen getoonde oplossing; eventuele hulp afzonderlijk noteren.",
+        "interpretation_limits": "Correct antwoord zonder uitwerking kan geen verklaring of zelfstandig proces aantonen; geen retentieclaim.",
+        "score_scale": {
+          "status": "not_applicable",
+          "reason": "Criteriumgerichte beschrijving; geen punten of beheersingsschaal ontworpen."
+        },
+        "quality_levels": {
+          "status": "not_applicable",
+          "reason": "Dit antwoordmodel specificeert criteria, geen prestatieniveaurubric."
+        },
+        "source_marking_scheme": {
+          "status": "not_applicable",
+          "reason": "Eigen taak, geen officieel correctievoorschrift."
+        },
+        "assessment_ref": {
+          "status": "value",
+          "value": "WI-APPLY"
+        }
+      }
+    },
+    {
+      "id": "WI-EVIDENCE",
+      "type_id": "F11.P03.C03",
+      "profile_id": "evidence_design",
+      "profile_version": "0.3.0-candidate",
+      "label": "Bewijsontwerp zelfstandige procentberekening",
+      "definition_or_ref": "Eigen notitie van 100%, berekening van stijging en eindwaarde en controle zonder inhoudelijke hulp.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Bewijsontwerp; geen feitelijke leerlinggegevens."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-024"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "claim_kind": "Afgebakende zelfstandige uitvoering bij de beschreven taak",
+        "required_information": "Eigen notitie van 100%, berekening van stijging en eindwaarde en controle zonder inhoudelijke hulp.",
+        "task_ref": "WI-CHECK",
+        "support_conditions": "Geen ingevuld voorbeeld of inhoudelijke hint; papier en pen.",
+        "interpretation_limits": "Eén nieuwe taak kan uitvoering in deze omstandigheden ondersteunen, geen duurzame retentie of brede transfer.",
+        "delay": {
+          "status": "not_applicable",
+          "reason": "Dit ontwerp onderzoekt onmiddellijke zelfstandige uitvoering, niet retentie."
+        },
+        "context_change": {
+          "status": "not_applicable",
+          "reason": "Dit ontwerp onderzoekt de specifieke taak, niet transfer."
+        },
+        "comparison": {
+          "status": "not_applicable",
+          "reason": "Geen vergelijking met een eerdere prestatie vereist voor deze specifieke claim."
+        }
+      }
+    },
+    {
+      "id": "WI-ROUTE",
+      "type_id": "F05.P03.C01",
+      "profile_id": "learning_route",
+      "profile_version": "0.2.0-candidate",
+      "label": "Mogelijke ontwikkelingsroute",
+      "definition_or_ref": "Verbind eerst waarde en representatie, daarna referentie in praktische situaties; kies instap op basis van diagnostiek.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen routeontwerp op basis van de inhoud, geen bewezen volgorde."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "route_purpose": "De leerling vergelijkt en verbindt breuken, decimalen en procenten, kiest een passende notatie en berekent een eenvoudige verandering of verhouding met benoemde referentiehoeveelheid.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+        "component_refs": [
+          "WI-FRACTION",
+          "WI-EQUIV",
+          "WI-BASE",
+          "WI-APPLY",
+          "WI-CHECK"
+        ],
+        "connection_rationale": "Verbind eerst waarde en representatie, daarna referentie in praktische situaties; kies instap op basis van diagnostiek.",
+        "entry_conditions": "Noodzakelijk voor de gekozen rekenroute: betekenis van eenheid en relevante bewerking. Getallenlijn is behulpzaam, niet verplicht.",
+        "exit_conditions": "Een passende nieuwe taak met geldige referentiekeuze, berekening en controle.",
+        "limitations": "Mogelijke route, niet empirisch bevestigd of voor alle leerlingen verplicht.",
+        "alternative_routes": {
+          "status": "value",
+          "value": "Start met recept of korting indien de leerling de factor al begrijpt; keer terug naar waarde bij conceptuele fouten."
+        },
+        "dependency_refs": {
+          "status": "not_applicable",
+          "reason": "Geen universele afhankelijkheidsrelatie afgeleid; voorwaarden staan in entry_conditions."
+        },
+        "diagnostic_checks": {
+          "status": "value",
+          "value": "DIAG en APPLY; bepaal vervolg op basis van werkelijk antwoord."
+        }
+      }
+    },
+    {
+      "id": "WI-MONITOR",
+      "type_id": "F12.P01.C03",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Redelijkheid controleren",
+      "definition_or_ref": "Schat vooraf orde van grootte en vergelijk berekende waarde met die schatting.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen operationalisering van een afgebakende leerlinghandeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-026"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "operation": "Schat vooraf orde van grootte en vergelijk berekende waarde met die schatting.",
+        "actor": "leerling",
+        "purpose": "Eigen uitkomst controleren.",
+        "conditions": "Beginwaarde en betekenis van stijging of korting bekend.",
+        "observable_execution": "Schrijft bijvoorbeeld '25% korting betekent minder dan €64; ongeveer driekwart' en controleert resultaat.",
+        "quality_boundaries": "Schatting en controle passen bij de situatie; correctie met reden indien inconsistent.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "Richting van verandering",
+            "Percentages als factoren"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": "Kies grens, schatting of tweede berekeningsroute."
+        },
+        "variants": {
+          "status": "value",
+          "value": "Bij recept: grotere groep vraagt meer rijst bij gelijke porties."
+        },
+        "parent_action_ref": {
+          "status": "value",
+          "value": "WI-ACTION"
+        },
+        "regulation_target": "Eigen berekeningsroute en uitkomst ten opzichte van referentie en verwachte grootte."
+      }
+    },
+    {
+      "id": "WI-CONFIG",
+      "type_id": "F13.P06.C01",
+      "profile_id": "configuration",
+      "profile_version": "0.3.0-candidate",
+      "label": "Uitvoering zonder AI",
+      "definition_or_ref": "Zelf een getalsvergelijking en procentberekening uitvoeren.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Zelfstandig bruikbare inrichting zonder toepassingsvereiste."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-027"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "goal_ref": "WI-GOAL",
+        "process_position": "Oefenen of verzamelen van informatie na afgebakende instructie.",
+        "actors": [
+          "docent",
+          "leerling"
+        ],
+        "target_action": "Zelf een getalsvergelijking en procentberekening uitvoeren.",
+        "contributions": [
+          "Docent geeft taak en bewaakt hulpvoorwaarden.",
+          "Leerling bepaalt referentie, kiest route, berekent en controleert.",
+          "Docent bespreekt antwoord pas na eerste poging."
+        ],
+        "boundaries": "Geen overname van berekening, geen verplicht schema of tool.",
+        "assessment_conditions": "Noteer toegestane hulp; beoordeel redenering en resultaat apart.",
+        "tool_contribution": {
+          "status": "not_applicable",
+          "reason": "De uitvoering vraagt geen digitale of generatieve hulp; papier en pen volstaan."
+        },
+        "alternatives": {
+          "status": "value",
+          "value": "Mondeling toelichten waar passend zonder de beoogde schriftelijke of rekenhandeling te vervangen."
+        },
+        "handover": {
+          "status": "value",
+          "value": "Neem getoonde voorbeeldoplossing weg vóór de eigen nieuwe poging."
+        }
+      }
+    },
+    {
+      "id": "WI-LIMIT",
+      "type_id": "F14.P03.C06",
+      "profile_id": "source",
+      "profile_version": "0.3.0-candidate",
+      "label": "Bron- en bewijsgrens",
+      "definition_or_ref": "De geraadpleegde algemene aanbevelingen onderbouwen niet de effectiviteit van dit specifieke herstelpatroon of een bepaalde volgorde in Nederlandse VO-klassen.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "literature",
+            "selector": "/entries/0"
+          }
+        ],
+        "derivation": "Expliciete beperking van de geraadpleegde literatuur."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "WI-REL-028"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "source_identity": "Developing Effective Fractions Instruction for Kindergarten Through 8th Grade",
+        "version": "2010-09",
+        "locator": "https://ies.ed.gov/ncee/wwc/PracticeGuide/15; Recommendations 2–4",
+        "rights": "Bibliografische verwijzing en eigen parafrase; geen publicatierechten voor volledige gids geclaimd.",
+        "claim": "WWC adviseert betekenis van breuken en rekenprocedures expliciet te behandelen.",
+        "scope": "Amerikaanse K–8-context; aanbevelingen zijn geen validatie van de nieuwe Nederlandse taken of interventies. Alleen HTML-samenvatting geraadpleegd; geen volledige literatuurreview.",
+        "limits": "De geraadpleegde algemene aanbevelingen onderbouwen niet de effectiviteit van dit specifieke herstelpatroon of een bepaalde volgorde in Nederlandse VO-klassen.",
+        "method": {
+          "status": "not_applicable",
+          "reason": "Alleen de aanbevelingssamenvatting is geraadpleegd; onderliggende studies niet zelfstandig beoordeeld."
+        },
+        "counterevidence": {
+          "status": "not_applicable",
+          "reason": "Geen afzonderlijke zoektocht naar tegenbewijs afgerond; geen effectclaim voor deze interventie."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Algemene aanbeveling inspireert ontwerp, maar ondersteunt niet automatisch deze specifieke uitvoering."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "WI-REL-001",
+      "subject_id": "WI-GOAL",
+      "predicate": "derived_from",
+      "object_id": "WI-ASIS",
+      "rationale": "Het deeldoel concretiseert een onderdeel van de oudere bronzin.",
+      "conditions": "Alleen het expliciet afgebakende deelbereik.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-002",
+      "subject_id": "WI-GOAL",
+      "predicate": "aligned_with",
+      "object_id": "WI-TOBE",
+      "rationale": "De operatie past inhoudelijk bij een deel van de vernieuwde doeluitwerkingen.",
+      "conditions": "Geen equivalentie, cohortkeuze of volledige dekking.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-003",
+      "subject_id": "WI-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "WI-FRACTION",
+      "rationale": "Deel van de kennis die de operatie draagt.",
+      "conditions": "Binnen breuken en rationele getallen.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-004",
+      "subject_id": "WI-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "WI-EQUIV",
+      "rationale": "Omzetting met behoud van waarde.",
+      "conditions": "Bij vergelijking tussen notaties.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-005",
+      "subject_id": "WI-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "WI-PERCENT",
+      "rationale": "Verandering vraagt een referentie.",
+      "conditions": "Bij procentuele toepassing.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-006",
+      "subject_id": "WI-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "WI-RATIO",
+      "rationale": "Evenredige schaalcontext valt binnen het afgeleide bereik.",
+      "conditions": "Bij gelijke porties.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-007",
+      "subject_id": "WI-GOAL",
+      "predicate": "targets_action",
+      "object_id": "WI-ACTION",
+      "rationale": "De hoofdhandeling operationaliseert het doel.",
+      "conditions": "Bij vergelijkings- en toepassingsvragen.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-008",
+      "subject_id": "WI-EQUIV",
+      "predicate": "part_of",
+      "object_id": "WI-FRACTION",
+      "rationale": "Gelijkwaardige representaties werken breukwaarde uit.",
+      "conditions": "Bij gelijke waarde.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-009",
+      "subject_id": "WI-BASE",
+      "predicate": "part_of",
+      "object_id": "WI-ACTION",
+      "rationale": "Referentiekeuze is deel van procentredenering.",
+      "conditions": "Bij procentuele situaties.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-010",
+      "subject_id": "WI-CONVERT",
+      "predicate": "part_of",
+      "object_id": "WI-ACTION",
+      "rationale": "Omzetten is een mogelijke deelhandeling.",
+      "conditions": "Wanneer notatieverschil relevant is.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-011",
+      "subject_id": "WI-GOAL",
+      "predicate": "has_success_criterion",
+      "object_id": "WI-C1",
+      "rationale": "C1 concretiseert vergelijking.",
+      "conditions": "Bij breukvergelijking.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-012",
+      "subject_id": "WI-GOAL",
+      "predicate": "has_success_criterion",
+      "object_id": "WI-C2",
+      "rationale": "C2 concretiseert toepassing.",
+      "conditions": "Bij korting en verandering.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-013",
+      "subject_id": "WI-DIAG",
+      "predicate": "assesses",
+      "object_id": "WI-C1",
+      "rationale": "Taak lokt vergelijking en redenering uit.",
+      "conditions": "Zonder inhoudelijke hulp.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-014",
+      "subject_id": "WI-APPLY",
+      "predicate": "assesses",
+      "object_id": "WI-C2",
+      "rationale": "Kortingstaak vraagt referentie en berekening.",
+      "conditions": "Zonder vooraf ingevuld schema.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-015",
+      "subject_id": "WI-DIAG",
+      "predicate": "has_response_pattern",
+      "object_id": "WI-PATTERN",
+      "rationale": "Hypothetische foutrespons is taakgebonden.",
+      "conditions": "Alleen mogelijke respons.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-016",
+      "subject_id": "WI-PATTERN",
+      "predicate": "may_indicate",
+      "object_id": "WI-M1",
+      "rationale": "De expliciete reden past bij noemerhypothese.",
+      "conditions": "Alternatieve verklaringen eerst onderzoeken.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-017",
+      "subject_id": "WI-DIAG",
+      "predicate": "investigates",
+      "object_id": "WI-M1",
+      "rationale": "De tweede vergelijking toetst veralgemening.",
+      "conditions": "Beide antwoorden en verklaringen nodig.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-018",
+      "subject_id": "WI-REPAIR",
+      "predicate": "addresses",
+      "object_id": "WI-M1",
+      "rationale": "Herstel richt zich op grootte eenheidsdeel.",
+      "conditions": "Na passende diagnose.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-019",
+      "subject_id": "WI-REPAIR2",
+      "predicate": "addresses",
+      "object_id": "WI-M2",
+      "rationale": "Herstel richt zich op referentie en bovengrens.",
+      "conditions": "Na passende diagnose.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-020",
+      "subject_id": "WI-FEEDBACK",
+      "predicate": "addresses",
+      "object_id": "WI-PATTERN",
+      "rationale": "Concrete feedback reageert op de fout.",
+      "conditions": "Alleen indien patroon daadwerkelijk voorkomt.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-021",
+      "subject_id": "WI-EXAMPLE",
+      "predicate": "related_to",
+      "object_id": "WI-PRINCIPLE",
+      "rationale": "Het voorbeeld vergelijkt korting en resterende prijs als verschillende hoeveelheden bij dezelfde referentie; dit is verwant aan betekenisvol vergelijken.",
+      "conditions": "De docent maakt het onderscheid expliciet; geen effectclaim.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-022",
+      "subject_id": "WI-FADE",
+      "predicate": "reduces_support_for",
+      "object_id": "WI-BASE",
+      "rationale": "Hulp bij identificeren 100% wordt weggenomen.",
+      "conditions": "Bij passende nieuwe eigen uitvoering.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-023",
+      "subject_id": "WI-CHECK",
+      "predicate": "retests",
+      "object_id": "WI-ACTION",
+      "rationale": "Nieuwe opgave onderzoekt procentuele toepassing opnieuw.",
+      "conditions": "Hulpvoorwaarden vastleggen.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-024",
+      "subject_id": "WI-CHECK",
+      "predicate": "can_elicit_evidence_for",
+      "object_id": "WI-EVIDENCE",
+      "rationale": "Taak kan eigen uitvoering zichtbaar maken.",
+      "conditions": "Geen zichtbare oplossing.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-025",
+      "subject_id": "WI-ASSESS",
+      "predicate": "assesses",
+      "object_id": "WI-C2",
+      "rationale": "Antwoordmodel specificeert de kortingcriteria.",
+      "conditions": "Beoordelingscontext van APPLY.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-026",
+      "subject_id": "WI-MONITOR",
+      "predicate": "part_of",
+      "object_id": "WI-ACTION",
+      "rationale": "Redelijkheidstoets is controlehandeling.",
+      "conditions": "Bij praktische toepassing.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-027",
+      "subject_id": "WI-CONFIG",
+      "predicate": "preserves",
+      "object_id": "WI-ACTION",
+      "rationale": "Leerling blijft uitvoerder.",
+      "conditions": "Geen oplossing vooraf.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "WI-REL-028",
+      "subject_id": "WI-LIMIT",
+      "predicate": "qualifies_claim",
+      "object_id": "WI-PRINCIPLE",
+      "rationale": "Literatuurgrens beperkt uitspraak over effectiviteit.",
+      "conditions": "Geen empirische toets van specifieke aanpak.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Niet-negatieve breuken, decimalen, procenten, vergelijken, referentiehoeveelheid, eenvoudige procentverandering en evenredig schalen.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    }
+  ],
+  "limitations": [
+    "Afgebakende proefbundel; geen volledige curriculumdekking, juridische cohorttoewijzing of landelijke vrijgave.",
+    "Onafhankelijke vakinhoudelijke/didactische beoordeling, externe rechten en ongeziene controleproef staan open.",
+    "Onderzoek verdere bewerkingen, infographic en andere notatiekeuzes.",
+    "Maak aparte retentie- en transfertaak, met vastgelegde voorwaarden."
+  ]
+}
