@@ -928,7 +928,7 @@
       "profile_id": "criterion",
       "profile_version": "0.3.0-candidate",
       "label": "Begrijpelijke functionele tekst",
-      "definition_or_ref": "Woensdag 14.30 en donderdag 08.00–16.00 zijn correct en vindbaar; de boodschap is begrijpelijk voor nieuwe leerlingen; geen tegenstrijdige bronfeiten.",
+      "definition_or_ref": "Woensdag 14.30 en donderdag 08.00–16.00 zijn correct en vindbaar; de probleemroute is bruikbaar; gebruikte bronfeiten zijn herkenbaar en de tekst is begrijpelijk voor nieuwe leerlingen.",
       "applicability": {
         "scope": "contextual_application",
         "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
@@ -973,7 +973,7 @@
       "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
       "content": {
         "observable_performance": "Een bedoelde lezer kan uit de tekst de sluiting en de mogelijke vervolgactie opmaken.",
-        "quality_condition": "Woensdag 14.30 en donderdag 08.00–16.00 zijn correct en vindbaar; de boodschap is begrijpelijk voor nieuwe leerlingen; geen tegenstrijdige bronfeiten.",
+        "quality_condition": "Woensdag 14.30 en donderdag 08.00–16.00 zijn correct en vindbaar; de probleemroute is bruikbaar; gebruikte bronfeiten zijn herkenbaar en de tekst is begrijpelijk voor nieuwe leerlingen.",
         "goal_ref": "NL-GOAL",
         "acceptable_variants": [
           "Korte alinea's of bondige opsomming",
@@ -1042,7 +1042,7 @@
       ],
       "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
       "content": {
-        "observable_performance": "Eerste versie, gemarkeerde wijziging en reden vanuit lezersbehoefte of broncontrole.",
+        "observable_performance": "Eigen eerste versie, zichtbare wijziging of gemotiveerde behoudskeuze en reden vanuit lezersbehoefte of broncontrole.",
         "quality_condition": "De wijziging herstelt een concrete tekortkoming zonder nieuw feit te verzinnen, of een gemotiveerde behoudskeuze toont dat de tekst aan het relevante criterium voldoet; bron A en B blijven herkenbaar en de formulering leesbaar.",
         "goal_ref": "NL-GOAL",
         "acceptable_variants": [
@@ -1059,7 +1059,7 @@
         "boundary_examples": {
           "status": "value",
           "value": [
-            "Alleen 'ik heb het verbeterd' zonder zichtbare wijziging geeft onvoldoende informatie."
+            "Alleen 'ik heb het verbeterd' zonder zichtbare wijziging of gemotiveerde behoudskeuze geeft onvoldoende informatie."
           ]
         }
       }
@@ -1180,7 +1180,7 @@
       "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
       "content": {
         "example_case": "Schrijf een mededeling voor nieuwe leerlingen over gewijzigde inlevertijden.",
-        "worked_content": "Let op: woensdag sluit de schoolbibliotheek om 14.30 uur wegens onderhoud (bron A). Je kunt je boek die dag vóór 14.30 uur inleveren of donderdag tussen 08.00 en 16.00 uur (bron B). Lukt dat niet? Mail vooraf de bibliotheek (bron B).",
+        "worked_content": "Let op: woensdag sluit de schoolbibliotheek om 14.30 uur wegens onderhoud (bron A). Je kunt je boek die dag vóór 14.30 uur inleveren of donderdag tussen 08.00 en 16.00 uur (bron B). Lukt dat niet? Mail vooraf de bibliotheek (bron B). Het fictieve adres uit bron B is bibliotheek@example.invalid.",
         "target_ref": "NL-ACTION",
         "rationale": "De relevante tijden en handelingsmogelijkheid zijn direct vindbaar; doel en doelgroep zijn herkenbaar.",
         "scope": "Fictieve bronnen A en B van deze bundel; geen werkelijk schoolbeleid.",
@@ -1385,7 +1385,7 @@
       "profile_id": "task",
       "profile_version": "0.3.0-candidate",
       "label": "Revisie voor gewijzigde lezer",
-      "definition_or_ref": "Schrijf eerst zelf een korte e-mail aan een onbekende bibliotheekmedewerker: je kunt je boek woensdag pas om 15.00 uur inleveren en wilt weten of donderdag kan. Gebruik beide bronnen, vraag alleen wat nog nodig is, lees de e-mail opnieuw en verbeter één inhoudelijk of talig punt. Laat eerste en tweede versie zien en licht de wijziging toe. Is de informatie al toereikend, motiveer welke kleine verbetering de leesbaarheid dient of waarom een inhoudelijke wijziging niet nodig is.",
+      "definition_or_ref": "Schrijf eerst zelf een korte e-mail aan een onbekende bibliotheekmedewerker: je kunt je boek woensdag pas om 15.00 uur inleveren. Informeer de medewerker over je gekozen alternatief op donderdag. Gebruik beide bronnen en vraag alleen naar een concrete omstandigheid die nog niet uit de bronnen blijkt, indien relevant. Lees je e-mail opnieuw. Verbeter een inhoudelijk of talig punt, of motiveer waarom een wijziging niet nodig is. Laat beide versies of een gemotiveerde behoudskeuze zien.",
       "applicability": {
         "scope": "contextual_application",
         "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
@@ -1433,7 +1433,7 @@
       ],
       "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
       "content": {
-        "task_text": "Schrijf eerst zelf een korte e-mail aan een onbekende bibliotheekmedewerker: je kunt je boek woensdag pas om 15.00 uur inleveren en wilt weten of donderdag kan. Gebruik beide bronnen, vraag alleen wat nog nodig is, lees de e-mail opnieuw en verbeter één inhoudelijk of talig punt. Laat eerste en tweede versie zien en licht de wijziging toe. Is de informatie al toereikend, motiveer welke kleine verbetering de leesbaarheid dient of waarom een inhoudelijke wijziging niet nodig is.",
+        "task_text": "Schrijf eerst zelf een korte e-mail aan een onbekende bibliotheekmedewerker: je kunt je boek woensdag pas om 15.00 uur inleveren. Informeer de medewerker over je gekozen alternatief op donderdag. Gebruik beide bronnen en vraag alleen naar een concrete omstandigheid die nog niet uit de bronnen blijkt, indien relevant. Lees je e-mail opnieuw. Verbeter een inhoudelijk of talig punt, of motiveer waarom een wijziging niet nodig is. Laat beide versies of een gemotiveerde behoudskeuze zien.",
         "requested_performance": "Eigen concept, gerichte revisie of gemotiveerde behoudskeuze, eindtekst en reden.",
         "target_refs": [
           "NL-C2",
@@ -1627,7 +1627,7 @@
     },
     {
       "id": "NL-PATTERN",
-      "type_id": "F09.P03.C03",
+      "type_id": "F09.P03.C02",
       "profile_id": "response_pattern",
       "profile_version": "0.3.0-candidate",
       "label": "Lengte als enige reden",
