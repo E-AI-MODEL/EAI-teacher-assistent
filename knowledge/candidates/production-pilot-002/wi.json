@@ -1,0 +1,4420 @@
+{
+  "batch_id": "production-pilot-002-wi",
+  "status": "candidate",
+  "scope": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "sources": [
+    {
+      "id": "wi-baseline",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/goals-baseline-2006.json",
+      "blob_sha": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
+      "description": "NLVO-KD2006-22, wettelijke publicatie in bewaarde bronregistratie",
+      "version": "baseline_2006; peildatum 2026-11-30",
+      "rights": "Wettelijke publicatie; bronvermelding behouden."
+    },
+    {
+      "id": "wi-revised",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/goals-revised-2026.json",
+      "blob_sha": "88a48c28a458a8424c929332166eb3784f32b503",
+      "description": "NLVO-KD2026-10-A, afzonderlijke wettelijke broncontext",
+      "version": "revised_2026; peildatum 2026-11-30",
+      "rights": "Wettelijke publicatie; bronvermelding behouden."
+    },
+    {
+      "id": "wi-historical",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+      "description": "Historische breukennode; vergelijkingsmateriaal, niet gezaghebbend",
+      "version": "2025 snapshot",
+      "rights": "Eigen historisch bronmateriaal; externe uitleverlicentie niet vastgesteld."
+    }
+  ],
+  "records": [
+    {
+      "id": "PP002-WI-K01",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Breuk als rationaal getal",
+      "definition_or_ref": "Een breuk a/b drukt de waarde van de deling a : b uit, met b ongelijk aan nul.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Wiskundige definitie, herstelt de onbegrensde historische formulering breuk/deling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R001"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Voor gehele a en b met b ≠ 0 heeft a/b één rationaal getal als waarde. In deze proef a ≥ 0, b > 0.",
+        "scope": "Niet-negatieve rationale getallen.",
+        "related_knowledge": [
+          "teller",
+          "noemer",
+          "deling",
+          "gelijkwaardigheid"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "De noemer is positief; de teller mag nul of groter dan de noemer zijn."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "3/4 = 3 : 4 = 0,75",
+            "5/4 = 1,25",
+            "0/7 = 0"
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "3/0 is niet gedefinieerd; 5/4 is niet verboden doordat de teller groter is."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Getallenlijn met 0, 3/4, 1, 5/4; strook in vier gelijke stukken."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Wiskundige definitie, herstelt de onbegrensde historische formulering breuk/deling."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-K02",
+      "type_id": "F02.P03.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Noemer en gelijke delen",
+      "definition_or_ref": "De noemer bepaalt in een deel-geheelrepresentatie in hoeveel gelijke delen de eenheid wordt verdeeld.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Specificatie van de historische noemermisconceptie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R001"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Bij a/b met b > 0 is elk van de b gelijke delen 1/b van dezelfde eenheid; a telt zulke delen.",
+        "scope": "Deel-geheelmodel; ook meerdere eenheden mogelijk.",
+        "related_knowledge": [
+          "PP002-WI-K01",
+          "teller",
+          "eenheid"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "De eenheid moet dezelfde grootte hebben voor vergelijking van getekende fracties."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Bij 3/5 telt men drie vijfden.",
+            "Bij gelijke teller is 3/8 kleiner dan 3/5."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Drie ongelijke taartpunten zijn niet vanzelf 3/5 van een taart.",
+            "4/5 > 1/2 ondanks grotere noemer."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Even lange stroken in vijf en acht gelijke vakken."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Specificatie van de historische noemermisconceptie."
+        },
+        "larger_knowledge_ref": "PP002-WI-K01"
+      }
+    },
+    {
+      "id": "PP002-WI-K03",
+      "type_id": "F02.P02.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Gelijkwaardige breuken",
+      "definition_or_ref": "Vermenigvuldig of deel teller en noemer door dezelfde niet-nulfactor zonder de waarde te wijzigen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Uit a/b=(a×k)/(b×k) volgt behoud van waarde."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R003"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "a/b = (a×k)/(b×k) voor gehele positieve k; vereenvoudigen door een gemeenschappelijke positieve deler.",
+        "scope": "Gelijkwaardige positieve-noemerbreuken.",
+        "related_knowledge": [
+          "PP002-WI-K01",
+          "PP002-WI-K02"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "b ≠ 0, k ≠ 0; bij delen moet een gehele breuknotatie behouden blijven."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "3/4 = 75/100",
+            "6/8 = 3/4"
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "3/4 ≠ 6/4; alleen teller wijzigen verandert de verhouding."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Twee even lange stroken met 4 en 100 deelstukken; zelfde gemarkeerde lengte."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Uit a/b=(a×k)/(b×k) volgt behoud van waarde."
+        },
+        "grounds": "Delen van teller en noemer door dezelfde niet-nulfactor behoudt het quotiënt."
+      }
+    },
+    {
+      "id": "PP002-WI-K04",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Decimale plaatswaarde",
+      "definition_or_ref": "Een cijferpositie rechts van het decimaalteken heeft een waarde van een tiende, honderdste, enzovoort.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Ontleding van de historische combinatie van drie notaties."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "0,75 = 7/10 + 5/100 = 75/100; nul achteraan verandert de waarde niet.",
+        "scope": "Eindige decimale notatie; bij periodieke decimalen exactheid onderscheiden van afronding.",
+        "related_knowledge": [
+          "PP002-WI-K01",
+          "PP002-WI-K03"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Komma als Nederlands decimaalteken; gebruik exacte of expliciet benaderde waarde."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "0,4 = 0,40",
+            "1/3 = 0,333…; 0,33 is afgerond"
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "0,15 is niet groter dan 0,9 omdat 15 > 9."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Plaatswaardetabel: eenheden, tienden, honderdsten."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Ontleding van de historische combinatie van drie notaties."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-K05",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Percentage",
+      "definition_or_ref": "p% betekent p per honderd, ofwel p/100 als getalsverhouding.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Afleiding uit p/100; historisch percentageplafond gecorrigeerd."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R002"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Een percentage is een verhouding. 125% = 1,25; percentage van een hoeveelheid vereist een referentiehoeveelheid.",
+        "scope": "Niet-negatieve percentages inclusief boven 100; verandering apart.",
+        "related_knowledge": [
+          "PP002-WI-K03",
+          "PP002-WI-K04",
+          "referentiehoeveelheid"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Een vergelijking van contextpercentages benoemt dezelfde of verschillende referentiehoeveelheden."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "75% = 3/4 = 0,75",
+            "125% van 80 = 100"
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "120% is niet onmogelijk; 20% van 50 is niet hetzelfde aantal als 20% van 200."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Dubbele getallenlijn: 0% ↔ 0, 100% ↔ referentiehoeveelheid."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Afleiding uit p/100; historisch percentageplafond gecorrigeerd."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-K06",
+      "type_id": "F02.P03.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Referentiehoeveelheid",
+      "definition_or_ref": "De hoeveelheid waarop een percentage betrekking heeft, wordt als 100% genomen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Historische kortingsillustratie ontleed naar referentie en deel."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R002",
+        "PP002-WI-R004"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Dezelfde 25% kan 10 van 40 of 20 van 80 betekenen; zonder referentiehoeveelheid is het absolute deel niet bepaalbaar.",
+        "scope": "Percentages van hoeveelheden en procentuele veranderingen.",
+        "related_knowledge": [
+          "PP002-WI-K05",
+          "absolute hoeveelheid",
+          "verhouding"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Referentiehoeveelheid is positief bij berekening van een percentage als deel/geheel."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "25% van €80 = €20",
+            "Na 20% korting is €80 gelijk aan 80% van €100."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "20% korting gevolgd door 20% stijging geeft doorgaans niet de oorspronkelijke prijs."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Label eerst 100% op dubbele getallenlijn en daarna het gevraagde percentage."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Historische kortingsillustratie ontleed naar referentie en deel."
+        },
+        "larger_knowledge_ref": "PP002-WI-K05"
+      }
+    },
+    {
+      "id": "PP002-WI-K07",
+      "type_id": "F02.P02.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Evenredig schalen",
+      "definition_or_ref": "Bij een recht evenredige verhouding blijft het quotiënt van bijbehorende positieve hoeveelheden constant.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Afgeleid uit de verhouding en de historische receptillustratie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R005"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Schalen van x naar kx vraagt schalen van bijbehorende y naar ky; voor percentage van x geldt deel=x×p/100.",
+        "scope": "Evenredige situaties, geen vaste startkosten of andere niet-evenredige relatie.",
+        "related_knowledge": [
+          "PP002-WI-K05",
+          "PP002-WI-K06"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Schaalfactor positief; de oorspronkelijke verhouding blijft behouden."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Recept voor 4 met 300 g; voor 6 is 450 g.",
+            "25% van 80 is 80×0,25 = 20."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Een taxirit met starttarief schaalt niet recht evenredig met afstand."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Verhoudingstabel: personen 4→6, gram 300→450."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Afgeleid uit de verhouding en de historische receptillustratie."
+        },
+        "grounds": "(ky)/(kx)=y/x voor x≠0 en k≠0."
+      }
+    },
+    {
+      "id": "PP002-WI-A01",
+      "type_id": "F03.P01.C04",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Representaties vergelijken en omzetten",
+      "definition_or_ref": "Een waarde uitdrukken in gelijkwaardige breuk-, decimaal- en procentnotatie en de gelijkheid verklaren.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Ontleding van historische herkennings-, omzettings- en toepassingsstappen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R003",
+        "PP002-WI-R006",
+        "PP002-WI-R007",
+        "PP002-WI-R014",
+        "PP002-WI-R025"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Een waarde uitdrukken in gelijkwaardige breuk-, decimaal- en procentnotatie en de gelijkheid verklaren.",
+        "actor": "leerling",
+        "purpose": "Zien dat andere notaties hetzelfde getal kunnen aanduiden.",
+        "conditions": "Positieve noemer; exact tenzij afronding expliciet gevraagd.",
+        "observable_execution": "Leerling noteert gelijkwaardige waarden, beargumenteert de omzetting en controleert grootte.",
+        "quality_boundaries": "Geen gelijke notatie verwarren met gelijke waarde; 1/3 niet exact 33%.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K01",
+            "PP002-WI-K03",
+            "PP002-WI-K04",
+            "PP002-WI-K05"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": [
+            "Kiezen tussen uitbreiden naar honderdsten of delen en vermenigvuldigen met 100."
+          ]
+        },
+        "variants": {
+          "status": "value",
+          "value": [
+            "3/4→75/100→75%; 3÷4=0,75→75%."
+          ]
+        },
+        "parent_action_ref": {
+          "status": "not_applicable",
+          "reason": "Deze handeling is voor dit afgebakende doel zelfstandig beschreven; kleinere operaties worden afzonderlijk verbonden."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-A02",
+      "type_id": "F03.P01.C04",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Referentie kiezen en evenredig rekenen",
+      "definition_or_ref": "De referentiehoeveelheid aanwijzen, een schaalfactor bepalen, rekenen en uitkomst interpreteren.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Ontleding van historische herkennings-, omzettings- en toepassingsstappen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R004",
+        "PP002-WI-R005",
+        "PP002-WI-R008",
+        "PP002-WI-R009",
+        "PP002-WI-R015",
+        "PP002-WI-R026"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "De referentiehoeveelheid aanwijzen, een schaalfactor bepalen, rekenen en uitkomst interpreteren.",
+        "actor": "leerling",
+        "purpose": "Een deel of nieuwe hoeveelheid berekenen in context.",
+        "conditions": "Expliciete referentie; controleer evenredigheid en gewenste eenheid.",
+        "observable_execution": "Leerling markeert 100% of oorspronkelijke verhouding, toont een berekening en controleert richting/grootte.",
+        "quality_boundaries": "Een correct getal zonder passende referentie of eenheid is onvoldoende voor het contextcriterium.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K05",
+            "PP002-WI-K06",
+            "PP002-WI-K07"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": [
+            "Kiezen tussen verhoudingstabel, breuk of decimale factor."
+          ]
+        },
+        "variants": {
+          "status": "value",
+          "value": [
+            "25% van 80 via een kwart, 80×0,25 of delen door 100 en maal 25."
+          ]
+        },
+        "parent_action_ref": {
+          "status": "not_applicable",
+          "reason": "Deze handeling is voor dit afgebakende doel zelfstandig beschreven; kleinere operaties worden afzonderlijk verbonden."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-M01",
+      "type_id": "F03.P07.C01",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Waarde uit breuk bepalen",
+      "definition_or_ref": "Bepaal het quotiënt van teller en niet-nulnoemer.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Specifieke microstructuur in de beoogde menselijke handeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R006"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Bepaal het quotiënt van teller en niet-nulnoemer.",
+        "actor": "leerling",
+        "parent_action_ref": "PP002-WI-A01",
+        "position": "Bij omzetting van breuk naar decimaal.",
+        "observable_execution": "Noteert 3÷4=0,75 of toont uitbreiding naar 75/100.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K01",
+            "PP002-WI-K03"
+          ]
+        },
+        "decisions": {
+          "status": "not_applicable",
+          "reason": "De operatie is afgebakend; keuze van uitvoeringsroute is als aparte microbeslissing beschreven."
+        },
+        "order_constraints": {
+          "status": "not_applicable",
+          "reason": "Geen universele volgorde; de leerling kan een geldige route kiezen."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Uitbreiden naar 100; delen."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-M02",
+      "type_id": "F03.P07.C02",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Omzettingsroute kiezen",
+      "definition_or_ref": "Kies een rekenroute op basis van noemer, gevraagde notatie en exactheid.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Specifieke microstructuur in de beoogde menselijke handeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R007"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Kies een rekenroute op basis van noemer, gevraagde notatie en exactheid.",
+        "actor": "leerling",
+        "parent_action_ref": "PP002-WI-A01",
+        "position": "Vóór of tijdens omzetting.",
+        "observable_execution": "Legt uit waarom 3/4 uitbreiden handig is en 1/3 delen een periodieke decimaal geeft.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K03",
+            "PP002-WI-K04",
+            "PP002-WI-K05"
+          ]
+        },
+        "decisions": {
+          "status": "value",
+          "value": [
+            "Kan de noemer exact naar 100? Zo ja uitbreiden; anders delen en exact/afgerond onderscheiden."
+          ]
+        },
+        "order_constraints": {
+          "status": "not_applicable",
+          "reason": "Geen universele volgorde; de leerling kan een geldige route kiezen."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Rekenen via verhoudingstabel of deling."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-M03",
+      "type_id": "F03.P07.C01",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Referentiehoeveelheid aanwijzen",
+      "definition_or_ref": "Identificeer de hoeveelheid die in de vraag als 100% geldt.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Specifieke microstructuur in de beoogde menselijke handeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R008",
+        "PP002-WI-R040"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Identificeer de hoeveelheid die in de vraag als 100% geldt.",
+        "actor": "leerling",
+        "parent_action_ref": "PP002-WI-A02",
+        "position": "Vóór berekening van het contextpercentage.",
+        "observable_execution": "Schrijft bij €80 oorspronkelijke prijs: 100%=€80.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K06"
+          ]
+        },
+        "decisions": {
+          "status": "not_applicable",
+          "reason": "De operatie is afgebakend; keuze van uitvoeringsroute is als aparte microbeslissing beschreven."
+        },
+        "order_constraints": {
+          "status": "value",
+          "value": "Vóór interpretatie van het berekende deel moet de referentie eenduidig zijn."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Omring bedrag in tekst of noteer het in een verhoudingstabel."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-M04",
+      "type_id": "F03.P07.C03",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Redelijkheid controleren",
+      "definition_or_ref": "Vergelijk de uitkomst met de verwachte grootte en richting.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Specifieke microstructuur in de beoogde menselijke handeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R009",
+        "PP002-WI-R041"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Vergelijk de uitkomst met de verwachte grootte en richting.",
+        "actor": "leerling",
+        "parent_action_ref": "PP002-WI-A02",
+        "position": "Na berekening of tussentijds bij schatten.",
+        "observable_execution": "25% van 80 moet kleiner zijn dan 80 en ongeveer een kwart zijn; korting maakt de prijs lager.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K05",
+            "PP002-WI-K06"
+          ]
+        },
+        "decisions": {
+          "status": "not_applicable",
+          "reason": "De operatie is afgebakend; keuze van uitvoeringsroute is als aparte microbeslissing beschreven."
+        },
+        "order_constraints": {
+          "status": "not_applicable",
+          "reason": "Geen universele volgorde; de leerling kan een geldige route kiezen."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Schatting, inverse berekening, tweede representatie."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-B01",
+      "type_id": "F01.P03.C01",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Kerndoel 22 (baseline 2006)",
+      "definition_or_ref": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          }
+        ],
+        "derivation": "Exacte doeltekst uit de bewaarde bron."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R010",
+        "PP002-WI-R012"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2006-22",
+        "original_statement": "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+        "clarified_statement": "Oorspronkelijk doel ongewijzigd; omvat meer dan de geselecteerde niet-negatieve verhoudingskennis.",
+        "context": "Eerste twee leerjaren, vmbo/havo/vwo; Europees Nederland volgens bronregister.",
+        "goal_kind": "Brondoel; actor leerling, doeltype niet geclassificeerd in bron.",
+        "scope": "Volledige oorspronkelijke tekst; uitwerking in deze batch is partieel.",
+        "source_edition": "baseline_2006",
+        "actor_status": "leerling",
+        "legal_applicability": "transition_allowed volgens bronregistratie 2026-11-30 tot 2031-08-01; schoolkeuze/cohort niet vastgesteld.",
+        "target_knowledge": {
+          "status": "not_applicable",
+          "reason": "Het brondoel blijft ongewijzigd; de concrete kenniselementen horen bij de afgeleide doelen."
+        },
+        "target_action": {
+          "status": "not_applicable",
+          "reason": "De concrete handelingen worden aan de afgeleide doelen gekoppeld."
+        },
+        "success_criteria": {
+          "status": "not_applicable",
+          "reason": "Criteria bij afgeleide doelen, niet als wettelijke tekst."
+        },
+        "derivation": {
+          "status": "not_applicable",
+          "reason": "Dit is bronweergave, geen afgeleid doel."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-B02",
+      "type_id": "F01.P03.C03",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Subdoel 10A (herzien 2026)",
+      "definition_or_ref": "De leerling redeneert en rekent met getallen en grootheden.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          }
+        ],
+        "derivation": "Bronweergave met behoud van ouderdoel."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R011",
+        "PP002-WI-R013"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2026-10-A",
+        "original_statement": "De leerling redeneert en rekent met getallen en grootheden.",
+        "clarified_statement": "De geselecteerde uitwerking betreft getalleneigenschappen en verhoudingen, niet de volledige opsomming.",
+        "context": "Onderbouw vmbo/havo/vwo volgens bron; leerjaar niet gespecificeerd.",
+        "goal_kind": "Bronsubdoel; doeltype niet geclassificeerd in bron.",
+        "scope": "Volledige doelzin, uitwerkingen a–e en aanvullende havo/vwo-rij blijven in bron. Deze batch raakt slechts delen b/c en elementaire berekeningen.",
+        "parent_goal_ref": "NLVO-KD2026-10",
+        "actor_status": "leerling",
+        "legal_applicability": "current_law volgens bewaarde bronregistratie 2026-11-30, overgangsrecht afzonderlijk; schoolkeuze/cohort niet vastgesteld.",
+        "target_knowledge": {
+          "status": "not_applicable",
+          "reason": "De volledige broninhoud wordt niet tot geselecteerde kennis beperkt."
+        },
+        "target_action": {
+          "status": "not_applicable",
+          "reason": "Afgeleide handelingen apart."
+        },
+        "success_criteria": {
+          "status": "not_applicable",
+          "reason": "Geen zelfgeschreven criterium als wettelijke eis."
+        },
+        "derivation": {
+          "status": "not_applicable",
+          "reason": "Exacte bronzin, geen afleiding."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-G01",
+      "type_id": "F04.P01.C02",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Gelijkwaardige notaties begrijpen en gebruiken",
+      "definition_or_ref": "Leerling zet niet-negatieve breuken, decimalen en percentages om en verklaart waarom de waarde gelijk blijft.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Auteursafleiding uit beide broncontexten en vergelijking historische node."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R010",
+        "PP002-WI-R011",
+        "PP002-WI-R014",
+        "PP002-WI-R016"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "source_goal_ref": [
+          "NLVO-KD2006-22",
+          "NLVO-KD2026-10-A"
+        ],
+        "original_statement": [
+          "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+          "De leerling redeneert en rekent met getallen en grootheden."
+        ],
+        "clarified_statement": "Leerling zet niet-negatieve breuken, decimalen en percentages om en verklaart waarom de waarde gelijk blijft.",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+        "goal_kind": "Afgeleid deeldoel voor eigen uitvoering",
+        "scope": "Eindige decimalen en een contrasterend periodiek geval; geen volledige algemene rekenvaardigheid.",
+        "goal_origin": "Nieuw ontworpen deeluitwerking; afzonderlijke aansluiting per editie, geen officiële formulering of equivalentie.",
+        "target_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K01",
+            "PP002-WI-K03",
+            "PP002-WI-K04",
+            "PP002-WI-K05"
+          ]
+        },
+        "target_action": {
+          "status": "value",
+          "value": [
+            "PP002-WI-A01"
+          ]
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "PP002-WI-C01"
+          ]
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Ontleent het afgebakende deelbereik aan verhoudingen en getallennotaties. Laat overige brononderdelen open."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-G02",
+      "type_id": "F04.P01.C02",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Percentages en verhoudingen in context",
+      "definition_or_ref": "Leerling kiest de referentie, berekent een percentage/deel of schaalfactor en controleert de betekenis van de uitkomst.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Auteursafleiding uit beide broncontexten en vergelijking historische node."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R012",
+        "PP002-WI-R013",
+        "PP002-WI-R015",
+        "PP002-WI-R017"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "source_goal_ref": [
+          "NLVO-KD2006-22",
+          "NLVO-KD2026-10-A"
+        ],
+        "original_statement": [
+          "De leerling leert de structuur en de samenhang te doorzien van positieve en negatieve getallen, decimale getallen, breuken, procenten en verhoudingen, en leert ermee te werken in zinvolle en praktische situaties.",
+          "De leerling redeneert en rekent met getallen en grootheden."
+        ],
+        "clarified_statement": "Leerling kiest de referentie, berekent een percentage/deel of schaalfactor en controleert de betekenis van de uitkomst.",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+        "goal_kind": "Afgeleid deeldoel voor eigen uitvoering",
+        "scope": "Eenvoudige deel-geheel-, korting- en receptsituaties; geen algemene procentenleer.",
+        "goal_origin": "Nieuw ontworpen deeluitwerking; afzonderlijke aansluiting per editie, geen officiële formulering of equivalentie.",
+        "target_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K05",
+            "PP002-WI-K06",
+            "PP002-WI-K07"
+          ]
+        },
+        "target_action": {
+          "status": "value",
+          "value": [
+            "PP002-WI-A02"
+          ]
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "PP002-WI-C02"
+          ]
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Ontleent het afgebakende deelbereik aan verhoudingen en getallennotaties. Laat overige brononderdelen open."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-C01",
+      "type_id": "F04.P03.C02",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Waarde behouden en verklaren",
+      "definition_or_ref": "Correcte gelijkwaardigheid én verklaring van waarde.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Concreet criterium voor het afgeleide doel."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R016",
+        "PP002-WI-R019",
+        "PP002-WI-R021",
+        "PP002-WI-R038"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observable_performance": "Zet 3/4, 0,75 en 75% gelijk en legt uit hoe; maakt onderscheid tussen exact en afgerond bij 1/3.",
+        "quality_condition": "Uitkomsten gelijkwaardig; verklaring gebruikt quotiënt, honderdsten of een gelijke representatie.",
+        "goal_ref": "PP002-WI-G01",
+        "acceptable_variants": [
+          "Uitbreiding naar honderdsten; deling; getallenlijn met uitleg."
+        ],
+        "support_conditions": "Eigen omzetting en uitleg zonder getoonde uitwerking; hulp apart noteren.",
+        "assessment_ref": {
+          "status": "not_applicable",
+          "reason": "De betreffende taken en beoordelingsstructuren worden via expliciete relaties verbonden; geen verplichte ene toets."
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": [
+            "75% zonder verklaring toont alleen antwoordcorrectheid; 1/3=0,33 als exacte gelijkheid is onjuist."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-C02",
+      "type_id": "F04.P03.C03",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Referentie en berekening kloppen",
+      "definition_or_ref": "Contextueel passende verhouding met controle.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Concreet criterium voor het afgeleide doel."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R017",
+        "PP002-WI-R020",
+        "PP002-WI-R022",
+        "PP002-WI-R023",
+        "PP002-WI-R039"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observable_performance": "Benoemt 100% of originele verhouding, berekent deel of nieuwe waarde, noteert eenheid en controleert richting/grootte.",
+        "quality_condition": "Referentie correct, procedure geldig, uitkomst en eenheid passend bij vraag.",
+        "goal_ref": "PP002-WI-G02",
+        "acceptable_variants": [
+          "Verhoudingstabel; breukbewerking; decimale factor."
+        ],
+        "support_conditions": "Geen ingevulde tabel of voorgerekende omzetting tijdens zelfstandige check.",
+        "assessment_ref": {
+          "status": "not_applicable",
+          "reason": "De betreffende taken en beoordelingsstructuren worden via expliciete relaties verbonden; geen verplichte ene toets."
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": [
+            "€20 is correct kortingsbedrag bij €80 en 25%, maar niet de nieuwe prijs."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-L01",
+      "type_id": "F05.P03.C01",
+      "profile_id": "learning_route",
+      "profile_version": "0.2.0-candidate",
+      "label": "Ontwikkelingsroute van waarde naar context",
+      "definition_or_ref": "Mogelijke samenhang tussen representeren en toepassen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Een mogelijke leerlijn, niet een voorgeschreven lesvolgorde."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "route_purpose": "Verbinding van breukbetekenis, decimale notatie en percentages met contextuele berekening.",
+        "scope": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+        "component_refs": [
+          "PP002-WI-K01",
+          "PP002-WI-K03",
+          "PP002-WI-K04",
+          "PP002-WI-K05",
+          "PP002-WI-A01",
+          "PP002-WI-A02"
+        ],
+        "connection_rationale": "Gelijkwaardigheid ondersteunt het kiezen van een handige representatie; referentie en schaalfactor maken contextberekening betekenisvol.",
+        "entry_conditions": "Onderzoek begrip van delen en plaatswaarde met D01; leerlingen kunnen ook via concreet delen starten.",
+        "exit_conditions": "C01 en C02 onderzocht met passende eigen taken; geen automatische claim op volledig doel.",
+        "limitations": "Geen universele leervolgorde; voorkennis kan onderweg worden opgebouwd.",
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Start met receptverhouding of strookmodel en vertaal naar notaties."
+          ]
+        },
+        "dependency_refs": {
+          "status": "not_applicable",
+          "reason": "Geen apart afhankelijkheidsrecord; voorwaarden en vereist-relaties zijn expliciet."
+        },
+        "diagnostic_checks": {
+          "status": "value",
+          "value": [
+            "PP002-WI-D01",
+            "PP002-WI-D02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-P01",
+      "type_id": "F06.P03.C02",
+      "profile_id": "didactic_principle",
+      "profile_version": "0.1.0-candidate",
+      "label": "Modeling van een referentiekeuze",
+      "definition_or_ref": "Maak de keuze van 100% en rekenroute expliciet, niet alleen het antwoord.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Didactische uitwerking, geen empirische claim."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R018"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "principle_statement": "Docent toont bij een voorbeeld hoe hij de referentie herkent, een route kiest en de uitkomst controleert.",
+        "target_process": "A02: referentie kiezen, rekenen en interpreteren.",
+        "application_conditions": "Leerling krijgt daarna een andere taak waarin de keuze niet wordt voorgedaan.",
+        "mechanism_rationale": "Het zichtbaar maken van de keuze biedt informatie om de operatie te begrijpen en zelf te oefenen.",
+        "evidence_scope": "Ontwerpredenering; geen effectonderzoek of geclaimde effectgrootte.",
+        "limitations": "Een goed nagevolgde uitwerking toont niet dat leerling de referentie zelfstandig kiest.",
+        "application_examples": {
+          "status": "value",
+          "value": [
+            "€80 met 25% korting: 100%=80; 25%=20; 75%=60."
+          ]
+        },
+        "counterindications": {
+          "status": "value",
+          "value": [
+            "Bij zelfstandigheidsmeting niet de benodigde keuze voorzeggen."
+          ]
+        },
+        "followup_checks": {
+          "status": "value",
+          "value": [
+            "PP002-WI-T03"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-I01",
+      "type_id": "F07.P01.C01",
+      "profile_id": "instruction_material",
+      "profile_version": "0.1.0-candidate",
+      "label": "Uitleg van breuk, decimaal en procent",
+      "definition_or_ref": "Verbind dezelfde lengte op een strook met drie notaties.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Concretisering van historische infographic en representatie-omzetting."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "target_ref": "PP002-WI-K05",
+        "explanation": "Teken een strook van één eenheid. Verdeel in vier gelijke delen en kleur drie. Verdeel dezelfde strook in honderd gelijke delen: 75 gekleurd. 3/4=75/100=0,75=75%. Verleng de getallenlijn voorbij één: 5/4=125%.",
+        "sequence_or_structure": "Eerst dezelfde eenheid expliciteren; daarna de representaties verbinden; contrasteer waarden boven één.",
+        "conditions": "Gelijke eenheid en gelijke verdeling; maak periodieke decimaal apart zichtbaar.",
+        "meaning_boundaries": "Een percentage is een verhouding, geen maximaal honderd objecten; deel-geheelmodel is een representatie, breuk ook quotiënt.",
+        "check_opportunity": "Vraag waarom 3/8 kleiner is dan 3/5 en waarom 125% mogelijk is.",
+        "representation_refs": {
+          "status": "not_applicable",
+          "reason": "Strook en getallenlijn zijn volledig in deze uitleg beschreven; afzonderlijk representatierecord nog open."
+        },
+        "decision_points": {
+          "status": "value",
+          "value": [
+            "Kies de strook of getallenlijn op basis van wat de leerling kan uitleggen."
+          ]
+        },
+        "example_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-I02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-I02",
+      "type_id": "F07.P02.C01",
+      "profile_id": "worked_example",
+      "profile_version": "0.1.0-candidate",
+      "label": "Uitgewerkt voorbeeld: korting",
+      "definition_or_ref": "€80, 25% korting: €60 betalen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuwe concrete uitwerking van historische kortingstaak."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R018"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "example_case": "Een jas kost €80. Er is 25% korting. Wat betaal je?",
+        "worked_content": "100%=€80; 25%=80×25/100=€20 korting; nieuwe prijs €80−€20=€60. Controle: prijs lager en gelijk aan 75% van €80.",
+        "target_ref": "PP002-WI-A02",
+        "rationale": "Benoem eerst het geheel en onderscheid het gevraagde eindbedrag van het kortingsbedrag.",
+        "scope": "Enkelvoudige korting op een oorspronkelijke prijs.",
+        "learner_task_boundary": "Dit is een uitgewerkt voorbeeld, geen bewijs van eigen prestatie; laat daarna een nieuwe taak zelfstandig oplossen.",
+        "decision_annotations": {
+          "status": "value",
+          "value": [
+            "Kwart van 80 is een snelle route; bij 17% is decimale factor mogelijk handiger."
+          ]
+        },
+        "comparison_ref": {
+          "status": "not_applicable",
+          "reason": "Zelfstandige vergelijkbare opgave is afzonderlijk gekoppeld."
+        },
+        "alternative_solution": {
+          "status": "value",
+          "value": "80×0,75=60."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-D01",
+      "type_id": "F08.P01.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Diagnose: gelijke teller of noemer?",
+      "definition_or_ref": "Welke is groter: 3/5 of 3/8? Leg uit met gelijke stroken of berekening. Vergelijk ook 4/5 met 1/2. Kan 5/4 groter dan 1 zijn?",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R019",
+        "PP002-WI-R027",
+        "PP002-WI-R028",
+        "PP002-WI-R033",
+        "PP002-WI-R034"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Welke is groter: 3/5 of 3/8? Leg uit met gelijke stroken of berekening. Vergelijk ook 4/5 met 1/2. Kan 5/4 groter dan 1 zijn?",
+        "requested_performance": "Vergelijk grootte, verklaar waarom gelijke teller relevant is en toets de grens bij één.",
+        "target_refs": [
+          "PP002-WI-C01"
+        ],
+        "reference_response": "3/5 > 3/8 (gelijke teller; vijfden groter); 4/5 > 1/2; 5/4=1,25 >1.",
+        "conditions": "Zonder vooraf gegeven regel; stroken zelf tekenen mag.",
+        "function": "Diagnostiek",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag; geen apart bronmateriaal."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Gelijke stroken; gemeenschappelijke noemer; delen."
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "PP002-WI-R01",
+            "PP002-WI-R02"
+          ]
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel het genoemde criterium."
+        },
+        "diagnostic_purpose": "Onderscheiden van noemervergelijking als onjuiste regel, verwarring over gelijke eenheid en losse reken-/leesfout."
+      }
+    },
+    {
+      "id": "PP002-WI-D02",
+      "type_id": "F08.P01.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Diagnose: welk bedrag is 100%?",
+      "definition_or_ref": "Een trui kost €80; 25% korting. Welke hoeveelheid is 100%? Hoeveel korting? Wat betaal je? Een jas van €160 heeft ook 25% korting. Is het kortingsbedrag hetzelfde?",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R020",
+        "PP002-WI-R024",
+        "PP002-WI-R029",
+        "PP002-WI-R035"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Een trui kost €80; 25% korting. Welke hoeveelheid is 100%? Hoeveel korting? Wat betaal je? Een jas van €160 heeft ook 25% korting. Is het kortingsbedrag hetzelfde?",
+        "requested_performance": "Kies referentie, onderscheid korting/eindprijs en vergelijk absolute delen.",
+        "target_refs": [
+          "PP002-WI-C02"
+        ],
+        "reference_response": "100%=€80; korting €20; betalen €60; bij €160 korting €40, dus niet hetzelfde.",
+        "conditions": "Geen ingevulde verhoudingstabel; leesvraag verduidelijken zonder rekenhint.",
+        "function": "Diagnostiek",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag; geen apart bronmateriaal."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Kwart; decimale factor; verhoudingstabel."
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "PP002-WI-R03"
+          ]
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel het genoemde criterium."
+        },
+        "diagnostic_purpose": "Onderscheiden van referentieprobleem, verwarring korting/nieuwe prijs en incidentele rekenfout."
+      }
+    },
+    {
+      "id": "PP002-WI-T01",
+      "type_id": "F08.P02.C01",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Oefenen: exact en benaderd",
+      "definition_or_ref": "Vul in: 3/4 = … = …%; 5/4 = …%; 1/3 = … (rond af op twee decimalen) ≈ …% (rond af op één decimaal). Verklaar waarom de laatste omzettingen benaderingen zijn.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R021"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Vul in: 3/4 = … = …%; 5/4 = …%; 1/3 = … (rond af op twee decimalen) ≈ …% (rond af op één decimaal). Verklaar waarom de laatste omzettingen benaderingen zijn.",
+        "requested_performance": "Omzetten en exactheid aangeven.",
+        "target_refs": [
+          "PP002-WI-C01"
+        ],
+        "reference_response": "3/4=0,75=75%; 5/4=125%; 1/3≈0,33≈33,3% (beide apart vanuit exacte breuk).",
+        "conditions": "Geen rekenmachine; afronding afzonderlijk vanuit 1/3.",
+        "function": "Oefenen",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag; geen apart bronmateriaal."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Uitbreiden of delen; ×100 voor percentage."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen aparte responsrecords voor deze taak; relevante foutgrenzen staan bij oplossing en beoordeling."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel het genoemde criterium."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-T02",
+      "type_id": "F08.P02.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Oefenen: evenredig recept",
+      "definition_or_ref": "Een recept voor 4 personen gebruikt 300 g rijst. Hoeveel voor 6 personen bij gelijke porties? Laat twee routes zien of controleer met terugrekenen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R022"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Een recept voor 4 personen gebruikt 300 g rijst. Hoeveel voor 6 personen bij gelijke porties? Laat twee routes zien of controleer met terugrekenen.",
+        "requested_performance": "Schaal de verhouding en controleer.",
+        "target_refs": [
+          "PP002-WI-C02"
+        ],
+        "reference_response": "450 g; factor 6/4=1,5; 300×1,5=450. Of 75 g per persoon ×6.",
+        "conditions": "Gelijke porties; geen vaste extra hoeveelheid.",
+        "function": "Verwerken",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag; geen apart bronmateriaal."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Eenheidsverhouding; schaalfactor."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen aparte responsrecords voor deze taak; relevante foutgrenzen staan bij oplossing en beoordeling."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel het genoemde criterium."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-T03",
+      "type_id": "F08.P04.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Nieuwe eigen kortingsberekening",
+      "definition_or_ref": "Een tas kost €120 en krijgt 15% korting. Wat betaal je? Laat zien wat 100% is en controleer.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R023",
+        "PP002-WI-R024"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Een tas kost €120 en krijgt 15% korting. Wat betaal je? Laat zien wat 100% is en controleer.",
+        "requested_performance": "Eigen referentiekeuze en geldige berekening.",
+        "target_refs": [
+          "PP002-WI-C02"
+        ],
+        "reference_response": "100%=€120; 15%=€18; €102 betalen. Ook 120×0,85=102.",
+        "conditions": "Na instructie andere getallen, zonder voorbeeld of hints.",
+        "function": "Nieuwe vergelijkbare uitvoering",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag; geen apart bronmateriaal."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "10%+5%; 0,85×120."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen aparte responsrecords voor deze taak; relevante foutgrenzen staan bij oplossing en beoordeling."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel het genoemde criterium."
+        },
+        "comparison_basis": "Zelfde enkelvoudige kortingsoperatie als I02, andere waarden en niet direct een kwart."
+      }
+    },
+    {
+      "id": "PP002-WI-T04",
+      "type_id": "F08.P04.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Latere notatiecontrole",
+      "definition_or_ref": "Zet 7/8 om naar decimaal en percentage; leg uit. Is 9/8 meer dan 100%?",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R025"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Zet 7/8 om naar decimaal en percentage; leg uit. Is 9/8 meer dan 100%?",
+        "requested_performance": "Heronderzoek gelijkwaardigheid en grens bij één.",
+        "target_refs": [
+          "PP002-WI-C01"
+        ],
+        "reference_response": "7/8=0,875=87,5%; 9/8=112,5%, groter dan 100%.",
+        "conditions": "Plan circa zeven dagen na vastgelegde zelfstandige T01-uitvoering, noteer werkelijke interval en tussentijdse hulp/oefening; geen voorbeeld.",
+        "function": "Retentieonderzoek (gepland)",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag; geen apart bronmateriaal."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Delen; uitbreiden naar duizendsten."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen aparte responsrecords voor deze taak; relevante foutgrenzen staan bij oplossing en beoordeling."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel het genoemde criterium."
+        },
+        "retention_interval": "Gepland zeven dagen na geregistreerde eerdere zelfstandige uitvoering; werkelijk interval nog niet bekend.",
+        "retention_scope": "Gelijkwaardige notaties en percentages boven 100%; niet gehele breukenleer."
+      }
+    },
+    {
+      "id": "PP002-WI-T05",
+      "type_id": "F08.P04.C05",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Verhoudingen in een nieuwe presentatie",
+      "definition_or_ref": "Een kaart heeft schaal 1:25000. Op de kaart is een pad 3 cm. In werkelijkheid is dat 750 m. Een ander pad is op de kaart 4,5 cm. Hoe lang is dat in werkelijkheid? Verklaar de verhouding.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R026"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Een kaart heeft schaal 1:25000. Op de kaart is een pad 3 cm. In werkelijkheid is dat 750 m. Een ander pad is op de kaart 4,5 cm. Hoe lang is dat in werkelijkheid? Verklaar de verhouding.",
+        "requested_performance": "Pas dezelfde evenredige schaaloperatie toe in een kaartcontext.",
+        "target_refs": [
+          "PP002-WI-C02"
+        ],
+        "reference_response": "1125 m; 4,5/3=1,5 en 750×1,5=1125; ook 1 cm=250 m.",
+        "conditions": "De kaart is op constante schaal; de referentie 3 cm/750 m is gegeven. Geen rekenhulp.",
+        "function": "Transferkandidaat (gepland)",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag; geen apart bronmateriaal."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Eenheidsverhouding; schaalfactor."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen aparte responsrecords voor deze taak; relevante foutgrenzen staan bij oplossing en beoordeling."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel het genoemde criterium."
+        },
+        "transfer_change": "Receptcontext verandert naar kaartlengte/werkelijke afstand en verhouding tussen verschillende grootheden; eenheid en schaal lezen zijn extra eisen.",
+        "comparison_basis": "Zelfde factor toepassen op twee evenredig gekoppelde hoeveelheden als T02; nieuwe context alleen als kaarttaak niet eerder geoefend."
+      }
+    },
+    {
+      "id": "PP002-WI-X01",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Grotere noemer betekent altijd grotere breuk",
+      "definition_or_ref": "Een grotere noemer maakt een breuk altijd groter, ongeacht teller en eenheid.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Historisch thema aangescherpt tot toetsbare mogelijke opvatting."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "incorrect_conception": "Een grotere noemer maakt een breuk altijd groter, ongeacht teller en eenheid.",
+        "correct_conception": "Bij gelijke positieve teller en gelijke eenheid maakt grotere positieve noemer de breuk kleiner; bij verschillende tellers is aparte vergelijking nodig.",
+        "context": "Niet-negatieve breuken, zelfde eenheid.",
+        "possible_origins": [
+          "Mogelijk vergelijking van losse gehele noemers."
+        ],
+        "alternatives": [
+          "Verkeerd lezen van >/<; incidentele rekenfout."
+        ],
+        "discriminating_probe": "D01 vraagt gelijke teller én ongelijk teller; laat een gelijke strook tekenen.",
+        "provenance_status": "Mogelijke conceptuele interpretatie; historisch thema of nieuw ontworpen tegenvoorbeeld, geen prevalentieclaim.",
+        "observations": {
+          "status": "not_applicable",
+          "reason": "Geen waargenomen leerlingdata; alleen mogelijke responsen."
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-H01"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen empirische prevalentiestudie in deze batch; geen frequentieclaim."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-X02",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Percentage is begrensd door honderd",
+      "definition_or_ref": "Een percentage boven 100% kan niet bestaan.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Historisch thema aangescherpt tot toetsbare mogelijke opvatting."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "incorrect_conception": "Een percentage boven 100% kan niet bestaan.",
+        "correct_conception": "Een percentage is p/100; 125% is 1,25 maal de referentie.",
+        "context": "Percentage als verhouding; bij aandeel van een begrensd geheel kan >100% contextueel onmogelijk zijn.",
+        "possible_origins": [
+          "Overgeneralisatie van gekleurde delen van één geheel."
+        ],
+        "alternatives": [
+          "Vraag gaat mogelijk over aandeel waarbij grens terecht geldt."
+        ],
+        "discriminating_probe": "Vraag of 5/4 gelijk is aan 125%, en of 125% van een oorspronkelijke productie mogelijk is.",
+        "provenance_status": "Mogelijke conceptuele interpretatie; historisch thema of nieuw ontworpen tegenvoorbeeld, geen prevalentieclaim.",
+        "observations": {
+          "status": "not_applicable",
+          "reason": "Geen waargenomen leerlingdata; alleen mogelijke responsen."
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-H01"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen empirische prevalentiestudie in deze batch; geen frequentieclaim."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-X03",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Gelijke percentages zijn gelijke aantallen",
+      "definition_or_ref": "25% korting is steeds hetzelfde kortingsbedrag.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Historisch thema aangescherpt tot toetsbare mogelijke opvatting."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "incorrect_conception": "25% korting is steeds hetzelfde kortingsbedrag.",
+        "correct_conception": "Het deel hangt af van p én referentie; 25% van 80 is 20 en van 160 is 40.",
+        "context": "Vergelijking van twee verschillende referentiehoeveelheden.",
+        "possible_origins": [
+          "Mogelijke verwarring tussen verhouding en absolute hoeveelheid."
+        ],
+        "alternatives": [
+          "Verwarring korting en nieuwe prijs; rekenfout."
+        ],
+        "discriminating_probe": "D02: laat 100% bij ieder bedrag noteren en beide delen berekenen.",
+        "provenance_status": "Mogelijke conceptuele interpretatie; historisch thema of nieuw ontworpen tegenvoorbeeld, geen prevalentieclaim.",
+        "observations": {
+          "status": "not_applicable",
+          "reason": "Geen waargenomen leerlingdata; alleen mogelijke responsen."
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-H02"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen empirische prevalentiestudie in deze batch; geen frequentieclaim."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-R01",
+      "type_id": "F09.P03.C03",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Mogelijke fout: 3/8 groter",
+      "definition_or_ref": "3/8 is groter, want 8 is groter dan 5.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Ontworpen responsvoorbeeld met expliciete interpretatiegrens."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R027",
+        "PP002-WI-R030",
+        "PP002-WI-R031"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_ref": "PP002-WI-D01",
+        "possible_response": "3/8 is groter, want 8 is groter dan 5.",
+        "criterion_assessment": "C01: vergelijking en verklaring niet correct.",
+        "interpretation_hypotheses": [
+          "X01: mogelijk vergelijkt de leerling alleen noemers.",
+          "Mogelijk verwisselt leerling het vergelijkingsteken of leest 3/8 verkeerd."
+        ],
+        "uncertainty": "Hypothetische respons, geen leerlingwaarneming; verklaring niet vastgesteld.",
+        "next_probe": "Laat twee even lange stroken tekenen en vraag welke afzonderlijke delen groter zijn.",
+        "valid_alternative": {
+          "status": "not_applicable",
+          "reason": "Deze respons is binnen de taak niet correct; andere interpretaties worden via vervolgvragen onderzocht."
+        },
+        "feedback_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-H01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-R02",
+      "type_id": "F09.P03.C04",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Alternatief correcte vergelijking",
+      "definition_or_ref": "3/5=24/40 en 3/8=15/40; 24/40 is groter. 4/5=8/10 > 5/10. 5/4 is 1 en 1/4.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Ontworpen responsvoorbeeld met expliciete interpretatiegrens."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R028"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_ref": "PP002-WI-D01",
+        "possible_response": "3/5=24/40 en 3/8=15/40; 24/40 is groter. 4/5=8/10 > 5/10. 5/4 is 1 en 1/4.",
+        "criterion_assessment": "C01: correcte vergelijkingen met geldige onderbouwing.",
+        "interpretation_hypotheses": [
+          "Geldige alternatieve route via gelijknamige breuken."
+        ],
+        "uncertainty": "Hypothetische respons, geen leerlingwaarneming; verklaring niet vastgesteld.",
+        "next_probe": "Vraag waarom dezelfde factor in teller en noemer de waarde behoudt.",
+        "valid_alternative": {
+          "status": "value",
+          "value": "Getallenlijn of decimale vergelijking is ook geldig."
+        },
+        "feedback_refs": {
+          "status": "not_applicable",
+          "reason": "Bij correcte respons is foutgerichte feedback niet nodig; vraag zo nodig toelichting."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-R03",
+      "type_id": "F09.P03.C03",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Mogelijke fout: 25% is €25",
+      "definition_or_ref": "De korting is €25 bij zowel €80 als €160.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Ontworpen responsvoorbeeld met expliciete interpretatiegrens."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R029",
+        "PP002-WI-R032"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_ref": "PP002-WI-D02",
+        "possible_response": "De korting is €25 bij zowel €80 als €160.",
+        "criterion_assessment": "C02: referentie en berekening ontbreken.",
+        "interpretation_hypotheses": [
+          "X03: percentage als absoluut bedrag gelezen.",
+          "Mogelijk is 100% ten onrechte €100 genomen."
+        ],
+        "uncertainty": "Hypothetische respons, geen leerlingwaarneming; verklaring niet vastgesteld.",
+        "next_probe": "Laat leerling 100% bij beide prijzen labelen en 50% berekenen; daarna 25%.",
+        "valid_alternative": {
+          "status": "not_applicable",
+          "reason": "Deze respons is binnen de taak niet correct; andere interpretaties worden via vervolgvragen onderzocht."
+        },
+        "feedback_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-H02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-Y01",
+      "type_id": "F09.P06.C01",
+      "profile_id": "diagnostic_hypothesis",
+      "profile_version": "0.1.0-candidate",
+      "label": "Noemer als los geheel getal vergelijken",
+      "definition_or_ref": "De leerling past mogelijk gehele-getallenvergelijking toe op de noemer.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Afgebakende hypothese, geen automatische diagnose."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R030",
+        "PP002-WI-R033",
+        "PP002-WI-R036"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observation_refs": [
+          "PP002-WI-R01"
+        ],
+        "interpretation": "De leerling past mogelijk gehele-getallenvergelijking toe op de noemer.",
+        "rationale": "De genoemde reden is 8>5, niet de grootte van de delen.",
+        "alternative_explanations": [
+          "Teken-/leesfout; ongelijk grote eenheden aangenomen."
+        ],
+        "counterindications": [
+          "Leerling legt bij een gelijke strook correct uit dat achtsten kleiner zijn en corrigeert zelf."
+        ],
+        "discriminating_information": "Verklaring bij gelijke en ongelijke teller; laat dezelfde eenheid tekenen.",
+        "uncertainty": "Uitsluitend mogelijke verklaring bij synthetische respons; niet bevestigd.",
+        "probe_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-D01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-Y02",
+      "type_id": "F09.P06.C02",
+      "profile_id": "diagnostic_hypothesis",
+      "profile_version": "0.1.0-candidate",
+      "label": "Vergelijkingsteken of notatie verkeerd gelezen",
+      "definition_or_ref": "Dezelfde fout kan ontstaan doordat de leerling de breuken of het vergelijkingsteken verkeerd leest.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Afgebakende hypothese, geen automatische diagnose."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R031",
+        "PP002-WI-R034"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observation_refs": [
+          "PP002-WI-R01"
+        ],
+        "interpretation": "Dezelfde fout kan ontstaan doordat de leerling de breuken of het vergelijkingsteken verkeerd leest.",
+        "rationale": "Een fout in schriftelijke notatie hoeft geen fout in breukbegrip te zijn.",
+        "alternative_explanations": [
+          "Noemergrootte als conceptuele regel."
+        ],
+        "counterindications": [
+          "Leerling blijft ook mondeling zeggen dat achtsten groter zijn bij gelijke strook."
+        ],
+        "discriminating_information": "Laat mondeling aanwijzen welke lengte groter is en laat teken pas daarna noteren.",
+        "uncertainty": "Uitsluitend mogelijke verklaring bij synthetische respons; niet bevestigd.",
+        "probe_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-D01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-Y03",
+      "type_id": "F09.P06.C01",
+      "profile_id": "diagnostic_hypothesis",
+      "profile_version": "0.1.0-candidate",
+      "label": "Percentage zonder contextreferentie",
+      "definition_or_ref": "De leerling behandelt mogelijk 25 als bedrag of neemt standaard €100 als geheel.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Afgebakende hypothese, geen automatische diagnose."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R032",
+        "PP002-WI-R035",
+        "PP002-WI-R037"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observation_refs": [
+          "PP002-WI-R03"
+        ],
+        "interpretation": "De leerling behandelt mogelijk 25 als bedrag of neemt standaard €100 als geheel.",
+        "rationale": "Zelfde €25 bij twee verschillende gehelen past bij beide verklaringen.",
+        "alternative_explanations": [
+          "Taalverwarring over korting versus nieuwe prijs; rekenfout."
+        ],
+        "counterindications": [
+          "Leerling kiest beide referenties juist en corrigeert na opnieuw lezen."
+        ],
+        "discriminating_information": "Vraag eerst alleen wat 100% is, daarna 50% en 25% zonder antwoorden te geven.",
+        "uncertainty": "Uitsluitend mogelijke verklaring bij synthetische respons; niet bevestigd.",
+        "probe_refs": {
+          "status": "value",
+          "value": [
+            "PP002-WI-D02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-H01",
+      "type_id": "F10.P03.C01",
+      "profile_id": "fix",
+      "profile_version": "0.3.0-candidate",
+      "label": "Herstel: breukgrootte met gelijke eenheid",
+      "definition_or_ref": "Vergelijk dezelfde eenheid in twee verdelingen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Vakspecifiek herstelpatroon; ontwerp, geen bewezen effect."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R036",
+        "PP002-WI-R038"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "meaning": "Vergelijk dezelfde eenheid in twee verdelingen.",
+        "goal": "Juiste betekenis van noemer en breukgrootte.",
+        "trigger": "D01 geeft aanwijzing voor Y01; eerst concurrerende verklaring toetsen.",
+        "use_when": [
+          "Leerling blijkt noemer als los geheel getal te vergelijken."
+        ],
+        "actor": "Docent geeft gerichte ondersteuning; leerling vergelijkt en rekent zelf.",
+        "execution": [
+          "Laat twee even lange stroken tekenen.",
+          "Laat 3/5 en 3/8 markeren en vergelijken.",
+          "Vraag waarom gelijke teller relevant is; laat daarna 4/5 en 1/2 vergelijken.",
+          "Verleng getallenlijn voorbij 1 en laat 5/4 als percentage duiden."
+        ],
+        "avoid_when": [
+          "Bij enkel notatiefout volstaat tekencontrole; geen volledige herinstructie."
+        ],
+        "followup_check": "Nieuwe vergelijking 2/3 en 2/7; vraag ook 7/4 als percentage.",
+        "stop_or_escalate": "Stop herinstructie zodra verklaring en nieuwe vergelijking zelfstandig kloppen; bij aanhoudende fout onderzoek delen/plaatswaarde.",
+        "signal_refs": {
+          "status": "not_applicable",
+          "reason": "Geen afzonderlijke flag; mogelijke foutrespons en hypothese zijn expliciet gekoppeld."
+        },
+        "instruction_refs": {
+          "status": "not_applicable",
+          "reason": "Concrete instructie staat volledig in uitvoering; geen apart command nodig."
+        },
+        "workform_refs": {
+          "status": "not_applicable",
+          "reason": "Geen specifieke werkvorm vereist."
+        },
+        "context_variants": {
+          "status": "value",
+          "value": [
+            "Individueel mondeling of schriftelijk met zelfgetekende representatie."
+          ]
+        },
+        "support_boundaries": {
+          "status": "value",
+          "value": "Docent geeft geen uiteindelijke vergelijking tijdens nieuwe eigen taak."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-H02",
+      "type_id": "F10.P03.C01",
+      "profile_id": "fix",
+      "profile_version": "0.3.0-candidate",
+      "label": "Herstel: referentie vastleggen",
+      "definition_or_ref": "Maak de 100%-hoeveelheid zichtbaar en laat het deel berekenen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Vakspecifiek herstelpatroon; ontwerp, geen bewezen effect."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R037",
+        "PP002-WI-R039"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "meaning": "Maak de 100%-hoeveelheid zichtbaar en laat het deel berekenen.",
+        "goal": "Referentie-afhankelijke verhouding begrijpen.",
+        "trigger": "D02 wijst na vervolgvragen op Y03.",
+        "use_when": [
+          "Leerling kiest €100 als geheel of ziet percentage als bedrag."
+        ],
+        "actor": "Docent geeft gerichte ondersteuning; leerling vergelijkt en rekent zelf.",
+        "execution": [
+          "Laat leerling bij elk bedrag 100% noteren.",
+          "Vraag 50% en vervolgens 25% van €80 en €160; laat uitleggen waarom bedragen verschillen.",
+          "Vraag bij de oorspronkelijke korting afzonderlijk korting en te betalen prijs.",
+          "Bied T03 zonder ingevulde labels aan."
+        ],
+        "avoid_when": [
+          "Bij louter rekenfout rekenstap onderzoeken, niet het gehele concept opnieuw aanleren."
+        ],
+        "followup_check": "T03 met benoemde referentie, berekening en eenheid.",
+        "stop_or_escalate": "Stop na nieuwe eigen uitleg en juiste berekening; bij aanhoudend probleem onderzoek deel-geheelkennis.",
+        "signal_refs": {
+          "status": "not_applicable",
+          "reason": "Geen afzonderlijke flag; mogelijke foutrespons en hypothese zijn expliciet gekoppeld."
+        },
+        "instruction_refs": {
+          "status": "not_applicable",
+          "reason": "Concrete instructie staat volledig in uitvoering; geen apart command nodig."
+        },
+        "workform_refs": {
+          "status": "not_applicable",
+          "reason": "Geen specifieke werkvorm vereist."
+        },
+        "context_variants": {
+          "status": "value",
+          "value": [
+            "Individueel mondeling of schriftelijk met zelfgetekende representatie."
+          ]
+        },
+        "support_boundaries": {
+          "status": "value",
+          "value": "Hulp kan een lege verhoudingstabel zijn; de leerling vult 100% en factor zelf in."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-S01",
+      "type_id": "F10.P05.C01",
+      "profile_id": "support",
+      "profile_version": "0.3.0-candidate",
+      "label": "Hint bij referentiekeuze",
+      "definition_or_ref": "Een gerichte vraag zonder antwoord op de rekentaak.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Gerichte ondersteuning zonder voorgeschreven AI-rol."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R040"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "target_action": "PP002-WI-M03",
+        "support_kind": "Hint: vraag welke hoeveelheid vóór de korting 100% is.",
+        "remaining_action": "Leerling bepaalt referentie, percentageberekening en eindbedrag.",
+        "adjustment": "Bij blijvend vastlopen lege dubbele getallenlijn aanbieden, niet invullen.",
+        "fade_condition": "Laat de leerling bij een volgende context zonder hint de referentie kiezen.",
+        "followup_task": "PP002-WI-T03",
+        "alternative_support": {
+          "status": "value",
+          "value": "Laat de leerling beide bedragen in eigen woorden benoemen."
+        },
+        "handover": {
+          "status": "value",
+          "value": "Verwijder hint en lege tabel bij zelfstandige T03; registreer eerdere ondersteuning."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-E01",
+      "type_id": "F11.P03.C03",
+      "profile_id": "evidence_design",
+      "profile_version": "0.3.0-candidate",
+      "label": "Bewijsontwerp eigen contextberekening",
+      "definition_or_ref": "Eigen referentiekeuze, berekening en interpretatie op nieuwe taak.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Ontwerp van passende bewijscondities, geen bewijs dat een leerling presteerde."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "claim_kind": "Zelfstandige uitvoering van C02 op T03; geen algemene beheersing.",
+        "required_information": "Oorspronkelijke prijs, eigen referentiekeuze, berekening, eenheid, controle, hulpcondities.",
+        "task_ref": "PP002-WI-T03",
+        "support_conditions": "Geen inhoudelijke hints, uitgewerkt voorbeeld of ingevulde tabel; toegankelijkheidsvoorziening zonder overname registreren.",
+        "interpretation_limits": "Een correcte nieuwe uitvoering toont alleen de onderzochte operatie in deze context; retentie en transfer vragen aparte informatie.",
+        "delay": {
+          "status": "not_applicable",
+          "reason": "Dit is onmiddellijke zelfstandigheid; T04 is afzonderlijk latere taak."
+        },
+        "context_change": {
+          "status": "value",
+          "value": "Nieuwe prijs en kortingspercentage, zelfde taakstructuur."
+        },
+        "comparison": {
+          "status": "value",
+          "value": "Vergelijk met I02 als instructie en C02 als criterium; voorbeeldprestatie is geen eigen prestatie."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-E02",
+      "type_id": "F11.P02.C01",
+      "profile_id": "assessment_structure",
+      "profile_version": "0.4.0-candidate",
+      "label": "Antwoordmodel contextberekening",
+      "definition_or_ref": "Beoordelingsregels die meerdere rekenroutes toelaten.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Beoordelingsstructuur voor eigen ontworpen taak."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "assessment_scope": "C02 bij T03: referentiekeuze, berekening, betekenis.",
+        "criteria_or_rules": [
+          "100%=€120 benoemd.",
+          "15% korting = €18 of direct 85% van €120 berekend.",
+          "Nieuwe prijs €102, eenheid euro; lagere prijs verklaard."
+        ],
+        "valid_variants": [
+          "10% + 5% en aftrekken.",
+          "120×0,85=102 met uitleg dat 85% overblijft.",
+          "Verhoudingstabel met juiste referentie."
+        ],
+        "conditions": "Eigen uitvoering; notatievarianten toegestaan als betekenis duidelijk is.",
+        "interpretation_limits": "Geen summatieve norm; los correct eindantwoord zonder referentieverklaring toont C02 niet volledig.",
+        "score_scale": {
+          "status": "not_applicable",
+          "reason": "Geen puntennorm beoogd."
+        },
+        "quality_levels": {
+          "status": "value",
+          "value": [
+            "Volledig: alle criteria.",
+            "Deels: juist bedrag maar onvolledige referentieverantwoording.",
+            "Onvoldoende voor dit criterium: verkeerde referentie of interpretatie."
+          ]
+        },
+        "source_marking_scheme": {
+          "status": "not_applicable",
+          "reason": "Nieuw ontworpen antwoordmodel, geen officieel correctievoorschrift."
+        },
+        "assessment_ref": {
+          "status": "not_applicable",
+          "reason": "T03 en C02 zijn via relaties verbonden; geen afzonderlijk assessmentrecord."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-Z01",
+      "type_id": "F12.P01.C03",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Eigen redelijkheid bewaken",
+      "definition_or_ref": "De leerling bewaakt of de uitkomst past bij referentie en vraag.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Concretisering van historische redelijkheidstap."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-WI-R041"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Schat verwachte grootte en richting; vergelijk met antwoord, herbereken zo nodig.",
+        "actor": "leerling",
+        "purpose": "Vinden van reken- of interpretatiefout.",
+        "conditions": "Leerling kent betekenis van percentage en referentie.",
+        "observable_execution": "Noteert vóór of na rekenen dat 15% korting minder dan €120 moet opleveren en controleert €102.",
+        "quality_boundaries": "Een redelijkheidsschatting is geen bewijs van exacte juistheid; vermijd alleen 'het klopt' zonder reden.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-WI-K05",
+            "PP002-WI-K06"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": [
+            "Bij uitkomst boven referentie: controleer of korting en stijging verwisseld zijn."
+          ]
+        },
+        "variants": {
+          "status": "value",
+          "value": [
+            "Schatten, inverse check, tweede rekenroute."
+          ]
+        },
+        "parent_action_ref": {
+          "status": "value",
+          "value": "PP002-WI-A02"
+        },
+        "regulation_target": "Bewaking van de eigen referentiekeuze, berekening en interpretatie."
+      }
+    },
+    {
+      "id": "PP002-WI-O01",
+      "type_id": "F13.P02.C01",
+      "profile_id": "action_allocation",
+      "profile_version": "0.4.0-candidate",
+      "label": "Eigen referentiekeuze en berekening",
+      "definition_or_ref": "Leerling voert de doelhandeling uit zonder inhoudelijke overname.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Actorverdeling bruikbaar met of zonder digitale hulpmiddelen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "target_action": "PP002-WI-A02",
+        "goal_ref": "PP002-WI-G02",
+        "actor_contribution": "Leerling kiest referentie, route en uitkomst; docent geeft alleen de taak en registreert omstandigheden.",
+        "support_conditions": "Toegankelijke weergave mag, geen ingevulde berekening, inhoudelijke hint of AI-antwoord tijdens zelfstandige check.",
+        "ownership_boundary": "Een door docent, medeleerling of software gekozen referentie of gegeven berekening telt niet als eigen keuze of berekening.",
+        "interpretation_limits": "Dit is een beoogde verdeling, geen waargenomen zelfstandigheid.",
+        "handover": {
+          "status": "value",
+          "value": "Na ondersteund oefenen volgt T03 zonder inhoudelijke hulp."
+        },
+        "observed_contribution": {
+          "status": "not_applicable",
+          "reason": "Geen echte leerlinguitvoering geregistreerd."
+        },
+        "alternative_allocations": {
+          "status": "value",
+          "value": "Tijdens instructie mag docent modelen; tijdens oefenen mag leerling gerichte hint krijgen; registreer dat apart."
+        },
+        "configuration_ref": {
+          "status": "not_applicable",
+          "reason": "Geen specifieke tool- of lesconfiguratie vereist."
+        }
+      }
+    },
+    {
+      "id": "PP002-WI-U01",
+      "type_id": "F14.P05.C05",
+      "profile_id": "open_uncertainty",
+      "profile_version": "0.1.0-candidate",
+      "label": "Openstaande curriculum- en bewijsgrenzen",
+      "definition_or_ref": "De onderzochte deelinhoud mag niet als volledig curriculum of aangetoonde leerwinst worden geïnterpreteerd.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "wi-baseline",
+            "selector": "/records/21"
+          },
+          {
+            "source_id": "wi-revised",
+            "selector": "/records/9/subgoals/0"
+          },
+          {
+            "source_id": "wi-historical",
+            "selector": "/nodes/120"
+          }
+        ],
+        "derivation": "Expliciete resterende onzekerheid en reikwijdte."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "question": "Welke afgebakende deeluitwerkingen sluiten voor de feitelijke schoolkeuze/cohort aan en welke empirische onderbouwing bestaat voor de gekozen hulp?",
+        "affected_refs": [
+          "PP002-WI-B01",
+          "PP002-WI-B02",
+          "PP002-WI-G01",
+          "PP002-WI-G02",
+          "PP002-WI-H01",
+          "PP002-WI-H02"
+        ],
+        "current_information": "Bewaarde bronversies, historische vergelijkingsnode, nieuw ontworpen inhoud en taken.",
+        "missing_information": "Actuele cohort/schoolcontext, onafhankelijke vakinhoudelijke beoordeling, empirische evidentie voor interventies, overige brononderdelen.",
+        "impact": "Geen landelijke dekkings- of effectclaim; geen automatische toepassing per leerjaar.",
+        "resolution_criteria": "Controleer geldigheid en schoolkeuze, beoordeel werkelijke kandidaten en relaties, verzamel passende onderzoeksinformatie, vul overige delen afzonderlijk.",
+        "possible_sources": {
+          "status": "value",
+          "value": [
+            "Officiële bronversies; vakexpert; relevante onderwijsonderzoeken met passende uitkomstmaat."
+          ]
+        },
+        "review_history": {
+          "status": "not_applicable",
+          "reason": "Nog geen onafhankelijke review uitgevoerd."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "PP002-WI-R001",
+      "subject_id": "PP002-WI-K02",
+      "predicate": "part_of",
+      "object_id": "PP002-WI-K01",
+      "rationale": "Noemerbetekenis verfijnt de breukbetekenis.",
+      "conditions": "Deel-geheelrepresentatie met gelijke eenheid.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R002",
+      "subject_id": "PP002-WI-K06",
+      "predicate": "part_of",
+      "object_id": "PP002-WI-K05",
+      "rationale": "Referentie bepaalt contextbetekenis van percentage.",
+      "conditions": "Contextpercentage van hoeveelheid.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R003",
+      "subject_id": "PP002-WI-A01",
+      "predicate": "requires",
+      "object_id": "PP002-WI-K03",
+      "rationale": "Gelijkwaardigheid is nodig om omzetting te verklaren.",
+      "conditions": "Wanneer verklaring via uitbreiden/vereenvoudigen gevraagd is.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R004",
+      "subject_id": "PP002-WI-A02",
+      "predicate": "requires",
+      "object_id": "PP002-WI-K06",
+      "rationale": "Contextberekening vereist identificatie van referentie.",
+      "conditions": "Percentage van hoeveelheid.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R005",
+      "subject_id": "PP002-WI-A02",
+      "predicate": "requires",
+      "object_id": "PP002-WI-K07",
+      "rationale": "Evenredige schaalberekening vereist constante verhouding.",
+      "conditions": "Recept of gegeven constante schaal.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R006",
+      "subject_id": "PP002-WI-M01",
+      "predicate": "part_of",
+      "object_id": "PP002-WI-A01",
+      "rationale": "Quotiënt bepalen is mogelijke deeloperatie.",
+      "conditions": "Breuk naar decimaal.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R007",
+      "subject_id": "PP002-WI-M02",
+      "predicate": "part_of",
+      "object_id": "PP002-WI-A01",
+      "rationale": "Routekeuze is deel van omzetting.",
+      "conditions": "Meerdere geldige routes.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R008",
+      "subject_id": "PP002-WI-M03",
+      "predicate": "part_of",
+      "object_id": "PP002-WI-A02",
+      "rationale": "Referentie kiezen is deel van contextbewerking.",
+      "conditions": "Percentagevraag.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R009",
+      "subject_id": "PP002-WI-M04",
+      "predicate": "part_of",
+      "object_id": "PP002-WI-A02",
+      "rationale": "Redelijkheid controleren is deel van betekenisvolle berekening.",
+      "conditions": "Contextberekening.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R010",
+      "subject_id": "PP002-WI-G01",
+      "predicate": "aligned_with",
+      "object_id": "PP002-WI-B01",
+      "rationale": "Aansluiting op decimale getallen, breuken en procenten.",
+      "conditions": "Partiële uitwerking; geen volledige dekking.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R011",
+      "subject_id": "PP002-WI-G01",
+      "predicate": "aligned_with",
+      "object_id": "PP002-WI-B02",
+      "rationale": "Aansluiting op getallen en eigenschappen.",
+      "conditions": "Delen van b/c, geen equivalentie.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R012",
+      "subject_id": "PP002-WI-G02",
+      "predicate": "aligned_with",
+      "object_id": "PP002-WI-B01",
+      "rationale": "Aansluiting op praktische verhoudingssituaties.",
+      "conditions": "Partiële uitwerking.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R013",
+      "subject_id": "PP002-WI-G02",
+      "predicate": "aligned_with",
+      "object_id": "PP002-WI-B02",
+      "rationale": "Aansluiting op verhoudingen.",
+      "conditions": "Deel van uitwerking c.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R014",
+      "subject_id": "PP002-WI-G01",
+      "predicate": "targets_action",
+      "object_id": "PP002-WI-A01",
+      "rationale": "Beoogt omzetting en verklaring.",
+      "conditions": "Afgebakende notaties.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R015",
+      "subject_id": "PP002-WI-G02",
+      "predicate": "targets_action",
+      "object_id": "PP002-WI-A02",
+      "rationale": "Beoogt contextueel rekenen.",
+      "conditions": "Evenredige situaties.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R016",
+      "subject_id": "PP002-WI-G01",
+      "predicate": "has_success_criterion",
+      "object_id": "PP002-WI-C01",
+      "rationale": "Operationaliseert gelijkwaardigheid.",
+      "conditions": "Eigen verklaring.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R017",
+      "subject_id": "PP002-WI-G02",
+      "predicate": "has_success_criterion",
+      "object_id": "PP002-WI-C02",
+      "rationale": "Operationaliseert contextberekening.",
+      "conditions": "Eigen referentie.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R018",
+      "subject_id": "PP002-WI-I02",
+      "predicate": "implements",
+      "object_id": "PP002-WI-P01",
+      "rationale": "Voorbeeld maakt referentie en keuze zichtbaar.",
+      "conditions": "Instructie, niet beoordeling.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R019",
+      "subject_id": "PP002-WI-D01",
+      "predicate": "assesses",
+      "object_id": "PP002-WI-C01",
+      "rationale": "Probeert groottebegrip en verklaring.",
+      "conditions": "Diagnostisch, geen volledige criteriumdekking.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R020",
+      "subject_id": "PP002-WI-D02",
+      "predicate": "assesses",
+      "object_id": "PP002-WI-C02",
+      "rationale": "Onderzoekt referentie en berekening.",
+      "conditions": "Diagnostisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R021",
+      "subject_id": "PP002-WI-T01",
+      "predicate": "assesses",
+      "object_id": "PP002-WI-C01",
+      "rationale": "Vraagt notatie en verklaring.",
+      "conditions": "Oefentaak.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R022",
+      "subject_id": "PP002-WI-T02",
+      "predicate": "assesses",
+      "object_id": "PP002-WI-C02",
+      "rationale": "Vraagt schaalberekening en controle.",
+      "conditions": "Evenredig recept.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R023",
+      "subject_id": "PP002-WI-T03",
+      "predicate": "assesses",
+      "object_id": "PP002-WI-C02",
+      "rationale": "Nieuwe eigen kortingstaak.",
+      "conditions": "Zonder inhoudelijke hulp.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R024",
+      "subject_id": "PP002-WI-T03",
+      "predicate": "retests",
+      "object_id": "PP002-WI-D02",
+      "rationale": "Nieuwe contextwaarden bij gelijke kortingsoperatie.",
+      "conditions": "Niet hetzelfde als retentie.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R025",
+      "subject_id": "PP002-WI-T04",
+      "predicate": "tests_retention_of",
+      "object_id": "PP002-WI-A01",
+      "rationale": "Latere eigen omzetting kan behoud onderzoeken.",
+      "conditions": "Werkelijk interval en tussentijdse hulp vastleggen.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R026",
+      "subject_id": "PP002-WI-T05",
+      "predicate": "tests_transfer_of",
+      "object_id": "PP002-WI-A02",
+      "rationale": "Kaartcontext vraagt zelfde evenredige operatie.",
+      "conditions": "Alleen indien nieuwe context en hulpcondities vastgesteld.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R027",
+      "subject_id": "PP002-WI-D01",
+      "predicate": "has_response_pattern",
+      "object_id": "PP002-WI-R01",
+      "rationale": "Mogelijke foutrespons.",
+      "conditions": "Synthetisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R028",
+      "subject_id": "PP002-WI-D01",
+      "predicate": "has_response_pattern",
+      "object_id": "PP002-WI-R02",
+      "rationale": "Geldig alternatief antwoord.",
+      "conditions": "Synthetisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R029",
+      "subject_id": "PP002-WI-D02",
+      "predicate": "has_response_pattern",
+      "object_id": "PP002-WI-R03",
+      "rationale": "Mogelijke foutrespons.",
+      "conditions": "Synthetisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R030",
+      "subject_id": "PP002-WI-R01",
+      "predicate": "may_indicate",
+      "object_id": "PP002-WI-Y01",
+      "rationale": "De genoemde reden past bij noemervergelijking.",
+      "conditions": "Niet exclusief.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R031",
+      "subject_id": "PP002-WI-R01",
+      "predicate": "may_indicate",
+      "object_id": "PP002-WI-Y02",
+      "rationale": "Notatiefout is concurrerende verklaring.",
+      "conditions": "Niet exclusief.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R032",
+      "subject_id": "PP002-WI-R03",
+      "predicate": "may_indicate",
+      "object_id": "PP002-WI-Y03",
+      "rationale": "Zelfde bedrag kan referentieprobleem aanwijzen.",
+      "conditions": "Onderzoek eerst.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R033",
+      "subject_id": "PP002-WI-D01",
+      "predicate": "investigates",
+      "object_id": "PP002-WI-Y01",
+      "rationale": "Gelijke/ongelijke teller en strook onderscheiden verklaring.",
+      "conditions": "Laat leerling zelf uitleggen.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R034",
+      "subject_id": "PP002-WI-D01",
+      "predicate": "investigates",
+      "object_id": "PP002-WI-Y02",
+      "rationale": "Mondelinge vervolgvariant onderzoekt notatie.",
+      "conditions": "Geen conclusie uit enkele fout.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R035",
+      "subject_id": "PP002-WI-D02",
+      "predicate": "investigates",
+      "object_id": "PP002-WI-Y03",
+      "rationale": "Vergelijkt twee referenties.",
+      "conditions": "Vraag zonder antwoordhint.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R036",
+      "subject_id": "PP002-WI-H01",
+      "predicate": "addresses",
+      "object_id": "PP002-WI-Y01",
+      "rationale": "Gelijke stroken en breukvergelijking richten zich op hypothese.",
+      "conditions": "Alleen na passende diagnostiek.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R037",
+      "subject_id": "PP002-WI-H02",
+      "predicate": "addresses",
+      "object_id": "PP002-WI-Y03",
+      "rationale": "100% en deel benoemen richten zich op referentie.",
+      "conditions": "Na passende diagnostiek.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R038",
+      "subject_id": "PP002-WI-H01",
+      "predicate": "has_followup_criterion",
+      "object_id": "PP002-WI-C01",
+      "rationale": "Nieuwe eigen vergelijking en verklaring.",
+      "conditions": "Geen getoonde oplossing.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R039",
+      "subject_id": "PP002-WI-H02",
+      "predicate": "has_followup_criterion",
+      "object_id": "PP002-WI-C02",
+      "rationale": "Nieuwe eigen contextberekening.",
+      "conditions": "Geen getoonde oplossing.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R040",
+      "subject_id": "PP002-WI-S01",
+      "predicate": "scaffolds",
+      "object_id": "PP002-WI-M03",
+      "rationale": "Vraag ondersteunt referentiekeuze zonder antwoord.",
+      "conditions": "Tijdens oefenen.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R041",
+      "subject_id": "PP002-WI-Z01",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-M04",
+      "rationale": "Zelfregulatie concretiseert redelijkheid controleren.",
+      "conditions": "Bij contextberekening.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    }
+  ],
+  "limitations": [
+    "Afgebakend deelbereik volgens SCOPE.md; geen volledige bronextractie of curriculumdekking.",
+    "Geen onafhankelijke inhoudsreview, waargenomen leerlingprestatie, empirische effectclaim of externe rechtenvrijgave."
+  ]
+}
