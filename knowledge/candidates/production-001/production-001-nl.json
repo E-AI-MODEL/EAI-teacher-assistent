@@ -1,0 +1,2804 @@
+{
+  "batch_id": "production-001-nl",
+  "status": "candidate",
+  "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "sources": [
+    {
+      "id": "old",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/goals-baseline-2006.json",
+      "blob_sha": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
+      "description": "Officiële doeltekst, overgenomen in het bestaande bronregister",
+      "version": "baseline_2006",
+      "rights": "Bronrechten blijven afzonderlijk gelden; externe uitleverlicentie niet vastgesteld."
+    },
+    {
+      "id": "new",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/goals-revised-2026.json",
+      "blob_sha": "88a48c28a458a8424c929332166eb3784f32b503",
+      "description": "Officiële vernieuwde doeltekst en uitwerkingen, bestaande bronregister",
+      "version": "revised_2026",
+      "rights": "Bronrechten blijven afzonderlijk gelden; externe uitleverlicentie niet vastgesteld."
+    },
+    {
+      "id": "historical",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+      "description": "Bewaarde historische ontwerpuitwerking; geen actuele wettelijke bron of empirisch bewijs",
+      "version": "underbouw-2025",
+      "rights": "Bronrechten blijven afzonderlijk gelden; externe uitleverlicentie niet vastgesteld."
+    },
+    {
+      "id": "literature",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/candidates/production-001/source-notes.json",
+      "blob_sha": "6140661c8da33e79a61fa582c0c3c3e0b36643b0",
+      "description": "Eigen bibliografische bronnotities bij geraadpleegde WWC-aanbevelingen",
+      "version": "1.0-candidate",
+      "rights": "Bronrechten blijven afzonderlijk gelden; externe uitleverlicentie niet vastgesteld."
+    }
+  ],
+  "records": [
+    {
+      "id": "NL-ASIS",
+      "type_id": "F01.P03.C01",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Kerndoel 1 (2006)",
+      "definition_or_ref": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          }
+        ],
+        "derivation": "Broncontext letterlijk behouden; geen automatische adoptie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-001"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2006-01",
+        "original_statement": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+        "clarified_statement": "Volledige oorspronkelijke doelzin; de proef behandelt slechts het hierna gespecificeerde deel.",
+        "context": {
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "phase": "eerste twee leerjaren",
+          "year_assignment": "geen specifieke leerjaartoewijzing afgeleid",
+          "jurisdiction": "NL-Europees",
+          "applicability_note": "De status in dit record betreft Europees Nederland. Caribische bronvarianten blijven bewaard en vragen afzonderlijke wettelijke verificatie."
+        },
+        "goal_kind": "Bron niet nader geclassificeerd",
+        "scope": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+        "source_edition": "baseline_2006",
+        "actor_status": "leerling",
+        "legal_applicability": "NL-Europees; opgeslagen bronstatus transition_allowed per 30-11-2026, tot 01-08-2031 exclusief; geen cohorttoewijzing of nieuwe juridische verificatie.",
+        "target_knowledge": {
+          "status": "not_applicable",
+          "reason": "Bronbreed doel; afzonderlijke kennisuitwerking beperkt tot deeldoel in deze batch."
+        },
+        "target_action": {
+          "status": "value",
+          "value": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken."
+        },
+        "success_criteria": {
+          "status": "not_applicable",
+          "reason": "De officiële doeltekst bevat geen uitgewerkt beoordelingscriterium."
+        },
+        "derivation": {
+          "status": "not_applicable",
+          "reason": "Dit record verwijst rechtstreeks naar de officiële bronzin."
+        }
+      }
+    },
+    {
+      "id": "NL-TOBE",
+      "type_id": "F01.P03.C03",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Kerndoel 3A (2026)",
+      "definition_or_ref": "De leerling spreekt en schrijft afgestemd op doel, publiek en context.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Rechtstreekse referentie, inclusief alle subdoeluitwerkingen; aanvullende bovenliggende bronregels blijven bewaard."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-002"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2026-03-A",
+        "original_statement": "De leerling spreekt en schrijft afgestemd op doel, publiek en context.",
+        "clarified_statement": "De leerling spreekt en schrijft afgestemd op doel, publiek en context.",
+        "context": {
+          "school_types": [
+            "vmbo",
+            "havo",
+            "vwo"
+          ],
+          "phase": "onderbouw",
+          "year_assignment": "geen specifieke leerjaartoewijzing in deze doeltekst"
+        },
+        "goal_kind": "Bron niet nader geclassificeerd",
+        "scope": [
+          "a. hanteren van een passende aanpak;",
+          "b. in eigen woorden verwerken van informatie uit verschillende bronnen tot een gestructureerde tekst met bronvermelding;",
+          "c. inzetten en uitbreiden van kennis over de vorm van teksten: tekstsoorten, tekststructuren, verteltechnieken;",
+          "d. schrijven op letter-, schrift- en tekstniveau met een leesbaar handschrift en typschrift, en verstaanbaar spreken;",
+          "e. reviseren van de tekst met het oog op doelgerichte communicatie: taalgebruik en taalverzorging."
+        ],
+        "parent_goal_ref": "NLVO-KD2026-03",
+        "actor_status": "leerling",
+        "legal_applicability": "NL-Europees; opgeslagen bronstatus current_law per 30-11-2026; in werking 01-08-2026, overgang tot 01-08-2031. Schooladoptie onbekend. Geen nieuwe juridische verificatie.",
+        "target_knowledge": {
+          "status": "not_applicable",
+          "reason": "De volledige bronuitwerking blijft in scope; geen volledige kennisdecompositie in deze proef."
+        },
+        "target_action": {
+          "status": "value",
+          "value": "De leerling spreekt en schrijft afgestemd op doel, publiek en context."
+        },
+        "success_criteria": {
+          "status": "not_applicable",
+          "reason": "Bronuitwerkingen zijn geen zelfstandig uitgewerkt antwoordmodel."
+        },
+        "derivation": {
+          "status": "not_applicable",
+          "reason": "Rechtstreekse bronreferentie naar subdoel A."
+        }
+      }
+    },
+    {
+      "id": "NL-GOAL",
+      "type_id": "F04.P01.C02",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Afgeleid deeldoel",
+      "definition_or_ref": "De leerling schrijft en reviseert een korte, begrijpelijke functionele tekst voor een omschreven publiek en doel; verwerkt gegeven broninformatie correct en herkenbaar.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Selectie van een controleerbaar deelbereik; geen volledige dekking of equivalentie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-001",
+        "NL-REL-002",
+        "NL-REL-003",
+        "NL-REL-004",
+        "NL-REL-005",
+        "NL-REL-006",
+        "NL-REL-007",
+        "NL-REL-008",
+        "NL-REL-011",
+        "NL-REL-012"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2006-01",
+        "original_statement": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+        "clarified_statement": "De leerling schrijft en reviseert een korte, begrijpelijke functionele tekst voor een omschreven publiek en doel; verwerkt gegeven broninformatie correct en herkenbaar.",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+        "goal_kind": "Afgeleid deeldoel; geen officieel nieuw kerndoel",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+        "goal_origin": "Eigen afleiding uit de bewaarde doelzin 2006; afzonderlijke vergelijking met 2026.",
+        "target_knowledge": {
+          "status": "value",
+          "value": "Communicatiedoel, publiek, tekststructuur, register, bronverwerking, revisie."
+        },
+        "target_action": {
+          "status": "value",
+          "value": "De leerling schrijft en reviseert een korte, begrijpelijke functionele tekst voor een omschreven publiek en doel; verwerkt gegeven broninformatie correct en herkenbaar."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": "Lezer begrijpt doel, relevante gegevens en eventuele vervolghandeling; bronbetekenis behouden; passende taal en structuur."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "De geselecteerde operatie concretiseert een deel van het oude doel; de nieuwe bron is apart opgenomen voor beoordeling van inhoudelijke aansluiting."
+        }
+      }
+    },
+    {
+      "id": "NL-PURPOSE",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Communicatiedoel",
+      "definition_or_ref": "Het communicatiedoel is wat een schrijver bij een lezer met de tekst wil bereiken, zoals informeren, verzoeken of overtuigen.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Doel wordt beoordeeld vanuit beoogd effect, niet uitsluitend uiterlijke tekstvorm."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-003"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "Het communicatiedoel is wat een schrijver bij een lezer met de tekst wil bereiken, zoals informeren, verzoeken of overtuigen.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+        "related_knowledge": "Doel, publiek, context en tekstvorm sturen selectie en ordening van informatie.",
+        "assumptions": {
+          "status": "not_applicable",
+          "reason": "Dit begrip is niet afhankelijk van een formeel rekenmodel; contextafhankelijkheid staat in scope."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een mededeling informeert over gewijzigde openingstijd.",
+            "Een verzoek vraagt een concrete handeling."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Een e-mail is een tekstvorm, geen doel op zichzelf.",
+            "Meer woorden maken een verzoek niet vanzelf duidelijker."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Schema: beoogd effect → benodigde informatie → formulering."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Doel wordt beoordeeld vanuit beoogd effect, niet uitsluitend uiterlijke tekstvorm."
+        }
+      }
+    },
+    {
+      "id": "NL-AUDIENCE",
+      "type_id": "F02.P03.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Publieksafstemming",
+      "definition_or_ref": "Een tekst is publieksgericht wanneer inhoud, uitleg, register en vorm rekening houden met relevante voorkennis, behoefte en relatie tot de bedoelde lezer.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Publiekskenmerken begrenzen keuzes maar schrijven geen uniforme stijl voor."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-004"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "Een tekst is publieksgericht wanneer inhoud, uitleg, register en vorm rekening houden met relevante voorkennis, behoefte en relatie tot de bedoelde lezer.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+        "related_knowledge": "Publiek beïnvloedt wat expliciet moet worden gemaakt en welke toon past.",
+        "larger_knowledge_ref": "NL-PURPOSE",
+        "assumptions": {
+          "status": "not_applicable",
+          "reason": "Geen vast taalregister uitsluitend uit leeftijd of functie afgeleid."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Nieuwe leerlingen hebben uitleg van een lokale afkorting nodig.",
+            "Een onbekende instantie vraagt herkenbare aanleiding en concreet verzoek."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Alle formele teksten moeten ingewikkelde woorden bevatten.",
+            "Een tekst voor jongeren moet altijd straattaal gebruiken."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Vergelijk dezelfde mededeling voor nieuwe brugklassers en voor bibliotheekmedewerkers."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Publiekskenmerken begrenzen keuzes maar schrijven geen uniforme stijl voor."
+        }
+      }
+    },
+    {
+      "id": "NL-STRUCTURE",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Functionele tekststructuur",
+      "definition_or_ref": "De ordening van tekstonderdelen ondersteunt de lezer bij het vinden en verbinden van informatie: bijvoorbeeld aanleiding, relevante feiten en gewenste actie bij een verzoek.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Ordening is gerechtvaardigd door lezersvraag en doel, niet door één voorgeschreven sjabloon."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-005"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "De ordening van tekstonderdelen ondersteunt de lezer bij het vinden en verbinden van informatie: bijvoorbeeld aanleiding, relevante feiten en gewenste actie bij een verzoek.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+        "related_knowledge": "Alinea, samenhang, tekstsoort, signaalwoorden en doel hangen samen.",
+        "assumptions": {
+          "status": "not_applicable",
+          "reason": "Geen verplichte universele tekstvolgorde."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Opening benoemt de vraag; midden geeft relevante feiten; slot noemt de gewenste vervolghandeling."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Een vaste driedeling is niet voor elk genre of elke korte tekst nodig.",
+            "Een alinea per zin maakt samenhang niet automatisch beter."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Functionele volgorde met korte kop of onderwerpregel en informatiegroepen."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Ordening is gerechtvaardigd door lezersvraag en doel, niet door één voorgeschreven sjabloon."
+        }
+      }
+    },
+    {
+      "id": "NL-SOURCE",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Bronverwerking in eigen woorden",
+      "definition_or_ref": "Relevante informatie uit bronnen selecteren en met behoud van betekenis verwerken; maak herkomst herkenbaar en onderscheid gegeven feit van eigen toevoeging.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "De twee bronnen moeten afzonderlijk controleerbaar blijven; een eigen verzoek mag geen bronfeit lijken."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-006"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "Relevante informatie uit bronnen selecteren en met behoud van betekenis verwerken; maak herkomst herkenbaar en onderscheid gegeven feit van eigen toevoeging.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+        "related_knowledge": "Parafrase, bronvermelding, structureren en feitelijke nauwkeurigheid.",
+        "assumptions": {
+          "status": "value",
+          "value": "Bronmateriaal is toegankelijk en voldoende voor de taak."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Uit bron A volgt sluiting woensdag 14.30; uit B volgt alternatieve inleverdag donderdag."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Een andere woordvolgorde met een gewijzigde tijd is geen correcte parafrase.",
+            "Een bronnaam noemen maakt een verzonnen detail niet juist."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Tabel bronfeit → eigen formulering → bronverwijzing."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "De twee bronnen moeten afzonderlijk controleerbaar blijven; een eigen verzoek mag geen bronfeit lijken."
+        }
+      }
+    },
+    {
+      "id": "NL-REVISION",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Revisie",
+      "definition_or_ref": "Revisie is doelgerichte heroverweging en verbetering van betekenis, ordening, formulering of taalverzorging van een tekst.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Vergelijk versies met doel en lezersbehoefte; behoud correcte feiten."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-007"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "statement": "Revisie is doelgerichte heroverweging en verbetering van betekenis, ordening, formulering of taalverzorging van een tekst.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+        "related_knowledge": "Inhoudelijke revisie en redactionele correctie hebben verwante maar verschillende functies.",
+        "assumptions": {
+          "status": "not_applicable",
+          "reason": "Geen vaste volgorde van inhoudelijke revisie en taalverzorging voorgeschreven."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Voeg de ontbrekende nieuwe inleverdag toe.",
+            "Verplaats de gevraagde actie naar een vindbare plek."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Alleen een spelfout herstellen garandeert geen begrijpelijke tekst.",
+            "Een langere versie is niet per definitie beter."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Eerste versie, gemarkeerde verandering en reden."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Vergelijk versies met doel en lezersbehoefte; behoud correcte feiten."
+        }
+      }
+    },
+    {
+      "id": "NL-ACTION",
+      "type_id": "F03.P03.C04",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Functioneel schrijven en reviseren",
+      "definition_or_ref": "Formuleer zelf een korte tekst voor een omschreven lezer en doel, controleer de informatie en pas de tekst gericht aan.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen operationalisering van een afgebakende leerlinghandeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-008",
+        "NL-REL-009",
+        "NL-REL-010",
+        "NL-REL-023",
+        "NL-REL-026",
+        "NL-REL-027"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "operation": "Formuleer zelf een korte tekst voor een omschreven lezer en doel, controleer de informatie en pas de tekst gericht aan.",
+        "actor": "leerling",
+        "purpose": "De lezer kan de mededeling begrijpen of erop handelen.",
+        "conditions": "Taak geeft publiek, doel en bronnen; papier of tekstverwerker zonder inhoudelijke generatie.",
+        "observable_execution": "Eigen versie, eventuele revisie en toelichting op een betekenisvolle keuze.",
+        "quality_boundaries": "Correcte bronfeiten, vindbare boodschap, passende formulering en leesbaarheid; meerdere geldige teksten.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "Communicatiedoel",
+            "Bronverwerking",
+            "Tekststructuur"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": "Kies relevante feiten, volgorde en aanspreekvorm; heroverweeg na lezen."
+        },
+        "variants": {
+          "status": "value",
+          "value": "Korte e-mail, mededeling of bericht afhankelijk van opdracht."
+        },
+        "parent_action_ref": {
+          "status": "not_applicable",
+          "reason": "De beschreven handeling is de hoofdhandeling van deze proefbundel."
+        }
+      }
+    },
+    {
+      "id": "NL-CHOOSE",
+      "type_id": "F03.P07.C02",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Doel en publiek concretiseren",
+      "definition_or_ref": "Bepaal welke informatie de lezer nodig heeft om het beoogde doel te bereiken.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Afzonderlijke menselijke operatie, niet gelijkgesteld aan een kenniselement."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-009",
+        "NL-REL-022"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "operation": "Bepaal welke informatie de lezer nodig heeft om het beoogde doel te bereiken.",
+        "actor": "leerling",
+        "parent_action_ref": "NL-ACTION",
+        "position": "Voor of tijdens schrijven en bij revisie.",
+        "observable_execution": "Benoemt lezersvraag en selecteert feiten met reden.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "Communicatiedoel",
+            "Publieksafstemming"
+          ]
+        },
+        "decisions": {
+          "status": "value",
+          "value": [
+            "Voor nieuwe leerling: tijd en alternatief expliciet; voor bekende medewerker: korte vraag met relevante context."
+          ]
+        },
+        "order_constraints": {
+          "status": "value",
+          "value": "Selectie kan tijdens het schrijven worden herzien."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": "Maak korte notitie of denk de keuzes door en licht ze achteraf toe."
+        }
+      }
+    },
+    {
+      "id": "NL-REVISE",
+      "type_id": "F03.P07.C01",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Een tekst doelgericht verbeteren",
+      "definition_or_ref": "Vergelijk eigen tekst met het communicatiedoel en herstel een concrete onduidelijkheid of onjuistheid.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Afzonderlijke menselijke operatie, niet gelijkgesteld aan een kenniselement."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-010"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "operation": "Vergelijk eigen tekst met het communicatiedoel en herstel een concrete onduidelijkheid of onjuistheid.",
+        "actor": "leerling",
+        "parent_action_ref": "NL-ACTION",
+        "position": "Na een concepttekst of tussentijds.",
+        "observable_execution": "Markeert een verandering en geeft aan wat de lezer daardoor beter kan begrijpen.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "Revisie",
+            "Feitelijke broncontrole"
+          ]
+        },
+        "decisions": {
+          "status": "not_applicable",
+          "reason": "Deze microhandeling beschrijft het gericht herstellen; de keuze welke verbetering prioriteit heeft volgt uit het doel."
+        },
+        "order_constraints": {
+          "status": "value",
+          "value": "Er moet een eigen tekst of tekstdeel beschikbaar zijn om te reviseren."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": "Zelf lezen vanuit lezersvraag; laten teruglezen door een ander en zelf beslissen."
+        }
+      }
+    },
+    {
+      "id": "NL-C1",
+      "type_id": "F04.P03.C05",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Begrijpelijke functionele tekst",
+      "definition_or_ref": "Woensdag 14.30 en donderdag 08.00–16.00 zijn correct en vindbaar; de boodschap is begrijpelijk voor nieuwe leerlingen; geen tegenstrijdige bronfeiten.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen observeerbaar criterium; geen claim over beheersing buiten de taak."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-011",
+        "NL-REL-013",
+        "NL-REL-025"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "observable_performance": "Een bedoelde lezer kan uit de tekst de sluiting en de mogelijke vervolgactie opmaken.",
+        "quality_condition": "Woensdag 14.30 en donderdag 08.00–16.00 zijn correct en vindbaar; de boodschap is begrijpelijk voor nieuwe leerlingen; geen tegenstrijdige bronfeiten.",
+        "goal_ref": "NL-GOAL",
+        "acceptable_variants": [
+          "Korte alinea's of bondige opsomming",
+          "Directe mededeling of korte e-mail passend bij taak"
+        ],
+        "support_conditions": "Zelf schrijven met beide bronfragmenten; geen door ander gemaakte tekst.",
+        "assessment_ref": {
+          "status": "value",
+          "value": "NL-APPLY"
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": [
+            "'De bibliotheek sluit vroeger' zonder tijd is onvoldoende.",
+            "Een korte tekst met alle juiste noodzakelijke informatie kan voldoen."
+          ]
+        }
+      }
+    },
+    {
+      "id": "NL-C2",
+      "type_id": "F04.P03.C05",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Brongetrouwe doelgerichte revisie",
+      "definition_or_ref": "De wijziging herstelt een concrete tekortkoming zonder nieuw feit te verzinnen, of een gemotiveerde behoudskeuze toont dat de tekst aan het relevante criterium voldoet; bron A en B blijven herkenbaar en de formulering leesbaar.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen observeerbaar criterium; geen claim over beheersing buiten de taak."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-012",
+        "NL-REL-014"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "observable_performance": "Eerste versie, gemarkeerde wijziging en reden vanuit lezersbehoefte of broncontrole.",
+        "quality_condition": "De wijziging herstelt een concrete tekortkoming zonder nieuw feit te verzinnen, of een gemotiveerde behoudskeuze toont dat de tekst aan het relevante criterium voldoet; bron A en B blijven herkenbaar en de formulering leesbaar.",
+        "goal_ref": "NL-GOAL",
+        "acceptable_variants": [
+          "Informatie toevoegen",
+          "Anders ordenen",
+          "Onduidelijke verwijzing preciseren",
+          "Taalfout herstellen die begrip hindert"
+        ],
+        "support_conditions": "Leerling kiest en voert revisie zelf uit; feedback indien gegeven afzonderlijk noteren.",
+        "assessment_ref": {
+          "status": "value",
+          "value": "NL-CHECK"
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": [
+            "Alleen 'ik heb het verbeterd' zonder zichtbare wijziging geeft onvoldoende informatie."
+          ]
+        }
+      }
+    },
+    {
+      "id": "NL-PRINCIPLE",
+      "type_id": "F06.P04.C03",
+      "profile_id": "didactic_principle",
+      "profile_version": "0.1.0-candidate",
+      "label": "Contrasterende teksten vergelijken",
+      "definition_or_ref": "Vergelijk twee teksten met hetzelfde doel maar een verschillend publiek of verschillende duidelijkheid; benoem het criterium en laat zelf herschrijven.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "literature",
+            "selector": "/entries/1"
+          },
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          }
+        ],
+        "derivation": "Algemene inspiratie uit de gids; specifieke uitvoering zelf ontworpen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-021",
+        "NL-REL-028"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "principle_statement": "Vergelijk twee teksten met hetzelfde doel maar een verschillend publiek of verschillende duidelijkheid; benoem het criterium en laat zelf herschrijven.",
+        "target_process": "Strategiekeuze en revisie vanuit lezersbehoefte.",
+        "application_conditions": "Doel en doelgroep zijn expliciet; leerling kan beide versies lezen.",
+        "mechanism_rationale": "Een betekenisvol contrast maakt zichtbaar welke informatie of formulering het doel ondersteunt.",
+        "evidence_scope": "De gids adviseert expliciete instructie in schrijfstrategieën met voordoen, oefenen en reflecteren (strong evidence volgens de gids). Amerikaanse grades 6–12; geen bewijs voor effectiviteit van dit specifieke ontwerp of verplichte fasering. Alleen HTML-samenvatting geraadpleegd.",
+        "limitations": "Deze specifieke vergelijking is eigen ontwerp; het gebruik ervan bewijst geen leren.",
+        "application_examples": {
+          "status": "value",
+          "value": "Vergelijk 'woe eerder dicht' met een mededeling met exacte tijd en alternatief."
+        },
+        "counterindications": {
+          "status": "value",
+          "value": "Geen vaste ideale tekst voorschrijven of slechts op lengte vergelijken."
+        },
+        "followup_checks": {
+          "status": "value",
+          "value": "Laat een nieuwe eigen mededeling maken zonder modeltekst."
+        }
+      }
+    },
+    {
+      "id": "NL-EXAMPLE",
+      "type_id": "F07.P02.C01",
+      "profile_id": "worked_example",
+      "profile_version": "0.1.0-candidate",
+      "label": "Een korte brongetrouwe mededeling",
+      "definition_or_ref": "Schrijf een mededeling voor nieuwe leerlingen over gewijzigde inlevertijden.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Nieuw uitgewerkt voorbeeld, geen waargenomen prestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "example_case": "Schrijf een mededeling voor nieuwe leerlingen over gewijzigde inlevertijden.",
+        "worked_content": "Let op: woensdag sluit de schoolbibliotheek om 14.30 uur wegens onderhoud (bron A). Je kunt je boek die dag vóór 14.30 uur inleveren of donderdag tussen 08.00 en 16.00 uur (bron B). Lukt dat niet? Mail vooraf de bibliotheek (bron B).",
+        "target_ref": "NL-ACTION",
+        "rationale": "De relevante tijden en handelingsmogelijkheid zijn direct vindbaar; doel en doelgroep zijn herkenbaar.",
+        "scope": "Fictieve bronnen A en B van deze bundel; geen werkelijk schoolbeleid.",
+        "learner_task_boundary": "Dit is een voorbeeld, geen verplichte modeltekst; bij een nieuwe taak schrijft de leerling zelf.",
+        "decision_annotations": {
+          "status": "value",
+          "value": "Verplaats de alternatieve inleverdag dicht bij de sluiting; korte vraagzin introduceert de probleemroute."
+        },
+        "comparison_ref": {
+          "status": "not_applicable",
+          "reason": "Dit is een volledig uitgewerkt voorbeeld; contrast is afzonderlijk in de uitleg of diagnostiek opgenomen."
+        },
+        "alternative_solution": {
+          "status": "value",
+          "value": "Een korte onderwerpregel en twee alinea's met dezelfde bronfeiten zijn eveneens passend."
+        }
+      }
+    },
+    {
+      "id": "NL-APPLY",
+      "type_id": "F08.P02.C06",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Schrijf een bericht voor nieuwe leerlingen",
+      "definition_or_ref": "Schrijf in 60–100 woorden of korter wanneer alle informatie begrijpelijk blijft een mededeling voor nieuwe leerlingen die op woensdag een boek willen inleveren. Gebruik bron A en B, vermeld herkomst van de gebruikte feiten en geef aan wat zij kunnen doen.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen opgave en beoordelingsbasis; geen empirische prestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-013"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "task_text": "Schrijf in 60–100 woorden of korter wanneer alle informatie begrijpelijk blijft een mededeling voor nieuwe leerlingen die op woensdag een boek willen inleveren. Gebruik bron A en B, vermeld herkomst van de gebruikte feiten en geef aan wat zij kunnen doen.",
+        "requested_performance": "Eigen tekst met sluitingstijd, alternatief en eventuele probleemroute; herkenbare bronvermelding.",
+        "target_refs": [
+          "NL-C1",
+          "NL-ACTION"
+        ],
+        "reference_response": "Meerdere geldige formuleringen. Woensdag sluit de bibliotheek om 14.30 uur door onderhoud (A); inleveren vóór die tijd of donderdag 08.00–16.00 uur (B); bij een probleem vooraf mailen (B). Een passende onderwerpregel en begrijpelijke zinnen volstaan.",
+        "conditions": "Bron A en B zichtbaar, geen modeltekst of inhoudelijk genererende hulp; eigen formulering.",
+        "function": "Functioneel schrijven en bronverwerking.",
+        "materials": {
+          "status": "value",
+          "value": [
+            "Bron A: De fictieve schoolbibliotheek sluit op woensdag om 14.30 uur vanwege onderhoud. Inleveren kan die dag vóór 14.30 uur.",
+            "Bron B: Leerlingen kunnen boeken ook donderdag tussen 08.00 en 16.00 uur inleveren. De bibliotheek vraagt leerlingen met een probleem vooraf te mailen naar bibliotheek@example.invalid."
+          ]
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Korte mededeling met bronlabels",
+            "E-mailachtige mededeling met heldere alinea's"
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "Woensdag 14.30 vervangen door 16.00",
+            "Alleen 'eerder dicht'",
+            "Eigen tekst met juiste feiten en andere volgorde"
+          ]
+        },
+        "scoring": {
+          "status": "value",
+          "value": "Beoordeel doelrelevantie, juistheid van feiten, herkomst, samenhang en leesbaarheid apart."
+        }
+      }
+    },
+    {
+      "id": "NL-DIAG",
+      "type_id": "F08.P01.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Onduidelijkheid in twee versies verklaren",
+      "definition_or_ref": "Een mededeling luidt: 'Woensdag eerder dicht. Dan maar donderdag.' Een tweede versie vermeldt: 'Woensdag sluit de bibliotheek om 14.30 uur. Donderdag kun je tussen 08.00 en 16.00 uur inleveren.' Welke versie helpt nieuwe leerlingen beter en waarom? Schrijf één verbeterde zin voor iemand die woensdag pas om 15.00 uur komt.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen opgave en beoordelingsbasis; geen empirische prestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-015",
+        "NL-REL-017",
+        "NL-REL-021"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "task_text": "Een mededeling luidt: 'Woensdag eerder dicht. Dan maar donderdag.' Een tweede versie vermeldt: 'Woensdag sluit de bibliotheek om 14.30 uur. Donderdag kun je tussen 08.00 en 16.00 uur inleveren.' Welke versie helpt nieuwe leerlingen beter en waarom? Schrijf één verbeterde zin voor iemand die woensdag pas om 15.00 uur komt.",
+        "requested_performance": "Keuze, reden en eigen verbeterzin.",
+        "target_refs": [
+          "NL-C1",
+          "NL-CHOOSE"
+        ],
+        "reference_response": "De tweede geeft precieze tijden en actie. Voor iemand om 15.00 uur: 'Je kunt woensdag niet meer inleveren; kom donderdag tussen 08.00 en 16.00 uur terug.' Andere brongetrouwe formuleringen geldig.",
+        "conditions": "Beide versies en bronnen zichtbaar; geen vooraf gegeven reden.",
+        "function": "Onderscheid informatietekort van enkel lengte- of stijlvoorkeur.",
+        "materials": {
+          "status": "value",
+          "value": [
+            "Bron A: De fictieve schoolbibliotheek sluit op woensdag om 14.30 uur vanwege onderhoud. Inleveren kan die dag vóór 14.30 uur.",
+            "Bron B: Leerlingen kunnen boeken ook donderdag tussen 08.00 en 16.00 uur inleveren. De bibliotheek vraagt leerlingen met een probleem vooraf te mailen naar bibliotheek@example.invalid."
+          ]
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Leg tijd en vervolghandeling uit",
+            "Benoem lezersvraag en pas zin aan"
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "'De tweede is beter omdat hij langer is'",
+            "'De eerste is duidelijker omdat hij korter is'"
+          ]
+        },
+        "scoring": {
+          "status": "value",
+          "value": "Beoordeel uitleg over inhoud apart van formulering."
+        },
+        "diagnostic_purpose": "Onderscheid of leerling relevante ontbrekende informatie herkent of vooral lengte als kwaliteitsmaat gebruikt; verbeterzin onderzoekt eigen toepassing."
+      }
+    },
+    {
+      "id": "NL-CHECK",
+      "type_id": "F08.P04.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Revisie voor gewijzigde lezer",
+      "definition_or_ref": "Schrijf eerst zelf een korte e-mail aan een onbekende bibliotheekmedewerker: je kunt je boek woensdag pas om 15.00 uur inleveren en wilt weten of donderdag kan. Gebruik beide bronnen, vraag alleen wat nog nodig is, lees de e-mail opnieuw en verbeter één inhoudelijk of talig punt. Laat eerste en tweede versie zien en licht de wijziging toe. Is de informatie al toereikend, motiveer welke kleine verbetering de leesbaarheid dient of waarom een inhoudelijke wijziging niet nodig is.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen opgave en beoordelingsbasis; geen empirische prestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-014",
+        "NL-REL-023",
+        "NL-REL-024"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "task_text": "Schrijf eerst zelf een korte e-mail aan een onbekende bibliotheekmedewerker: je kunt je boek woensdag pas om 15.00 uur inleveren en wilt weten of donderdag kan. Gebruik beide bronnen, vraag alleen wat nog nodig is, lees de e-mail opnieuw en verbeter één inhoudelijk of talig punt. Laat eerste en tweede versie zien en licht de wijziging toe. Is de informatie al toereikend, motiveer welke kleine verbetering de leesbaarheid dient of waarom een inhoudelijke wijziging niet nodig is.",
+        "requested_performance": "Eigen concept, gerichte revisie of gemotiveerde behoudskeuze, eindtekst en reden.",
+        "target_refs": [
+          "NL-C2",
+          "NL-ACTION"
+        ],
+        "reference_response": "Voorbeeld van beoordelingsbasis: leerling benoemt dat woensdag na 14.30 niet kan (A) en donderdag 08.00–16.00 mogelijk is (B); kan bevestiging vragen over een concrete resterende omstandigheid of de medewerker informeren over gekozen donderdagtijd. Geen onnodige vraag naar al gegeven gegevens; toon passende aanspreekvorm en brongetrouwe, leesbare eindtekst. Revisie of gemotiveerde behoudskeuze apart beoordelen.",
+        "conditions": "Bronnen beschikbaar; geen voorgeschreven modeltekst of inhoudelijke herschrijfhulp; hulp noteren.",
+        "function": "Nieuwe vergelijkbare uitvoering met ander publiek en tekstvorm; onderzoek revisie.",
+        "materials": {
+          "status": "value",
+          "value": [
+            "Bron A: De fictieve schoolbibliotheek sluit op woensdag om 14.30 uur vanwege onderhoud. Inleveren kan die dag vóór 14.30 uur.",
+            "Bron B: Leerlingen kunnen boeken ook donderdag tussen 08.00 en 16.00 uur inleveren. De bibliotheek vraagt leerlingen met een probleem vooraf te mailen naar bibliotheek@example.invalid."
+          ]
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Directe korte e-mail",
+            "Eerst bullets voor feiten en verzoek, daarna eigen tekst"
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "Vriendelijke maar bronontrouwe e-mail",
+            "Correcte tekst met gemotiveerde verandering",
+            "Alleen taalcorrectie zonder doelrelevante reden"
+          ]
+        },
+        "scoring": {
+          "status": "value",
+          "value": "Beoordeel bronfeiten, doel, publiek en revisiebeslissing afzonderlijk."
+        },
+        "comparison_basis": "APPLY was een algemene mededeling aan nieuwe leerlingen; CHECK gebruikt dezelfde bronnen maar individuele e-mail aan onbekende medewerker en vraagt expliciete revisie. Geen brede transferclaim."
+      }
+    },
+    {
+      "id": "NL-M1",
+      "type_id": "F09.P01.C02",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Langere tekst is vanzelf duidelijker",
+      "definition_or_ref": "Een langere tekst is altijd begrijpelijker dan een korte tekst.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "historical",
+            "selector": "/nodes/96/misconceptions/1"
+          },
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          }
+        ],
+        "derivation": "Historische formulering getoetst aan een inhoudelijk tegenvoorbeeld; geen diagnose."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-016",
+        "NL-REL-017",
+        "NL-REL-018"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "incorrect_conception": "Een langere tekst is altijd begrijpelijker dan een korte tekst.",
+        "correct_conception": "Begrijpelijkheid hangt af van inhoud, samenhang, formulering en publiek; korter kan duidelijker zijn zolang relevante informatie behouden blijft.",
+        "context": "Vergelijken van functionele teksten.",
+        "possible_origins": "Mogelijk verwarring tussen hoeveelheid en volledigheid.",
+        "alternatives": [
+          "Leerling bedoelt dat de tweede tekst meer relevante informatie bevat",
+          "Onzekerheid over de lezersvraag"
+        ],
+        "discriminating_probe": "Vraag welke concrete informatie versie twee toevoegt; laat een korte complete versie schrijven.",
+        "provenance_status": "Historische ontwerpveronderstelling, inhoudelijk aangescherpt; frequentie niet vastgesteld.",
+        "observations": {
+          "status": "value",
+          "value": [
+            "'De tweede is beter want hij is langer.'"
+          ]
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "NL-REPAIR"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen prevalentiebewering; deze hypothese is niet in leerlingdata onderzocht."
+        }
+      }
+    },
+    {
+      "id": "NL-M2",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Goede schrijvers reviseren niet",
+      "definition_or_ref": "Een goede schrijver hoeft nooit te reviseren.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "historical",
+            "selector": "/nodes/96/misconceptions/2"
+          },
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          }
+        ],
+        "derivation": "Historische formulering getoetst aan een inhoudelijk tegenvoorbeeld; geen diagnose."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-019"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "incorrect_conception": "Een goede schrijver hoeft nooit te reviseren.",
+        "correct_conception": "Revisie is een doelgerichte controle en mogelijke verbetering; ook een ervaren schrijver kan betekenis, ordening of taal aanpassen. Niet elke tekst vereist een grote wijziging.",
+        "context": "Eigen concept vergelijken met doel en bron.",
+        "possible_origins": "Mogelijk idee dat kwaliteit uitsluitend uit eerste versie blijkt.",
+        "alternatives": [
+          "Eerste versie voldoet feitelijk al",
+          "Leerling denkt dat revisie alleen spelling betekent"
+        ],
+        "discriminating_probe": "Laat een bestaande tekst met ontbrekend bronfeit vergelijken met het doel en zelf een gerichte wijziging aanbrengen.",
+        "provenance_status": "Historische ontwerpveronderstelling, inhoudelijk aangescherpt; frequentie niet vastgesteld.",
+        "observations": {
+          "status": "value",
+          "value": [
+            "'Ik ben goed in schrijven, dus ik hoef niet te controleren.'"
+          ]
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "NL-REPAIR2"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen prevalentiebewering; deze hypothese is niet in leerlingdata onderzocht."
+        }
+      }
+    },
+    {
+      "id": "NL-PATTERN",
+      "type_id": "F09.P03.C03",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Lengte als enige reden",
+      "definition_or_ref": "De tweede versie is beter, want hij is langer.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Synthetisch antwoordpatroon, geen individuele waarneming."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-015",
+        "NL-REL-016",
+        "NL-REL-020"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "task_ref": "NL-DIAG",
+        "possible_response": "De tweede versie is beter, want hij is langer.",
+        "criterion_assessment": "C1 slechts gedeeltelijk onderzocht: juiste keuze mogelijk, relevante informatie niet benoemd.",
+        "interpretation_hypotheses": [
+          "Lengte als kwaliteitsmaat",
+          "Verkorte formulering van wel begrepen informatiewinst"
+        ],
+        "uncertainty": "Dit antwoord bewijst geen misconceptie.",
+        "next_probe": "Vraag: wat weet een nieuwe leerling nu dat hij uit versie één niet kon halen?",
+        "valid_alternative": {
+          "status": "not_applicable",
+          "reason": "Geen volledig correct antwoord zolang inhoudelijke reden ontbreekt."
+        },
+        "feedback_refs": {
+          "status": "value",
+          "value": [
+            "NL-FEEDBACK"
+          ]
+        }
+      }
+    },
+    {
+      "id": "NL-FEEDBACK",
+      "type_id": "F10.P01.C02",
+      "profile_id": "feedback",
+      "profile_version": "0.3.0-candidate",
+      "label": "Feedback op vage duidelijkheidsreden",
+      "definition_or_ref": "Je noemt de lengte, maar nog niet welke informatie de lezer nodig heeft.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Voorwaardelijk ontworpen feedback; geen vastgestelde werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-020"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "goal_ref": "NL-GOAL",
+        "performance_information": "Je noemt de lengte, maar nog niet welke informatie de lezer nodig heeft.",
+        "next_action": "Onderstreep de twee tijden en benoem welke actie de lezer daarmee kan kiezen.",
+        "processing": "Laat leerling zelf bepalen of een kortere versie dezelfde informatie kan behouden.",
+        "new_attempt": "Schrijf een nieuwe korte mededeling met tijd en alternatief, zonder model.",
+        "feedback_source": {
+          "status": "value",
+          "value": "Docent op basis van daadwerkelijk getoonde uitvoering, indien patroon voorkomt."
+        },
+        "alternative_feedback": {
+          "status": "value",
+          "value": "Laat de leerling eerst zelf het relevante criterium en de afwijking benoemen."
+        }
+      }
+    },
+    {
+      "id": "NL-REPAIR",
+      "type_id": "F10.P02.C03",
+      "profile_id": "intervention",
+      "profile_version": "0.3.0-candidate",
+      "label": "Duidelijkheid onderscheiden van lengte",
+      "definition_or_ref": "Laat noodzakelijke informatie de keuze bepalen in plaats van tekstlengte.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Ontwerp van begripsherstel na onderscheidende diagnose; geen bewezen effect."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-018"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "goal": "Laat noodzakelijke informatie de keuze bepalen in plaats van tekstlengte.",
+        "trigger": "Na aanwijzingen voor lengte als universele maat.",
+        "actor": "Docent ondersteunt, leerling voert de beoogde handeling uit.",
+        "action": "Geef twee versies met gelijke boodschap waarvan één onnodig lang is, plus een korte versie zonder sluitingstijd. Laat leerling kiezen op basis van lezersvragen en zelf herschrijven.",
+        "conditions": "Leerling kan de bronfeiten lezen; eerst navragen of 'langer' als afkorting voor vollediger bedoeld was.",
+        "rationale": "Het contrast scheidt informatiekwaliteit van aantal woorden.",
+        "followup_check": "Laat de leerling een korte volledige mededeling uit twee andere fictieve bronfeiten schrijven.",
+        "alternatives": "Lees samen de tekst vanuit de vraag van de lezer; laat leerling zelf de ontbrekende informatie toevoegen.",
+        "fix_ref": {
+          "status": "not_applicable",
+          "reason": "Concrete herstelhandeling is volledig in dit record beschreven; geen los algemeen herstelpatroon vereist."
+        },
+        "instruction_refs": {
+          "status": "not_applicable",
+          "reason": "De gewone instructietekst staat in action; geen afzonderlijke handelingsinstructie nodig."
+        },
+        "stop_conditions": {
+          "status": "value",
+          "value": "Bij problemen met bronbegrip eerst die informatie verhelderen."
+        }
+      }
+    },
+    {
+      "id": "NL-REPAIR2",
+      "type_id": "F10.P02.C03",
+      "profile_id": "intervention",
+      "profile_version": "0.3.0-candidate",
+      "label": "Revisie als doelgerichte controle",
+      "definition_or_ref": "Leer leerling revisie te verbinden met begrip en bronjuistheid.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Ontwerp van begripsherstel na onderscheidende diagnose; geen bewezen effect."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-019"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "goal": "Leer leerling revisie te verbinden met begrip en bronjuistheid.",
+        "trigger": "Na aanwijzingen dat controle wordt overgeslagen of uitsluitend spelling betreft.",
+        "actor": "Docent ondersteunt, leerling voert de beoogde handeling uit.",
+        "action": "Laat leerling de eerste versie langs twee lezersvragen en de bronfeiten leggen; markeer zelf een mismatch; herstel die en verklaar de wijziging.",
+        "conditions": "Eigen concept beschikbaar; docent geeft niet de uiteindelijke formulering.",
+        "rationale": "Het onderscheid tussen controleren en daadwerkelijk wijzigen voorkomt verplichte cosmetische revisie.",
+        "followup_check": "Nieuwe eigen tekst controleren op één concreet criterium en indien nodig verbeteren.",
+        "alternatives": "Een lezer stelt één verhelderende vraag; schrijver kiest zelf aanpassing.",
+        "fix_ref": {
+          "status": "not_applicable",
+          "reason": "Concrete herstelhandeling is volledig in dit record beschreven; geen los algemeen herstelpatroon vereist."
+        },
+        "instruction_refs": {
+          "status": "not_applicable",
+          "reason": "De gewone instructietekst staat in action; geen afzonderlijke handelingsinstructie nodig."
+        },
+        "stop_conditions": {
+          "status": "value",
+          "value": "Wanneer de tekst al voldoet, laat leerling de behoudskeuze onderbouwen; forceer geen verslechtering."
+        }
+      }
+    },
+    {
+      "id": "NL-FADE",
+      "type_id": "F10.P06.C01",
+      "profile_id": "support",
+      "profile_version": "0.3.0-candidate",
+      "label": "Schrijfhulp afbouwen",
+      "definition_or_ref": "Een vragenkaart: wie leest dit, wat moet die weten/doen, kloppen beide bronnen?",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Voorwaardelijk afbouwontwerp, geen vaste leerroute."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-022"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "target_action": "Zelf feiten selecteren, structureren en controleren.",
+        "support_kind": "Een vragenkaart: wie leest dit, wat moet die weten/doen, kloppen beide bronnen?",
+        "remaining_action": "Leerling bepaalt inhoud en schrijft zelf alle zinnen.",
+        "adjustment": "Verwijder de vragenkaart na een passende eigen poging; bij bronfout één broncontrolevraag teruggeven.",
+        "fade_condition": "Leerling benoemt zelfstandig doel, noodzakelijke feiten en een doelgerichte controle.",
+        "followup_task": "Nieuwe e-mail met andere lezer zonder vragenkaart; registreer hulp.",
+        "alternative_support": {
+          "status": "value",
+          "value": "Lezer geeft alleen aan welk gegeven ontbreekt, zonder formulering voor te schrijven."
+        },
+        "handover": {
+          "status": "value",
+          "value": "Docent laat eigen tekst en revisiebeslissing bij leerling."
+        }
+      }
+    },
+    {
+      "id": "NL-ASSESS",
+      "type_id": "F11.P02.C01",
+      "profile_id": "assessment_structure",
+      "profile_version": "0.4.0-candidate",
+      "label": "Beoordelingsbasis voor de mededeling",
+      "definition_or_ref": "De wijziging en exacte tijden zijn correct.; De alternatieve inleverdag en probleemroute zijn bruikbaar.; Bron A en B zijn herkenbaar bij de gebruikte gegevens.; Ordening, woordkeuze en leesbaarheid ondersteunen nieuwe leerlingen.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen criteriumgerichte beoordelingsbasis."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-025"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "assessment_scope": "Beoordeling van NL-APPLY",
+        "criteria_or_rules": [
+          "De wijziging en exacte tijden zijn correct.",
+          "De alternatieve inleverdag en probleemroute zijn bruikbaar.",
+          "Bron A en B zijn herkenbaar bij de gebruikte gegevens.",
+          "Ordening, woordkeuze en leesbaarheid ondersteunen nieuwe leerlingen."
+        ],
+        "valid_variants": [
+          "Meerdere correcte eigen teksten",
+          "Verschillende alinea-indeling en passende aanspreekvormen"
+        ],
+        "conditions": "Eigen schrijfprestatie met bronnen zichtbaar; eventuele taalhulp apart vermelden.",
+        "interpretation_limits": "Beoordeling van deze tekst, geen universele score voor schrijfvaardigheid of bewijs van retentie.",
+        "score_scale": {
+          "status": "not_applicable",
+          "reason": "Criteriumgerichte beschrijving; geen punten of beheersingsschaal ontworpen."
+        },
+        "quality_levels": {
+          "status": "not_applicable",
+          "reason": "Dit antwoordmodel specificeert criteria, geen prestatieniveaurubric."
+        },
+        "source_marking_scheme": {
+          "status": "not_applicable",
+          "reason": "Eigen taak, geen officieel correctievoorschrift."
+        },
+        "assessment_ref": {
+          "status": "value",
+          "value": "NL-APPLY"
+        }
+      }
+    },
+    {
+      "id": "NL-EVIDENCE",
+      "type_id": "F11.P03.C03",
+      "profile_id": "evidence_design",
+      "profile_version": "0.3.0-candidate",
+      "label": "Bewijsontwerp zelfstandige revisie",
+      "definition_or_ref": "Eigen eerste versie, zichtbare wijziging of gemotiveerde behoudskeuze, bronvergelijking en eigen uitleg zonder overgenomen tekst.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Bewijsontwerp; geen feitelijke leerlinggegevens."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-024"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "claim_kind": "Afgebakende zelfstandige uitvoering bij de beschreven taak",
+        "required_information": "Eigen eerste versie, zichtbare wijziging of gemotiveerde behoudskeuze, bronvergelijking en eigen uitleg zonder overgenomen tekst.",
+        "task_ref": "NL-CHECK",
+        "support_conditions": "Bronfragmenten beschikbaar; geen voorgeschreven model of door anderen herschreven tekst; hulpcondities documenteren.",
+        "interpretation_limits": "Voldoende voor een beperkte uitspraak over deze eigen schrijf- en controlehandeling; niet over alle genres, duurzaamheid of mondelinge vaardigheid.",
+        "delay": {
+          "status": "not_applicable",
+          "reason": "Dit ontwerp onderzoekt onmiddellijke zelfstandige uitvoering, niet retentie."
+        },
+        "context_change": {
+          "status": "not_applicable",
+          "reason": "Dit ontwerp onderzoekt de specifieke taak, niet transfer."
+        },
+        "comparison": {
+          "status": "not_applicable",
+          "reason": "Geen vergelijking met een eerdere prestatie vereist voor deze specifieke claim."
+        }
+      }
+    },
+    {
+      "id": "NL-ROUTE",
+      "type_id": "F05.P03.C01",
+      "profile_id": "learning_route",
+      "profile_version": "0.2.0-candidate",
+      "label": "Mogelijke ontwikkelingsroute",
+      "definition_or_ref": "Benoem lezersvraag, kies feiten en schrijf; onderzoek daarna of eigen tekst het doel dient. Iteratie is mogelijk.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen routeontwerp op basis van de inhoud, geen bewezen volgorde."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "route_purpose": "De leerling schrijft en reviseert een korte, begrijpelijke functionele tekst voor een omschreven publiek en doel; verwerkt gegeven broninformatie correct en herkenbaar.",
+        "scope": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+        "component_refs": [
+          "NL-PURPOSE",
+          "NL-CHOOSE",
+          "NL-SOURCE",
+          "NL-APPLY",
+          "NL-REVISE",
+          "NL-CHECK"
+        ],
+        "connection_rationale": "Benoem lezersvraag, kies feiten en schrijf; onderzoek daarna of eigen tekst het doel dient. Iteratie is mogelijk.",
+        "entry_conditions": "Noodzakelijk voor deze taak: bronfeiten toegankelijk kunnen verwerken; eerdere mondelinge vaardigheid is niet als onvoorwaardelijke eis vastgesteld.",
+        "exit_conditions": "Nieuwe eigen tekst en gemotiveerde controle met juiste feiten en doelgerichte formulering.",
+        "limitations": "Mogelijke route, niet empirisch bevestigd of voor alle leerlingen verplicht.",
+        "alternative_routes": {
+          "status": "value",
+          "value": "Leerling kan starten met eerste versie en tijdens revisie doel en publiek expliciteren."
+        },
+        "dependency_refs": {
+          "status": "not_applicable",
+          "reason": "Geen universele afhankelijkheidsrelatie afgeleid; voorwaarden staan in entry_conditions."
+        },
+        "diagnostic_checks": {
+          "status": "value",
+          "value": "DIAG voor informatiekeuze; APPLY en CHECK voor eigen uitvoering."
+        }
+      }
+    },
+    {
+      "id": "NL-MONITOR",
+      "type_id": "F12.P01.C03",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Eigen tekst vanuit de lezer controleren",
+      "definition_or_ref": "Lees eigen tekst met de vraag wat de bedoelde lezer moet weten of doen, vergelijk met bronnen en pas aan indien nodig.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Eigen operationalisering van een afgebakende leerlinghandeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-026"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "operation": "Lees eigen tekst met de vraag wat de bedoelde lezer moet weten of doen, vergelijk met bronnen en pas aan indien nodig.",
+        "actor": "leerling",
+        "purpose": "Eigen tekstkwaliteit volgen in plaats van alleen woordenaantal tellen.",
+        "conditions": "Eigen tekst, lezersdoel en bronfragmenten beschikbaar.",
+        "observable_execution": "Markeert bijvoorbeeld ontbrekende inlevertijd en verklaart een wijziging.",
+        "quality_boundaries": "Controle toont concrete tekstinformatie; behoudskeuze geldig als de tekst aantoonbaar voldoet.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "Doel",
+            "Brongetrouwheid"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": "Kies inhoudelijke, structurele of talige aanpassing op basis van tekortkoming."
+        },
+        "variants": {
+          "status": "value",
+          "value": "Lees hardop indien nuttig of laat een lezer één vraag stellen zonder tekst over te nemen."
+        },
+        "parent_action_ref": {
+          "status": "value",
+          "value": "NL-ACTION"
+        },
+        "regulation_target": "Eigen tekst ten opzichte van doel, lezer en bronfeiten."
+      }
+    },
+    {
+      "id": "NL-CONFIG",
+      "type_id": "F13.P06.C01",
+      "profile_id": "configuration",
+      "profile_version": "0.3.0-candidate",
+      "label": "Uitvoering zonder AI",
+      "definition_or_ref": "Eigen geschreven tekst en revisie uitvoeren.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "old",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "new",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Zelfstandig bruikbare inrichting zonder toepassingsvereiste."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-027"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "goal_ref": "NL-GOAL",
+        "process_position": "Oefenen of verzamelen van informatie na afgebakende instructie.",
+        "actors": [
+          "docent",
+          "leerling"
+        ],
+        "target_action": "Eigen geschreven tekst en revisie uitvoeren.",
+        "contributions": [
+          "Docent geeft bronnen, publiek en doel.",
+          "Leerling selecteert, schrijft en reviseert.",
+          "Docent beoordeelt op criteria en geeft pas daarna gerichte feedback."
+        ],
+        "boundaries": "Geen verplicht digitaal hulpmiddel, geen vervangende tekstproductie.",
+        "assessment_conditions": "Eerste en tweede versie bewaren voor deze taak; aard van hulp noteren.",
+        "tool_contribution": {
+          "status": "not_applicable",
+          "reason": "De uitvoering vraagt geen digitale of generatieve hulp; papier en pen volstaan."
+        },
+        "alternatives": {
+          "status": "value",
+          "value": "Mondeling toelichten waar passend zonder de beoogde schriftelijke of rekenhandeling te vervangen."
+        },
+        "handover": {
+          "status": "value",
+          "value": "Neem getoonde voorbeeldoplossing weg vóór de eigen nieuwe poging."
+        }
+      }
+    },
+    {
+      "id": "NL-LIMIT",
+      "type_id": "F14.P03.C06",
+      "profile_id": "source",
+      "profile_version": "0.3.0-candidate",
+      "label": "Bron- en bewijsgrens",
+      "definition_or_ref": "Deze algemene aanbeveling bewijst niet dat dit specifieke tekstcontrast of herstelpatroon bij iedere Nederlandse leerling effect heeft; geen verplichte lesfasering.",
+      "applicability": {
+        "scope": "contextual_application",
+        "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie."
+      },
+      "provenance": {
+        "origin": "newly_authored_candidate",
+        "source_refs": [
+          {
+            "source_id": "literature",
+            "selector": "/entries/1"
+          }
+        ],
+        "derivation": "Expliciete beperking van de geraadpleegde literatuur."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; afzonderlijke bronrechten en externe uitlevering nog te beoordelen."
+      },
+      "relation_refs": [
+        "NL-REL-028"
+      ],
+      "uncertainty": "Ontwerpkandidaat; geen onafhankelijke inhoudsreview of feitelijke leerlingprestatie.",
+      "content": {
+        "source_identity": "Teaching Secondary Students to Write Effectively",
+        "version": "2016-11; revised 2019-12",
+        "locator": "https://ies.ed.gov/ncee/wwc/PracticeGuide/22; Recommendation 1",
+        "rights": "Bibliografische verwijzing en eigen parafrase; geen publicatierechten voor volledige gids geclaimd.",
+        "claim": "WWC adviseert expliciete instructie van schrijfstrategieën met voordoen, oefenen en reflecteren.",
+        "scope": "Amerikaanse grades 6–12; geen bewijs voor effectiviteit van dit specifieke ontwerp of verplichte fasering. Alleen HTML-samenvatting geraadpleegd.",
+        "limits": "Deze algemene aanbeveling bewijst niet dat dit specifieke tekstcontrast of herstelpatroon bij iedere Nederlandse leerling effect heeft; geen verplichte lesfasering.",
+        "method": {
+          "status": "not_applicable",
+          "reason": "Alleen de aanbevelingssamenvatting is geraadpleegd; onderliggende studies niet zelfstandig beoordeeld."
+        },
+        "counterevidence": {
+          "status": "not_applicable",
+          "reason": "Geen afzonderlijke zoektocht naar tegenbewijs afgerond; geen effectclaim voor deze interventie."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Algemene aanbeveling inspireert ontwerp, maar ondersteunt niet automatisch deze specifieke uitvoering."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "NL-REL-001",
+      "subject_id": "NL-GOAL",
+      "predicate": "derived_from",
+      "object_id": "NL-ASIS",
+      "rationale": "Het deeldoel concretiseert een onderdeel van de oudere bronzin.",
+      "conditions": "Alleen het expliciet afgebakende deelbereik.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-002",
+      "subject_id": "NL-GOAL",
+      "predicate": "aligned_with",
+      "object_id": "NL-TOBE",
+      "rationale": "De operatie past inhoudelijk bij een deel van de vernieuwde doeluitwerkingen.",
+      "conditions": "Geen equivalentie, cohortkeuze of volledige dekking.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-003",
+      "subject_id": "NL-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "NL-PURPOSE",
+      "rationale": "Communicatiedoel bepaalt benodigde inhoud.",
+      "conditions": "Voor functionele tekst.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-004",
+      "subject_id": "NL-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "NL-AUDIENCE",
+      "rationale": "Publieksafstemming is deel van doel.",
+      "conditions": "Bij herkenbaar publiek.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-005",
+      "subject_id": "NL-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "NL-STRUCTURE",
+      "rationale": "Structuur ondersteunt vindbaarheid.",
+      "conditions": "Bij functionele tekst.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-006",
+      "subject_id": "NL-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "NL-SOURCE",
+      "rationale": "Brongetrouwe verwerking is nodig voor de gekozen opdracht.",
+      "conditions": "Bij gegeven bronnen.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-007",
+      "subject_id": "NL-GOAL",
+      "predicate": "targets_knowledge",
+      "object_id": "NL-REVISION",
+      "rationale": "Revisie is onderdeel van de gekozen deeluitwerking.",
+      "conditions": "Bij eigen concept.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-008",
+      "subject_id": "NL-GOAL",
+      "predicate": "targets_action",
+      "object_id": "NL-ACTION",
+      "rationale": "Eigen schrijven en reviseren concretiseert doel.",
+      "conditions": "Met omschreven lezer.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-009",
+      "subject_id": "NL-CHOOSE",
+      "predicate": "part_of",
+      "object_id": "NL-ACTION",
+      "rationale": "Selectie is mogelijke deelhandeling.",
+      "conditions": "Vóór of tijdens formuleren.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-010",
+      "subject_id": "NL-REVISE",
+      "predicate": "part_of",
+      "object_id": "NL-ACTION",
+      "rationale": "Revisie onderzoekt eigen tekst.",
+      "conditions": "Bij beschikbare concepttekst.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-011",
+      "subject_id": "NL-GOAL",
+      "predicate": "has_success_criterion",
+      "object_id": "NL-C1",
+      "rationale": "Criterium maakt begrijpelijkheid concreet.",
+      "conditions": "In deze broncontext.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-012",
+      "subject_id": "NL-GOAL",
+      "predicate": "has_success_criterion",
+      "object_id": "NL-C2",
+      "rationale": "Criterium betreft revisie en brongetrouwheid.",
+      "conditions": "Bij eigen versies.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-013",
+      "subject_id": "NL-APPLY",
+      "predicate": "assesses",
+      "object_id": "NL-C1",
+      "rationale": "Mededeling lokt relevante tekstprestatie uit.",
+      "conditions": "Met bronnen, zonder modeltekst.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-014",
+      "subject_id": "NL-CHECK",
+      "predicate": "assesses",
+      "object_id": "NL-C2",
+      "rationale": "E-mail vraagt controle en revisie.",
+      "conditions": "Zelf schrijven en reviseren.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-015",
+      "subject_id": "NL-DIAG",
+      "predicate": "has_response_pattern",
+      "object_id": "NL-PATTERN",
+      "rationale": "Hypothetische respons op contrastvraag.",
+      "conditions": "Geen feitelijke observatie.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-016",
+      "subject_id": "NL-PATTERN",
+      "predicate": "may_indicate",
+      "object_id": "NL-M1",
+      "rationale": "Lengtereden past bij mogelijke hypothese.",
+      "conditions": "Vraag naar ontbrekende informatie.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-017",
+      "subject_id": "NL-DIAG",
+      "predicate": "investigates",
+      "object_id": "NL-M1",
+      "rationale": "Verbeterzin onderzoekt of inhoudelijk onderscheid wordt begrepen.",
+      "conditions": "Eigen uitleg en zin.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-018",
+      "subject_id": "NL-REPAIR",
+      "predicate": "addresses",
+      "object_id": "NL-M1",
+      "rationale": "Herstel vergelijkt volledigheid en lengte.",
+      "conditions": "Na passende diagnose.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-019",
+      "subject_id": "NL-REPAIR2",
+      "predicate": "addresses",
+      "object_id": "NL-M2",
+      "rationale": "Herstel richt zich op functie van revisie.",
+      "conditions": "Na passende diagnose.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-020",
+      "subject_id": "NL-FEEDBACK",
+      "predicate": "addresses",
+      "object_id": "NL-PATTERN",
+      "rationale": "Vraagt concrete reden in plaats van lengte.",
+      "conditions": "Bij feitelijk aangetroffen patroon.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-021",
+      "subject_id": "NL-DIAG",
+      "predicate": "implements",
+      "object_id": "NL-PRINCIPLE",
+      "rationale": "Contrastvraag maakt lezersinformatie zichtbaar.",
+      "conditions": "Beide versies lezen en criterium expliciteren.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-022",
+      "subject_id": "NL-FADE",
+      "predicate": "reduces_support_for",
+      "object_id": "NL-CHOOSE",
+      "rationale": "Vragenkaart wordt afhankelijk van uitvoering verwijderd.",
+      "conditions": "Geen automatische afbouw.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-023",
+      "subject_id": "NL-CHECK",
+      "predicate": "retests",
+      "object_id": "NL-ACTION",
+      "rationale": "Nieuwe tekst onderzoekt eigen schrijven en revisie.",
+      "conditions": "Andere tekstvorm; geen brede transferclaim.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-024",
+      "subject_id": "NL-CHECK",
+      "predicate": "can_elicit_evidence_for",
+      "object_id": "NL-EVIDENCE",
+      "rationale": "Versies en uitleg kunnen eigen revisie zichtbaar maken.",
+      "conditions": "Hulpgegevens beschikbaar.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-025",
+      "subject_id": "NL-ASSESS",
+      "predicate": "assesses",
+      "object_id": "NL-C1",
+      "rationale": "Beoordelingsbasis werkt tekstcriterium uit.",
+      "conditions": "Specifieke mededeling.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-026",
+      "subject_id": "NL-MONITOR",
+      "predicate": "part_of",
+      "object_id": "NL-ACTION",
+      "rationale": "Eigen controle is deelhandeling bij schrijven.",
+      "conditions": "Vanuit doel en bronnen.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-027",
+      "subject_id": "NL-CONFIG",
+      "predicate": "preserves",
+      "object_id": "NL-ACTION",
+      "rationale": "Leerling blijft maker van tekst en revisie.",
+      "conditions": "Geen overname.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "NL-REL-028",
+      "subject_id": "NL-LIMIT",
+      "predicate": "qualifies_claim",
+      "object_id": "NL-PRINCIPLE",
+      "rationale": "Algemene bron is geen toets van eigen contrast.",
+      "conditions": "Geen effectclaim.",
+      "context": "Onderbouw vmbo/havo/vwo, Europees Nederland; geen leerjaartoewijzing. Korte functionele geschreven teksten met duidelijk doel, publiek, context, bronverwerking, structuur, formulering en revisie.",
+      "provenance": {
+        "origin": "author_designed_relation",
+        "basis": "Inhoudelijke afleiding in deze afgebakende kandidaatbundel; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    }
+  ],
+  "limitations": [
+    "Afgebakende proefbundel; geen volledige curriculumdekking, juridische cohorttoewijzing of landelijke vrijgave.",
+    "Onafhankelijke vakinhoudelijke/didactische beoordeling, externe rechten en ongeziene controleproef staan open.",
+    "Onderzoek spreken-schrijfrelatie zonder onvoorwaardelijke voorkenniseis.",
+    "Maak genrespecifieke en toegankelijkheidsvarianten; retentie en transfer apart uitwerken."
+  ]
+}
