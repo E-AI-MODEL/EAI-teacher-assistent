@@ -831,6 +831,11 @@
       "version": 1,
       "date": "2026-12-01",
       "change": "Makercontrole vóór eerste commit: antwoordcue uit CHECK verwijderd; noemer-voorbeeld in REPAIR verduidelijkt; voorbeeldrelatie verzwakt tot related_to."
+    },
+    {
+      "version": 1,
+      "date": "2026-12-01",
+      "change": "Makercontrole op samenhang: C2 omvat beide richtingen van verandering; relatie gelijkwaardige notatie afgezwakt tot related_to."
     }
   ]
 }
