@@ -1,0 +1,146 @@
+{
+  "product": "Onafhankelijk Didactisch Framework",
+  "version": "0.1.0-candidate",
+  "as_of": "2026-12-01",
+  "status": "design_candidate_not_released",
+  "source_commit": "f9f722f40fbd6c6b16b829a289cadaa2f40ece55",
+  "path_base": "knowledge/",
+  "authority": "register/MASTER.md",
+  "taxonomy_version": "0.2.0-candidate",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "counts": {
+    "families": 14,
+    "parents": 79,
+    "children": 444,
+    "record_categories": 337,
+    "facet_categories": 56,
+    "relation_categories": 18,
+    "field_categories": 33,
+    "relation_types": 66,
+    "index_dimensions": 82,
+    "original_contract_groups": 23,
+    "additional_contract_definitions": 29,
+    "contract_definitions_total": 52
+  },
+  "canonical_files": [
+    {
+      "path": "VISION.md",
+      "blob_sha": "2eb6fd5d6d669c957516df465b3564e630145ce8",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/MASTER.md",
+      "blob_sha": "d50a0263fd698870cd262209c912c97015facfba",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/families-01-07.json",
+      "blob_sha": "4f5eb3346cb30379356ad750c8be5877c0c3127f",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/families-08-14.json",
+      "blob_sha": "65c0abfbc2126dd13e996dcc4727a647d94b736c",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/classifications-and-indexes.json",
+      "blob_sha": "f375fff275e567d8eafada1237c1e8126061fb27",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/relations.json",
+      "blob_sha": "62a532e9ddc1bf42f61ff3a803fca3e5c62ad9d4",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/record-contracts.json",
+      "blob_sha": "8eb963300821f2e41f66d7c4de8702c8f7b82f95",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/record-contracts-addendum.json",
+      "blob_sha": "5ae2b5231295b096bf7ba1fe79497265bc839bf4",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/quality-profiles.json",
+      "blob_sha": "9a348d1aa38b39f1b3a19f75d89913e78014d0d8",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/supplementary-quality-profiles.json",
+      "blob_sha": "729345211721fc71af932ec05e9bd48718064da5",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/type-profile-candidates.json",
+      "blob_sha": "ee8a8fce73dbc15bec35bf6b79dd7a527c25578d",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/record-type-profile-status.json",
+      "blob_sha": "bd1a290cdc97f5f864da96b982b9cfe57e489dfe",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/active-type-profiles.json",
+      "blob_sha": "d29666a06fd83da367df92b263719bc004f369ce",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/fill-protocol.json",
+      "blob_sha": "879d5f4ff936b672d107b408eb097707ee2d7618",
+      "role": "canonical_definition_or_design_contract"
+    },
+    {
+      "path": "register/contract-decisions.json",
+      "blob_sha": "e8d4282cd2f4e3769077bd3c848ec6cdcb3d8998",
+      "role": "design_provenance_not_active_rules"
+    },
+    {
+      "path": "register/supplementary-contract-review.json",
+      "blob_sha": "c9334fc60f2966e418547ee93e830d62eea07f33",
+      "role": "design_provenance_not_active_rules"
+    },
+    {
+      "path": "engineering/validation/contract_registry.py",
+      "blob_sha": "ca163e36b54aeff5f6a5b693e75304c7061d52d1",
+      "role": "optional_structural_validator"
+    },
+    {
+      "path": "engineering/validation/validate.py",
+      "blob_sha": "8d9709c58f7eee8e10ed78c034138829745b2261",
+      "role": "optional_structural_validator"
+    }
+  ],
+  "framework_files": [
+    "framework/README.md",
+    "framework/USAGE.md",
+    "framework/VALIDATION.md",
+    "framework/manifest.json",
+    "framework/export.py"
+  ],
+  "scope": {
+    "include": "Alle definities, classificaties, relatiebetekenissen, contracten, profielen, kandidaatstatussen, ontwerpherkomst en optionele bestaande structurele validator. Geen eigen taxonomie.",
+    "exclude": "Concrete curriculumrecords, vakinhoudelijke en didactische kennisrecords, kandidaatbatches, bronarchieven, indexen van broncollecties, leerlinggegevens, applicatieruntime, modelspecificaties en benchmarks.",
+    "historical_notes": "Historische aliases, signaleringskandidaten en reviewvoorstellen die al in een exact register staan blijven zichtbaar als provenance; geen verplichte classificatie, score, engine of AI-rol. Verwijzingen naar externe historische bronnen zijn bronverantwoording, geen runtime-afhankelijkheid.",
+    "decision_authority": "Geen automatisch bindende didactische beslisregels. De ontvanger stelt context en doelen vast en gebruikt passende kennis en bewijs."
+  },
+  "rights": {
+    "status": "external_reuse_license_not_verified",
+    "note": "Geen licentie of landelijke release afgeleid uit publicatie op GitHub. Interne proefexport is geen rechtenvrijgave."
+  },
+  "validation": {
+    "semantic_status": "not_independently_reviewed",
+    "empirical_status": "not_tested",
+    "portability_status": "automated_structural_export_test_planned_human_handoff_pending",
+    "release_admission": false
+  }
+}
