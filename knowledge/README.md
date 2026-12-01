@@ -27,3 +27,7 @@ De bestaande technische onderzoekslijn en benchmarks van Teacher Assistant blijv
 ## Gezamenlijke leesroute na bronintegratie
 
 [Integratie en openstaande controles](register/INTEGRATION.md), [collectie-index](register/collection-index.json), [gezamenlijke bronindex](register/source-index.json) en [recordcategorieën met profielstatus](register/record-type-profile-status.json). Het oorspronkelijke masterregister blijft leidend. Bronarchief, kandidaatdata en toegelaten kennis blijven afzonderlijk.
+
+## Zelfstandig didactisch framework
+
+Het [Onafhankelijk Didactisch Framework](framework/README.md) is afzonderlijk beschreven en als definitiepakket exporteerbaar. Het gebruikt exact hetzelfde masterregister, zonder de concrete kennis- en curriculumrecords. De inhoudelijke databank blijft volledig behouden. Beide zijn kandidaatproducten; structurele validatie is geen wetenschappelijke of praktische vrijgave.
