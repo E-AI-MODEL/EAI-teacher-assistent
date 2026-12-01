@@ -5,9 +5,10 @@ De proefbundels bevatten zelfstandige uitwerkingen volgens het masterregister. D
 | Proef | Inhoud | Gegevens en herkomst |
 | --- | --- | --- |
 | 001 | Tien algemene didactische records over kennis ophalen, feedback, herstel en ondersteuningsafbouw; acht relaties. | [Records](pilot-general-001.json) · [Manifest](pilot-general-001.manifest.json) |
-| 002 | 93 records en 109 relaties over twee afgebakende vakonderwerpen: breuken, procenten en verhoudingen, en doelgericht schrijven. | [Uitleg, gegevens en controle](production-pilot-002/README.md) |
+| Vakinhoudelijk 001 | 61 records en 56 relaties over rekenen en schrijven, inclusief bronverwerking. | [Bundels en bronnotities](production-001/README.md) |
+| Vakinhoudelijk 002 | 93 records en 109 relaties over twee afgebakende vakonderwerpen: breuken, procenten en verhoudingen, en doelgericht schrijven. | [Uitleg, gegevens en controle](production-pilot-002/README.md) |
 
-Proef 001 gebruikt negen oorspronkelijke proefmappings. Proef 002 gebruikt het uitgebreide kandidaatregister. Historische codes zijn geen gebruiksvoorwaarde. Beide proeven hebben een begrensd bronbereik; het aantal records zegt niets over bewezen didactische kwaliteit of landelijke dekking.
+Proef 001 gebruikt negen oorspronkelijke proefmappings. Beide vakinhoudelijke proeven gebruiken het uitgebreide kandidaatregister. De [vergelijking](COMPARISON.md) beschrijft overlap en aanvullende inhoud; de opgeslagen aantallen zijn geen unieke kennisobjecten. Historische codes zijn geen gebruiksvoorwaarde. De proeven hebben een begrensd bronbereik; het aantal records zegt niets over bewezen didactische kwaliteit of landelijke dekking.
 
 ## Uitvoerbare controle
 
@@ -15,6 +16,8 @@ Voer vanaf de map `knowledge/` uit:
 
 ```sh
 python3 engineering/validation/validate.py candidates/pilot-general-001.json
+python3 engineering/validation/validate.py candidates/production-001/production-001-wi.json --extended
+python3 engineering/validation/validate.py candidates/production-001/production-001-nl.json --extended
 python3 engineering/validation/validate.py candidates/production-pilot-002/wi.json --extended
 python3 engineering/validation/validate.py candidates/production-pilot-002/nl.json --extended
 python3 -m unittest discover -s engineering/validation -p 'test_*.py' -v
