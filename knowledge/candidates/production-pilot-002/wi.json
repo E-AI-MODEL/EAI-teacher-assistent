@@ -245,8 +245,9 @@
         "derivation": "Uit a/b=(a×k)/(b×k) volgt behoud van waarde."
       },
       "revision": {
-        "version": 1,
-        "date": "2026-12-01"
+        "version": 2,
+        "date": "2026-12-01",
+        "note": "Aangescherpte referentie, vakinhoud of toepassingsgrens na auteurscontrole."
       },
       "quality_status": {
         "structure": "not_checked",
@@ -275,7 +276,7 @@
         ],
         "assumptions": {
           "status": "value",
-          "value": "b ≠ 0, k ≠ 0; bij delen moet een gehele breuknotatie behouden blijven."
+          "value": "b > 0; uitbreiden met gehele positieve factor k; vereenvoudigen door een gemeenschappelijke positieve deler."
         },
         "examples": {
           "status": "value",
@@ -298,7 +299,7 @@
           "status": "value",
           "value": "Uit a/b=(a×k)/(b×k) volgt behoud van waarde."
         },
-        "grounds": "Delen van teller en noemer door dezelfde niet-nulfactor behoudt het quotiënt."
+        "grounds": "Delen of vermenigvuldigen van teller en noemer door dezelfde niet-nulfactor behoudt het quotiënt."
       }
     },
     {
@@ -348,7 +349,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R042"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "statement": "0,75 = 7/10 + 5/100 = 75/100; nul achteraan verandert de waarde niet.",
@@ -432,7 +435,9 @@
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
       "relation_refs": [
-        "PP002-WI-R002"
+        "PP002-WI-R002",
+        "PP002-WI-R045",
+        "PP002-WI-R047"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -606,7 +611,8 @@
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
       "relation_refs": [
-        "PP002-WI-R005"
+        "PP002-WI-R005",
+        "PP002-WI-R043"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -786,7 +792,8 @@
         "PP002-WI-R008",
         "PP002-WI-R009",
         "PP002-WI-R015",
-        "PP002-WI-R026"
+        "PP002-WI-R026",
+        "PP002-WI-R051"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -1341,7 +1348,10 @@
         "PP002-WI-R010",
         "PP002-WI-R011",
         "PP002-WI-R014",
-        "PP002-WI-R016"
+        "PP002-WI-R016",
+        "PP002-WI-R042",
+        "PP002-WI-R044",
+        "PP002-WI-R052"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -1436,7 +1446,8 @@
         "PP002-WI-R012",
         "PP002-WI-R013",
         "PP002-WI-R015",
-        "PP002-WI-R017"
+        "PP002-WI-R017",
+        "PP002-WI-R043"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -1675,7 +1686,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R044"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "route_purpose": "Verbinding van breukbetekenis, decimale notatie en percentages met contextuele berekening.",
@@ -1836,7 +1849,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R045"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "target_ref": "PP002-WI-K05",
@@ -2141,8 +2156,9 @@
         "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
       },
       "revision": {
-        "version": 1,
-        "date": "2026-12-01"
+        "version": 2,
+        "date": "2026-12-01",
+        "note": "Aangescherpte referentie, vakinhoud of toepassingsgrens na auteurscontrole."
       },
       "quality_status": {
         "structure": "not_checked",
@@ -2168,7 +2184,7 @@
         "target_refs": [
           "PP002-WI-C01"
         ],
-        "reference_response": "3/4=0,75=75%; 5/4=125%; 1/3≈0,33≈33,3% (beide apart vanuit exacte breuk).",
+        "reference_response": "3/4=0,75=75%; 5/4=125%; 1/3≈0,33 en 1/3≈33,3% (afzonderlijk afgerond vanuit de exacte breuk).",
         "conditions": "Geen rekenmachine; afronding afzonderlijk vanuit 1/3.",
         "function": "Oefenen",
         "materials": {
@@ -2320,7 +2336,9 @@
       },
       "relation_refs": [
         "PP002-WI-R023",
-        "PP002-WI-R024"
+        "PP002-WI-R024",
+        "PP002-WI-R049",
+        "PP002-WI-R050"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -2564,7 +2582,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R046"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "incorrect_conception": "Een grotere noemer maakt een breuk altijd groter, ongeacht teller en eenheid.",
@@ -2641,7 +2661,10 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R047",
+        "PP002-WI-R053"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "incorrect_conception": "Een percentage boven 100% kan niet bestaan.",
@@ -2718,7 +2741,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R048"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "incorrect_conception": "25% korting is steeds hetzelfde kortingsbedrag.",
@@ -2778,8 +2803,9 @@
         "derivation": "Ontworpen responsvoorbeeld met expliciete interpretatiegrens."
       },
       "revision": {
-        "version": 1,
-        "date": "2026-12-01"
+        "version": 2,
+        "date": "2026-12-01",
+        "note": "Aangescherpte referentie, vakinhoud of toepassingsgrens na auteurscontrole."
       },
       "quality_status": {
         "structure": "not_checked",
@@ -2806,8 +2832,8 @@
         "possible_response": "3/8 is groter, want 8 is groter dan 5.",
         "criterion_assessment": "C01: vergelijking en verklaring niet correct.",
         "interpretation_hypotheses": [
-          "X01: mogelijk vergelijkt de leerling alleen noemers.",
-          "Mogelijk verwisselt leerling het vergelijkingsteken of leest 3/8 verkeerd."
+          "Y01: mogelijke vergelijking van losse noemers.",
+          "Y02: mogelijk notatie- of leesprobleem."
         ],
         "uncertainty": "Hypothetische respons, geen leerlingwaarneming; verklaring niet vastgesteld.",
         "next_probe": "Laat twee even lange stroken tekenen en vraag welke afzonderlijke delen groter zijn.",
@@ -2816,10 +2842,8 @@
           "reason": "Deze respons is binnen de taak niet correct; andere interpretaties worden via vervolgvragen onderzocht."
         },
         "feedback_refs": {
-          "status": "value",
-          "value": [
-            "PP002-WI-H01"
-          ]
+          "status": "not_applicable",
+          "reason": "Gerichte herstelpatronen worden via hypothesen verbonden; geen afzonderlijk feedbackrecord."
         }
       }
     },
@@ -2923,8 +2947,9 @@
         "derivation": "Ontworpen responsvoorbeeld met expliciete interpretatiegrens."
       },
       "revision": {
-        "version": 1,
-        "date": "2026-12-01"
+        "version": 2,
+        "date": "2026-12-01",
+        "note": "Aangescherpte referentie, vakinhoud of toepassingsgrens na auteurscontrole."
       },
       "quality_status": {
         "structure": "not_checked",
@@ -2960,10 +2985,8 @@
           "reason": "Deze respons is binnen de taak niet correct; andere interpretaties worden via vervolgvragen onderzocht."
         },
         "feedback_refs": {
-          "status": "value",
-          "value": [
-            "PP002-WI-H02"
-          ]
+          "status": "not_applicable",
+          "reason": "Gerichte herstelpatronen worden via hypothesen verbonden; geen afzonderlijk feedbackrecord."
         }
       }
     },
@@ -3017,7 +3040,8 @@
       "relation_refs": [
         "PP002-WI-R030",
         "PP002-WI-R033",
-        "PP002-WI-R036"
+        "PP002-WI-R036",
+        "PP002-WI-R046"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -3166,7 +3190,8 @@
       "relation_refs": [
         "PP002-WI-R032",
         "PP002-WI-R035",
-        "PP002-WI-R037"
+        "PP002-WI-R037",
+        "PP002-WI-R048"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -3240,7 +3265,8 @@
       },
       "relation_refs": [
         "PP002-WI-R036",
-        "PP002-WI-R038"
+        "PP002-WI-R038",
+        "PP002-WI-R053"
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
@@ -3496,7 +3522,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R049"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "claim_kind": "Zelfstandige uitvoering van C02 op T03; geen algemene beheersing.",
@@ -3565,7 +3593,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R050"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "assessment_scope": "C02 bij T03: referentiekeuze, berekening, betekenis.",
@@ -3734,7 +3764,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R051"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "target_action": "PP002-WI-A02",
@@ -3808,7 +3840,9 @@
         "status": "candidate_authorized_for_project",
         "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
       },
-      "relation_refs": [],
+      "relation_refs": [
+        "PP002-WI-R052"
+      ],
       "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
       "content": {
         "question": "Welke afgebakende deeluitwerkingen sluiten voor de feitelijke schoolkeuze/cohort aan en welke empirische onderbouwing bestaat voor de gekozen hulp?",
@@ -4409,6 +4443,174 @@
       "provenance": {
         "origin": "derived",
         "basis": "Expliciete betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R042",
+      "subject_id": "PP002-WI-G01",
+      "predicate": "targets_knowledge",
+      "object_id": "PP002-WI-K04",
+      "rationale": "Afgeleid doel omvat decimale plaatswaarde.",
+      "conditions": "Bij omzetting van notaties.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R043",
+      "subject_id": "PP002-WI-G02",
+      "predicate": "targets_knowledge",
+      "object_id": "PP002-WI-K07",
+      "rationale": "Afgeleid doel omvat evenredige verhoudingen.",
+      "conditions": "Constante verhouding.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R044",
+      "subject_id": "PP002-WI-L01",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-G01",
+      "rationale": "Route beschrijft mogelijke ontwikkeling bij G01.",
+      "conditions": "Geen verplichte volgorde.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R045",
+      "subject_id": "PP002-WI-I01",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-K05",
+      "rationale": "Uitleg concretiseert procentbetekenis.",
+      "conditions": "Gelijke eenheid.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R046",
+      "subject_id": "PP002-WI-X01",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-Y01",
+      "rationale": "Mogelijke opvatting past bij verklaringshypothese.",
+      "conditions": "Geen diagnose.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R047",
+      "subject_id": "PP002-WI-X02",
+      "predicate": "contrasts_with",
+      "object_id": "PP002-WI-K05",
+      "rationale": "Mogelijke opvatting botst met percentage als verhouding.",
+      "conditions": "Niet bij een aandeel met contextuele bovengrens.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R048",
+      "subject_id": "PP002-WI-X03",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-Y03",
+      "rationale": "Opvatting is mogelijke verklaring voor R03.",
+      "conditions": "Geen diagnose.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R049",
+      "subject_id": "PP002-WI-E01",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-T03",
+      "rationale": "Ontwerp specificeert informatie en hulpcondities voor T03.",
+      "conditions": "Gepland, geen prestatie.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R050",
+      "subject_id": "PP002-WI-E02",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-T03",
+      "rationale": "Antwoordmodel beschrijft beoordeling van T03.",
+      "conditions": "Geen officiële norm.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R051",
+      "subject_id": "PP002-WI-O01",
+      "predicate": "preserves",
+      "object_id": "PP002-WI-A02",
+      "rationale": "Beoogde verdeling houdt referentie en berekening bij leerling.",
+      "conditions": "Onafhankelijke taak.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R052",
+      "subject_id": "PP002-WI-U01",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-G01",
+      "rationale": "Onzekerheid begrenst curriculumclaim.",
+      "conditions": "Partiële uitwerking.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-WI-R053",
+      "subject_id": "PP002-WI-H01",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-X02",
+      "rationale": "Herstel bevat tevens grens boven één.",
+      "conditions": "Alleen indien passende diagnostiek.",
+      "context": "Onderbouw VO (vmbo/havo/vwo), afgebakende voorbeeldtaken met niet-negatieve rationale getallen; leerjaar, individuele beginsituatie en gekozen curriculumeditie niet vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
       },
       "review_status": "not_checked"
     }
