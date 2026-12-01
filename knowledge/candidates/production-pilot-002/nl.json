@@ -1,0 +1,4564 @@
+{
+  "batch_id": "production-pilot-002-nl",
+  "status": "candidate",
+  "scope": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "sources": [
+    {
+      "id": "nl-baseline",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/goals-baseline-2006.json",
+      "blob_sha": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
+      "description": "NLVO-KD2006-01",
+      "version": "baseline_2006; peildatum 2026-11-30",
+      "rights": "Wettelijke publicatie; bronvermelding behouden."
+    },
+    {
+      "id": "nl-revised",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/goals-revised-2026.json",
+      "blob_sha": "88a48c28a458a8424c929332166eb3784f32b503",
+      "description": "NLVO-KD2026-03-A",
+      "version": "revised_2026; peildatum 2026-11-30",
+      "rights": "Wettelijke publicatie; bronvermelding behouden."
+    },
+    {
+      "id": "nl-historical",
+      "repository": "E-AI-MODEL/EAI-teacher-assistent",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+      "description": "Historische schrijfnode; vergelijking, geen gezaghebbende bron",
+      "version": "2025 snapshot",
+      "rights": "Eigen historisch bronmateriaal; externe uitleverlicentie niet vastgesteld."
+    }
+  ],
+  "records": [
+    {
+      "id": "PP002-NL-K01",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Communicatief doel",
+      "definition_or_ref": "Wat een schrijver met de tekst bij de lezer wil bereiken.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Historische doel-publiek-tekstvorm-stap ontleed."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R002"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Een functioneel verzoek maakt de gewenste handeling en reden begrijpelijk; doelen kunnen samengaan.",
+        "scope": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "related_knowledge": [
+          "publiek",
+          "context",
+          "tekstfunctie"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Doel en situatie volgen uit taak of worden gekozen; geen verplichte vaste vorm."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Toestemming vragen; informeren over deelname."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Een onderwerp noemen zonder herkenbaar verzoek."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Doel → gewenste lezersreactie → benodigde informatie."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Historische doel-publiek-tekstvorm-stap ontleed."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-K02",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Publiek en voorkennis",
+      "definition_or_ref": "De beoogde lezer met diens informatiebehoefte, kennis en relatie tot de schrijver.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Verfijnt publiekgerichtheid."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R001",
+        "PP002-NL-R048"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Informatie, formulering en aanspreekvorm hangen af van wat de lezer nodig heeft en van de relatie.",
+        "scope": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "related_knowledge": [
+          "PP002-NL-K01",
+          "context",
+          "register"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Gebruik gegeven context, geen stereotiepe aannames."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Docent moet weten wat de leerling vraagt en waarom; klasgenoot wanneer en hoe aan te sluiten."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Altijd u gebruiken is geen universele eis."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Lezer / voorkennis / benodigde informatie / reactie."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Verfijnt publiekgerichtheid."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-K03",
+      "type_id": "F02.P03.C01",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Register en aanspreekvorm",
+      "definition_or_ref": "Taalgebruik passend bij communicatieve situatie en relatie tot lezer.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Afbakening stijl/woordkeuze."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R001"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Aanspreekvorm, woordkeuze en mate van explicitering kunnen variëren zonder feitelijke inhoud te wijzigen.",
+        "scope": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "related_knowledge": [
+          "PP002-NL-K02",
+          "taalverzorging"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Beoordeel passendheid binnen de situatie."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Beste mevrouw De Vries; Hoi Noor."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Moeilijke woorden of lange zinnen zijn niet vanzelf duidelijker."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Vergelijk twee formuleringen van hetzelfde verzoek."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Afbakening stijl/woordkeuze."
+        },
+        "larger_knowledge_ref": "PP002-NL-K02"
+      }
+    },
+    {
+      "id": "PP002-NL-K04",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Informatiestructuur en samenhang",
+      "definition_or_ref": "Ordening en verbinding van informatie zodat een lezer de bedoeling kan volgen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ontleding van de historische structuurstap."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R045",
+        "PP002-NL-R050"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Een verzoek, reden, praktische gegevens en gewenste reactie kunnen op meerdere logische manieren geordend worden.",
+        "scope": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "related_knowledge": [
+          "PP002-NL-K01",
+          "PP002-NL-K02"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Feiten en gewenste actie blijven correct; geen verplichte alinea-aantallen."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Verzoek eerst; of aanleiding eerst en verzoek daarna."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Meer woorden zonder herkenbaar verzoek."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Informatiekaart: wat / waarom / wanneer / reactie."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Ontleding van de historische structuurstap."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-K05",
+      "type_id": "F02.P01.C02",
+      "profile_id": "knowledge",
+      "profile_version": "0.3.0-candidate",
+      "label": "Revisie",
+      "definition_or_ref": "Doelgerichte heroverweging en eventuele wijziging van een concepttekst.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Aanscherping historische revisiemisconceptie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R003",
+        "PP002-NL-R046",
+        "PP002-NL-R051"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "statement": "Reviseren kan toevoegen, schrappen, ordenen of herformuleren; alleen spelling verbeteren is één mogelijke deelhandeling.",
+        "scope": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "related_knowledge": [
+          "PP002-NL-K04",
+          "PP002-NL-K02"
+        ],
+        "assumptions": {
+          "status": "value",
+          "value": "Een tekst of plan moet opnieuw bekeken kunnen worden; gemotiveerd behoud is mogelijk."
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Ontbrekende tijd toevoegen; vage verwijzing vervangen."
+          ]
+        },
+        "counterexamples": {
+          "status": "value",
+          "value": [
+            "Langer maken zonder reden; revisie alleen voor zwakke schrijvers."
+          ]
+        },
+        "representation": {
+          "status": "value",
+          "value": "Concept → controle tegen doel/criteria → versie met gemotiveerde wijzigingen."
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Aanscherping historische revisiemisconceptie."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-A01",
+      "type_id": "F03.P03.C04",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Doelgericht schrijven",
+      "definition_or_ref": "Produceer een korte functionele tekst voor een gegeven lezer.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ontleding van schriftelijk handelen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R002",
+        "PP002-NL-R004",
+        "PP002-NL-R005",
+        "PP002-NL-R006",
+        "PP002-NL-R012",
+        "PP002-NL-R027",
+        "PP002-NL-R028",
+        "PP002-NL-R054"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Produceer een korte functionele tekst voor een gegeven lezer.",
+        "actor": "leerling",
+        "purpose": "De lezer begrijpt bedoeling en gewenste reactie.",
+        "conditions": "Feitkaart, lezer en situatie gegeven.",
+        "observable_execution": "Eigen tekst met correcte feiten, herkenbare bedoeling en samenhang.",
+        "quality_boundaries": "Geen verplicht modelantwoord, woordenaantal of vaste groet.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K01",
+            "PP002-NL-K02",
+            "PP002-NL-K03",
+            "PP002-NL-K04"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": [
+            "Kies informatie en volgorde per lezer."
+          ]
+        },
+        "variants": {
+          "status": "value",
+          "value": [
+            "Verzoek eerst of na aanleiding; meerdere passende aanheffen."
+          ]
+        },
+        "parent_action_ref": {
+          "status": "not_applicable",
+          "reason": "Hoofdhandeling; kleinere operaties worden afzonderlijk verbonden."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-A02",
+      "type_id": "F03.P05.C04",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Eigen tekst gericht reviseren",
+      "definition_or_ref": "Controleer concept tegen doel en lezer; wijzig waar nodig of motiveer behoud.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ontleding van schriftelijk handelen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R003",
+        "PP002-NL-R007",
+        "PP002-NL-R013"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Controleer concept tegen doel en lezer; wijzig waar nodig of motiveer behoud.",
+        "actor": "leerling",
+        "purpose": "Verbeter begrijpelijkheid zonder feitelijke fouten.",
+        "conditions": "Eigen concept beschikbaar; geen overname bij zelfstandige revisie.",
+        "observable_execution": "Vergelijkt versies en verklaart een concrete controlebeslissing.",
+        "quality_boundaries": "Gewijzigd eindproduct alleen bewijst geen eigen revisie.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K04",
+            "PP002-NL-K05"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": [
+            "Kies behouden, wijzigen, verplaatsen of schrappen."
+          ]
+        },
+        "variants": {
+          "status": "value",
+          "value": [
+            "Lezerscheck; eigen checklist."
+          ]
+        },
+        "parent_action_ref": {
+          "status": "not_applicable",
+          "reason": "Hoofdhandeling; kleinere operaties worden afzonderlijk verbonden."
+        },
+        "regulation_target": "Bijstellen van eigen tekst tegen communicatief doel."
+      }
+    },
+    {
+      "id": "PP002-NL-M01",
+      "type_id": "F03.P07.C02",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Doel en lezer concretiseren",
+      "definition_or_ref": "Kies gewenste reactie en benodigde informatie voor de gegeven lezer.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Microstructuur binnen de schrijfhandeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R004"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Kies gewenste reactie en benodigde informatie voor de gegeven lezer.",
+        "actor": "leerling",
+        "parent_action_ref": "PP002-NL-A01",
+        "position": "Bij plannen of reviseren.",
+        "observable_execution": "Docent: toestemming; klasgenoot: deelname en praktische gegevens.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K01",
+            "PP002-NL-K02"
+          ]
+        },
+        "decisions": {
+          "status": "value",
+          "value": [
+            "Welke reactie en kennisbehoefte horen bij elke lezer?"
+          ]
+        },
+        "order_constraints": {
+          "status": "not_applicable",
+          "reason": "Geen universele volgorde; schrijven kan iteratief verlopen."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Notitie of direct schrijven gevolgd door controle; spreken is niet verplicht."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-M02",
+      "type_id": "F03.P07.C01",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Relevante informatie selecteren",
+      "definition_or_ref": "Selecteer benodigde feiten en laat niet-relevante details weg.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Microstructuur binnen de schrijfhandeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R005"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Selecteer benodigde feiten en laat niet-relevante details weg.",
+        "actor": "leerling",
+        "parent_action_ref": "PP002-NL-A01",
+        "position": "Bij plannen en formuleren.",
+        "observable_execution": "Behoudt correcte datum, tijd, plek en verzoek; geen verzonnen feiten.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K01",
+            "PP002-NL-K02"
+          ]
+        },
+        "decisions": {
+          "status": "not_applicable",
+          "reason": "Afgebakende operatie; routekeuzes zijn afzonderlijk beschreven."
+        },
+        "order_constraints": {
+          "status": "not_applicable",
+          "reason": "Geen universele volgorde; schrijven kan iteratief verlopen."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Informatiekaart; markeren in taakgegevens."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-M03",
+      "type_id": "F03.P07.C02",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Structuur en formulering kiezen",
+      "definition_or_ref": "Kies volgorde, aanspreekvorm en formulering passend bij lezer.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Microstructuur binnen de schrijfhandeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R006"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Kies volgorde, aanspreekvorm en formulering passend bij lezer.",
+        "actor": "leerling",
+        "parent_action_ref": "PP002-NL-A01",
+        "position": "Tijdens schrijven en reviseren.",
+        "observable_execution": "Herkenbaar verzoek en passende toon met correcte feiten.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K03",
+            "PP002-NL-K04"
+          ]
+        },
+        "decisions": {
+          "status": "value",
+          "value": [
+            "Verzoek eerst of aanleiding eerst; aanhef passend bij relatie."
+          ]
+        },
+        "order_constraints": {
+          "status": "not_applicable",
+          "reason": "Geen universele volgorde; schrijven kan iteratief verlopen."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Korte alinea's of één samenhangend bericht."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-M04",
+      "type_id": "F03.P07.C03",
+      "profile_id": "microstructure",
+      "profile_version": "0.3.0-candidate",
+      "label": "Lezerscontrole en wijziging",
+      "definition_or_ref": "Lees concept vanuit lezer en herstel onduidelijkheid of motiveer behoud.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Microstructuur binnen de schrijfhandeling."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R007",
+        "PP002-NL-R043",
+        "PP002-NL-R044"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Lees concept vanuit lezer en herstel onduidelijkheid of motiveer behoud.",
+        "actor": "leerling",
+        "parent_action_ref": "PP002-NL-A02",
+        "position": "Na concept of iteratief.",
+        "observable_execution": "Markeert ontbrekend tijdstip, voegt het correct toe en verantwoordt dit.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K05",
+            "PP002-NL-K02"
+          ]
+        },
+        "decisions": {
+          "status": "not_applicable",
+          "reason": "Afgebakende operatie; routekeuzes zijn afzonderlijk beschreven."
+        },
+        "order_constraints": {
+          "status": "value",
+          "value": "Voor aantoonbare revisie is een eerdere versie of trace van wijziging nodig."
+        },
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Stil lezen, eigen checklist; lezerfeedback tijdens oefenen."
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-B01",
+      "type_id": "F01.P03.C01",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Kerndoel 1 (baseline 2006)",
+      "definition_or_ref": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          }
+        ],
+        "derivation": "Exacte doeltekst uit bewaarde bron."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R008",
+        "PP002-NL-R010"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2006-01",
+        "original_statement": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+        "clarified_statement": "Bronzin ongewijzigd; de concrete uitwerking is partieel.",
+        "context": "Eerste twee leerjaren, vmbo/havo/vwo, Europees Nederland.",
+        "goal_kind": "Brondoel; actor leerling, doeltype niet geclassificeerd in bron.",
+        "scope": "Volledige bronzin; proef werkt alleen functioneel schrijven uit.",
+        "source_edition": "baseline_2006",
+        "actor_status": "leerling",
+        "legal_applicability": "transition_allowed volgens bronregistratie 2026-11-30 tot 2031-08-01; cohort en schoolkeuze niet vastgesteld.",
+        "target_knowledge": {
+          "status": "not_applicable",
+          "reason": "Concrete inhoud bij afgeleide doelen."
+        },
+        "target_action": {
+          "status": "not_applicable",
+          "reason": "Concrete handelingen bij afgeleide doelen."
+        },
+        "success_criteria": {
+          "status": "not_applicable",
+          "reason": "Eigen criteria zijn geen wettelijke formulering."
+        },
+        "derivation": {
+          "status": "not_applicable",
+          "reason": "Exacte bronweergave, geen afleiding."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-B02",
+      "type_id": "F01.P03.C03",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Subdoel 3A (herzien 2026)",
+      "definition_or_ref": "De leerling spreekt en schrijft afgestemd op doel, publiek en context.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          }
+        ],
+        "derivation": "Exacte doeltekst uit bewaarde bron."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R009",
+        "PP002-NL-R011"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "source_goal_ref": "NLVO-KD2026-03-A",
+        "original_statement": "De leerling spreekt en schrijft afgestemd op doel, publiek en context.",
+        "clarified_statement": "Bronzin ongewijzigd; de concrete uitwerking is partieel.",
+        "context": "Onderbouw vmbo/havo/vwo; leerjaar niet gespecificeerd.",
+        "goal_kind": "Brondoel; actor leerling, doeltype niet geclassificeerd in bron.",
+        "scope": "Doelzin en a–e integraal in bron; hier deel van passende aanpak, tekstvorm, leesbaarheid en revisie.",
+        "parent_goal_ref": "NLVO-KD2026-03",
+        "actor_status": "leerling",
+        "legal_applicability": "current_law volgens bewaarde bronregistratie 2026-11-30; overgangsrecht afzonderlijk; cohort en schoolkeuze niet vastgesteld.",
+        "target_knowledge": {
+          "status": "not_applicable",
+          "reason": "Concrete inhoud bij afgeleide doelen."
+        },
+        "target_action": {
+          "status": "not_applicable",
+          "reason": "Concrete handelingen bij afgeleide doelen."
+        },
+        "success_criteria": {
+          "status": "not_applicable",
+          "reason": "Eigen criteria zijn geen wettelijke formulering."
+        },
+        "derivation": {
+          "status": "not_applicable",
+          "reason": "Exacte bronweergave, geen afleiding."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-G01",
+      "type_id": "F04.P01.C02",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Functioneel schrijven voor verschillende lezers",
+      "definition_or_ref": "Schrijf eigen korte berichten voor twee lezers met correcte feiten, passend doel, passende formulering en samenhang.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Auteursafleiding uit afzonderlijke broncontexten."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R008",
+        "PP002-NL-R009",
+        "PP002-NL-R012",
+        "PP002-NL-R014",
+        "PP002-NL-R015",
+        "PP002-NL-R045",
+        "PP002-NL-R047",
+        "PP002-NL-R055"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "source_goal_ref": [
+          "NLVO-KD2006-01",
+          "NLVO-KD2026-03-A"
+        ],
+        "original_statement": [
+          "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+          "De leerling spreekt en schrijft afgestemd op doel, publiek en context."
+        ],
+        "clarified_statement": "Schrijf eigen korte berichten voor twee lezers met correcte feiten, passend doel, passende formulering en samenhang.",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "goal_kind": "Afgeleid deeldoel voor eigen uitvoering",
+        "scope": "Verzoek en uitnodiging; geen volledige beheersing van alle tekstsoorten.",
+        "goal_origin": "Eigen deeluitwerking; aansluiting per editie, geen officiële formulering of equivalentie.",
+        "target_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K01",
+            "PP002-NL-K02",
+            "PP002-NL-K03",
+            "PP002-NL-K04"
+          ]
+        },
+        "target_action": {
+          "status": "value",
+          "value": [
+            "PP002-NL-A01"
+          ]
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "PP002-NL-C01",
+            "PP002-NL-C02"
+          ]
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Afbakening op begrijpelijke schriftelijke communicatie en afstemming op publiek/context; overige brondelen open."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-G02",
+      "type_id": "F04.P01.C02",
+      "profile_id": "goal",
+      "profile_version": "0.3.0-candidate",
+      "label": "Eigen tekst controleren en reviseren",
+      "definition_or_ref": "Controleer eigen concept op informatiebehoefte en begrijpelijkheid, wijzig waar nodig en verantwoord de keuze.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Auteursafleiding uit afzonderlijke broncontexten."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R010",
+        "PP002-NL-R011",
+        "PP002-NL-R013",
+        "PP002-NL-R016",
+        "PP002-NL-R046"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "source_goal_ref": [
+          "NLVO-KD2006-01",
+          "NLVO-KD2026-03-A"
+        ],
+        "original_statement": [
+          "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+          "De leerling spreekt en schrijft afgestemd op doel, publiek en context."
+        ],
+        "clarified_statement": "Controleer eigen concept op informatiebehoefte en begrijpelijkheid, wijzig waar nodig en verantwoord de keuze.",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "goal_kind": "Afgeleid deeldoel voor eigen uitvoering",
+        "scope": "Functioneel eigen concept; geen volledige taalverzorging.",
+        "goal_origin": "Eigen deeluitwerking; aansluiting per editie, geen officiële formulering of equivalentie.",
+        "target_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K04",
+            "PP002-NL-K05"
+          ]
+        },
+        "target_action": {
+          "status": "value",
+          "value": [
+            "PP002-NL-A02"
+          ]
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "PP002-NL-C03"
+          ]
+        },
+        "derivation": {
+          "status": "value",
+          "value": "Afbakening op begrijpelijke schriftelijke communicatie en afstemming op publiek/context; overige brondelen open."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-C01",
+      "type_id": "F04.P03.C01",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Feiten en bedoeling",
+      "definition_or_ref": "De tekst maakt bedoeling herkenbaar en bevat juiste relevante gegevens.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Concreet criterium bij afgeleid doel."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R014",
+        "PP002-NL-R018",
+        "PP002-NL-R020",
+        "PP002-NL-R023"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observable_performance": "Lezer begrijpt wat gevraagd wordt, waarom en welke praktische gegevens van belang zijn.",
+        "quality_condition": "Geen verzonnen toestemming; datum/tijd/plek correct waar relevant; gewenste reactie herkenbaar.",
+        "goal_ref": "PP002-NL-G01",
+        "acceptable_variants": [
+          "Verzoek direct of na aanleiding."
+        ],
+        "support_conditions": "Eigen tekst; taakgegevens beschikbaar, geen voorbeeldtekst.",
+        "assessment_ref": {
+          "status": "not_applicable",
+          "reason": "Taken en beoordelingsstructuren zijn afzonderlijk gekoppeld."
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": "Een uitnodiging die al toestemming beweert terwijl die nog niet gegeven is, is feitelijk onjuist."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-C02",
+      "type_id": "F04.P03.C05",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Afstemming en samenhang",
+      "definition_or_ref": "Formulering en structuur dienen lezer en situatie.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Concreet criterium bij afgeleid doel."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R015",
+        "PP002-NL-R019",
+        "PP002-NL-R021",
+        "PP002-NL-R024",
+        "PP002-NL-R041"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observable_performance": "Schrijft twee begrijpelijke, functioneel verschillende berichten en benoemt een relevante aanpassing.",
+        "quality_condition": "Informatie en toon dienen doel; geen verplichte formaliteit of lengte.",
+        "goal_ref": "PP002-NL-G01",
+        "acceptable_variants": [
+          "Formeel of vriendelijk-neutraal verzoek; korte uitnodiging."
+        ],
+        "support_conditions": "Eigen keuze; criteria vooraf bekend, geen modelzinnen tijdens onafhankelijke taak.",
+        "assessment_ref": {
+          "status": "not_applicable",
+          "reason": "Taken en beoordelingsstructuren zijn afzonderlijk gekoppeld."
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": "Bij deze taak verschilt gewenste reactie; alleen aanhef veranderen kan tekortschieten."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-C03",
+      "type_id": "F04.P03.C03",
+      "profile_id": "criterion",
+      "profile_version": "0.3.0-candidate",
+      "label": "Revisiebeslissing verantwoorden",
+      "definition_or_ref": "Toon een passende wijziging of gemotiveerd behoud na controle.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Concreet criterium bij afgeleid doel."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R016",
+        "PP002-NL-R022",
+        "PP002-NL-R025",
+        "PP002-NL-R042",
+        "PP002-NL-R056"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observable_performance": "Levert concept, gecontroleerde versie en toelichting van een betekenisvolle controlebeslissing.",
+        "quality_condition": "Wijziging draagt bij aan bedoeling, lezer, structuur of taalverzorging; feiten blijven juist.",
+        "goal_ref": "PP002-NL-G02",
+        "acceptable_variants": [
+          "Toevoegen, schrappen, ordenen, herformuleren of gemotiveerd behoud."
+        ],
+        "support_conditions": "Geen herschreven zinnen of exacte correctie tijdens zelfstandige revisie.",
+        "assessment_ref": {
+          "status": "not_applicable",
+          "reason": "Taken en beoordelingsstructuren zijn afzonderlijk gekoppeld."
+        },
+        "boundary_examples": {
+          "status": "value",
+          "value": "Alleen een langere tekst zonder verklaring is geen bewijs van revisie."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-L01",
+      "type_id": "F05.P03.C01",
+      "profile_id": "learning_route",
+      "profile_version": "0.2.0-candidate",
+      "label": "Ontwikkelingsroute functioneel schrijven",
+      "definition_or_ref": "Samenhang tussen doelkeuze, informatie, formulering en controle.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Herstelt onbewezen historische voorwaarde spreken."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R047"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "route_purpose": "Verbind communicatieve bedoeling aan eigen tekst en lezerscontrole.",
+        "scope": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "component_refs": [
+          "PP002-NL-K01",
+          "PP002-NL-K02",
+          "PP002-NL-M01",
+          "PP002-NL-M02",
+          "PP002-NL-M03",
+          "PP002-NL-A01",
+          "PP002-NL-M04",
+          "PP002-NL-A02"
+        ],
+        "connection_rationale": "Doel en lezer sturen informatiekeuze; een concept maakt controle en herziening mogelijk.",
+        "entry_conditions": "Leerling kan taakgegevens begrijpen en korte tekst produceren met passende toegankelijkheidsvoorziening; onderzoek zo nodig.",
+        "exit_conditions": "C01–C03 onderzocht onder passende hulpcondities.",
+        "limitations": "Iteratief; mondeling formuleren is niet noodzakelijk. Geen vaste lesvolgorde of niveauclaim.",
+        "alternative_routes": {
+          "status": "value",
+          "value": [
+            "Direct concept schrijven en herzien; vooraf plannen op kaartje."
+          ]
+        },
+        "dependency_refs": {
+          "status": "not_applicable",
+          "reason": "Geen bewezen noodzakelijke spreekvaardigheidsrelatie; voorwaarden expliciet."
+        },
+        "diagnostic_checks": {
+          "status": "value",
+          "value": [
+            "PP002-NL-D01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-P01",
+      "type_id": "F06.P03.C02",
+      "profile_id": "didactic_principle",
+      "profile_version": "0.1.0-candidate",
+      "label": "Modeling van lezersgerichte revisie",
+      "definition_or_ref": "Toon waarom een tekstwijziging helpt, zonder één ideale formulering verplicht te stellen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Didactische toepassing op eigen schrijven."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R017"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "principle_statement": "Modelleer bij een andere voorbeeldtekst hoe een lezer bedoeling ontdekt en hoe de schrijver een gerichte wijziging kiest.",
+        "target_process": "PP002-NL-M04",
+        "application_conditions": "Daarna eigen concept en nieuwe situatie zonder voorgedane wijziging.",
+        "mechanism_rationale": "De vergelijking maakt zichtbaar welke informatie of formulering verschil maakt voor lezer.",
+        "evidence_scope": "Ontwerpredenering; geen empirische effectclaim.",
+        "limitations": "Een nagevolgde modelzin toont geen zelfstandige keuze.",
+        "application_examples": {
+          "status": "value",
+          "value": [
+            "Vervang 'dan daar' door concrete plaats en tijd."
+          ]
+        },
+        "counterindications": {
+          "status": "value",
+          "value": [
+            "Geef niet de exacte wijziging tijdens onafhankelijke revisie."
+          ]
+        },
+        "followup_checks": {
+          "status": "value",
+          "value": [
+            "PP002-NL-T03"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-I01",
+      "type_id": "F07.P01.C01",
+      "profile_id": "instruction_material",
+      "profile_version": "0.1.0-candidate",
+      "label": "Uitleg van doel en lezer",
+      "definition_or_ref": "Vergelijk informatiebehoefte van twee lezers.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Uitwerking van historische e-mailvergelijking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R048"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "target_ref": "PP002-NL-K02",
+        "explanation": "Docent wil weten wat, waarom en wanneer, en moet toestemming kunnen geven. Klasgenoot moet weten waar, wanneer en hoe te reageren. Toestemming die nog niet gegeven is, blijft voorwaardelijk.",
+        "sequence_or_structure": "Benoem gedeelde feiten; vergelijk gewenste reactie; kies informatie en taal; controleer betekenis.",
+        "conditions": "Context en relatie tot lezer gegeven.",
+        "meaning_boundaries": "Publieksgerichtheid is meer dan aanhef; lengte en formaliteit zijn geen universele kwaliteitscriteria.",
+        "check_opportunity": "Vraag welk gegeven een docent en welk gegeven een klasgenoot nodig heeft.",
+        "representation_refs": {
+          "status": "not_applicable",
+          "reason": "Vergelijking is in tekst uitgewerkt."
+        },
+        "decision_points": {
+          "status": "value",
+          "value": [
+            "Welke gewenste reactie en informatie zijn relevant?"
+          ]
+        },
+        "example_refs": {
+          "status": "value",
+          "value": [
+            "PP002-NL-I02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-I02",
+      "type_id": "F07.P02.C01",
+      "profile_id": "worked_example",
+      "profile_version": "0.1.0-candidate",
+      "label": "Uitgewerkt revisievoorbeeld",
+      "definition_or_ref": "Een doelgerichte wijziging met zichtbare reden.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw uitgewerkt contrast."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R017"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "example_case": "Concept aan beheerder: 'Hoi, mogen we daar vrijdag oefenen? Groet, Sam.' Feiten: muzieklokaal B12, vrijdag 12.30–13.00, vier leerlingen voor optreden.",
+        "worked_content": "Mogelijke revisie: 'Beste beheerder, mogen we vrijdag van 12.30 tot 13.00 uur in B12 oefenen voor ons optreden? We zijn met vier leerlingen. Laat u weten of dat kan? Groet, Sam.' Plaats, tijd, reden en gewenste reactie zijn nu expliciet.",
+        "target_ref": "PP002-NL-A02",
+        "rationale": "Verduidelijking betreft betekenis en lezerbehoefte, niet uitsluitend taalcorrectie.",
+        "scope": "Korte aanvraag, andere situatie dan zelfstandige proef.",
+        "learner_task_boundary": "Voorbeeld tijdens uitleg; eigen taak daarna zonder modelzinnen.",
+        "decision_annotations": {
+          "status": "value",
+          "value": [
+            "Vervang vage plaatsaanduiding; voeg tijd en reden toe."
+          ]
+        },
+        "comparison_ref": {
+          "status": "not_applicable",
+          "reason": "Nieuwe taak gebruikt andere gegevens."
+        },
+        "alternative_solution": {
+          "status": "value",
+          "value": "Twee korte alinea's met dezelfde feiten en herkenbare vraag zijn ook geldig."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-D01",
+      "type_id": "F08.P01.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Diagnose: welke lezer heeft wat nodig?",
+      "definition_or_ref": "Gegevens: dinsdag 12.30–13.00 in B12 oefenen voor presentatie, vier leerlingen. Toestemming docent nodig. Concept: 'Hoi, we zijn dinsdag daar. Groet, Alex.' Wat kan de docent nog niet weten? Wat moet anders in een uitnodiging aan klasgenoot?",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R018",
+        "PP002-NL-R019",
+        "PP002-NL-R029",
+        "PP002-NL-R030",
+        "PP002-NL-R036",
+        "PP002-NL-R037"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Gegevens: dinsdag 12.30–13.00 in B12 oefenen voor presentatie, vier leerlingen. Toestemming docent nodig. Concept: 'Hoi, we zijn dinsdag daar. Groet, Alex.' Wat kan de docent nog niet weten? Wat moet anders in een uitnodiging aan klasgenoot?",
+        "requested_performance": "Benoem informatiegaten, gewenste reactie en verschil in lezerbehoefte.",
+        "target_refs": [
+          "PP002-NL-C01",
+          "PP002-NL-C02"
+        ],
+        "reference_response": "Docent mist vraag om toestemming, concrete plek, tijd en reden. Klasgenoot moet weten waar/wanneer/waarom en of deelname gevraagd wordt; toestemming nog niet als feit presenteren.",
+        "conditions": "Eigen analyse; geen modelzin.",
+        "function": "Diagnostiek",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Meerdere formuleringen of ordeningen zijn geldig als feiten en criteria kloppen."
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "PP002-NL-R01",
+            "PP002-NL-R02"
+          ]
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel de criteria."
+        },
+        "diagnostic_purpose": "Onderscheid mogelijke verwarring over gedeelde voorkennis, communicatief doel of incidenteel weglaten."
+      }
+    },
+    {
+      "id": "PP002-NL-T01",
+      "type_id": "F08.P02.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Eigen verzoek en uitnodiging schrijven",
+      "definition_or_ref": "Je groep van vier wil woensdag 12.30–13.00 uur oefenen voor presentatie in B14. Toestemming van docent De Vries nodig. Schrijf een verzoek aan De Vries en een uitnodiging aan Noor die duidelijk maakt dat de ruimte nog niet bevestigd is. Houd feiten gelijk en leg één verschil in keuzes uit.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R020",
+        "PP002-NL-R021",
+        "PP002-NL-R026",
+        "PP002-NL-R031",
+        "PP002-NL-R032"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Je groep van vier wil woensdag 12.30–13.00 uur oefenen voor presentatie in B14. Toestemming van docent De Vries nodig. Schrijf een verzoek aan De Vries en een uitnodiging aan Noor die duidelijk maakt dat de ruimte nog niet bevestigd is. Houd feiten gelijk en leg één verschil in keuzes uit.",
+        "requested_performance": "Schrijf twee eigen doelgerichte berichten en verklaar aanpassing aan lezer.",
+        "target_refs": [
+          "PP002-NL-C01",
+          "PP002-NL-C02"
+        ],
+        "reference_response": "Voorbeeld docent: 'Beste De Vries, mogen wij woensdag van 12.30 tot 13.00 in B14 oefenen voor onze presentatie? We zijn met vier. Wilt u laten weten of het kan? Groet, Alex.' Voorbeeld Noor: 'Hoi Noor, wil je woensdag van 12.30 tot 13.00 met ons oefenen voor de presentatie? We hebben B14 aangevraagd; ik laat weten of het lukt. Kun je erbij zijn?' Andere formuleringen geldig.",
+        "conditions": "Eigen tekst; feitkaart beschikbaar, geen modelantwoord.",
+        "function": "Verwerking",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Meerdere formuleringen of ordeningen zijn geldig als feiten en criteria kloppen."
+          ]
+        },
+        "response_patterns": {
+          "status": "value",
+          "value": [
+            "PP002-NL-R03",
+            "PP002-NL-R04"
+          ]
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel de criteria."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-T02",
+      "type_id": "F08.P02.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Eigen concept herzien",
+      "definition_or_ref": "Neem je eigen twee teksten uit T01. Lees elk vanuit de ontvanger. Markeer wat je opnieuw beoordeelt. Pas aan waar nodig of leg concreet uit waarom je een passage behoudt. Bewaar concept en eindversie.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R022",
+        "PP002-NL-R038"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Neem je eigen twee teksten uit T01. Lees elk vanuit de ontvanger. Markeer wat je opnieuw beoordeelt. Pas aan waar nodig of leg concreet uit waarom je een passage behoudt. Bewaar concept en eindversie.",
+        "requested_performance": "Toon eigen revisiebeslissing en reden.",
+        "target_refs": [
+          "PP002-NL-C03"
+        ],
+        "reference_response": "Bijvoorbeeld vage 'dan' vervangen door 'woensdag 12.30–13.00'; onterechte zekerheid wijzigen in 'B14 is aangevraagd'; duidelijke passage gemotiveerd behouden.",
+        "conditions": "Eigen concept; criteria bekend; geen herschreven zinnen tijdens zelfstandige uitvoering.",
+        "function": "Verwerking",
+        "materials": {
+          "status": "value",
+          "value": [
+            "Eigen T01-concepten."
+          ]
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Meerdere formuleringen of ordeningen zijn geldig als feiten en criteria kloppen."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen afzonderlijke responsrecords; beoordelingsgrenzen staan bij criteria."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel de criteria."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-T03",
+      "type_id": "F08.P04.C02",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Nieuwe zelfstandige schrijf- en revisieproef",
+      "definition_or_ref": "Je wilt donderdag 15.15–15.45 uur met drie leerlingen in C03 een poster afmaken. Beheerder moet nog toestemming geven. Schrijf verzoek aan beheerder en bericht aan groepsgenoot Mila. Controleer en bewaar een eigen revisiebeslissing met reden.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R023",
+        "PP002-NL-R024",
+        "PP002-NL-R025",
+        "PP002-NL-R026",
+        "PP002-NL-R052",
+        "PP002-NL-R053"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Je wilt donderdag 15.15–15.45 uur met drie leerlingen in C03 een poster afmaken. Beheerder moet nog toestemming geven. Schrijf verzoek aan beheerder en bericht aan groepsgenoot Mila. Controleer en bewaar een eigen revisiebeslissing met reden.",
+        "requested_performance": "Produceer en reviseer eigen tekst met juiste gegevens, verschillende lezerbehoeften en onzekere toestemming.",
+        "target_refs": [
+          "PP002-NL-C01",
+          "PP002-NL-C02",
+          "PP002-NL-C03"
+        ],
+        "reference_response": "Verzoek maakt toestemming en reactie duidelijk; bericht aan Mila maakt deelname/afspraak en voorwaardelijke ruimte duidelijk. Revisie is gerichte wijziging of gemotiveerd behoud. Geen unieke tekst.",
+        "conditions": "Nieuwe situatie na oefening, geen modelzinnen of inhoudelijke feedback tijdens taak.",
+        "function": "Nieuwe vergelijkbare uitvoering",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Meerdere formuleringen of ordeningen zijn geldig als feiten en criteria kloppen."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen afzonderlijke responsrecords; beoordelingsgrenzen staan bij criteria."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel de criteria."
+        },
+        "comparison_basis": "Dezelfde schrijf- en revisiehandeling als T01/T02 met andere feiten en ontvanger."
+      }
+    },
+    {
+      "id": "PP002-NL-T04",
+      "type_id": "F08.P04.C04",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Latere functionele schrijfcheck",
+      "definition_or_ref": "Een groep wil vrijdag 10.00–10.30 in D02 repeteren; lokaal nog niet bevestigd. Schrijf bericht aan zaalbeheerder en deelnemer. Controleer eigen tekst en leg een keuze uit.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R027"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "Een groep wil vrijdag 10.00–10.30 in D02 repeteren; lokaal nog niet bevestigd. Schrijf bericht aan zaalbeheerder en deelnemer. Controleer eigen tekst en leg een keuze uit.",
+        "requested_performance": "Onderzoek eigen publieksafstemming en revisie na een interval.",
+        "target_refs": [
+          "PP002-NL-C01",
+          "PP002-NL-C02",
+          "PP002-NL-C03"
+        ],
+        "reference_response": "Correcte gegevens, expliciet verzoek en passende uitnodiging, voorwaardelijkheid behouden, controlebeslissing uitgelegd.",
+        "conditions": "Gepland zeven dagen na vastgelegde zelfstandige T03; werkelijke interval, oefenen en hulp registreren; geen voorbeeld.",
+        "function": "Retentieonderzoek (gepland)",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Meerdere formuleringen of ordeningen zijn geldig als feiten en criteria kloppen."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen afzonderlijke responsrecords; beoordelingsgrenzen staan bij criteria."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel de criteria."
+        },
+        "retention_interval": "Gepland zeven dagen na geregistreerde zelfstandige T03; werkelijk interval niet bekend.",
+        "retention_scope": "Dezelfde functionele schrijf- en revisieoperaties; niet algemene schrijfvaardigheid."
+      }
+    },
+    {
+      "id": "PP002-NL-T05",
+      "type_id": "F08.P04.C05",
+      "profile_id": "task",
+      "profile_version": "0.3.0-candidate",
+      "label": "Schrijven voor een onbekende lezer",
+      "definition_or_ref": "De schoolbibliotheek zoekt boeken. Inleveren dinsdag en donderdag 12.00–13.00 bij de balie; alleen onbeschadigde boeken. Schrijf een korte openbare oproep voor leerlingen die jou niet kennen. Controleer wat een onbekende lezer nodig heeft; bewaar concept en eindversie en verantwoord één revisiebeslissing.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Nieuw ontworpen taak; geen werkelijke leerlingrespons."
+      },
+      "revision": {
+        "version": 2,
+        "date": "2026-12-01",
+        "note": "Aangescherpte referentie, vakinhoud of toepassingsgrens na auteurscontrole."
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R028",
+        "PP002-NL-R056"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_text": "De schoolbibliotheek zoekt boeken. Inleveren dinsdag en donderdag 12.00–13.00 bij de balie; alleen onbeschadigde boeken. Schrijf een korte openbare oproep voor leerlingen die jou niet kennen. Controleer wat een onbekende lezer nodig heeft; bewaar concept en eindversie en verantwoord één revisiebeslissing.",
+        "requested_performance": "Pas doelgerichte selectie, explicitering van informatie voor onbekende lezers en revisie toe in een openbare oproep; de twee-lezersvergelijking uit C02 wordt hier niet getoetst.",
+        "target_refs": [
+          "PP002-NL-C01",
+          "PP002-NL-C03"
+        ],
+        "reference_response": "Oproep noemt boekenactie, dagen/tijden, balie en voorwaarde; gewenste actie duidelijk, geen persoonlijke voorkennis vereist. Meerdere geldige teksten.",
+        "conditions": "Nieuwe genrecontext alleen indien niet eerder geoefend; zonder inhoudelijke hulp.",
+        "function": "Transferkandidaat (gepland)",
+        "materials": {
+          "status": "not_applicable",
+          "reason": "Alle benodigde gegevens staan in de vraag."
+        },
+        "solution_routes": {
+          "status": "value",
+          "value": [
+            "Meerdere formuleringen of ordeningen zijn geldig als feiten en criteria kloppen."
+          ]
+        },
+        "response_patterns": {
+          "status": "not_applicable",
+          "reason": "Geen afzonderlijke responsrecords; beoordelingsgrenzen staan bij criteria."
+        },
+        "scoring": {
+          "status": "not_applicable",
+          "reason": "Geen summatieve puntennorm; beoordeel de criteria."
+        },
+        "transfer_change": "Van persoonlijk verzoek/uitnodiging naar openbare informerende oproep voor onbekende lezers; selectie en formulering blijven doelgericht.",
+        "comparison_basis": "Vergelijk doelgerichte informatiekeuze en revisie; de vergelijking tussen twee lezers uit C02 wordt niet getoetst. Genrekennis is extra eis."
+      }
+    },
+    {
+      "id": "PP002-NL-X01",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Lezer weet automatisch wat schrijver weet",
+      "definition_or_ref": "Een schrijver hoeft alleen te vermelden wat voor hemzelf nieuw is.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Historisch thema aangescherpt tot toetsbare mogelijke opvatting."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R049"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "incorrect_conception": "Een schrijver hoeft alleen te vermelden wat voor hemzelf nieuw is.",
+        "correct_conception": "Relevante informatie hangt af van voorkennis van de lezer; niet-gedeelde gegevens moeten begrijpelijk worden gemaakt.",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "possible_origins": [
+          "Mogelijke overgeneralisatie van gesprek met gedeelde context."
+        ],
+        "alternatives": [
+          "Incidenteel weglaten; taak verkeerd gelezen."
+        ],
+        "discriminating_probe": "Vraag wat een onbekende lezer uit 'daar dinsdag' weet en laat daarna ontbrekende feiten selecteren.",
+        "provenance_status": "Mogelijke opvatting; historisch thema of ontworpen tegenvoorbeeld; geen frequentieclaim.",
+        "observations": {
+          "status": "not_applicable",
+          "reason": "Geen werkelijke leerlingobservaties."
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "PP002-NL-H01"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen prevalentiestudie gebruikt."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-X02",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Langere tekst is altijd duidelijker",
+      "definition_or_ref": "Extra woorden maken elk bericht beter.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Historisch thema aangescherpt tot toetsbare mogelijke opvatting."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R050"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "incorrect_conception": "Extra woorden maken elk bericht beter.",
+        "correct_conception": "Duidelijkheid hangt af van relevante informatie, formulering en ordening; lengte is geen zelfstandig kwaliteitscriterium.",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "possible_origins": [
+          "Mogelijke verwarring met lengte-eis in andere taken."
+        ],
+        "alternatives": [
+          "Leerling voegt terecht ontbrekende gegevens toe."
+        ],
+        "discriminating_probe": "Vergelijk korte volledige tekst met lange tekst zonder verzoek; laat uitleggen welke de lezer helpt.",
+        "provenance_status": "Mogelijke opvatting; historisch thema of ontworpen tegenvoorbeeld; geen frequentieclaim.",
+        "observations": {
+          "status": "not_applicable",
+          "reason": "Geen werkelijke leerlingobservaties."
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "PP002-NL-H01"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen prevalentiestudie gebruikt."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-X03",
+      "type_id": "F09.P01.C01",
+      "profile_id": "misconception",
+      "profile_version": "0.3.0-candidate",
+      "label": "Goede schrijvers hoeven nooit te reviseren",
+      "definition_or_ref": "Reviseren is uitsluitend nodig wanneer iemand slecht kan schrijven.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Historisch thema aangescherpt tot toetsbare mogelijke opvatting."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R051"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "incorrect_conception": "Reviseren is uitsluitend nodig wanneer iemand slecht kan schrijven.",
+        "correct_conception": "Ook sterke schrijvers kunnen een concept doelgericht controleren, aanpassen of gemotiveerd behouden.",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+        "possible_origins": [
+          "Revisie gezien als straf voor fouten."
+        ],
+        "alternatives": [
+          "Leerling heeft reeds tijdens schrijven gecontroleerd."
+        ],
+        "discriminating_probe": "Vraag naar eerdere versie en concrete reden voor wijziging of behoud; accepteer iteratief werken.",
+        "provenance_status": "Mogelijke opvatting; historisch thema of ontworpen tegenvoorbeeld; geen frequentieclaim.",
+        "observations": {
+          "status": "not_applicable",
+          "reason": "Geen werkelijke leerlingobservaties."
+        },
+        "fix_refs": {
+          "status": "value",
+          "value": [
+            "PP002-NL-H02"
+          ]
+        },
+        "prevalence_evidence": {
+          "status": "not_applicable",
+          "reason": "Geen prevalentiestudie gebruikt."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-R01",
+      "type_id": "F09.P03.C03",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Mogelijke respons: lezer weet het al",
+      "definition_or_ref": "De docent weet wel waar we zijn, want ik weet dat ook.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ontworpen responsvoorbeeld."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R029",
+        "PP002-NL-R033",
+        "PP002-NL-R034"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_ref": "PP002-NL-D01",
+        "possible_response": "De docent weet wel waar we zijn, want ik weet dat ook.",
+        "criterion_assessment": "C01: benodigde informatie niet verantwoord.",
+        "interpretation_hypotheses": [
+          "Mogelijk gedeelde voorkennis ten onrechte aangenomen.",
+          "Mogelijk taakcontext verkeerd gelezen."
+        ],
+        "uncertainty": "Hypothetische respons, geen leerlingwaarneming.",
+        "next_probe": "Vraag wat de docent weet wanneer dit het eerste bericht is.",
+        "valid_alternative": {
+          "status": "not_applicable",
+          "reason": "Deze respons is binnen de taak niet volledig correct."
+        },
+        "feedback_refs": {
+          "status": "not_applicable",
+          "reason": "Gerichte herstelpatronen zijn via hypotheses verbonden; geen voorgeschreven ene feedbacktekst."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-R02",
+      "type_id": "F09.P03.C04",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Geldige alternatieve analyse",
+      "definition_or_ref": "De docent weet niet dat ik toestemming wil. Ik moet plaats, tijd en reden noemen; een klasgenoot moet weten of ze mee moet en dat de ruimte onzeker is.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ontworpen responsvoorbeeld."
+      },
+      "revision": {
+        "version": 2,
+        "date": "2026-12-01",
+        "note": "Aangescherpte referentie, vakinhoud of toepassingsgrens na auteurscontrole."
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R030"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_ref": "PP002-NL-D01",
+        "possible_response": "De docent weet niet dat ik toestemming wil. Ik moet plaats, tijd en reden noemen; een klasgenoot moet weten of ze mee moet en dat de ruimte onzeker is.",
+        "criterion_assessment": "C01/C02: relevante verschillen en ontbrekende informatie herkend.",
+        "interpretation_hypotheses": [
+          "Geldige analyse zonder voorbeeldtekst."
+        ],
+        "uncertainty": "Hypothetische respons, geen leerlingwaarneming.",
+        "next_probe": "Laat twee verschillende berichten schrijven.",
+        "valid_alternative": {
+          "status": "value",
+          "value": "Een geannoteerde feitkaart met dezelfde uitleg is geldig."
+        },
+        "feedback_refs": {
+          "status": "not_applicable",
+          "reason": "Gerichte herstelpatronen zijn via hypotheses verbonden; geen voorgeschreven ene feedbacktekst."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-R03",
+      "type_id": "F09.P03.C03",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Mogelijke fout: toestemming als feit",
+      "definition_or_ref": "Noor, woensdag oefenen we zeker in B14. Kom om half één.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ontworpen responsvoorbeeld."
+      },
+      "revision": {
+        "version": 2,
+        "date": "2026-12-01",
+        "note": "Aangescherpte referentie, vakinhoud of toepassingsgrens na auteurscontrole."
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R031",
+        "PP002-NL-R035"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_ref": "PP002-NL-T01",
+        "possible_response": "Noor, woensdag oefenen we zeker in B14. Kom om half één.",
+        "criterion_assessment": "C01: onterechte zekerheid; bedoeling deels begrijpelijk.",
+        "interpretation_hypotheses": [
+          "Mogelijk verschil aanvraag/bevestiging gemist.",
+          "Mogelijk taakgegeven vergeten tijdens schrijven."
+        ],
+        "uncertainty": "Hypothetische respons, geen leerlingwaarneming.",
+        "next_probe": "Laat de leerling de feitkaart vergelijken met 'zeker' en uitleggen wat nog niet vaststaat.",
+        "valid_alternative": {
+          "status": "not_applicable",
+          "reason": "Deze respons is binnen de taak niet volledig correct."
+        },
+        "feedback_refs": {
+          "status": "not_applicable",
+          "reason": "Gerichte herstelpatronen zijn via hypotheses verbonden; geen voorgeschreven ene feedbacktekst."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-R04",
+      "type_id": "F09.P03.C04",
+      "profile_id": "response_pattern",
+      "profile_version": "0.3.0-candidate",
+      "label": "Alternatief geldig bericht",
+      "definition_or_ref": "Dag De Vries, voor onze presentatie zoeken we woensdag van 12.30 tot 13.00 een plek voor vier personen. Is B14 beschikbaar en mogen we daar oefenen? Alex. / Noor, kun je woensdag half één tot één oefenen voor de presentatie? B14 is aangevraagd, ik bevestig de plek nog.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ontworpen responsvoorbeeld."
+      },
+      "revision": {
+        "version": 2,
+        "date": "2026-12-01",
+        "note": "Aangescherpte referentie, vakinhoud of toepassingsgrens na auteurscontrole."
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R032"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "task_ref": "PP002-NL-T01",
+        "possible_response": "Dag De Vries, voor onze presentatie zoeken we woensdag van 12.30 tot 13.00 een plek voor vier personen. Is B14 beschikbaar en mogen we daar oefenen? Alex. / Noor, kun je woensdag half één tot één oefenen voor de presentatie? B14 is aangevraagd, ik bevestig de plek nog.",
+        "criterion_assessment": "C01/C02: correcte feiten, verschillende lezersreacties en voorwaardelijkheid; toelichting op het verschil moet nog afzonderlijk worden gegeven.",
+        "interpretation_hypotheses": [
+          "Geldige andere formulering."
+        ],
+        "uncertainty": "Hypothetische respons, geen leerlingwaarneming.",
+        "next_probe": "Vraag welk verschil in gewenste reactie de leerling bewust heeft aangebracht.",
+        "valid_alternative": {
+          "status": "value",
+          "value": "Andere aanhef of volgorde is geldig als betekenis behouden blijft."
+        },
+        "feedback_refs": {
+          "status": "not_applicable",
+          "reason": "Gerichte herstelpatronen zijn via hypotheses verbonden; geen voorgeschreven ene feedbacktekst."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-Y01",
+      "type_id": "F09.P06.C01",
+      "profile_id": "diagnostic_hypothesis",
+      "profile_version": "0.1.0-candidate",
+      "label": "Gedeelde voorkennis aangenomen",
+      "definition_or_ref": "Schrijver veronderstelt mogelijk dat lezer dezelfde situatie kent.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Afgebakende hypothese."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R033",
+        "PP002-NL-R036",
+        "PP002-NL-R039",
+        "PP002-NL-R049"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observation_refs": [
+          "PP002-NL-R01"
+        ],
+        "interpretation": "Schrijver veronderstelt mogelijk dat lezer dezelfde situatie kent.",
+        "rationale": "De genoemde reden is eigen kennis, niet lezerkennis.",
+        "alternative_explanations": [
+          "Taak verkeerd gelezen; incidenteel weglaten."
+        ],
+        "counterindications": [
+          "Leerling benoemt bij eerste contact alle nodige informatie."
+        ],
+        "discriminating_information": "Vraag wat de lezer vooraf werkelijk weet; wissel lezer.",
+        "uncertainty": "Mogelijke verklaring bij synthetische respons; niet bevestigd.",
+        "probe_refs": {
+          "status": "value",
+          "value": [
+            "PP002-NL-D01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-Y02",
+      "type_id": "F09.P06.C02",
+      "profile_id": "diagnostic_hypothesis",
+      "profile_version": "0.1.0-candidate",
+      "label": "Taakgegevens incidenteel gemist",
+      "definition_or_ref": "De leerling kan de situatie verkeerd gelezen hebben, ondanks passende publiekskennis.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Afgebakende hypothese."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R034",
+        "PP002-NL-R037"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observation_refs": [
+          "PP002-NL-R01"
+        ],
+        "interpretation": "De leerling kan de situatie verkeerd gelezen hebben, ondanks passende publiekskennis.",
+        "rationale": "Eén respons maakt gebrek aan begrip niet zeker.",
+        "alternative_explanations": [
+          "Onjuiste aanname gedeelde voorkennis."
+        ],
+        "counterindications": [
+          "Leerling blijft ontbrekende informatie niet herkennen na verduidelijkte taak."
+        ],
+        "discriminating_information": "Laat feitkaart zelfstandig navertellen of aanwijzen; geen antwoord voor de leerling schrijven.",
+        "uncertainty": "Mogelijke verklaring bij synthetische respons; niet bevestigd.",
+        "probe_refs": {
+          "status": "value",
+          "value": [
+            "PP002-NL-D01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-Y03",
+      "type_id": "F09.P06.C01",
+      "profile_id": "diagnostic_hypothesis",
+      "profile_version": "0.1.0-candidate",
+      "label": "Aanvraag en bevestiging verwisseld",
+      "definition_or_ref": "Mogelijk maakt schrijver onvoldoende onderscheid tussen gewenste en bevestigde afspraak.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Afgebakende hypothese."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R035",
+        "PP002-NL-R038",
+        "PP002-NL-R040"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "observation_refs": [
+          "PP002-NL-R03"
+        ],
+        "interpretation": "Mogelijk maakt schrijver onvoldoende onderscheid tussen gewenste en bevestigde afspraak.",
+        "rationale": "'Zeker' botst met nog open toestemming.",
+        "alternative_explanations": [
+          "Incidentele omissie; leestaakfout."
+        ],
+        "counterindications": [
+          "Leerling herkent de onzekerheid na eigen controle en wijzigt gericht."
+        ],
+        "discriminating_information": "Vraag wat vaststaat, wat aangevraagd is en wat nog niet vaststaat.",
+        "uncertainty": "Mogelijke verklaring bij synthetische respons; niet bevestigd.",
+        "probe_refs": {
+          "status": "value",
+          "value": [
+            "PP002-NL-T02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-H01",
+      "type_id": "F10.P03.C01",
+      "profile_id": "fix",
+      "profile_version": "0.3.0-candidate",
+      "label": "Herstel: informatie vanuit lezer",
+      "definition_or_ref": "Laat schrijver lezerbehoefte en eigen kennis apart benoemen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Vakspecifiek herstelpatroon; ontwerp zonder effectclaim."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R039",
+        "PP002-NL-R041"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "meaning": "Laat schrijver lezerbehoefte en eigen kennis apart benoemen.",
+        "goal": "Doelgericht informatie selecteren.",
+        "trigger": "D01 wijst na vervolgvragen op Y01.",
+        "use_when": [
+          "Leerling blijkt lezerkennis ten onrechte gelijk te stellen aan eigen kennis."
+        ],
+        "actor": "Docent ondersteunt; leerling selecteert en formuleert zelf.",
+        "execution": [
+          "Laat twee lezers en gewenste reacties benoemen.",
+          "Laat per lezer ontbrekende gegevens markeren.",
+          "Laat leerling zelf een passende zin toevoegen of schrappen."
+        ],
+        "avoid_when": [
+          "Bij incidentele leesfout taak opnieuw lezen; geen complete herinstructie."
+        ],
+        "followup_check": "Nieuwe T03 met verschillende lezerbehoeften.",
+        "stop_or_escalate": "Stop na nieuwe eigen passende tekst en verklaring; onderzoek taalbegrip afzonderlijk bij aanhoudende problemen.",
+        "signal_refs": {
+          "status": "not_applicable",
+          "reason": "Responsen en hypothesen zijn expliciet gekoppeld; geen afzonderlijke flag."
+        },
+        "instruction_refs": {
+          "status": "not_applicable",
+          "reason": "Concrete uitvoering staat in dit record."
+        },
+        "workform_refs": {
+          "status": "not_applicable",
+          "reason": "Geen specifieke werkvorm vereist."
+        },
+        "context_variants": {
+          "status": "value",
+          "value": [
+            "Individueel, schriftelijk of met mondelinge vraag tijdens oefenen."
+          ]
+        },
+        "support_boundaries": {
+          "status": "value",
+          "value": "Docent geeft vraag, geen herschreven tekst."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-H02",
+      "type_id": "F10.P03.C01",
+      "profile_id": "fix",
+      "profile_version": "0.3.0-candidate",
+      "label": "Herstel: gerichte revisie",
+      "definition_or_ref": "Maak controle en wijziging van een concept zichtbaar.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Vakspecifiek herstelpatroon; ontwerp zonder effectclaim."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R040",
+        "PP002-NL-R042"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "meaning": "Maak controle en wijziging van een concept zichtbaar.",
+        "goal": "Correcte, zelfgekozen revisiebeslissing.",
+        "trigger": "Eigen concept en verklaring wijzen op ontbrekende controle of verwisselde toestemming.",
+        "use_when": [
+          "Leerling kan feiten en bedoeling herkennen maar heeft nog niet gecontroleerd."
+        ],
+        "actor": "Docent ondersteunt; leerling selecteert en formuleert zelf.",
+        "execution": [
+          "Laat leerling feitkaart naast concept leggen.",
+          "Vraag wat zeker is en wat nog niet.",
+          "Laat een passende wijziging kiezen of behoud motiveren.",
+          "Laat nieuwe taak zonder aanwijzing uitvoeren."
+        ],
+        "avoid_when": [
+          "Bij al correcte iteratieve controle niet dwingen tot onnodige wijzigingen."
+        ],
+        "followup_check": "T03 met bewaard concept en gemotiveerde beslissing.",
+        "stop_or_escalate": "Stop zodra leerling een betekenisvolle eigen controle uitvoert; bij blijvende feitverwarring eerst taakbegrip onderzoeken.",
+        "signal_refs": {
+          "status": "not_applicable",
+          "reason": "Responsen en hypothesen zijn expliciet gekoppeld; geen afzonderlijke flag."
+        },
+        "instruction_refs": {
+          "status": "not_applicable",
+          "reason": "Concrete uitvoering staat in dit record."
+        },
+        "workform_refs": {
+          "status": "not_applicable",
+          "reason": "Geen specifieke werkvorm vereist."
+        },
+        "context_variants": {
+          "status": "value",
+          "value": [
+            "Individueel, schriftelijk of met mondelinge vraag tijdens oefenen."
+          ]
+        },
+        "support_boundaries": {
+          "status": "value",
+          "value": "Geen exacte correctie tijdens zelfstandige revisie."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-S01",
+      "type_id": "F10.P05.C01",
+      "profile_id": "support",
+      "profile_version": "0.3.0-candidate",
+      "label": "Hint voor de lezerscontrole",
+      "definition_or_ref": "Een vraag ondersteunt het controleren zonder een zin voor te zeggen.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ondersteuning zonder voorgeschreven AI-rol."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R043"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "target_action": "PP002-NL-M04",
+        "support_kind": "Vraag: welke informatie heeft deze lezer nog nodig?",
+        "remaining_action": "Leerling identificeert informatiegat en kiest eigen formulering.",
+        "adjustment": "Bij vastlopen lege informatiekaart aanbieden, zonder inhoud in te vullen.",
+        "fade_condition": "Bij volgende taak de vraag en kaart weglaten en omstandigheden registreren.",
+        "followup_task": "PP002-NL-T03",
+        "alternative_support": {
+          "status": "value",
+          "value": "Laat de leerling de tekst vanuit de ontvanger teruglezen."
+        },
+        "handover": {
+          "status": "value",
+          "value": "Verminder ondersteuning; leerling voert controle op nieuwe tekst zelf uit."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-E01",
+      "type_id": "F11.P03.C03",
+      "profile_id": "evidence_design",
+      "profile_version": "0.3.0-candidate",
+      "label": "Bewijsontwerp eigen schrijf- en revisieprestatie",
+      "definition_or_ref": "Eigen tekst en eigen controlebeslissing onder vastgelegde voorwaarden.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Bewijsontwerp, geen feitelijke leerlingprestatie."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R052"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "claim_kind": "Zelfstandige uitvoering van C01–C03 bij T03; geen algemene schrijfbeheersing.",
+        "required_information": "Feitkaart, twee eigen teksten, concept/eindversie, verklaring van controlebeslissing, werkelijke hulpcondities.",
+        "task_ref": "PP002-NL-T03",
+        "support_conditions": "Geen modelzin, herschrijfservice of exacte inhoudelijke correctie tijdens taak. Toegankelijkheidsvoorziening registreren.",
+        "interpretation_limits": "Een eindproduct alleen toont niet wie schreef of reviseerde. Geen retentie/transfer zonder passende aparte taak.",
+        "delay": {
+          "status": "not_applicable",
+          "reason": "Onmiddellijke eigen uitvoering; T04 is geplande latere taak."
+        },
+        "context_change": {
+          "status": "value",
+          "value": "Nieuwe feiten en ontvanger, zelfde functionele structuur."
+        },
+        "comparison": {
+          "status": "value",
+          "value": "Vergelijk T01/T02 met nieuwe T03 op dezelfde criteria; hulpcondities apart."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-E02",
+      "type_id": "F11.P02.C03",
+      "profile_id": "assessment_structure",
+      "profile_version": "0.4.0-candidate",
+      "label": "Beoordelingsrubric functioneel schrijven",
+      "definition_or_ref": "Afzonderlijke beschrijvingen voor feiten, afstemming en revisie.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Ontworpen beoordelingsstructuur."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R053"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "assessment_scope": "C01–C03 bij T03; geen totaalscore.",
+        "criteria_or_rules": [
+          "C01: feiten en gewenste reactie.",
+          "C02: passende informatie, toon en samenhang voor beide lezers.",
+          "C03: eigen controlebeslissing met passende reden."
+        ],
+        "valid_variants": [
+          "Meerdere passende aanheffen en volgordes; gerichte wijziging of gemotiveerd behoud."
+        ],
+        "conditions": "Eigen tekst en revisie, taakgegevens beschikbaar; hulp apart registreren.",
+        "interpretation_limits": "Geen algemene taalvaardigheidsnorm, referentieniveau of summatief cijfer.",
+        "score_scale": {
+          "status": "not_applicable",
+          "reason": "Geen numerieke score."
+        },
+        "quality_levels": {
+          "status": "value",
+          "value": {
+            "C01": [
+              "Volledig: correcte relevante feiten en verzoek.",
+              "Deels: bedoeling herkenbaar, relevant detail ontbreekt.",
+              "Onvoldoende voor criterium: feitelijke tegenspraak of onherkenbare vraag."
+            ],
+            "C02": [
+              "Volledig: relevante lezerafstemming en samenhang.",
+              "Deels: twee begrijpelijke teksten, verschil onvoldoende verantwoord.",
+              "Onvoldoende voor criterium: lezer kan bedoeling niet volgen."
+            ],
+            "C03": [
+              "Volledig: passende controlebeslissing met reden en concept.",
+              "Deels: verandering zichtbaar, reden niet passend onderbouwd.",
+              "Onvoldoende voor criterium: geen eigen controle aantoonbaar."
+            ]
+          }
+        },
+        "source_marking_scheme": {
+          "status": "not_applicable",
+          "reason": "Eigen rubric, geen officieel correctievoorschrift."
+        },
+        "assessment_ref": {
+          "status": "not_applicable",
+          "reason": "Taak en criteria worden via relaties verbonden."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-Z01",
+      "type_id": "F12.P01.C03",
+      "profile_id": "human_action",
+      "profile_version": "0.1.0-candidate",
+      "label": "Eigen lezerscontrole bewaken",
+      "definition_or_ref": "De leerling bewaakt de begrijpelijkheid en juistheid van zijn tekst.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Concretisering van zelfcontrole."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R044"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "operation": "Controleer tegen de gegeven feiten en lezerbehoefte; kies wijziging of behoud.",
+        "actor": "leerling",
+        "purpose": "Vage verwijzingen, feitelijke fouten of gemiste gewenste reacties vinden.",
+        "conditions": "Eigen tekst en taakgegevens beschikbaar.",
+        "observable_execution": "Markeert een passage, verklaart lezerbehoefte en controleert juiste gegevens.",
+        "quality_boundaries": "Alleen 'het klopt' zonder concrete controle is onvoldoende.",
+        "required_knowledge": {
+          "status": "value",
+          "value": [
+            "PP002-NL-K02",
+            "PP002-NL-K05"
+          ]
+        },
+        "decision_points": {
+          "status": "value",
+          "value": [
+            "Bij onzekerheid: onderscheid aanvraag van bevestiging."
+          ]
+        },
+        "variants": {
+          "status": "value",
+          "value": [
+            "Zelfcheck, eigen checklist; lezerfeedback tijdens oefenen."
+          ]
+        },
+        "parent_action_ref": {
+          "status": "value",
+          "value": "PP002-NL-A02"
+        },
+        "regulation_target": "Bewaking van eigen schrijftaak en revisiekeuze."
+      }
+    },
+    {
+      "id": "PP002-NL-O01",
+      "type_id": "F13.P02.C01",
+      "profile_id": "action_allocation",
+      "profile_version": "0.4.0-candidate",
+      "label": "Eigen schrijven en reviseren",
+      "definition_or_ref": "Leerling formuleert en controleert zelf.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Actorverdeling bruikbaar met of zonder digitale hulpmiddelen."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R054"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "target_action": "PP002-NL-A01",
+        "goal_ref": "PP002-NL-G01",
+        "actor_contribution": "Leerling kiest inhoud, ordening, formulering; docent geeft taak en registreert omstandigheden.",
+        "support_conditions": "Taakgegevens en toegankelijke invoer toegestaan; geen voorgeformuleerde tekst, inhoudelijke aanwijzing of AI-herschrijving tijdens onafhankelijke uitvoering.",
+        "ownership_boundary": "Een door ander geschreven passage of gekozen informatie kan niet zonder meer als eigen schrijfhandeling gelden.",
+        "interpretation_limits": "Beoogde verdeling, geen waargenomen zelfstandigheid.",
+        "handover": {
+          "status": "value",
+          "value": "Na ondersteund oefenen T03 zonder inhoudelijke hulp."
+        },
+        "observed_contribution": {
+          "status": "not_applicable",
+          "reason": "Geen echte leerlinguitvoering geregistreerd."
+        },
+        "alternative_allocations": {
+          "status": "value",
+          "value": "Docent modelt andere voorbeeldtekst; leerling voert doelhandeling daarna zelf uit."
+        },
+        "configuration_ref": {
+          "status": "not_applicable",
+          "reason": "Geen specifieke toolconfiguratie vereist."
+        }
+      }
+    },
+    {
+      "id": "PP002-NL-U01",
+      "type_id": "F14.P05.C05",
+      "profile_id": "open_uncertainty",
+      "profile_version": "0.1.0-candidate",
+      "label": "Openstaande schrijfdoelen en bewijsgrenzen",
+      "definition_or_ref": "De proef is geen volledige dekking of aangetoonde leerwinst.",
+      "applicability": {
+        "scope": "context_specific_candidate",
+        "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "nl-baseline",
+            "selector": "/records/0"
+          },
+          {
+            "source_id": "nl-revised",
+            "selector": "/records/2/subgoals/0"
+          },
+          {
+            "source_id": "nl-historical",
+            "selector": "/nodes/96"
+          }
+        ],
+        "derivation": "Expliciete resterende onzekerheid."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-01"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen ontwerpuitwerking; externe uitleverlicentie nog vast te leggen."
+      },
+      "relation_refs": [
+        "PP002-NL-R055"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling en eventuele empirische toets nog niet uitgevoerd.",
+      "content": {
+        "question": "Welke deeluitwerking past bij de feitelijke schoolkeuze/cohort en welke onderbouwing is beschikbaar voor gekozen hulp?",
+        "affected_refs": [
+          "PP002-NL-B01",
+          "PP002-NL-B02",
+          "PP002-NL-G01",
+          "PP002-NL-G02",
+          "PP002-NL-H01",
+          "PP002-NL-H02"
+        ],
+        "current_information": "Bewaarde bronversies, historische vergelijkingsnode, nieuwe ontworpen taken.",
+        "missing_information": "School-/cohortcontext; onafhankelijke vakbeoordeling; empirische evidentie; overige brononderdelen.",
+        "impact": "Geen landelijke dekkings- of effectclaim, geen automatische leerjaartoewijzing.",
+        "resolution_criteria": "Controleer broncontext, beoordeel werkelijke kandidaten en relaties, verzamel passende onderbouwing en vul resterende delen apart.",
+        "possible_sources": {
+          "status": "value",
+          "value": [
+            "Officiële curriculumbron, vakexpert, relevante onderzoeken met passende uitkomstmaat."
+          ]
+        },
+        "review_history": {
+          "status": "not_applicable",
+          "reason": "Geen onafhankelijke review uitgevoerd."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "PP002-NL-R001",
+      "subject_id": "PP002-NL-K03",
+      "predicate": "part_of",
+      "object_id": "PP002-NL-K02",
+      "rationale": "Registerkeuze verfijnt afstemming op publiek.",
+      "conditions": "Binnen communicatieve context.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R002",
+      "subject_id": "PP002-NL-A01",
+      "predicate": "requires",
+      "object_id": "PP002-NL-K01",
+      "rationale": "Doelgericht schrijven vereist herkenbare communicatieve bedoeling.",
+      "conditions": "Bij expliciete publieksgerichte taak.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R003",
+      "subject_id": "PP002-NL-A02",
+      "predicate": "requires",
+      "object_id": "PP002-NL-K05",
+      "rationale": "Reviseren vraagt controle en passende wijziging of behoud.",
+      "conditions": "Bij eigen concept.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R004",
+      "subject_id": "PP002-NL-M01",
+      "predicate": "part_of",
+      "object_id": "PP002-NL-A01",
+      "rationale": "Doelkeuze is deelhandeling.",
+      "conditions": "Iteratief mogelijk.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R005",
+      "subject_id": "PP002-NL-M02",
+      "predicate": "part_of",
+      "object_id": "PP002-NL-A01",
+      "rationale": "Selectie is deelhandeling.",
+      "conditions": "Bij functionele tekst.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R006",
+      "subject_id": "PP002-NL-M03",
+      "predicate": "part_of",
+      "object_id": "PP002-NL-A01",
+      "rationale": "Structuurkeuze is deelhandeling.",
+      "conditions": "Meerdere geldige routes.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R007",
+      "subject_id": "PP002-NL-M04",
+      "predicate": "part_of",
+      "object_id": "PP002-NL-A02",
+      "rationale": "Lezerscontrole is deelhandeling.",
+      "conditions": "Concept beschikbaar.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R008",
+      "subject_id": "PP002-NL-G01",
+      "predicate": "aligned_with",
+      "object_id": "PP002-NL-B01",
+      "rationale": "Aansluiting op schriftelijke communicatie.",
+      "conditions": "Partiële uitwerking.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R009",
+      "subject_id": "PP002-NL-G01",
+      "predicate": "aligned_with",
+      "object_id": "PP002-NL-B02",
+      "rationale": "Aansluiting op doel, publiek en context.",
+      "conditions": "Delen a/c/d; geen volledige dekking.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R010",
+      "subject_id": "PP002-NL-G02",
+      "predicate": "aligned_with",
+      "object_id": "PP002-NL-B01",
+      "rationale": "Revisie draagt bij aan begrijpelijkheid.",
+      "conditions": "Afgeleide deeluitwerking.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R011",
+      "subject_id": "PP002-NL-G02",
+      "predicate": "aligned_with",
+      "object_id": "PP002-NL-B02",
+      "rationale": "Aansluiting op revisie.",
+      "conditions": "Deel van e; geen volledige taalverzorging.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R012",
+      "subject_id": "PP002-NL-G01",
+      "predicate": "targets_action",
+      "object_id": "PP002-NL-A01",
+      "rationale": "Beoogt eigen tekst.",
+      "conditions": "Functionele berichten.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R013",
+      "subject_id": "PP002-NL-G02",
+      "predicate": "targets_action",
+      "object_id": "PP002-NL-A02",
+      "rationale": "Beoogt eigen revisie.",
+      "conditions": "Eigen concept.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R014",
+      "subject_id": "PP002-NL-G01",
+      "predicate": "has_success_criterion",
+      "object_id": "PP002-NL-C01",
+      "rationale": "Operationaliseert bedoeling en feiten.",
+      "conditions": "Eigen tekst.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R015",
+      "subject_id": "PP002-NL-G01",
+      "predicate": "has_success_criterion",
+      "object_id": "PP002-NL-C02",
+      "rationale": "Operationaliseert afstemming.",
+      "conditions": "Twee lezers.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R016",
+      "subject_id": "PP002-NL-G02",
+      "predicate": "has_success_criterion",
+      "object_id": "PP002-NL-C03",
+      "rationale": "Operationaliseert revisie.",
+      "conditions": "Concept en reden.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R017",
+      "subject_id": "PP002-NL-I02",
+      "predicate": "implements",
+      "object_id": "PP002-NL-P01",
+      "rationale": "Voorbeeld maakt revisiekeuze zichtbaar.",
+      "conditions": "Instructie, niet beoordeling.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R018",
+      "subject_id": "PP002-NL-D01",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C01",
+      "rationale": "Onderzoekt herkenning van ontbrekende informatie.",
+      "conditions": "Diagnostisch, geen volledige eigen schrijfprestatie.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R019",
+      "subject_id": "PP002-NL-D01",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C02",
+      "rationale": "Onderzoekt verschil tussen lezers.",
+      "conditions": "Diagnostisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R020",
+      "subject_id": "PP002-NL-T01",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C01",
+      "rationale": "Vraagt twee eigen teksten.",
+      "conditions": "Taakgegevens beschikbaar.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R021",
+      "subject_id": "PP002-NL-T01",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C02",
+      "rationale": "Vraagt lezerafstemming.",
+      "conditions": "Meerdere geldige formuleringen.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R022",
+      "subject_id": "PP002-NL-T02",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C03",
+      "rationale": "Vraagt eigen controlebeslissing.",
+      "conditions": "Concept beschikbaar.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R023",
+      "subject_id": "PP002-NL-T03",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C01",
+      "rationale": "Nieuwe tekst onderzoekt feiten en doel.",
+      "conditions": "Geen inhoudelijke hulp.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R024",
+      "subject_id": "PP002-NL-T03",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C02",
+      "rationale": "Nieuwe tekst onderzoekt lezerafstemming.",
+      "conditions": "Geen modelzinnen.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R025",
+      "subject_id": "PP002-NL-T03",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C03",
+      "rationale": "Nieuwe taak onderzoekt eigen revisie.",
+      "conditions": "Concept en uitleg bewaren.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R026",
+      "subject_id": "PP002-NL-T03",
+      "predicate": "retests",
+      "object_id": "PP002-NL-T01",
+      "rationale": "Vergelijkbare functionele taak met andere feiten.",
+      "conditions": "Geen retentieclaim.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R027",
+      "subject_id": "PP002-NL-T04",
+      "predicate": "tests_retention_of",
+      "object_id": "PP002-NL-A01",
+      "rationale": "Latere eigen schrijfhandeling kan behoud onderzoeken.",
+      "conditions": "Werkelijk interval en hulp vastleggen.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R028",
+      "subject_id": "PP002-NL-T05",
+      "predicate": "tests_transfer_of",
+      "object_id": "PP002-NL-A01",
+      "rationale": "Nieuwe openbare oproep vraagt publieksgerichte schrijfhandeling.",
+      "conditions": "Context werkelijk nieuw; genrekennis apart.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R029",
+      "subject_id": "PP002-NL-D01",
+      "predicate": "has_response_pattern",
+      "object_id": "PP002-NL-R01",
+      "rationale": "Mogelijke foutrespons.",
+      "conditions": "Synthetisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R030",
+      "subject_id": "PP002-NL-D01",
+      "predicate": "has_response_pattern",
+      "object_id": "PP002-NL-R02",
+      "rationale": "Geldige alternatieve analyse.",
+      "conditions": "Synthetisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R031",
+      "subject_id": "PP002-NL-T01",
+      "predicate": "has_response_pattern",
+      "object_id": "PP002-NL-R03",
+      "rationale": "Mogelijke foutrespons.",
+      "conditions": "Synthetisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R032",
+      "subject_id": "PP002-NL-T01",
+      "predicate": "has_response_pattern",
+      "object_id": "PP002-NL-R04",
+      "rationale": "Geldige alternatieve tekst.",
+      "conditions": "Synthetisch.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R033",
+      "subject_id": "PP002-NL-R01",
+      "predicate": "may_indicate",
+      "object_id": "PP002-NL-Y01",
+      "rationale": "Reden past bij gedeelde voorkennis.",
+      "conditions": "Niet exclusief.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R034",
+      "subject_id": "PP002-NL-R01",
+      "predicate": "may_indicate",
+      "object_id": "PP002-NL-Y02",
+      "rationale": "Mogelijke taakleesfout.",
+      "conditions": "Niet exclusief.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R035",
+      "subject_id": "PP002-NL-R03",
+      "predicate": "may_indicate",
+      "object_id": "PP002-NL-Y03",
+      "rationale": "Onterechte zekerheid kan verwisseling aanwijzen.",
+      "conditions": "Onderzoek eerst.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R036",
+      "subject_id": "PP002-NL-D01",
+      "predicate": "investigates",
+      "object_id": "PP002-NL-Y01",
+      "rationale": "Vervolg met onbekende lezer.",
+      "conditions": "Laat eigen uitleg geven.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R037",
+      "subject_id": "PP002-NL-D01",
+      "predicate": "investigates",
+      "object_id": "PP002-NL-Y02",
+      "rationale": "Controle van taakbegrip.",
+      "conditions": "Geen conclusie uit enkele fout.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R038",
+      "subject_id": "PP002-NL-T02",
+      "predicate": "investigates",
+      "object_id": "PP002-NL-Y03",
+      "rationale": "Feitkaart vergelijken kan verwisseling onderscheiden.",
+      "conditions": "Eigen revisie.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R039",
+      "subject_id": "PP002-NL-H01",
+      "predicate": "addresses",
+      "object_id": "PP002-NL-Y01",
+      "rationale": "Lezerbehoefte expliciteren.",
+      "conditions": "Na passende diagnostiek.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R040",
+      "subject_id": "PP002-NL-H02",
+      "predicate": "addresses",
+      "object_id": "PP002-NL-Y03",
+      "rationale": "Feiten en concept vergelijken.",
+      "conditions": "Na passende diagnostiek.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R041",
+      "subject_id": "PP002-NL-H01",
+      "predicate": "has_followup_criterion",
+      "object_id": "PP002-NL-C02",
+      "rationale": "Nieuwe eigen tekst voor andere lezers.",
+      "conditions": "Geen herschreven voorbeeld.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R042",
+      "subject_id": "PP002-NL-H02",
+      "predicate": "has_followup_criterion",
+      "object_id": "PP002-NL-C03",
+      "rationale": "Eigen controlebeslissing op nieuwe taak.",
+      "conditions": "Geen exacte correctie.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R043",
+      "subject_id": "PP002-NL-S01",
+      "predicate": "scaffolds",
+      "object_id": "PP002-NL-M04",
+      "rationale": "Vraag ondersteunt controle zonder antwoord.",
+      "conditions": "Tijdens oefenen.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R044",
+      "subject_id": "PP002-NL-Z01",
+      "predicate": "related_to",
+      "object_id": "PP002-NL-M04",
+      "rationale": "Monitoring concretiseert eigen lezerscontrole.",
+      "conditions": "Bij eigen concept.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Betekenisverbinding binnen ontworpen proef; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R045",
+      "subject_id": "PP002-NL-G01",
+      "predicate": "targets_knowledge",
+      "object_id": "PP002-NL-K04",
+      "rationale": "Doel omvat samenhangende informatieordening.",
+      "conditions": "Functionele teksten.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R046",
+      "subject_id": "PP002-NL-G02",
+      "predicate": "targets_knowledge",
+      "object_id": "PP002-NL-K05",
+      "rationale": "Doel omvat revisiebetekenis.",
+      "conditions": "Eigen concept.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R047",
+      "subject_id": "PP002-NL-L01",
+      "predicate": "related_to",
+      "object_id": "PP002-NL-G01",
+      "rationale": "Route beschrijft mogelijke ontwikkeling bij G01.",
+      "conditions": "Geen universele volgorde.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R048",
+      "subject_id": "PP002-NL-I01",
+      "predicate": "related_to",
+      "object_id": "PP002-NL-K02",
+      "rationale": "Uitleg concretiseert lezerbehoefte.",
+      "conditions": "Gegeven lezer.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R049",
+      "subject_id": "PP002-NL-X01",
+      "predicate": "related_to",
+      "object_id": "PP002-NL-Y01",
+      "rationale": "Mogelijke opvatting past bij hypothese.",
+      "conditions": "Geen diagnose.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R050",
+      "subject_id": "PP002-NL-X02",
+      "predicate": "contrasts_with",
+      "object_id": "PP002-NL-K04",
+      "rationale": "Lengte is geen zelfstandig kwaliteitscriterium.",
+      "conditions": "Functionele tekst.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R051",
+      "subject_id": "PP002-NL-X03",
+      "predicate": "contrasts_with",
+      "object_id": "PP002-NL-K05",
+      "rationale": "Revisie kan ook bij sterke schrijvers passend zijn.",
+      "conditions": "Geen verplichte wijziging.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R052",
+      "subject_id": "PP002-NL-E01",
+      "predicate": "related_to",
+      "object_id": "PP002-NL-T03",
+      "rationale": "Bewijsontwerp specificeert informatie en hulpcondities.",
+      "conditions": "Gepland, geen prestatie.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R053",
+      "subject_id": "PP002-NL-E02",
+      "predicate": "related_to",
+      "object_id": "PP002-NL-T03",
+      "rationale": "Rubric beschrijft beoordeling van T03.",
+      "conditions": "Geen officiële norm.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R054",
+      "subject_id": "PP002-NL-O01",
+      "predicate": "preserves",
+      "object_id": "PP002-NL-A01",
+      "rationale": "Beoogde verdeling houdt formulering bij leerling.",
+      "conditions": "Onafhankelijke taak.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R055",
+      "subject_id": "PP002-NL-U01",
+      "predicate": "related_to",
+      "object_id": "PP002-NL-G01",
+      "rationale": "Onzekerheid begrenst curriculumclaim.",
+      "conditions": "Partiële uitwerking.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "PP002-NL-R056",
+      "subject_id": "PP002-NL-T05",
+      "predicate": "assesses",
+      "object_id": "PP002-NL-C03",
+      "rationale": "Nieuwe taak vraagt eigen revisiebeslissing.",
+      "conditions": "Concept en eindversie bewaren.",
+      "context": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke verbinding tussen kandidaatrecords; geen waargenomen effect."
+      },
+      "review_status": "not_checked"
+    }
+  ],
+  "limitations": [
+    "Afgebakend deelbereik volgens SCOPE.md; geen volledige curriculumdekking.",
+    "Geen onafhankelijke inhoudsreview, waargenomen leerlingprestatie, empirische effectclaim of externe rechtenvrijgave."
+  ]
+}

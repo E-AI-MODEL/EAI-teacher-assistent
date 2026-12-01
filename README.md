@@ -1,67 +1,33 @@
-# EAI Teacher Assistant
+# Onderwijskennis en digitale ondersteuning
 
-Onafhankelijk onderzoeks- en ontwikkelproject voor een methodegebonden digitale assistent-leraar.
+Onafhankelijk onderzoeks- en ontwikkelproject voor het voortgezet onderwijs. Het project omvat een didactisch framework, een kennisbank in opbouw en technisch onderzoek naar een digitale assistent-leraar. Elk onderdeel kan afzonderlijk worden bestudeerd.
 
-De vraag: welke ondersteuning kan software geven zonder taalmodel, welke ondersteuning vraagt wel een taalmodel, en wat betekent die keuze voor de kosten en kwaliteit van een volledig leerlinggesprek?
+![Het didactisch framework en de kennisbank gebruiken hetzelfde register. Het assistentonderzoek staat apart en is nog niet gekoppeld.](docs/illustraties/project-overzicht.svg)
 
-## Vier vergelijkingshypothesen
+## Leesroute
 
-| Variant | Uitvoering |
+| Onderdeel | Wat is er te vinden? |
 | --- | --- |
-| A | Reguliere LLM-chatbot met vakinhoud, gesprekshistorie en didactische instructies |
-| B | Hetzelfde model met begrensde context, caching en passende antwoordlengte |
-| C | Hybride assistent: gecontroleerde hints, foutdetectie en beslisregels, met het model van B als terugval |
-| D | Dezelfde hybride route als C, met zelfgehoste open-weight modellen in plaats van betaalde modelaanroepen |
+| [Onafhankelijk Didactisch Framework](knowledge/framework/README.md) | Definities, indelingen, relaties en inhoudelijke contracten om onderwijskennis vast te leggen. Ook zonder vakinhoud of AI te gebruiken. |
+| [VO-kennisbank](knowledge/README.md) | Bewaarde curriculum- en kennisbronnen, versiebeheer, kandidaat-records en hun onderlinge relaties. |
+| [Technisch onderzoek Teacher Assistant](docs/TECHNICAL-RESEARCH.md) | Onderzoek naar welke taken software zelf kan uitvoeren, waar een taalmodel nodig is en wat dat betekent voor kwaliteit en kosten. |
 
-De technische uitwerking van A–D staat in de [specificatie v0.1](research/TECHNISCHE-SPECIFICATIE.md). Alle varianten delen gewone lesfuncties, bevoegdheden, bronversies en dezelfde aangeboden aanvragen. A en B gebruiken dezelfde modeltaak; C onderzoekt welke extra modeltaken gewone software kan afhandelen; D onderzoekt lokale inferentie met dezelfde hybride route. Dit zijn vergelijkingshypothesen, geen architectuurkeuze. De uiteindelijke onderwijsfuncties, vakinhoud en kwaliteitscriteria blijven gelijk.
+## Onderwijsinhoud in de praktijk
 
-## Visuele onderzoeksatlas
+Een digitale assistent heeft meer nodig dan een vraag en een correct antwoord. Bij een rekenfout kan de verklaring bijvoorbeeld liggen in een verkeerd gekozen referentiehoeveelheid, maar ook in het lezen of rekenen. Dat verschil bepaalt welke vervolgvraag of ondersteuning passend is. Het framework maakt het mogelijk deze kennis, handelingen, doelen, taken en mogelijke reacties afzonderlijk vast te leggen en met elkaar te verbinden.
 
-[Open de nieuwe onderzoeksatlas](docs/illustraties/atlas/README.md) of de [zelfstandige HTML-versie](docs/illustraties/atlas/index.html). Zeven verklarende diagrammen tonen de combinatiehypothese, versiegebonden context, strategiebehoud, de modelaanroeppaden, vergelijking A–D, historische proeven en de voorgestelde ablatiematrix.
+De [uitgewerkte voorbeelden](knowledge/candidates/production-pilot-002/README.md) bevatten twee afgebakende bundels over breuken, procenten en verhoudingen, en doelgericht schrijven. Samen omvatten ze 93 kandidaat-records en 109 relaties. De [eerste vakinhoudelijke proef](knowledge/candidates/production-001/README.md) bevat 61 records, waaronder bronverwerking bij schrijven. De algemene didactische proef bevat tien records. De twee vakinhoudelijke proeven overlappen deels; de [vergelijking](knowledge/candidates/COMPARISON.md) houdt die overlap zichtbaar. Alle gegevens zijn terug te voeren op hun broncontext en ontwerpafbakening.
 
-![Onderzoekshypothese: vooraf samenstellen en alleen inferentie waar nodig](docs/illustraties/atlas/d12-combinatie.svg)
+## Stand van zaken
 
-Het [onderzoek naar de combinatie](research/COMBINATIE-HYPOTHESE.md) maakt vier mechanismen afzonderlijk toetsbaar: vooraf compileren, strategiebehoud, experimentele regels en begrensde modeltaken. De combinatie is geen gekozen architectuur. De eerdere elf diagrammen en de volledige bronregisters blijven in het [historisch archief](docs/illustraties/atlas/ARCHIEF-V1.md). De openbare atlas bevat toegestane afgeleiden uit besloten onderzoek zonder oorspronkelijke private bronlinks.
+| Onderdeel | Status op 1 december 2026 |
+| --- | --- |
+| Framework | Versiegebonden kandidaatdefinities en zelfstandige, structureel geteste export. |
+| Kennisbank | Bronnen bewaard, meerdere curriculumversies geregistreerd en eerste kandidaatbundels uitgewerkt. Geen volledige landelijke dekking of definitief toegelaten records. |
+| Assistentonderzoek | Vergelijkingshypothesen, technische specificatie en afzonderlijke concept-PR met neutrale stubproeven. Geen gekozen productiearchitectuur, echte modelvergelijking of gemeten leerlingresultaten. |
 
-## Onderzoek: eerst breed, daarna kiezen
+Het framework en de kennisbank gebruiken één [masterregister](knowledge/register/MASTER.md). Teacher Assistant kan later een afnemer zijn; er is nog geen runtimekoppeling. De [technische onderzoeksatlas](docs/illustraties/atlas/README.md) toont eerder uitgewerkte hypothesen.
 
-![Onderzoeksindeling met tien sporen en vier terugkerende onderwerpen](docs/illustraties/onderzoeksindeling.svg)
+Het onderzoek naar de digitale assistent is mede geïnspireerd op publiek beschreven onderwijsopgaven rond Neon. Het project is geen onderdeel van een Neon-methode en er is geen officiële samenwerking of toegang tot interne gegevens van Neon. Er is geen aangetoonde kostenbesparing op een bestaand product.
 
-We onderzoeken oorspronkelijke ontwerpgedachten, technische mechanismen, bewijs en eerdere fouten uit de repositories, oudere versies, boeken, bibliotheek en externe bronnen. Een vondst kan bij meerdere sporen horen. Zie de [onderzoeksindeling en werkwijze](research/ONDERZOEKSINDELING.md).
-
-## Eerst de techniek, daarna de les
-
-Het project onderzoekt een assistent die in bestaande digitale lessen kan worden aangesloten. De software krijgt de geldige lesversie, het leerdoel en de grenzen van de ondersteuning uit de leeromgeving. Welke beslissingen zonder model kunnen worden genomen en waar een model nodig blijft, is een onderzoeksvraag.
-
-Frans 2 havo en rekenen in groep 7 zijn eerdere kandidaten voor latere demonstraties. De bestaande casusschets blijft voorlopig. In fase 4a gebruiken we uitsluitend neutrale technische gegevens: geen vakinhoud, lespakket of tutorprompt. De inhoudelijke uitwerking volgt pas na de technische vergelijking en architectuurkeuze.
-
-Dit is onafhankelijk onderzoek, geïnspireerd op publieke onderwijsopgaven. Geen onderdeel van een bestaande Neon-methode en geen officiële samenwerking met Neon.
-
-## Gebruikersomvang en belasting
-
-Neon meldde op 28 september 2026 ruim 1.500 aangesloten scholen met samen ongeveer 700.000 leerlingen. Dat is potentieel bereik, geen vastgesteld gebruik van de assistent. Het onderzoek bevat drie schaalniveaus: 70.000, 280.000 en 700.000 actieve leerlingen, met verschillende gebruiksintensiteiten. De vier varianten worden op dezelfde belasting vergeleken; gelijktijdigheid en schoolpieken tellen mee.
-
-## Documentatie
-
-- [Plan van aanpak v0.5](docs/PLAN.md)
-- [Technische specificatie A–D v0.1](research/TECHNISCHE-SPECIFICATIE.md)
-- [Onderzoeksindeling en werkwijze](research/ONDERZOEKSINDELING.md)
-- [Bronnenregister: ronde 01](research/register/RONDE-01.md)
-- [Openbare afgeleide van het bronnenregister (29 van 87 repositories)](research/register/public-repositories.json)
-- [Verdiepend bronnenonderzoek](research/VERKENNING.md)
-- [Functionele vergelijking en ontwerpvoorwaarden](research/FUNCTIONELE-EISEN.md)
-- [Technische hergebruiksaudit](research/TECHNIEKAUDIT.md)
-- [Minimale technische proeven](benchmarks/TECHNISCHE-PROEVEN.md)
-- [Bronnen en aansluiting bij Neon](research/neon/BRONNEN.md)
-- [Use case Frans 2 havo](curriculum/french-havo2/USE-CASE.md)
-- [Vergelijkingsprotocol](benchmarks/PROTOCOL.md)
-- [Gebruikersomvang, capaciteits- en kostenmodel](benchmarks/SCHAALMODEL.md)
-- [Hergebruik en rechten](research/HERGEBRUIK.md)
-
-## Status
-
-**27 november 2026: technisch GO voor afgebakende fase 4a na merge.** Het [herbeoordelingsbesluit 3b/3c](research/FASE-3B-3C-BESLUIT.md) houdt de alternatieven, tegenbewijs en open bronvragen vast. Geen architectuurkeuze of uitgevoerde modelproef.
-
-De volgende stap is het [4a-startcontract](benchmarks/4A-STARTCONTRACT.md): één neutrale stubproef met P01–P03, de minimale compiler-, strategie- en contextcontroles en daarna P/S/R/M. De proefcode is nog niet gestart. Geen modelmetingen of leerlingresultaten. De definitieve architectuur, hergebruikrechten, vakinhoud, modellen, hosting en budget voor echte inferentie blijven open.
-
-Geen aangetoonde besparing op een bestaand product. Een eigen model heeft geen externe tokenfactuur, maar wel reken-, hosting- en beheerkosten.
+De kandidaatkennis en ontwerpcontracten moeten nog onafhankelijk inhoudelijk worden beoordeeld. Externe hergebruikrechten zijn nog niet vastgesteld. De bronherkomst, beperkingen en uitgevoerde controles staan bij de betreffende onderdelen.

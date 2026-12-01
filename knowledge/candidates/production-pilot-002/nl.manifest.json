@@ -1,0 +1,199 @@
+{
+  "batch_id": "production-pilot-002-nl",
+  "scope_and_work_inventory": {
+    "scope": "Onderbouw VO (vmbo/havo/vwo); korte functionele schrijftaken. Geen specifiek leerjaar, referentieniveau, schoolkeuze of cohort vastgesteld.",
+    "scope_ref": "SCOPE.md",
+    "expected_candidate_records": 46,
+    "expected_relations": 56,
+    "not_a_full_source_extraction": true,
+    "families": {
+      "F01": 2,
+      "F02": 5,
+      "F03": 6,
+      "F04": 5,
+      "F05": 1,
+      "F06": 1,
+      "F07": 2,
+      "F08": 6,
+      "F09": 10,
+      "F10": 3,
+      "F11": 2,
+      "F12": 1,
+      "F13": 1,
+      "F14": 1
+    },
+    "scope_status": "bounded_candidate_bundle_not_full_curriculum",
+    "prior_scope_frozen_at": "0ce47adb322ada5ed7c2f78caf0c27b6b6f721ba"
+  },
+  "curriculum_source_versions": {
+    "baseline": "baseline_2006; registered 2026-11-30; transition context not assigned",
+    "revised": "revised_2026; registered 2026-11-30; school choice/cohort not assigned",
+    "source_goals": [
+      "NLVO-KD2006-01",
+      "NLVO-KD2026-03-A"
+    ]
+  },
+  "taxonomy_version": "0.2.0-candidate",
+  "active_type_profile_map": {
+    "F02.P01.C02": "knowledge",
+    "F02.P03.C01": "knowledge",
+    "F03.P03.C04": "human_action",
+    "F03.P05.C04": "human_action",
+    "F03.P07.C02": "microstructure",
+    "F03.P07.C01": "microstructure",
+    "F03.P07.C03": "microstructure",
+    "F01.P03.C01": "goal",
+    "F01.P03.C03": "goal",
+    "F04.P01.C02": "goal",
+    "F04.P03.C01": "criterion",
+    "F04.P03.C05": "criterion",
+    "F04.P03.C03": "criterion",
+    "F05.P03.C01": "learning_route",
+    "F06.P03.C02": "didactic_principle",
+    "F07.P01.C01": "instruction_material",
+    "F07.P02.C01": "worked_example",
+    "F08.P01.C04": "task",
+    "F08.P02.C02": "task",
+    "F08.P04.C02": "task",
+    "F08.P04.C04": "task",
+    "F08.P04.C05": "task",
+    "F09.P01.C01": "misconception",
+    "F09.P03.C03": "response_pattern",
+    "F09.P03.C04": "response_pattern",
+    "F09.P06.C01": "diagnostic_hypothesis",
+    "F09.P06.C02": "diagnostic_hypothesis",
+    "F10.P03.C01": "fix",
+    "F10.P05.C01": "support",
+    "F11.P03.C03": "evidence_design",
+    "F11.P02.C03": "assessment_structure",
+    "F12.P01.C03": "human_action",
+    "F13.P02.C01": "action_allocation",
+    "F14.P05.C05": "open_uncertainty"
+  },
+  "profile_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "applicable_fields": {
+    "required_content": 282,
+    "conditional_values": 95,
+    "conditional_not_applicable": 61
+  },
+  "source_snapshot_ids": [
+    {
+      "id": "nl-baseline",
+      "blob_sha": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
+      "path": "knowledge/curriculum/goals-baseline-2006.json"
+    },
+    {
+      "id": "nl-revised",
+      "blob_sha": "88a48c28a458a8424c929332166eb3784f32b503",
+      "path": "knowledge/curriculum/goals-revised-2026.json"
+    },
+    {
+      "id": "nl-historical",
+      "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
+      "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json"
+    }
+  ],
+  "generation_or_extraction_method_version": "AI-ondersteunde auteursuitwerking volgens PRODUCTION-METHOD.md en PRODUCTION-INSTRUCTIONS.md v1; geen autonome generator",
+  "reference_set_version": {
+    "status": "candidate_not_independently_reviewed",
+    "reference_case": "REF-NL-01",
+    "path": "../../research/historical-method-evidence.json"
+  },
+  "review_plan": "Structurele controle via bestaande uitgebreide validator, bronselectorcontrole en auteurscontrole; daarna onafhankelijke beoordeling per record en relatie.",
+  "rights_status": "Eigen kandidaatuitwerking; externe hergebruiklicentie en rechtenvrijgave niet vastgesteld.",
+  "expected_deliverables": [
+    "nl.json",
+    "SCOPE.md",
+    "README.md",
+    "REVIEW.md"
+  ],
+  "created_record_ids": [
+    "PP002-NL-K01",
+    "PP002-NL-K02",
+    "PP002-NL-K03",
+    "PP002-NL-K04",
+    "PP002-NL-K05",
+    "PP002-NL-A01",
+    "PP002-NL-A02",
+    "PP002-NL-M01",
+    "PP002-NL-M02",
+    "PP002-NL-M03",
+    "PP002-NL-M04",
+    "PP002-NL-B01",
+    "PP002-NL-B02",
+    "PP002-NL-G01",
+    "PP002-NL-G02",
+    "PP002-NL-C01",
+    "PP002-NL-C02",
+    "PP002-NL-C03",
+    "PP002-NL-L01",
+    "PP002-NL-P01",
+    "PP002-NL-I01",
+    "PP002-NL-I02",
+    "PP002-NL-D01",
+    "PP002-NL-T01",
+    "PP002-NL-T02",
+    "PP002-NL-T03",
+    "PP002-NL-T04",
+    "PP002-NL-T05",
+    "PP002-NL-X01",
+    "PP002-NL-X02",
+    "PP002-NL-X03",
+    "PP002-NL-R01",
+    "PP002-NL-R02",
+    "PP002-NL-R03",
+    "PP002-NL-R04",
+    "PP002-NL-Y01",
+    "PP002-NL-Y02",
+    "PP002-NL-Y03",
+    "PP002-NL-H01",
+    "PP002-NL-H02",
+    "PP002-NL-S01",
+    "PP002-NL-E01",
+    "PP002-NL-E02",
+    "PP002-NL-Z01",
+    "PP002-NL-O01",
+    "PP002-NL-U01"
+  ],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "status": "candidate_author_checked_structure_ci_pending_at_manifest_creation",
+    "record_blob_sha": "215ad257798690b53df9038750b41d1b2fb8836d",
+    "source_hashes_reference": 3,
+    "semantic_review": "author_self_review_only; independent_review_not_executed",
+    "release_admission": false,
+    "actual_performance_records": 0,
+    "ci_validation": "Zie GitHub Actions Knowledge candidate validation voor uitvoer op de exacte commit."
+  },
+  "coverage_delta": {
+    "candidate_records": 46,
+    "relations": 56,
+    "affected_source_goals": [
+      "NLVO-KD2006-01",
+      "NLVO-KD2026-03-A"
+    ],
+    "complete_curriculum_goals": 0,
+    "admitted_records": 0,
+    "uncovered": "Zie SCOPE.md en REVIEW.md. Geen wijziging aan landelijke dekkingsmatrix."
+  },
+  "revision_log": [
+    {
+      "date": "2026-12-01",
+      "change": "Afbakening vastgelegd vóór productie; oorspronkelijke kandidaatbundel opgeslagen."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Auteurscontrole op vakinhoud, referentietypen en reikwijdte; bestaande revisies behouden in Git."
+    }
+  ],
+  "limitations": [
+    "Geen onafhankelijke inhoudsbeoordeling, empirische effectclaim of externe release.",
+    "G03–G05 blijven open; G01/G02 gedeeltelijk structureel toetsbaar, geen volledige juridische toets."
+  ]
+}

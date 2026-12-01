@@ -1,5 +1,7 @@
 # Een digitale assistent die niet alles opnieuw hoeft te bedenken
 
+> Onderzoeksatlas bij de ontwerpstand van 27 november 2026. Zie het [actuele technische overzicht](../../TECHNICAL-RESEARCH.md) voor de latere stand van zaken.
+
 We onderzoeken welke technische handelingen gewone software betrouwbaar kan uitvoeren, wanneer een taalmodel nog nodig is en wat dat betekent voor de kosten van hetzelfde aangeboden gesprek. Vooraf compileren, adaptief strategiebehoud, toetsbare beslislogica en selectieve inferentie vormen samen een nieuwe onderzoekshypothese. De onderdelen zijn bekend uit eerdere eigen projecten en openbare implementaties; hun combinatie is nog niet getoetst.
 
 > 27 november 2026 · Fase 4a technisch gereed voor een afgebakende stubproef na merge van het onderzoeksbesluit. Geen uitvoering, echte inferentie, vakinhoud of architectuurkeuze.
