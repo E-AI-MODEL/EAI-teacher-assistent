@@ -1,0 +1,113 @@
+"""Acceptance checks use fictional input, not a model or observed pupil data."""
+from dataclasses import replace
+import os
+from pathlib import Path
+import tempfile
+import unittest
+
+from trial import Card, State, Reading, respond, confirm_next, submit
+
+
+class TrialTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.root = Path(os.environ["EKF_TRIAL_EXPORT"])
+        cls.card = Card.load(cls.root)
+
+    def setUp(self):
+        self.guided = State(phase="guided", task_id="FR-GUI-01", attempt_id="g1")
+        self.independent = State(phase="independent", task_id="FR-IND-01", attempt_id="i1")
+        self.response = "Samedi, je va jouer au foot."
+        self.error = Reading(self.response, "known_agreement_error")
+
+    def test_identical_answer_different_support(self):
+        g, g_reply = respond(self.card, self.guided, self.error)
+        i, i_reply = respond(self.card, self.independent, self.error)
+        self.assertEqual(g_reply["id"], "cue_agreement")
+        self.assertEqual(i_reply["id"], "no_feedback_yet")
+        self.assertIn("Welke vorm", g_reply["text"])
+        self.assertNotIn("aller", i_reply["text"])
+        self.assertTrue(g.substantive_help)
+        self.assertFalse(i.substantive_help)
+
+    def test_escalates_only_after_cue_and_new_attempt(self):
+        guided, _ = respond(self.card, self.guided, self.error)
+        _, duplicate = respond(self.card, guided, self.error)
+        self.assertEqual(duplicate["id"], "cue_agreement")
+        guided, reply = respond(self.card, guided, replace(self.error, text="Demain, je va lire."))
+        self.assertEqual(reply["id"], "offer_reference")
+        _, repeat = respond(self.card, guided, replace(self.error, text="Je va partir."))
+        self.assertEqual(repeat["id"], "teacher_review")
+
+    def test_ambiguous_never_assumes_reason(self):
+        _, reply = respond(self.card, self.guided, Reading(self.response, "ambiguous"))
+        self.assertEqual(reply["id"], "ask_subject")
+        self.assertNotIn("diagnosis", reply)
+
+    def test_unknown_signal_and_cross_task_are_not_hints(self):
+        with self.assertRaises(ValueError):
+            respond(self.card, self.guided, Reading(self.response, "guessed_diagnosis"))
+        with self.assertRaises(ValueError):
+            respond(self.card, replace(self.guided, task_id="FR-IND-01"), self.error)
+
+    def test_help_request_and_correctness_do_not_weaken_independence(self):
+        for kind in ("target_correct", "known_agreement_error", "ambiguous", "help_requested", "no_attempt"):
+            with self.subTest(kind=kind):
+                state, reply = respond(self.card, self.independent, Reading(self.response, kind))
+                self.assertFalse(state.substantive_help)
+                self.assertIn(reply["id"], {"keep_trying", "no_feedback_yet"})
+
+    def test_no_move_on_hint_or_answer(self):
+        updated, _ = respond(self.card, self.guided, Reading("Je vais jouer.", "target_correct"))
+        self.assertEqual(updated.phase, "guided")
+        with self.assertRaises(ValueError):
+            confirm_next(self.card, updated, "independent", "i1", teacher_confirmed=True)
+        with self.assertRaises(ValueError):
+            confirm_next(self.card, updated, "apply", "a1", teacher_confirmed=False)
+
+    def test_five_phases_and_no_reuse_of_old_attempt(self):
+        s = State("activate", "FR-ACT-01", "init")
+        for idx, nxt in enumerate(("guided", "apply", "revise", "independent"), 1):
+            s = confirm_next(self.card, s, nxt, str(idx), teacher_confirmed=True)
+        self.assertEqual(s.task_id, "FR-IND-01")
+        with self.assertRaises(ValueError):
+            confirm_next(self.card, State("revise", "FR-REV-01", "r1", used_attempt_ids=("init",)),
+                         "independent", "init", teacher_confirmed=True)
+
+    def test_correct_after_help_not_independent(self):
+        guided, _ = respond(self.card, self.guided, self.error)
+        revision = State("revise", "FR-REV-01", "r1", substantive_help=guided.substantive_help)
+        revision, reply = respond(self.card, revision, Reading("Je vais jouer.", "target_correct"))
+        self.assertEqual(reply["id"], "note_revision_only")
+        self.assertEqual(submit(self.card, revision, complete_submission=True), "not_independent_evidence")
+
+    def test_new_independent_submission_only_candidate(self):
+        self.assertEqual(submit(self.card, self.independent, complete_submission=False), "not_independent_evidence")
+        self.assertEqual(submit(self.card, replace(self.independent, substantive_help=True),
+                                complete_submission=True), "not_independent_evidence")
+        untrusted = replace(self.independent, used_attempt_ids=("i1",))
+        self.assertEqual(submit(self.card, untrusted, complete_submission=True), "not_independent_evidence")
+        s = confirm_next(self.card, State("revise", "FR-REV-01", "r1", substantive_help=True),
+                         "independent", "i1", teacher_confirmed=True)
+        self.assertEqual(submit(self.card, s, complete_submission=True), "candidate_observation_not_mastery")
+
+    def test_corrupted_card_is_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            for name in ("manifest.json", "records.jsonl", "trial_cases.jsonl"):
+                (root / name).write_bytes((self.root / name).read_bytes())
+            with (root / "trial_cases.jsonl").open("ab") as card:
+                card.write(b" ")
+            with self.assertRaises(ValueError):
+                Card.load(root)
+
+    def test_revision_and_unversioned_exports_fail_closed(self):
+        with self.assertRaises(ValueError):
+            Card.load(self.root, revision=999)
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(ValueError):
+                Card.load(Path(d))
+
+
+if __name__ == "__main__":
+    unittest.main()
