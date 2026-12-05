@@ -2,7 +2,7 @@
 
 Onafhankelijk onderzoeks- en ontwikkelproject voor het voortgezet onderwijs. Het project omvat een didactisch framework, een kennisbank in opbouw en technisch onderzoek naar een digitale assistent-leraar. Elk onderdeel kan afzonderlijk worden bestudeerd.
 
-![Het didactisch framework en de kennisbank gebruiken hetzelfde register. Het assistentonderzoek staat apart en is nog niet gekoppeld.](docs/illustraties/project-overzicht.svg)
+![Het didactisch framework en de kennisbank gebruiken hetzelfde register. De Franse lesproef gebruikt een export uit het zelfstandige framework. Er is geen productiekoppeling.](docs/illustraties/project-overzicht.svg)
 
 ## Leesroute
 
@@ -20,13 +20,13 @@ De [uitgewerkte voorbeelden](knowledge/candidates/production-pilot-002/README.md
 
 ## Stand van zaken
 
-| Onderdeel | Status op 1 december 2026 |
+| Onderdeel | Status |
 | --- | --- |
 | Framework | Versiegebonden kandidaatdefinities en zelfstandige, structureel geteste export. |
 | Kennisbank | Bronnen bewaard, meerdere curriculumversies geregistreerd en eerste kandidaatbundels uitgewerkt. Geen volledige landelijke dekking of definitief toegelaten records. |
-| Assistentonderzoek | Vergelijkingshypothesen, technische specificatie en afzonderlijke concept-PR met neutrale stubproeven. Geen gekozen productiearchitectuur, echte modelvergelijking of gemeten leerlingresultaten. |
+| Assistentonderzoek | [Frans 2 havo](experiments/french-havo2/README.md): lokale proef met fasegebonden hulp en de export uit het zelfstandige framework. Geen live lesomgeving of gemeten leerlingresultaten. |
 
-Het framework en de kennisbank gebruiken één [masterregister](knowledge/register/MASTER.md). Teacher Assistant kan later een afnemer zijn; er is nog geen runtimekoppeling. De [technische onderzoeksatlas](docs/illustraties/atlas/README.md) toont eerder uitgewerkte hypothesen.
+Het framework en de kennisbank gebruiken één [masterregister](knowledge/register/MASTER.md). De Franse lesproef leest één leskaart uit een vastgelegde versie van het [zelfstandige Education Knowledge Framework](https://github.com/E-AI-MODEL/education-knowledge-framework). De [technische onderzoeksatlas](docs/illustraties/atlas/README.md) toont eerder uitgewerkte hypothesen.
 
 Het onderzoek naar de digitale assistent is mede geïnspireerd op publiek beschreven onderwijsopgaven rond Neon. Het project is geen onderdeel van een Neon-methode en er is geen officiële samenwerking of toegang tot interne gegevens van Neon. Er is geen aangetoonde kostenbesparing op een bestaand product.
 

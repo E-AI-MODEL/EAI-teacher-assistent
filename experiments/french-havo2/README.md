@@ -1,0 +1,23 @@
+# Frans havo 2: wanneer mag de assistent helpen?
+
+Dezelfde zin vraagt niet altijd om dezelfde reactie. Tijdens begeleid oefenen kan de assistent vragen welke vorm van *aller* bij *je* hoort. Tijdens de zelfstandige vervolgtaak geeft de assistent geen inhoudelijke hulp. Een goede herziening met hulp telt niet als zelfstandige uitvoering.
+
+## De proef draaien
+
+Gebruik Python 3.10 of hoger. Open een terminal in de hoofdmap van Teacher Assistent en haal de kennisbank op vanaf [commit `b42501d`](https://github.com/E-AI-MODEL/education-knowledge-framework/tree/b42501d452f58da204b7ec3d4dc2798c50c4c4e6); de proef gebruikt geen API-sleutel:
+
+```sh
+werkmap=$(mktemp -d)
+git clone https://github.com/E-AI-MODEL/education-knowledge-framework.git "$werkmap/framework"
+git -C "$werkmap/framework" checkout --detach b42501d452f58da204b7ec3d4dc2798c50c4c4e6
+python3 "$werkmap/framework/knowledge/engineering/export_trial.py" --output "$werkmap/export"
+EKF_TRIAL_EXPORT="$werkmap/export" python3 -m unittest discover -s experiments/french-havo2 -v
+```
+
+De proef controleert de kaartversie, de checksum en de aangehaalde record-ID's. De kaart bepaalt per fase welke reactie mag worden gekozen. De code kiest rechtstreeks uit de toegestane reacties. Een fase verandert alleen na een expliciet docentbesluit. Alleen een nieuwe, afgeronde inzending bij de zelfstandige taak telt mee, en alleen als de leerling die zonder inhoudelijke hulp heeft gemaakt. De docent beoordeelt het werk; de code stelt geen beheersing vast.
+
+De lesomgeving geeft elke ingeleverde reactie een vaste ID. Een conceptbewerking telt niet als poging. Wordt dezelfde inzending opnieuw verwerkt, dan verandert de hulp niet. Levert de leerling dezelfde zin opnieuw in, dan kan de volgende vorm van hulp wel aan de beurt zijn.
+
+De tests voeren waarnemingen in, zoals een herkenbare vervoegingsfout of een antwoord met meer dan één mogelijke verklaring. De code leidt geen denkfout af uit vrije leerlingtekst en gebruikt geen model. Twee mogelijke verklaringen voor hetzelfde antwoord blijven dus twee mogelijkheden.
+
+Dit is een lokale proef met fictieve reacties, geen koppeling aan een live klas of meting van leerwinst, antwoordkwaliteit of tokens.
