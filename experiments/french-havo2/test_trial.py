@@ -18,7 +18,7 @@ class TrialTest(unittest.TestCase):
         self.guided = State(phase="guided", task_id="FR-GUI-01", attempt_id="g1")
         self.independent = State(phase="independent", task_id="FR-IND-01", attempt_id="i1")
         self.response = "Samedi, je va jouer au foot."
-        self.error = Reading(self.response, "known_agreement_error")
+        self.error = Reading(self.response, "known_agreement_error", "s1")
 
     def test_identical_answer_different_support(self):
         g, g_reply = respond(self.card, self.guided, self.error)
@@ -30,35 +30,59 @@ class TrialTest(unittest.TestCase):
         self.assertTrue(g.substantive_help)
         self.assertFalse(i.substantive_help)
 
-    def test_escalates_only_after_cue_and_new_attempt(self):
+    def test_replayed_submission_does_not_escalate_or_mutate_state(self):
+        guided, first = respond(self.card, self.guided, self.error)
+        replayed, second = respond(self.card, guided, self.error)
+        self.assertEqual(second, first)
+        self.assertIs(replayed, guided)
+
+    def test_new_submission_with_identical_text_can_get_followup(self):
         guided, _ = respond(self.card, self.guided, self.error)
-        _, duplicate = respond(self.card, guided, self.error)
-        self.assertEqual(duplicate["id"], "cue_agreement")
-        guided, reply = respond(self.card, guided, replace(self.error, text="Demain, je va lire."))
+        guided, reply = respond(self.card, guided, replace(self.error, submission_id="s2"))
         self.assertEqual(reply["id"], "offer_reference")
-        _, repeat = respond(self.card, guided, replace(self.error, text="Je va partir."))
+        _, repeat = respond(self.card, guided, replace(self.error, submission_id="s3"))
         self.assertEqual(repeat["id"], "teacher_review")
 
+    def test_draft_edit_does_not_count_as_a_submission(self):
+        guided, _ = respond(self.card, self.guided, self.error)
+        draft = replace(self.error, text=self.response.rstrip("."), submission_id="s2", submitted=False)
+        unchanged, response = respond(self.card, guided, draft)
+        self.assertIs(unchanged, guided)
+        self.assertEqual(response["id"], "keep_trying")
+        _, final = respond(self.card, unchanged, replace(draft, submitted=True))
+        self.assertEqual(final["id"], "offer_reference")
+
+    def test_conflicting_replay_does_not_count_as_new_work(self):
+        guided, _ = respond(self.card, self.guided, self.error)
+        with self.assertRaises(ValueError):
+            respond(self.card, guided, replace(self.error, text=self.response.rstrip(".")))
+        with self.assertRaises(ValueError):
+            respond(self.card, guided, replace(self.error, kind="target_correct"))
+
+    def test_final_observation_requires_an_id(self):
+        with self.assertRaises(ValueError):
+            respond(self.card, self.guided, replace(self.error, submission_id=""))
+
     def test_ambiguous_never_assumes_reason(self):
-        _, reply = respond(self.card, self.guided, Reading(self.response, "ambiguous"))
+        _, reply = respond(self.card, self.guided, Reading(self.response, "ambiguous", "s1"))
         self.assertEqual(reply["id"], "ask_subject")
         self.assertNotIn("diagnosis", reply)
 
     def test_unknown_signal_and_cross_task_are_not_hints(self):
         with self.assertRaises(ValueError):
-            respond(self.card, self.guided, Reading(self.response, "guessed_diagnosis"))
+            respond(self.card, self.guided, Reading(self.response, "guessed_diagnosis", "s1"))
         with self.assertRaises(ValueError):
             respond(self.card, replace(self.guided, task_id="FR-IND-01"), self.error)
 
     def test_help_request_and_correctness_do_not_weaken_independence(self):
         for kind in ("target_correct", "known_agreement_error", "ambiguous", "help_requested", "no_attempt"):
             with self.subTest(kind=kind):
-                state, reply = respond(self.card, self.independent, Reading(self.response, kind))
+                state, reply = respond(self.card, self.independent, Reading(self.response, kind, "s1"))
                 self.assertFalse(state.substantive_help)
                 self.assertIn(reply["id"], {"keep_trying", "no_feedback_yet"})
 
     def test_no_move_on_hint_or_answer(self):
-        updated, _ = respond(self.card, self.guided, Reading("Je vais jouer.", "target_correct"))
+        updated, _ = respond(self.card, self.guided, Reading("Je vais jouer.", "target_correct", "s1"))
         self.assertEqual(updated.phase, "guided")
         with self.assertRaises(ValueError):
             confirm_next(self.card, updated, "independent", "i1", teacher_confirmed=True)
@@ -77,7 +101,7 @@ class TrialTest(unittest.TestCase):
     def test_correct_after_help_not_independent(self):
         guided, _ = respond(self.card, self.guided, self.error)
         revision = State("revise", "FR-REV-01", "r1", substantive_help=guided.substantive_help)
-        revision, reply = respond(self.card, revision, Reading("Je vais jouer.", "target_correct"))
+        revision, reply = respond(self.card, revision, Reading("Je vais jouer.", "target_correct", "s1"))
         self.assertEqual(reply["id"], "note_revision_only")
         self.assertEqual(submit(self.card, revision, complete_submission=True), "not_independent_evidence")
 

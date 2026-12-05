@@ -13,6 +13,8 @@ EKF_TRIAL_EXPORT=/tmp/ekf-frans python3 -m unittest discover -s experiments/fren
 
 De proef controleert de kaartversie, de checksum en de aangehaalde record-ID's. De kaart bepaalt per fase welke reactie mag worden gekozen. De code kiest rechtstreeks uit de toegestane reacties. Een fase verandert alleen na een expliciet docentbesluit. Bij de zelfstandige taak moet de poging nieuw, afgerond en zonder inhoudelijke hulp zijn. De docent beoordeelt het werk; de code stelt geen beheersing vast.
 
+De lesomgeving geeft elke ingeleverde reactie een vaste ID. Een conceptbewerking telt niet als poging. Wordt dezelfde inzending opnieuw verwerkt, dan verandert de hulp niet. Levert de leerling dezelfde zin opnieuw in, dan kan de volgende vorm van hulp wel aan de beurt zijn.
+
 De proeven leveren zelf de afgebakende waarnemingen aan. De code leidt geen denkfout af uit vrije leerlingtekst en gebruikt geen model. Twee mogelijke verklaringen voor hetzelfde antwoord blijven dus twee mogelijkheden. Een volgende proef kan apart onderzoeken of een beoordelaar of parser die gevallen betrouwbaar onderscheidt.
 
 ## Keuzes uit eerdere proeven

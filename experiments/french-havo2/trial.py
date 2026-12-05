@@ -82,7 +82,7 @@ class State:
     attempt_id: str
     substantive_help: bool = False
     used_attempt_ids: tuple = ()
-    handled_errors: tuple = ()
+    handled_submissions: tuple = ()
 
 
 @dataclass(frozen=True)
@@ -90,6 +90,8 @@ class Reading:
     # Category supplied by the trial's narrow rubric/trusted observer, not by an LLM.
     text: str
     kind: str
+    submission_id: str
+    submitted: bool = True
 
 
 def _phase(card, state):
@@ -99,33 +101,47 @@ def _phase(card, state):
     return phase
 
 
+def _reply(card, phase, ref):
+    message = card.messages[ref]
+    if message["substantive"] and not phase["content_support_allowed"]:
+        raise ValueError("Inhoudelijke hulp buiten toegestane fase")
+    return {"id": ref, "text": message["text"],
+            "recipient": "teacher" if ref == "teacher_review" else "learner"}
+
+
 def respond(card, state, reading):
     phase = _phase(card, state)
     if reading.kind not in card.observations or not isinstance(reading.text, str):
         raise ValueError("Onbekende waarneming")
+    if type(reading.submitted) is not bool:
+        raise ValueError("Ongeldige inzendingsstatus")
+    if not reading.submitted:
+        return state, _reply(card, phase, phase["routes"]["no_attempt"])
+    if not isinstance(reading.submission_id, str) or not reading.submission_id.strip():
+        raise ValueError("Een definitieve inzending heeft een vaste ID nodig")
+
     key = reading.kind
-    prior = dict(state.handled_errors)
-    error_text = " ".join(reading.text.casefold().split())
-    if not error_text and key in {"known_agreement_error", "target_correct", "ambiguous"}:
+    if not reading.text.strip() and key in {"known_agreement_error", "target_correct", "ambiguous"}:
         raise ValueError("Geen leerlingtekst bij deze waarneming")
-    if phase["content_support_allowed"] and key == "known_agreement_error":
-        if error_text in prior:
-            ref = prior[error_text]
-        elif prior and "known_agreement_error_after_cue" in phase["routes"]:
-            ref = (phase["routes"]["known_agreement_error_after_cue"]
-                   if len(prior) == 1 else "teacher_review")
-        else:
-            ref = phase["routes"][key]
-        prior[error_text] = ref
-    else:
-        ref = phase["routes"][key]
-    message = card.messages[ref]
-    if message["substantive"] and not phase["content_support_allowed"]:
-        raise ValueError("Inhoudelijke hulp buiten toegestane fase")
-    updated = replace(state, substantive_help=state.substantive_help or message["substantive"],
-                      handled_errors=tuple(prior.items()))
-    return updated, {"id": ref, "text": message["text"],
-                     "recipient": "teacher" if ref == "teacher_review" else "learner"}
+    prior = dict(state.handled_submissions)
+    if reading.submission_id in prior:
+        text, kind, ref = prior[reading.submission_id]
+        if (reading.text, key) != (text, kind):
+            raise ValueError("Dezelfde inzendings-ID heeft andere gegevens")
+        return state, _reply(card, phase, ref)
+
+    ref = phase["routes"][key]
+    if key == "known_agreement_error" and "known_agreement_error_after_cue" in phase["routes"]:
+        earlier = sum(kind == "known_agreement_error" for _, kind, _ in prior.values())
+        if earlier == 1:
+            ref = phase["routes"]["known_agreement_error_after_cue"]
+        elif earlier > 1:
+            ref = "teacher_review"
+    reply = _reply(card, phase, ref)
+    prior[reading.submission_id] = (reading.text, key, ref)
+    updated = replace(state, substantive_help=state.substantive_help or card.messages[ref]["substantive"],
+                      handled_submissions=tuple(prior.items()))
+    return updated, reply
 
 
 def confirm_next(card, state, next_phase, new_attempt_id, *, teacher_confirmed):
