@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'knowledge/**'
+      - 'experiments/french-havo2/**'
       - 'README.md'
       - 'docs/TECHNICAL-RESEARCH.md'
       - 'docs/illustraties/**'
@@ -39,3 +40,20 @@ jobs:
         run: |
           python3 engineering/validation/validate.py candidates/production-pilot-002/wi.json --extended
           python3 engineering/validation/validate.py candidates/production-pilot-002/nl.json --extended
+
+  french-phase-trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout Teacher Assistent
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Export pinned knowledge bank
+        run: |
+          git init "$RUNNER_TEMP/framework"
+          git -C "$RUNNER_TEMP/framework" fetch --depth=1 https://github.com/E-AI-MODEL/education-knowledge-framework.git b42501d452f58da204b7ec3d4dc2798c50c4c4e6
+          git -C "$RUNNER_TEMP/framework" checkout --detach FETCH_HEAD
+          python3 "$RUNNER_TEMP/framework/knowledge/engineering/export_trial.py" --output "$RUNNER_TEMP/ekf-export"
+      - name: Verify support rules and teacher controls
+        run: EKF_TRIAL_EXPORT="$RUNNER_TEMP/ekf-export" python3 -m unittest discover -s experiments/french-havo2 -v
