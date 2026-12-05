@@ -156,8 +156,13 @@ def confirm_next(card, state, next_phase, new_attempt_id, *, teacher_confirmed):
     return State(next_phase, card.phases[next_phase]["task"]["id"], new_attempt_id, used_attempt_ids=used)
 
 
-def submit(card, state, *, complete_submission):
+def submit(card, state, *, submission_id, complete_submission):
     _phase(card, state)
+    if not isinstance(submission_id, str):
+        raise ValueError("Ongeldige inzendings-ID")
+    observed = dict(state.handled_submissions).get(submission_id)
+    if observed is None or observed[1] in {"no_attempt", "help_requested"}:
+        return "not_independent_evidence"
     if (state.phase == card.independent_phase and state.task_id == card.independent_task
             and complete_submission is True and not state.substantive_help
             and state.attempt_id not in state.used_attempt_ids):

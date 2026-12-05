@@ -103,17 +103,33 @@ class TrialTest(unittest.TestCase):
         revision = State("revise", "FR-REV-01", "r1", substantive_help=guided.substantive_help)
         revision, reply = respond(self.card, revision, Reading("Je vais jouer.", "target_correct", "s1"))
         self.assertEqual(reply["id"], "note_revision_only")
-        self.assertEqual(submit(self.card, revision, complete_submission=True), "not_independent_evidence")
+        self.assertEqual(submit(self.card, revision, submission_id="s1", complete_submission=True),
+                         "not_independent_evidence")
 
     def test_new_independent_submission_only_candidate(self):
-        self.assertEqual(submit(self.card, self.independent, complete_submission=False), "not_independent_evidence")
-        self.assertEqual(submit(self.card, replace(self.independent, substantive_help=True),
+        state = confirm_next(self.card, State("revise", "FR-REV-01", "r1", substantive_help=True),
+                             "independent", "i1", teacher_confirmed=True)
+        s, _ = respond(self.card, state, Reading("Je vais voyager.", "target_correct", "i1-s1"))
+        self.assertEqual(submit(self.card, s, submission_id="i1-s1", complete_submission=True),
+                         "candidate_observation_not_mastery")
+        self.assertEqual(submit(self.card, s, submission_id="i1-s1", complete_submission=False),
+                         "not_independent_evidence")
+        self.assertEqual(submit(self.card, replace(s, substantive_help=True), submission_id="i1-s1",
                                 complete_submission=True), "not_independent_evidence")
-        untrusted = replace(self.independent, used_attempt_ids=("i1",))
-        self.assertEqual(submit(self.card, untrusted, complete_submission=True), "not_independent_evidence")
-        s = confirm_next(self.card, State("revise", "FR-REV-01", "r1", substantive_help=True),
-                         "independent", "i1", teacher_confirmed=True)
-        self.assertEqual(submit(self.card, s, complete_submission=True), "candidate_observation_not_mastery")
+        self.assertEqual(submit(self.card, replace(s, used_attempt_ids=("i1",)), submission_id="i1-s1",
+                                complete_submission=True), "not_independent_evidence")
+
+    def test_no_independent_evidence_without_the_actual_final_submission(self):
+        draft = Reading("Je vais voyager.", "target_correct", "i1-s1", submitted=False)
+        partial, _ = respond(self.card, self.independent, draft)
+        self.assertEqual(submit(self.card, partial, submission_id="i1-s1", complete_submission=True),
+                         "not_independent_evidence")
+        final, _ = respond(self.card, partial, replace(draft, submitted=True))
+        self.assertEqual(submit(self.card, final, submission_id="other", complete_submission=True),
+                         "not_independent_evidence")
+        request, _ = respond(self.card, final, Reading("Welke vorm?", "help_requested", "i1-help"))
+        self.assertEqual(submit(self.card, request, submission_id="i1-help", complete_submission=True),
+                         "not_independent_evidence")
 
     def test_corrupted_card_is_rejected(self):
         with tempfile.TemporaryDirectory() as d:
