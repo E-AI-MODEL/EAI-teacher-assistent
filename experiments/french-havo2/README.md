@@ -16,7 +16,9 @@ EKF_TRIAL_EXPORT="$werkmap/export" python3 -m unittest discover -s experiments/f
 
 De proef controleert de kaartversie, de checksum en de aangehaalde record-ID's. De kaart bepaalt per fase welke reactie mag worden gekozen. De code kiest rechtstreeks uit de toegestane reacties. Een fase verandert alleen na een expliciet docentbesluit. Alleen een nieuwe, afgeronde inzending bij de zelfstandige taak telt mee, en alleen als de leerling die zonder inhoudelijke hulp heeft gemaakt. De docent beoordeelt het werk; de code stelt geen beheersing vast.
 
-De lesomgeving geeft elke ingeleverde reactie een vaste ID. Een conceptbewerking telt niet als poging. Wordt dezelfde inzending opnieuw verwerkt, dan verandert de hulp niet. Levert de leerling dezelfde zin opnieuw in, dan kan de volgende vorm van hulp wel aan de beurt zijn.
+De lesomgeving legt bij ontvangst de taak-ID, poging-ID, inzendings-ID en afronding vast. De proef weigert een inzending die niet bij de huidige taak én poging hoort. Een conceptbewerking telt niet als poging. Wordt dezelfde inzending opnieuw verwerkt, dan verandert de hulp niet; wijkt de nieuwe melding af, dan weigert de proef die. Levert de leerling dezelfde zin opnieuw in, dan kan met een nieuwe inzendings-ID de volgende vorm van hulp aan de beurt zijn.
+
+Een ingeleverd deelantwoord kan feedback krijgen in de begeleide fase, maar telt niet als zelfstandig werk. De bewijscontrole leest de eerder vastgelegde afronding en laat die niet achteraf doorgeven. In deze proef komt die status uit fictieve waarnemingen. Bij een latere leskoppeling moet de lesomgeving zelf de identiteit en volledigheid van de inzending vaststellen.
 
 De tests voeren waarnemingen in, zoals een herkenbare vervoegingsfout of een antwoord met meer dan één mogelijke verklaring. De code leidt geen denkfout af uit vrije leerlingtekst en gebruikt geen model. Twee mogelijke verklaringen voor hetzelfde antwoord blijven dus twee mogelijkheden.
 

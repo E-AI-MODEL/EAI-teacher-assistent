@@ -1,5 +1,5 @@
 """Offline case trial. The caller represents a trusted lesson harness, not a web client."""
-from dataclasses import dataclass, replace
+from dataclasses import dataclass, field, replace
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -82,7 +82,7 @@ class State:
     attempt_id: str
     substantive_help: bool = False
     used_attempt_ids: tuple = ()
-    handled_submissions: tuple = ()
+    handled_submissions: tuple[tuple[str, tuple["Reading", str]], ...] = ()
 
 
 @dataclass(frozen=True)
@@ -92,6 +92,10 @@ class Reading:
     kind: str
     submission_id: str
     submitted: bool = True
+    task_id: str = field(kw_only=True)
+    attempt_id: str = field(kw_only=True)
+    # Supplied at intake by the lesson environment, not by the evidence lookup.
+    complete: bool = field(default=False, kw_only=True)
 
 
 def _phase(card, state):
@@ -111,9 +115,12 @@ def _reply(card, phase, ref):
 
 def respond(card, state, reading):
     phase = _phase(card, state)
+    if (reading.task_id, reading.attempt_id) != (state.task_id, state.attempt_id):
+        raise ValueError("Inzending hoort niet bij deze taak en poging")
     if reading.kind not in card.observations or not isinstance(reading.text, str):
         raise ValueError("Onbekende waarneming")
-    if type(reading.submitted) is not bool:
+    if (type(reading.submitted) is not bool or type(reading.complete) is not bool
+            or (reading.complete and not reading.submitted)):
         raise ValueError("Ongeldige inzendingsstatus")
     if not reading.submitted:
         return state, _reply(card, phase, phase["routes"]["no_attempt"])
@@ -125,20 +132,20 @@ def respond(card, state, reading):
         raise ValueError("Geen leerlingtekst bij deze waarneming")
     prior = dict(state.handled_submissions)
     if reading.submission_id in prior:
-        text, kind, ref = prior[reading.submission_id]
-        if (reading.text, key) != (text, kind):
+        original, ref = prior[reading.submission_id]
+        if reading != original:
             raise ValueError("Dezelfde inzendings-ID heeft andere gegevens")
         return state, _reply(card, phase, ref)
 
     ref = phase["routes"][key]
     if key == "known_agreement_error" and "known_agreement_error_after_cue" in phase["routes"]:
-        earlier = sum(kind == "known_agreement_error" for _, kind, _ in prior.values())
+        earlier = sum(item.kind == "known_agreement_error" for item, _ in prior.values())
         if earlier == 1:
             ref = phase["routes"]["known_agreement_error_after_cue"]
         elif earlier > 1:
             ref = "teacher_review"
     reply = _reply(card, phase, ref)
-    prior[reading.submission_id] = (reading.text, key, ref)
+    prior[reading.submission_id] = (reading, ref)
     updated = replace(state, substantive_help=state.substantive_help or card.messages[ref]["substantive"],
                       handled_submissions=tuple(prior.items()))
     return updated, reply
@@ -156,15 +163,20 @@ def confirm_next(card, state, next_phase, new_attempt_id, *, teacher_confirmed):
     return State(next_phase, card.phases[next_phase]["task"]["id"], new_attempt_id, used_attempt_ids=used)
 
 
-def submit(card, state, *, submission_id, complete_submission):
+def submit(card, state, *, submission_id):
     _phase(card, state)
     if not isinstance(submission_id, str):
         raise ValueError("Ongeldige inzendings-ID")
     observed = dict(state.handled_submissions).get(submission_id)
-    if observed is None or observed[1] in {"no_attempt", "help_requested"}:
+    if observed is None:
+        return "not_independent_evidence"
+    reading, _ = observed
+    if ((reading.task_id, reading.attempt_id) != (state.task_id, state.attempt_id)
+            or not reading.submitted or not reading.complete
+            or reading.kind in {"no_attempt", "help_requested"}):
         return "not_independent_evidence"
     if (state.phase == card.independent_phase and state.task_id == card.independent_task
-            and complete_submission is True and not state.substantive_help
+            and not state.substantive_help
             and state.attempt_id not in state.used_attempt_ids):
         return card.claim_ceiling
     return "not_independent_evidence"
