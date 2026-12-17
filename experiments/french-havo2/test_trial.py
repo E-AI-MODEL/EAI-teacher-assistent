@@ -18,11 +18,17 @@ class TrialTest(unittest.TestCase):
         self.guided = State(phase="guided", task_id="FR-GUI-01", attempt_id="g1")
         self.independent = State(phase="independent", task_id="FR-IND-01", attempt_id="i1")
         self.response = "Samedi, je va jouer au foot."
-        self.error = Reading(self.response, "known_agreement_error", "s1")
+        self.error = self.reading(self.guided, self.response, "known_agreement_error", "s1")
+
+    @staticmethod
+    def reading(state, text, kind, submission_id, **kwargs):
+        return Reading(text, kind, submission_id, task_id=state.task_id,
+                       attempt_id=state.attempt_id, **kwargs)
 
     def test_identical_answer_different_support(self):
         g, g_reply = respond(self.card, self.guided, self.error)
-        i, i_reply = respond(self.card, self.independent, self.error)
+        i, i_reply = respond(self.card, self.independent, self.reading(
+            self.independent, self.response, "known_agreement_error", "s1"))
         self.assertEqual(g_reply["id"], "cue_agreement")
         self.assertEqual(i_reply["id"], "no_feedback_yet")
         self.assertIn("Welke vorm", g_reply["text"])
@@ -64,25 +70,25 @@ class TrialTest(unittest.TestCase):
             respond(self.card, self.guided, replace(self.error, submission_id=""))
 
     def test_ambiguous_never_assumes_reason(self):
-        _, reply = respond(self.card, self.guided, Reading(self.response, "ambiguous", "s1"))
+        _, reply = respond(self.card, self.guided, self.reading(self.guided, self.response, "ambiguous", "s1"))
         self.assertEqual(reply["id"], "ask_subject")
         self.assertNotIn("diagnosis", reply)
 
     def test_unknown_signal_and_cross_task_are_not_hints(self):
         with self.assertRaises(ValueError):
-            respond(self.card, self.guided, Reading(self.response, "guessed_diagnosis", "s1"))
+            respond(self.card, self.guided, replace(self.error, kind="guessed_diagnosis"))
         with self.assertRaises(ValueError):
             respond(self.card, replace(self.guided, task_id="FR-IND-01"), self.error)
 
     def test_help_request_and_correctness_do_not_weaken_independence(self):
         for kind in ("target_correct", "known_agreement_error", "ambiguous", "help_requested", "no_attempt"):
             with self.subTest(kind=kind):
-                state, reply = respond(self.card, self.independent, Reading(self.response, kind, "s1"))
+                state, reply = respond(self.card, self.independent, self.reading(self.independent, self.response, kind, "s1"))
                 self.assertFalse(state.substantive_help)
                 self.assertIn(reply["id"], {"keep_trying", "no_feedback_yet"})
 
     def test_no_move_on_hint_or_answer(self):
-        updated, _ = respond(self.card, self.guided, Reading("Je vais jouer.", "target_correct", "s1"))
+        updated, _ = respond(self.card, self.guided, self.reading(self.guided, "Je vais jouer.", "target_correct", "s1"))
         self.assertEqual(updated.phase, "guided")
         with self.assertRaises(ValueError):
             confirm_next(self.card, updated, "independent", "i1", teacher_confirmed=True)
@@ -101,35 +107,68 @@ class TrialTest(unittest.TestCase):
     def test_correct_after_help_not_independent(self):
         guided, _ = respond(self.card, self.guided, self.error)
         revision = State("revise", "FR-REV-01", "r1", substantive_help=guided.substantive_help)
-        revision, reply = respond(self.card, revision, Reading("Je vais jouer.", "target_correct", "s1"))
+        revision, reply = respond(self.card, revision, self.reading(revision, "Je vais jouer.", "target_correct", "s1", complete=True))
         self.assertEqual(reply["id"], "note_revision_only")
-        self.assertEqual(submit(self.card, revision, submission_id="s1", complete_submission=True),
+        self.assertEqual(submit(self.card, revision, submission_id="s1"),
                          "not_independent_evidence")
 
     def test_new_independent_submission_only_candidate(self):
         state = confirm_next(self.card, State("revise", "FR-REV-01", "r1", substantive_help=True),
                              "independent", "i1", teacher_confirmed=True)
-        s, _ = respond(self.card, state, Reading("Je vais voyager.", "target_correct", "i1-s1"))
-        self.assertEqual(submit(self.card, s, submission_id="i1-s1", complete_submission=True),
+        s, _ = respond(self.card, state, self.reading(state, "Je vais voyager.", "target_correct", "i1-s1", complete=True))
+        self.assertEqual(submit(self.card, s, submission_id="i1-s1"),
                          "candidate_observation_not_mastery")
-        self.assertEqual(submit(self.card, s, submission_id="i1-s1", complete_submission=False),
-                         "not_independent_evidence")
-        self.assertEqual(submit(self.card, replace(s, substantive_help=True), submission_id="i1-s1",
-                                complete_submission=True), "not_independent_evidence")
-        self.assertEqual(submit(self.card, replace(s, used_attempt_ids=("i1",)), submission_id="i1-s1",
-                                complete_submission=True), "not_independent_evidence")
+        self.assertEqual(submit(self.card, replace(s, substantive_help=True), submission_id="i1-s1"), "not_independent_evidence")
+        self.assertEqual(submit(self.card, replace(s, used_attempt_ids=("i1",)), submission_id="i1-s1"), "not_independent_evidence")
 
     def test_no_independent_evidence_without_the_actual_final_submission(self):
-        draft = Reading("Je vais voyager.", "target_correct", "i1-s1", submitted=False)
+        draft = self.reading(self.independent, "Je vais voyager.", "target_correct", "i1-s1", submitted=False)
         partial, _ = respond(self.card, self.independent, draft)
-        self.assertEqual(submit(self.card, partial, submission_id="i1-s1", complete_submission=True),
+        self.assertEqual(submit(self.card, partial, submission_id="i1-s1"),
                          "not_independent_evidence")
-        final, _ = respond(self.card, partial, replace(draft, submitted=True))
-        self.assertEqual(submit(self.card, final, submission_id="other", complete_submission=True),
+        final, _ = respond(self.card, partial, replace(draft, submitted=True, complete=True))
+        self.assertEqual(submit(self.card, final, submission_id="i1-s1"),
+                         "candidate_observation_not_mastery")
+        self.assertEqual(submit(self.card, final, submission_id="other"),
                          "not_independent_evidence")
-        request, _ = respond(self.card, final, Reading("Welke vorm?", "help_requested", "i1-help"))
-        self.assertEqual(submit(self.card, request, submission_id="i1-help", complete_submission=True),
+        request, _ = respond(self.card, final, self.reading(final, "Welke vorm?", "help_requested", "i1-help", complete=True))
+        self.assertEqual(submit(self.card, request, submission_id="i1-help"),
                          "not_independent_evidence")
+
+    def test_delayed_submission_from_prior_phase_is_rejected(self):
+        revision = State("revise", "FR-REV-01", "r1")
+        old_reading = self.reading(revision, "Je vais voyager.", "target_correct", "s1", complete=True)
+        previous, _ = respond(self.card, revision, old_reading)
+        current = confirm_next(self.card, previous, "independent", "i1", teacher_confirmed=True)
+        with self.assertRaisesRegex(ValueError, "taak en poging"):
+            respond(self.card, current, old_reading)
+        self.assertEqual(submit(self.card, current, submission_id="s1"), "not_independent_evidence")
+        new_reading = self.reading(current, old_reading.text, old_reading.kind, "s1", complete=True)
+        current, reply = respond(self.card, current, new_reading)
+        self.assertEqual(reply["id"], "no_feedback_yet")
+        self.assertEqual(submit(self.card, current, submission_id="s1"), "candidate_observation_not_mastery")
+
+    def test_checks_task_and_attempt_separately(self):
+        for changes in ({"task_id": "FR-REV-01"}, {"attempt_id": "old"}, {"attempt_id": ""}):
+            with self.subTest(changes=changes):
+                current = self.reading(self.independent, self.response, "target_correct", "s1", complete=True)
+                with self.assertRaisesRegex(ValueError, "taak en poging"):
+                    respond(self.card, self.independent, replace(current, **changes))
+
+    def test_incomplete_submission_cannot_be_promoted_on_replay(self):
+        reading = self.reading(self.independent, self.response, "target_correct", "s1")
+        state, _ = respond(self.card, self.independent, reading)
+        self.assertEqual(submit(self.card, state, submission_id="s1"), "not_independent_evidence")
+        with self.assertRaisesRegex(ValueError, "andere gegevens"):
+            respond(self.card, state, replace(reading, complete=True))
+        self.assertEqual(submit(self.card, state, submission_id="s1"), "not_independent_evidence")
+
+    def test_complete_status_must_be_boolean_and_submitted(self):
+        reading = self.reading(self.independent, self.response, "target_correct", "s1")
+        for changed in (replace(reading, complete=1), replace(reading, complete=True, submitted=False)):
+            with self.subTest(changed=changed):
+                with self.assertRaisesRegex(ValueError, "inzendingsstatus"):
+                    respond(self.card, self.independent, changed)
 
     def test_corrupted_card_is_rejected(self):
         with tempfile.TemporaryDirectory() as d:
