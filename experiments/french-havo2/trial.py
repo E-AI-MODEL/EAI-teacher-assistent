@@ -76,6 +76,16 @@ class Card:
 
 
 @dataclass(frozen=True)
+class CompletedAttempt:
+    """Immutable snapshot of the closed attempt; not a new evidence decision."""
+    phase: str
+    task_id: str
+    attempt_id: str
+    substantive_help: bool
+    handled_submissions: tuple[tuple[str, tuple["Reading", str]], ...]
+
+
+@dataclass(frozen=True)
 class State:
     phase: str
     task_id: str
@@ -83,6 +93,7 @@ class State:
     substantive_help: bool = False
     used_attempt_ids: tuple = ()
     handled_submissions: tuple[tuple[str, tuple["Reading", str]], ...] = ()
+    history: tuple[CompletedAttempt, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -160,13 +171,19 @@ def confirm_next(card, state, next_phase, new_attempt_id, *, teacher_confirmed):
     used = (*state.used_attempt_ids, state.attempt_id)
     if not isinstance(new_attempt_id, str) or not new_attempt_id.strip() or new_attempt_id in used:
         raise ValueError("Een nieuwe poging is vereist")
-    return State(next_phase, card.phases[next_phase]["task"]["id"], new_attempt_id, used_attempt_ids=used)
+    closed = CompletedAttempt(state.phase, state.task_id, state.attempt_id,
+                              state.substantive_help, state.handled_submissions)
+    return State(next_phase, card.phases[next_phase]["task"]["id"], new_attempt_id,
+                 used_attempt_ids=used, history=(*state.history, closed))
 
 
-def submit(card, state, *, submission_id):
+def submit(card, state, *, task_id, attempt_id, submission_id):
     _phase(card, state)
-    if not isinstance(submission_id, str):
-        raise ValueError("Ongeldige inzendings-ID")
+    if any(not isinstance(value, str) or not value.strip()
+           for value in (task_id, attempt_id, submission_id)):
+        raise ValueError("Ongeldige taak-, poging- of inzendings-ID")
+    if (task_id, attempt_id) != (state.task_id, state.attempt_id):
+        return "not_independent_evidence"
     observed = dict(state.handled_submissions).get(submission_id)
     if observed is None:
         return "not_independent_evidence"

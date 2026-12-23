@@ -109,30 +109,30 @@ class TrialTest(unittest.TestCase):
         revision = State("revise", "FR-REV-01", "r1", substantive_help=guided.substantive_help)
         revision, reply = respond(self.card, revision, self.reading(revision, "Je vais jouer.", "target_correct", "s1", complete=True))
         self.assertEqual(reply["id"], "note_revision_only")
-        self.assertEqual(submit(self.card, revision, submission_id="s1"),
+        self.assertEqual(submit(self.card, revision, task_id=revision.task_id, attempt_id=revision.attempt_id, submission_id="s1"),
                          "not_independent_evidence")
 
     def test_new_independent_submission_only_candidate(self):
         state = confirm_next(self.card, State("revise", "FR-REV-01", "r1", substantive_help=True),
                              "independent", "i1", teacher_confirmed=True)
         s, _ = respond(self.card, state, self.reading(state, "Je vais voyager.", "target_correct", "i1-s1", complete=True))
-        self.assertEqual(submit(self.card, s, submission_id="i1-s1"),
+        self.assertEqual(submit(self.card, s, task_id=s.task_id, attempt_id=s.attempt_id, submission_id="i1-s1"),
                          "candidate_observation_not_mastery")
-        self.assertEqual(submit(self.card, replace(s, substantive_help=True), submission_id="i1-s1"), "not_independent_evidence")
-        self.assertEqual(submit(self.card, replace(s, used_attempt_ids=("i1",)), submission_id="i1-s1"), "not_independent_evidence")
+        self.assertEqual(submit(self.card, replace(s, substantive_help=True), task_id=s.task_id, attempt_id=s.attempt_id, submission_id="i1-s1"), "not_independent_evidence")
+        self.assertEqual(submit(self.card, replace(s, used_attempt_ids=("i1",)), task_id=s.task_id, attempt_id=s.attempt_id, submission_id="i1-s1"), "not_independent_evidence")
 
     def test_no_independent_evidence_without_the_actual_final_submission(self):
         draft = self.reading(self.independent, "Je vais voyager.", "target_correct", "i1-s1", submitted=False)
         partial, _ = respond(self.card, self.independent, draft)
-        self.assertEqual(submit(self.card, partial, submission_id="i1-s1"),
+        self.assertEqual(submit(self.card, partial, task_id=partial.task_id, attempt_id=partial.attempt_id, submission_id="i1-s1"),
                          "not_independent_evidence")
         final, _ = respond(self.card, partial, replace(draft, submitted=True, complete=True))
-        self.assertEqual(submit(self.card, final, submission_id="i1-s1"),
+        self.assertEqual(submit(self.card, final, task_id=final.task_id, attempt_id=final.attempt_id, submission_id="i1-s1"),
                          "candidate_observation_not_mastery")
-        self.assertEqual(submit(self.card, final, submission_id="other"),
+        self.assertEqual(submit(self.card, final, task_id=final.task_id, attempt_id=final.attempt_id, submission_id="other"),
                          "not_independent_evidence")
         request, _ = respond(self.card, final, self.reading(final, "Welke vorm?", "help_requested", "i1-help", complete=True))
-        self.assertEqual(submit(self.card, request, submission_id="i1-help"),
+        self.assertEqual(submit(self.card, request, task_id=request.task_id, attempt_id=request.attempt_id, submission_id="i1-help"),
                          "not_independent_evidence")
 
     def test_delayed_submission_from_prior_phase_is_rejected(self):
@@ -142,11 +142,49 @@ class TrialTest(unittest.TestCase):
         current = confirm_next(self.card, previous, "independent", "i1", teacher_confirmed=True)
         with self.assertRaisesRegex(ValueError, "taak en poging"):
             respond(self.card, current, old_reading)
-        self.assertEqual(submit(self.card, current, submission_id="s1"), "not_independent_evidence")
+        self.assertEqual(submit(self.card, current, task_id=current.task_id, attempt_id=current.attempt_id, submission_id="s1"), "not_independent_evidence")
         new_reading = self.reading(current, old_reading.text, old_reading.kind, "s1", complete=True)
         current, reply = respond(self.card, current, new_reading)
         self.assertEqual(reply["id"], "no_feedback_yet")
-        self.assertEqual(submit(self.card, current, submission_id="s1"), "candidate_observation_not_mastery")
+        self.assertEqual(submit(self.card, current, task_id=current.task_id, attempt_id=current.attempt_id, submission_id="s1"), "candidate_observation_not_mastery")
+
+    def test_history_preserves_prior_help_and_submissions(self):
+        guided, reply = respond(self.card, self.guided, self.error)
+        following = confirm_next(self.card, guided, "apply", "a1", teacher_confirmed=True)
+        self.assertFalse(following.substantive_help)
+        self.assertEqual(following.handled_submissions, ())
+        first = following.history[0]
+        self.assertEqual((first.phase, first.task_id, first.attempt_id),
+                         (guided.phase, guided.task_id, guided.attempt_id))
+        self.assertTrue(first.substantive_help)
+        self.assertEqual(dict(first.handled_submissions)["s1"], (self.error, reply["id"]))
+        revision = confirm_next(self.card, following, "revise", "r1", teacher_confirmed=True)
+        independent = confirm_next(self.card, revision, "independent", "i1", teacher_confirmed=True)
+        self.assertEqual([x.attempt_id for x in independent.history], ["g1", "a1", "r1"])
+        self.assertEqual(independent.history[0], first)
+        self.assertEqual(guided.history, ())
+        self.assertFalse(independent.substantive_help)
+
+    def test_delayed_evidence_lookup_cannot_resolve_reused_id(self):
+        revision = State("revise", "FR-REV-01", "r1")
+        old, _ = respond(self.card, revision, self.reading(
+            revision, "Je vais voyager.", "target_correct", "s1", complete=True))
+        current = confirm_next(self.card, old, "independent", "i1", teacher_confirmed=True)
+        current, _ = respond(self.card, current, self.reading(
+            current, "Je vais visiter Paris.", "target_correct", "s1", complete=True))
+        for task, attempt in ((old.task_id, old.attempt_id),
+                              (old.task_id, current.attempt_id),
+                              (current.task_id, old.attempt_id)):
+            self.assertEqual(submit(self.card, current, task_id=task, attempt_id=attempt,
+                                    submission_id="s1"), "not_independent_evidence")
+        self.assertEqual(submit(self.card, current, task_id=current.task_id,
+                                attempt_id=current.attempt_id, submission_id="s1"),
+                         "candidate_observation_not_mastery")
+        with self.assertRaises(TypeError):
+            submit(self.card, current, submission_id="s1")
+        with self.assertRaises(ValueError):
+            submit(self.card, current, task_id=current.task_id, attempt_id="",
+                   submission_id="s1")
 
     def test_checks_task_and_attempt_separately(self):
         for changes in ({"task_id": "FR-REV-01"}, {"attempt_id": "old"}, {"attempt_id": ""}):
@@ -158,10 +196,10 @@ class TrialTest(unittest.TestCase):
     def test_incomplete_submission_cannot_be_promoted_on_replay(self):
         reading = self.reading(self.independent, self.response, "target_correct", "s1")
         state, _ = respond(self.card, self.independent, reading)
-        self.assertEqual(submit(self.card, state, submission_id="s1"), "not_independent_evidence")
+        self.assertEqual(submit(self.card, state, task_id=state.task_id, attempt_id=state.attempt_id, submission_id="s1"), "not_independent_evidence")
         with self.assertRaisesRegex(ValueError, "andere gegevens"):
             respond(self.card, state, replace(reading, complete=True))
-        self.assertEqual(submit(self.card, state, submission_id="s1"), "not_independent_evidence")
+        self.assertEqual(submit(self.card, state, task_id=state.task_id, attempt_id=state.attempt_id, submission_id="s1"), "not_independent_evidence")
 
     def test_complete_status_must_be_boolean_and_submitted(self):
         reading = self.reading(self.independent, self.response, "target_correct", "s1")
